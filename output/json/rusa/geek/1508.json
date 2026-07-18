@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1508",
+    "name": "The Creation of Games Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Creation of Games Society (COGS) is dedicated to teaching and hosting game development. Our club provides resources, mentoring, and a space for members to pursue more knowledge in game development.",
+    "contact_name": "Sophia Li",
+    "contact_position": "Treasurer",
+    "contact_email": "sl2098@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    226
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 243.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 30.0,
+          "description": "We need Epson printer ink to produce our sticker and button merchandise. Epson printer ink costs around $12 on Amazon, and 32mm button film costs around $20 on Amazon."
+        },
+        {
+          "category": "advertising",
+          "amount": 40.0,
+          "description": "We’d like to table at the student centers to advertise our club. Tabling costs $10 for half a day, and we’d like to table at least 4 times per semester."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 148.0,
+          "description": "Each Gerlanda’s pie has 8 slices and costs around $20 each. We want to provide pizza during at least 2 general meetings during the semester. On average, we have around 20 attendees during any given general meeting, and we want to provide 1 slice of pizza to each attendee. Therefore, we would need around 5 pies for a total food cost of $100 for both meetings (2 general meetings x 20 attendees per meeting = 40 total slices of pizza → 40 slices/8 slices per pie = 5 pies). Additionally, we also want to occasionally provide snacks throughout the semester. A box of chips from Costco costs around $24, and we want to purchase 2 boxes for the entire semester for a total snack cost of $48.With a pizza cost of $100 and a snack cost of $48, we would need around $148 for food during the entire semester."
+        },
+        {
+          "category": "software_website",
+          "amount": 25.0,
+          "description": "Our club’s Linode server, which hosts our club’s website and Discord bot, incurs a monthly cost of $5. We would need $25 to cover the costs for the Spring semester from January to May ($5/month x 5 months)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 226,
+        "submission_id": 89347992,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall 2026 Scarlet Game Jam",
+      "total_requested": 1225.0,
+      "details": {
+        "description": "Game jams are hackathon-like events where participants develop a video game or board game around a given theme over the span of the event. Scarlet Game Jam is the premier biannual game jam at Rutgers, and our goal is to foster a creative and welcoming environment for students to learn about game development and practice their skills. The game jam has an in-person kick-off, where the theme is revealed, and participants form groups. Afterward, there will be a few days of outside working time, and finally, the event concludes with an in-person closing ceremony, where submitted games are showcased, and the best games in select areas — ranging from art and design to programming — receive recognition and awards. We will also provide mentorship and workshops throughout the event to help beginners learn the ropes. Workshops are beginner-friendly and cover topics like how to use game engines such as Unity or Godot and an introduction to pixel art. The goal here is to help attendees grow as developers and provide insight into the game development industry. We are looking for funding for the kick-off event and the closing ceremony since these are the main in-person events of Scarlet Game Jam.",
+        "dates": "9/22/2026",
+        "attendance": "50",
+        "location": "Livingston Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 725.0,
+          "description": "For the closing ceremony, we usually would like to reserve Livingston Hall. We need tables for attendees to work at and a projector to showcase submitted games and run the awards ceremony. Therefore, we need to book the banquet package, which costs $315. Additionally, since we want to let attendees charge their laptops at the tables at the event, we’re required by the student center to use an electrician to set up extension cords. Based on a previous reservation, using an electrician costs $410, with $310 going to the electrician and $100 going to renting the electricity equipment.Since we’re a student organization, we don’t need to pay for the room rental costs itself.Therefore, the total costs are $315 + $410 = $725."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "We will conduct advertising through social media and flyers. Our e-board members are printing the flyers through their Rutgers printing budget, therefore we don’t need additional advertising funding."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Since the in-person kick-off and closing ceremony events both last for 6 hours each — spanning dinner time — we believe it’s essential to provide food for attendees for both days so they can dedicate their limited time at the game jam working on their game to the best of their abilities. We intend to use Rutgers University Catering to purchase drinks, cookies, and a variety of pizzas in order to accommodate different tastes and dietary restrictions. We estimate we have an attendance of 50. We derived this number from the average number of people who signed up for Scarlet Game Jam (SGJ) over previous semesters. For example, 52 people signed up for SGJ spring of 2024, 56 people signed up for SGJ fall of 2023, and 54 people signed up for SGJ fall 2025. In the most recent iteration of this event in February 2026, specifically for the closing ceremony, we had 47 sign-ups and 30 actual attendances. For this event, we ordered 12 pizzas from the Busch dining hall, which cost around 200 dollars. Because it costs 200 dollars for just one of the ceremonies, for both of the ceremonies (kickoff and closing) it would cost 400 dollars + another 100 dollars for snacks and drinks, to be maximally accommodating, coming to a total of 500 dollars."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "We have existing decorations that we reuse every Scarlet Game Jam and at other events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 226,
+        "submission_id": 89347992,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall 2026 Scarlet Showcase",
+      "total_requested": 810.0,
+      "details": {
+        "description": "The Final Showcase is a fun, single-day, half-day event at the end of the semester where COGS members present the games they’ve worked on over the semester to other Rutgers students. We also invite other creative clubs to showcase their work as well, for example the video game music club, creative writing club, the rutgers review, and more! Groups will each have their own tables to demo their work, and attendees can visit each table to try out each project and socialize with the teams/organizations. This event is the culmination and celebration of a year’s hard work, and we want to create an opportunity for students to show off their progress and for everyone to have fun, play games, socialize, and destress before final exams. Throughout the event, we will also be running interactive activities, ranging from workshops to game speed-run competitions to tournament matches of local multiplayer games.",
+        "dates": "12/6/2026",
+        "attendance": "50",
+        "location": "Busch MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 410.0,
+          "description": "Since we want this event to be easily accessible to Rutgers students and expect a large attendance, we want to reserve the Busch MPR. We need tables for teams to demo their games, and a projector to run fun activities on the big-screen. Therefore, we need to book the club fair package. Additionally, we need outlets for demo teams to charge their laptops at the tables at the event, therefore we’re required by the student center to use an electrician to set up extension cords. Based on a previous reservation, using an electrician costs $410, with $310 going to the electrician and $100 going to renting the electricity equipment.Since we’re a student organization, we don’t need to pay for the room rental costs itself.Therefore, the total costs are 410"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "We will conduct advertising through social media and flyers. Our e-board members are printing the flyers through their Rutgers printing budget, therefore we don’t need additional advertising funding."
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "The scarlet showcase lasts from 12pm - 8PM, which extends into dinnertime. As such, we want to provide some food for our attendees.We estimate we have an attendance of 50. We derived this number from Scarlet Game Jam (SGJ), another large event we host. The average number of people who signed up for SGJ over the previous semesters. For example, 52 people signed up for SGJ last spring of 2024, and 56 people signed up for SGJ last fall of 2023. In the most recent iteration of Scarlet Showcase in Spring 2025, specifically for the closing ceremony, we had 71 sign-ups and 58 actual attendees. Since it’s not time for this fall semester’s scarlet showcase yet, we can only go off our attendance statistics from the scarlet game jam for this semester. In which we ordered 10 pizzas from the Livingston dining hall, which cost around 200 dollars. In order to accommodate at least twice the amount of people, we will need to order 20 pizzas, which will cost around 400 dollars.This makes a total amount of $400."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "We have existing decorations that we can reuse for this event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 226,
+        "submission_id": 89347992,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

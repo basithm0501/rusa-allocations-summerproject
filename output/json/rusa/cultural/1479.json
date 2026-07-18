@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1479",
+    "name": "Chinese Students and Scholars Association(Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "1. RCSSA is an independent, non-political and non-profitorganization dedicated to promoting social, intellectual andcultural activities for Chinese students and scholars at Rutgers andother interested members of Rutgers community.2. It also exists as a channel for information and cultural exchangebetween its members and other organizations at Rutgers.",
+    "contact_name": "Lichen Lu",
+    "contact_position": "Director of Public Relations",
+    "contact_email": "ll1236@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    16
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "The Spring Festival Gala of the Year of the Goat",
+      "total_requested": 7958.0,
+      "details": {
+        "description": "The Spring Festival Gala is one of the most representative cultural forms of Chinese festivals. In recent years, the number of international students at Rutgers University has continued to increase, and the multicultural atmosphere on campus has been continuously strengthened. However, there is still a lack of a large-scale and systematically operated annual flagship event for Chinese culture. The goal of the 2027 Spring Festival Gala is not just a festival performance, but to create a sustainable school-level brand cultural project:1. Build a Rutgers school-level annual brand cultural event2. Establish a large-scale event execution system with cross-organizational cooperation3. Provide a high-standard cultural display platform4. Enhance the long-term investment value of the school in multicultural activities",
+        "dates": "Feb. 06 2027",
+        "attendance": "500-650",
+        "location": "NICHOLAS MUSIC CENTER",
+        "admission_fee": "Rutgers Students:$10 Non-Rutgers guests:$15"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 7548.0,
+          "description": "Facilities/Labor Rental"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "1. Print posters and physical materials2. Print high-quality programs and tickets3. Drive engagement and attendance through online promotions"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Audience Engagement Incentives"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 16,
+        "submission_id": 88270278,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Night Market",
+      "total_requested": 2350.0,
+      "details": {
+        "description": "The 2027 Night Market is positioned as Rutgers’ flagship outdoor cultural festival event in the spring, featuring a three-in-one structure of “night market stalls + main stage performances + immersive lighting environment.” It is expected to attract approximately 500 to 1,000 participants on site, with 20 standardized booths and 10 to 15 stage performance groups. The scale and implementation of the event will be aligned with university guidelines for large-scale outdoor campus activities.",
+        "dates": "Apr.10 2027",
+        "attendance": "500-1000",
+        "location": "Liv plaza/parking lots",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1800.0,
+          "description": "Location: Rutgers University Livingston Campus Plaza Venue & Basic Infrastructure Tents (6–8 units): $1,000 Tables and chairs (mostly borrowed from campus): $800"
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "1. Printed posters and physical materials2. Physical Token(For redeem and sale)"
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "1. Vendor"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Prize"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 700.0,
+          "description": "1. Student Performers – Live Performance: $0 2. Sound Assistance and speaker: $700"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 16,
+        "submission_id": 88270278,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

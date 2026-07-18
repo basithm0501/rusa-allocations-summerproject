@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1109",
+    "name": "Entrepreneurial Society",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "The mission of the Rutgers Entrepreneurial Society (RES) is to cultivate a supportive startup community primarily composed of prospective and current student entrepreneurs, to help with the creation of any student run business in any way possible, and to reinvigorate the entrepreneurial spirit at Rutgers and the greater New Jersey area.",
+    "contact_name": "Kavish Arora",
+    "contact_position": "Treasurer",
+    "contact_email": "ksa91@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    249
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "RES Speaker Events/Workshops",
+      "total_requested": 750.0,
+      "details": {
+        "description": "Goal: To demystify the entrepreneurial journey by providing students with a step-by-step framework to validate ideas, build lean prototypes, craft compelling narratives, and understand the mechanics of scaling. By the end of the series, attendees will transition from passive observers to active builders equipped with a practical toolkit.GIMThis session is the ultimate roadmap for anyone looking to break into the startup ecosystem at Rutgers. We’ll dive into what the Rutgers Entrepreneurship Society (RES) is all about—moving beyond theory to help students actually build, launch, and scale their ideas. Whether you’re a developer, a designer, or a business strategist, this meeting covers our mission, our upcoming speaker lineup, and how you can plug into a community of high-achieving founders.Event 1: Ideation & Market ValidationThe first step isn't building; it’s listening. This workshop focuses on identifying \"pain points\" rather than just features. Students will learn how to conduct effective customer discovery, analyze competitors, and determine if their solution solves a problem people are actually willing to pay for.Event 2: The Lean Startup & MVP DevelopmentPerfect is the enemy of done. This session introduces the Minimum Viable Product (MVP) concept. We’ll discuss how to build a version of your product with the least amount of effort to test your core hypothesis. Whether it's a \"no-code\" website or a simple service, the focus is on rapid iteration.Event 3: The Art of the Pitch & StorytellingYou can have the best tech in the world, but if you can’t explain it in 60 seconds, you’re stuck. This event features speakers who have successfully raised capital or won pitch competitions. Students will learn the structure of a pitch deck, how to handle \"Q&A\" pressure, and the importance of a founder’s personal brand.Event 4: Operations, Legal, & ScalingThe final session covers the \"unsexy\" but vital side of startups. We’ll dive into the basics of business structures (LLCs vs. C-Corps), protecting intellectual property at Rutgers, and how to recruit your first few team members without a massive budget.",
+        "installments": "5",
+        "dates": "09/09/2026, 9/23/2026, 10/7/2026, 10/21/2026, 11/11/2026",
+        "attendance": "40",
+        "location": "Hatchery for all.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "Hatchery bookings do not cost us anything."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "We advertise on instagram and email blasts."
+        },
+        {
+          "category": "food",
+          "amount": 750.0,
+          "description": "We usually purchase Gerlanda's pizza and some drinks for our general events.150 per event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 249,
+        "submission_id": 89489469,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "TechStart",
+      "total_requested": 5300.0,
+      "details": {
+        "description": "TechStart is a high-stakes, 3-day startup sprint designed to take you from a \"random team\" to a \"refined business\" in a single weekend. Hosted by the Road to Silicon V/Alley Program (RSVP) and the Rutgers Entrepreneurship Society (RES), this competition challenges undergraduate students to collaborate under pressure, think like founders, and pitch to a professional panel of judges.The Event: How it WorksThe Assembly: You’ll be matched with a random team of peers, bringing together diverse skill sets from across the university.The Sprint: Over three days, your team will brainstorm, validate, and develop a fresh business concept from scratch.The Preliminary Round: Teams pitch their ideas in breakout rooms to a panel of student judges to narrow down the field.The Grand Finale: The top-performing teams advance to the final stage to pitch for their share of a $2,500 cash prize pool.The PurposeTo provide a platform where students can experience the \"Day 0\" intensity of a startup. It’s about more than just the prize money; it’s about learning how to work with new people, pivot quickly, and communicate a vision effectively to industry experts.The GoalTo foster a culture of rapid innovation at Rutgers by giving every undergraduate—regardless of their major—the tools, network, and competitive environment needed to turn a bold idea into a viable business model.",
+        "installments": 3,
+        "dates": "11/20/2026, 11/21/2026, 11/22/2026,",
+        "attendance": "100",
+        "location": "Academic Building for Days 1 and 3. Day 2 is always virtual.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1300.0,
+          "description": "650 for the 2 in person days."
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "We cater from Gerlanda's on day 1 and Food architects Day 3. Usually 1000 from Gerlandas and 3K from FA."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 249,
+        "submission_id": 89489469,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "LA Tech Week",
+      "total_requested": 10300.0,
+      "details": {
+        "installments": "No, it is one trip.",
+        "location": "Los Angeles, CA",
+        "description": "The Rutgers Entrepreneurship Society’s participation in LA Tech Week serves as a vital bridge between the New Jersey startup ecosystem and one of the world’s most influential tech hubs. By engaging with industry-leading founders and venture capitalists, our members gain firsthand exposure to global market trends and professional networks that are otherwise inaccessible on campus. This experience directly advances our mission to reinvigorate the entrepreneurial spirit at Rutgers, as students return equipped with elite insights and resources to help launch and scale student-run businesses within our local community.",
+        "attendance": 8,
+        "dates": "10/12/2026-10/18/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 4000.0,
+          "description": "We are estimating 400 per flight ticket round trip, so 3200 for 8 people. We are keeping 800 for additional uber expenses, this estimate is based off of our SXSW conference this semester."
+        },
+        {
+          "category": "food",
+          "amount": 1700.0,
+          "description": "We are estimating for 8 people x 30 per day for 7 days."
+        },
+        {
+          "category": "lodging",
+          "amount": 3800.0,
+          "description": "We are estimating around 500 per night for 7 nights and saving some for any taxes."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 800.0,
+          "description": "The majority of the conference is free. The only thing is $100 per person to get access to the investor week program. This is not a necessity but would be a nice advantage."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 249,
+        "submission_id": 89489469,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "159",
+    "name": "Rutgers University Kirkpatrick Choir",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the Kirkpatrick Choir is to be an artistic and social experience that provides camaraderie, education, and student development through the preparation and quality performances of great choral music.",
+    "contact_name": "Ezra Chechik",
+    "contact_position": "Treasurer",
+    "contact_email": "esc138@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    373
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1125.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 75.0,
+          "description": "Mechanical pencils and red marking pencils for each choir member to make intentional marks in their music."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Printing fliers for each of our concerts to promote students to attend (our concert offer free or heavily discounted tickets for students). Usage of Canva to create social media posts and professional promotional materials."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Council meetings occur directly after out 2-hour rehearsals. Providing snacks for this meeting would help increase and promote attendance for no-council choir members and allow them to be more actively involved in our club.After our large Fall concert, we would like to hold a reception with food and light beverages for our members and the audience. A reception is important for us to have inorder to celebrate the accomplishments of our choir and the tedious work our graduate student conductors put into their degree."
+        },
+        {
+          "category": "uniforms",
+          "amount": 400.0,
+          "description": "Our choir wears concert black for every concert as well as a unifying pin for each member. The pins have to be ordered in bulk from Consolidus and we would like to cover the costs for our members with these pins."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 373,
+        "submission_id": 89792793,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Concert",
+      "total_requested": 4500.0,
+      "details": {
+        "description": "As Kirkpatrick Choir enters the new 2025-2026 school year, we will be presenting new, contemporary, and innovative pieces from a variety of composers. We will also share pieces from the Romantic and Classical era and musically connect the past with the present. While we are a choral organization, our concerts are performed in collaboration with various professional instrumentalists. This concert will celebrate members who have been in Kirkpatrick Choir for all of their time at Rutgers University as they complete their degrees in various musical and non-musical fields.",
+        "dates": "11/7/2026",
+        "attendance": "400",
+        "location": "Kirkpatrick Chapel",
+        "admission_fee": "5/10/15"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Sound and equipment/renting chairs and music stands for instrumentalists. It is crucial that in order to create the best performance we need to have the support of microphones and speakers to fill our performance space. Recording is important for our choir in order to submit documentation of our progress to various festivals and organizations."
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Sending physical invitations to our Kirkpatrick Choir Alumni as we as to each choir members family to encourage their attendance and support for this event. We would like to advertise this concert through physical flyers which helps to bring in members of our Rutgers community both in and outside the musical department."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Light snacks and drinks for post-concert reception where current students, alumna, families, friends, faculty, and supporters can reconnect. Food and beverages are important to have at an event like this, so attendees and performers are encourages to stay, mingle, and continue their involvement in the organization. We would also like to provide refreshments to our choral members between the expected call time and performance time."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Kirkpatrick Choir members are all required to wear full concert black for our performances. Due to the importance of this program, we would like each choir member to have a pin over their left heart which commemorates this day and tradition."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3000.0,
+          "description": "Accompanist - $1000Repertoire rights (Royalties)- $500Soloists and Professional Classical Instrumentalists (Live music - 10 instrumentalists and 5 soloists - with a minimum of $100 per conctract) -$1500"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 373,
+        "submission_id": 89792793,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Christmas in Carol and Song Rutgers University Kirkpatrick Choir and Glee Club",
+      "total_requested": 6200.0,
+      "details": {
+        "description": "Mason Gross School of the Arts most attended and returned to the program that has been going on for over 100 years. These 4 concerts celebrate the winter season while inviting families, friends, and most importantly our wonderful alumni base to reconnect in song. The Christmas Carol and Song Concert Series is one of Rutgers University’s longest-standing traditions, bringing together students, faculty, alumni, andcommunity members to celebrate the joys of the holiday season. Maintaining this tradition, along with the decorations and festive atmosphere we create each year, is important to our choir and the larger Rutgers community.",
+        "dates": "2 shows on 12/4/2026 and 2 shows on 12/5/2026",
+        "attendance": "1600 (400 per show)",
+        "location": "Kirkpatrick Chapel",
+        "admission_fee": "10/15/25"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "Renting Chairs"
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Sending physical invitations to our Kirkpatrick Choir Alumni as we as to each choir members family to encourage their attendance and support for this event. We would like to advertise this concert through physical flyers which helps to bring in members of our Rutgers community both in and outside the musical department."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Light snacks and drinks for post-concert reception where current students, alumna, families, friends, faculty, and supporters can reconnect. Food and beverages are important to have at an event like this, so attendees and performers are encourages to stay, mingle, and continue their involvement in the organization. We would also like to provide refreshments to our choral members between the expected call time and performance time."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1250.0,
+          "description": "$400 for two Christmas trees and $150 for IPO facilities request and $200 for other supplies to decorate the chapel (Gaff tape, wire, wire clippers to hang wreaths and garland, pliers, scissors, new electric candles, vacuum), $50 for Candle shields to prevent wax from dripping in the Chapel."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3000.0,
+          "description": "Accompanist - $1000 Repertoire rights (Royalties)- $500 Soloists and Professional Classical Instrumentalists (Live music - 10 instrumentalists and 5 soloists - with a minimum of $100 per conctract) - $1500"
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "Creating the traditional Christmas in Carol and Song Boutonnieres which are worn by all members of the Kirkpatrick Choir during each concert. Also purchasing bins to protect the candles we use."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 373,
+        "submission_id": 89792793,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Kirkpatrick Choir: Community Sing",
+      "total_requested": 2700.0,
+      "details": {
+        "description": "The Kirkpatrick Choir Community Sing is a cherished event where community members join the choir to perform major works by classical composers. This unique gathering fosters a shared love of music, bringing together singers of all backgrounds to experience the power of choral masterpieces. The event strengthens community bonds, enhances appreciation for classical music, and offers an inspiring, collaborativeexperience. By uniting seasoned choristers with enthusiastic amateurs, the Kirkpatrick Choir Community Sing celebrates the joy of collective music-making in an inclusive and welcoming environment.",
+        "dates": "10/10/2026",
+        "attendance": "300",
+        "past_attendance": "150-200 singers (current and alumni) 100 audience members",
+        "location": "Nicholas Music Center",
+        "admission_fee": "5/10/15"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Sending physical invitations to our Kirkpatrick Choir Alumni, community members, as well as to each choir members family to encourage their attendance and support for this event. We would like to advertise this concert through physical flyers which helps to bring in members of our Rutgers community both in and outside the musical department."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Light snacks and drinks for post-concert reception where current students, alumna, families, friends, faculty, and supporters can reconnect. Food and beverages are important to have at an event like this, so attendees and performers are encourages to stay, mingle, and continue their involvement in the organization. We would also like to provide refreshments to our choral members between the expected call time and performance time."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "Pencils, folders, name tags, and printed music for all of the community members who join us."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1000.0,
+          "description": "Guest conductors/lecturer - $1000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 373,
+        "submission_id": 89792793,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

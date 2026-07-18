@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1845",
+    "name": "Undergraduate Archaeological Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Archaeological Society's mission is to encourage educated discussion and topics related to the archaeological field, coupling this with interactive experiences in andoutside of weekly meetings. We offer resources to those interested in archaeology.",
+    "contact_name": "Kevin Vilorio",
+    "contact_position": "Treasurer",
+    "contact_email": "kdv31@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    227
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 300.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "pizza from Gerlanda's with sodas and chips"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 227,
+        "submission_id": 89351004,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Met Trip",
+      "total_requested": 557.6,
+      "details": {
+        "installments": "no",
+        "location": "1000 5th Ave, New York, NY 10028",
+        "description": "The goal of the trip is to enrich and create a socializing event for members with an interest in different aspects of culture and history.",
+        "attendance": "10",
+        "dates": "10/17/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 337.6,
+          "description": "Average one-way ticket from NB to NYC Penn Station is 13.88. Round trip would be 33.76 per member."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 20.0,
+          "description": "Students with IDs may choose how much they want to pay. At most though,  it is best to pay $2 per attendee."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "$20 per individual"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 227,
+        "submission_id": 89351004,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

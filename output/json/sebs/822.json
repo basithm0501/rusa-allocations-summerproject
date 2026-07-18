@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "822",
+    "name": "Green Print",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The purpose of the organization shall be for people in SEBS or around Cook Campus to learn about community and environmental issues relevant to their lives from students interested in writing or conveying news issues to the public.",
+    "contact_name": "Elizabeth Hua",
+    "contact_position": "Treasurer",
+    "contact_email": "eh689@rutgers.edu"
+  },
+  "source_rows": [
+    325
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 872.55,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 87.0,
+          "description": "$87 projector rental + $0 room rental"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 48.47,
+          "description": "(12.99 for 10 Pack 8\" x 10\" Super Value Canvas by Artist's Loft) x 2 + $7.99 for 16oz of modge podge + $5.99 pack of 22 foam brushes + $5.50 for 100 pack of 9oz disposable cups + $3.01 sales tax"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Not required"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 412.08,
+          "description": "($387.08 Panera for 20 ish people + $25 delivery fee) =412.08"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 325.0,
+          "description": "$300 for Branded merchandise to give away at Involvement fair, $20 for a large bag of candy, and $5 for environmentally themed stickers from amazon"
+        },
+        {
+          "category": "software_website",
+          "amount": 19.95,
+          "description": "Weebly subscription for Green Print website where digital versions of issues are published and organized"
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "not needed"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "not needed"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "not needed"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "not needed"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 325,
+        "submission_id": 89696582,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Paint and Sip Issue Celebration",
+      "total_requested": 573.7,
+      "details": {
+        "description": "A relaxing celebratory night where participants can complete a paint by numbers kit and snack on some Panera while looking over the first fall issue",
+        "dates": "TBD",
+        "attendance": "20",
+        "location": "Livingston Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 87.0,
+          "description": "projector rental costs"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "none"
+        },
+        {
+          "category": "food",
+          "amount": 412.08,
+          "description": "($387.08 Panera for 20 ish people + $25 delivery fee) =412.08"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 74.62,
+          "description": "(34.99 for 12 paint kits on amazon) x 2 (x1.06625 sales tax) = 74.62"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "none"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 325,
+        "submission_id": 89696582,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "publication",
+      "name": "Green Print",
+      "total_requested": 287.04,
+      "details": {
+        "description": "The Green Print was founded as a Cook Campus community newspaper back in the 1970s. Today, we are a SEBS magazine that provides a creative space for students to explore the environment around them through writing, design, and photography.  Green Print remains a culmination of the voices and hearts of its writers and photographers. Above all, that indeed is the core of what we stand for: authenticity in the expression of thoughts, stories, and ideas.",
+        "publication_type": "Magazine",
+        "magazine_journal_number_of_issues": 2,
+        "magazine_journal_copies_per_issue": 35,
+        "magazine_journal_pages_per_issue": 24,
+        "magazine_journal_cost_per_page": 0.31,
+        "magazine_journal_cost_per_issue": 7.34
+      },
+      "line_items": [
+        {
+          "category": "magazine_journal_printing",
+          "amount": 256.9
+        },
+        {
+          "category": "magazine_journal_delivery",
+          "amount": 30.14
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 325,
+        "submission_id": 89696582,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1396",
+    "name": "Jhoom Dynamix",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a platform for students with a strong passion in Indian dance, pertaining to genres such as Bollywood, Classical, Hip Hop and Fusion, recruiting talent and potential of individuals with experience levels ranging from beginner to advanced. This will be a female-based group that will be noncompetitive in nature.",
+    "contact_name": "Henna Jadav",
+    "contact_position": "President",
+    "contact_email": "hnj9@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    92
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 16500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "Dance props, speakers, camera, camera stabilizer, tripod, stage markers, lights, backdrops, large event room rental, performance decorations, event decorations, stage mics, and tech package."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "For on-campus fairs and off-campus events, marketing tools, stationery items, scissors, poster boards, markers, glue, pens, and event decorations."
+        },
+        {
+          "category": "advertising",
+          "amount": 800.0,
+          "description": "Camera, costumes, tripod, backdrops, and lights for social media content creation, performance videos, and online visibility, allowing us to maintain a consistent and engaging online presence, expand our audience reach, and actively leverage our platforms to attract new opportunities and collaborations. Flyers, poster printing, Canva, Adobe, Instagram, and TikTok promos."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2500.0,
+          "description": "Religious holiday and cultural events - such as Navratri, Diwali, Hindu New Year, Maha Shivaratri, Ugadi, and Hanuman Jayanti. We will be catering from approved vendors for traditional Indian food to promote our culture to the Rutgers community."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 2000.0,
+          "description": "Promotional items: speaker giveaway, shirts, sweaters, sweats, hoodies, tote bags, hats, water bottles, keychains, magnets, pens, and stickers to be distributed during on and off-campus events and workshops."
+        },
+        {
+          "category": "software_website",
+          "amount": 500.0,
+          "description": "We will be using software such as Adobe Photoshop, Adobe Express, Canva Pro to create attractive flyers and media posts to market workshops, fundraisers, and upcoming performances, Spotify Premium, Youtube Premium."
+        },
+        {
+          "category": "duplications",
+          "amount": 200.0,
+          "description": "Flyers, programs, and business cards to be distributed during workshops, and on/off campus events."
+        },
+        {
+          "category": "uniforms",
+          "amount": 7000.0,
+          "description": "We perform a wide range of traditional Indian dance styles, each requiring distinct costumes and accessories that reflect the richness and diversity of our culture. Due to the intricate handwork, embroidery, and craftsmanship involved, these outfits can be costly, but we prioritize authenticity to best represent our cultural background. This includes costume pieces such as kurtis, lehengas, and coordinated tops and bottoms, along with traditional jewelry like ghungroos, jhumkas, necklaces, anklets, maang tikkas, and bangles for up to 20 performers. We also incorporate essential makeup elements, including kajal and bindis, to ensure a polished and culturally accurate appearance. Additionally, we invest in cohesive photoshoot uniforms and team merchandise such as shirts, pants, hoodies, jackets, and duffle bags to present a unified, professional image at performances, events, and across our social media platforms."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 92,
+        "submission_id": 88552981,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Jhoomsgiving Showcase",
+      "total_requested": 15000.0,
+      "details": {
+        "description": "Jhoomsgiving Showcase is one of Jhoom Dynamix’s premier annual events, bringing together culture, community, and celebration in a large-scale, Thanksgiving-themed production. This signature event features a full performance of our set, interactive dance workshops, and special appearances by guest organizations, creating a dynamic and collaborative atmosphere. Attendees enjoy an engaging experience with games, curated food, and festive programming, making it both entertaining and culturally enriching. To execute this event at a high level, we require funding to support essential elements such as venue and room reservations, technical packages including sound systems and lighting, a professional camera crew for high-quality media coverage, travel accommodations for participating groups, as well as decorations, food, and prizes to enhance the overall experience. Additionally, funding supports team costumes to ensure a polished and visually impactful performance, allowing Jhoomsgiving to stand out as a hallmark event that elevates our organization’s presence and outreach.",
+        "dates": "November 20, 2026",
+        "attendance": "700",
+        "location": "College Ave Student Center MPR",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 4000.0,
+          "description": "Stage and dance props, stage and performance markers, mics, tables, lights, chairs, speakers, projectors, camera, camera stabilizer, tripod."
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "Flyers, posters, and cameras for a comprehensive social media campaign, including promotional videos and active engagement across platforms such as Facebook, YouTube, Instagram, and TikTok, as well as collaborations with other organizations, enable us to effectively market our events, showcase our culture to a broader audience, expand our reach, and build a strong, recognizable presence that attracts larger audiences and new opportunities."
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "Approved catered Indian food, water, beverages, desserts, and other snacks for all attendees. Utensils, napkins, plates, cups, and tablecloths."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 3000.0,
+          "description": "For our Jhoomsgiving Showcase, we aim to create a vibrant celebration of South Asian culture, featuring traditional Indian dance performances, interactive workshops, games, and food. To bring this large-scale event to life, we require a variety of supplies that enhance both the visual and experiential impact. This includes high-quality costumes and culturally significant props for performers, as well as event decorations such as tablecloths, centerpieces, balloons, backdrops for photos, a photobooth section, and other decorative elements that reflect the richness of Indian heritage. Funding for these supplies, along with prizes, travel accommodations, and room reservations, is essential to ensure an authentic, immersive, and memorable celebration of our culture."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "Sana Raza - Photographer - $400Harshil Thakker - Videographer - $500Nikhil Jadav - DJ - $300Nikhil Jadav - Video Editor - $300"
+        },
+        {
+          "category": "other",
+          "amount": 1500.0,
+          "description": "To show off our team spirit and celebrate Indian culture, we’re making coordinated merchandise like t-shirts, hoodies, and accessories with our logo, colors, and cultural designs. Wearing these helps us look unified, feel connected, and proudly represent our heritage at performances and events. For Jhoomsgiving, this merch will go hand-in-hand with our dances, workshops, and activities, and we’re excited to invite other cultural organizations to join us, share their traditions, and celebrate the diversity of South Asian culture together."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 92,
+        "submission_id": 88552981,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "SAMOSA Villanova",
+      "total_requested": 8600.0,
+      "details": {
+        "installments": "Not a series",
+        "location": "Villanova University - Pennsylvania",
+        "description": "We are excited to be invited to perform at SAMOSA Villanova to raise awareness about the diverse forms of South Asian dance! As one of the largest South Asian cultural events at Villanova, this partnership gives us an incredible opportunity to showcase the vibrant traditions of various dance styles from across India. Rutgers University and Jhoom Dynamix have gained recognition in the past for our high-quality performances and commitment to cultural outreach, and we are proud to continue that legacy at this event. Proceeds from the event will benefit charities such as the Prasad Project, which runs mobile hospitals, provides health and eye care, supports water and sanitation projects, and empowers rural communities through women’s self-help groups and education. As an all-women’s team, Jhoom Dynamix resonates deeply with this mission, and through our performances, we aim to celebrate South Asian culture while promoting empowerment, awareness, and positive social impact.",
+        "attendance": 15,
+        "dates": "November 14, 2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 2500.0,
+          "description": "Amtrak tickets from NJ to PA - round trip and Uber costs."
+        },
+        {
+          "category": "parking",
+          "amount": 200.0,
+          "description": "Parking at the train station of departure."
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "To cover breakfast, lunch, dinner for the team that is not provided by Villanova."
+        },
+        {
+          "category": "lodging",
+          "amount": 2500.0,
+          "description": "The event runs late, and due to safety concerns and train schedules, we will need lodging accommodations."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 300.0,
+          "description": "$20 performance fee per performer."
+        },
+        {
+          "category": "other",
+          "amount": 1600.0,
+          "description": "Our expenses include venue decorations, stage letters, professional lighting, and a photo booth/backdrop to create an engaging experience for attendees. We also plan to feature merchandise to represent our team, as well as cover travel expenses, luggage, and bags for transporting our materials. Additionally, a significant portion of the budget will go toward cultural costumes, accessories, and other performance attire that are essential for authentically showcasing the diverse South Asian dance traditions our group represents."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 92,
+        "submission_id": 88552981,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Atlanta Tamasha",
+      "total_requested": 15275.0,
+      "details": {
+        "installments": "Not a series",
+        "location": "Atlanta, Georgia",
+        "description": "We are thrilled to have been invited to perform as an exhibition team at Atlanta Tamasha, a premier Bollywood fusion and Bhangra dance competition organized by students of the University of Georgia. This exciting event brings together talented teams from all across the country, offering an incredible platform for Jhoom Dynamix to showcase the vibrant diversity of South Asian dance styles. We are proud to represent Rutgers University on such a prestigious stage, where our performance not only highlights the beauty and energy of these art forms but also supports our mission to promote cultural awareness and appreciation. Through this opportunity, we hope to engage and inspire the audience while celebrating the richness of South Asian culture.",
+        "attendance": 15,
+        "dates": "12/04/2026 - 12/06/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 5000.0,
+          "description": "Round trip flights from EWR to ATL, Uber/Car Rental, Gas."
+        },
+        {
+          "category": "parking",
+          "amount": 300.0,
+          "description": "Parking at Newark Airport."
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "Meals will not be provided by the hosts, so we will need to purchase our own meals for the duration of the event, which will span nearly three days."
+        },
+        {
+          "category": "lodging",
+          "amount": 5500.0,
+          "description": "Hotel rooms in Atlanta, Georgia for two nights for the entire team."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 475.0,
+          "description": "Application fee and performer fee per performer."
+        },
+        {
+          "category": "other",
+          "amount": 1500.0,
+          "description": "Stage Decorations, Team Jerseys, Props, Costumes and Costume Change, Luggage, Travel Expenses, Stage Markers, Merchandise for Tech Time and Mixer with other teams."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 92,
+        "submission_id": 88552981,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

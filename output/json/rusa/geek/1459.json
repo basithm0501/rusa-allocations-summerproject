@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1459",
+    "name": "oSTEM at Rutgers",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization and its activities are:As a national society, oSTEM serves LGBTQIA+ communities and functions to:Provide services and support for students in science, technology, engineering, and mathematics.Create a dynamic network between students and professionals in industry and academia.Provide education, outreach, and professional resources to students.Actively recruit and address the needs of diverse groups within the LGBTQIA+ community, inclusive of those who are historically underrepresented with regard to gender and ethnic background.",
+    "contact_name": "Kelsey Luckenbaugh",
+    "contact_position": "Treasurer",
+    "contact_email": "kcl92@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    388
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 496.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 40.0,
+          "description": "$40: Business Cards to hand out promoting the club with Instagram, Email, and getInvolved information"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 372.0,
+          "description": "$20 x 2: Frito Lay 42 Count Variety Pack Chips$10 x 2: 30 Count Variety Pack Capri Suns$4 x 4: 10 Pack Mini Oreos $85 x 2: 4 pizzas from Gerlanda's for general interest & last meeting of the semester $8.50 x 6: 12 pack can soda for movie nights & general interest meeting$15 x 1: 60 pack Welch's Fruit Snacks $5 x 2: 12 Pack Mini Popcorn Bags$50: Mixed Variety Granola Bars 66 count"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 84.0,
+          "description": "$17 x 2: 160 Pack Fidget Toys for involvement fair/tabling$50: Candy for Tabling"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 388,
+        "submission_id": 89829114,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "End of Semester Celebration",
+      "total_requested": 687.0,
+      "details": {
+        "description": "Celebrate the accomplishments of oSTEM as of the semester, discuss notable events and future semester. A time for members to come together in community for food and fun before finals begin",
+        "dates": "12/07/2026",
+        "attendance": "25",
+        "location": "Douglass Student Center Meeting Room B",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 187.0,
+          "description": "Based on previous reservation with DSC, funds utilized for tables, speaker, microphone, and projector screen, plus set up by staff"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "Catering for 25 people from Qdoba"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Banners, Streamers, Balloons, Table cloths"
+        },
+        {
+          "category": "other",
+          "amount": 50.0,
+          "description": "Winter crafts for 25 people"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 388,
+        "submission_id": 89829114,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "16th Annual oSTEM Conference",
+      "total_requested": 8053.9,
+      "details": {
+        "installments": "No",
+        "location": "Albuquerque, New Mexico",
+        "description": "From Conference Website: \"The 16th Annual oSTEM Conference will take place in Albuquerque, NM with 1,100+ LGBTQ+ students, professionals, recruiters, and respective allies in STEM fields from across the country and around the globe. This space is designed for attendees to share their professional and personal experiences and learn from one another in an authentic and vulnerable way. Programs and content range from introspective (e.g., safer spaces to talk about queer issues and career development) to technical (e.g., discussing the latest in research conducted by our members). The Career & Graduate School Expo allows attendees to connect and network with professionals, academics, and colleagues from STEM industries and universities.\" This conference allows oSTEM members to grow professionally and personally, as is our mission, by networking with fellow collegiate and professionals that identify as LGBT in STEM. This is an opportunity to find community with other oSTEM chapters across the country. Members will take part in specialized programing relating to their experiences as a member of the LGBT community, learn about being out in the workforce, and growth of community and oSTEM chapters. Members will have the opportunity to connect with companies, industries, and institutions that are allies to the community and accepting of their identities,",
+        "attendance": "5",
+        "dates": "10/22/2026-10/24/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 3903.9,
+          "description": "As of 4/15/2026: 5 Round Trip Flights from EWR to ABQ United Airlines: $3,701.40As of 4/15/2026: 5 Round trip NJ transit tickets from New Brunswick to Newark Airport: $40.50 x 5: 202.50"
+        },
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "60 Per Person, Per Day (4 Days, 5 People): $1200"
+        },
+        {
+          "category": "lodging",
+          "amount": 2000.0,
+          "description": "2 Hotel Rooms, 4 Nights (as of 4/15/2026): $250 per night x 4 nights x 2 rooms: $2000Estimation based on current prices as information for hotel block is not available yet"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 950.0,
+          "description": "$190 per person x 5: $950Estimation based on previous years as registration is not open yet"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 388,
+        "submission_id": 89829114,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

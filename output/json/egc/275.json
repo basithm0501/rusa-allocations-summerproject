@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "275",
+    "name": "Alpha Eta Mu Beta: National Biomedical Engineering Honor Society",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "To recognize and celebrate the hard work of BME students while fostering a supportive community built on shared goals, collaboration, and growth.",
+    "contact_name": "Ananya Shinde",
+    "contact_position": "President",
+    "contact_email": "avs147@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    110
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Alpha Eta Mu Beta Induction",
+      "total_requested": 800.0,
+      "details": {
+        "description": "This program aims to recognize and celebrate the hard work of Biomedical Engineering students while fostering a supportive community built on shared goals, collaboration, and academic excellence. The induction ceremony will formally welcome new members into Alpha Eta Mu Beta, recognizing their academic achievements and commitment to the field of biomedical engineering.The event will include a structured induction ceremony, recognition of outstanding students, and a keynote address from a faculty member or industry professional discussing academic and career pathways in biomedical engineering. This program promotes academic motivation, professional development, and continued engagement within the BME community.",
+        "dates": "Early December",
+        "attendance": "60 - 80",
+        "location": "BME Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Light refreshments, including pizza and beverages, will be provided to support attendance and allow for continued engagement and networking following the formal induction ceremony. Providing food ensures students remain present for the full duration of the program and facilitates meaningful interaction between inductees, current members, and faculty."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Printing of induction certificates, programs, name cards, and materials required for the formal ceremony."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 110,
+        "submission_id": 88663143,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "AEMB Orientation",
+      "total_requested": 300.0,
+      "details": {
+        "description": "This program introduces new and prospective members to Alpha Eta Mu Beta and provides an overview of academic and professional opportunities within biomedical engineering. Attendees will learn about the organization’s mission, expectations, and available resources, including research opportunities, academic support, and professional development pathways.The event aims to build an informed and engaged community by helping students understand how to succeed within the BME program while connecting them with peers and upperclassmen mentors.",
+        "dates": "Late September",
+        "attendance": "40 - 60",
+        "location": "BME Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Light refreshments, including pizza and beverages, will be provided to support attendance and ensure students remain engaged throughout the informational session. This also facilitates interaction between new and current members, encouraging mentorship and discussion of academic and professional opportunities."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 110,
+        "submission_id": 88663143,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "437",
+    "name": "ShockWave",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students who enjoy singing a cappella music and performing. The organization shall strive to break barriers set by other a cappella groups by performing and bringing positive recognition to the group and university. The organization believes in being unlike other a cappella groups at Rutgers and other various universities by singing and performing songs that emphasize female empowerment and strength, as well as performing other challenging and unique selections that are all arranged by our own members. The organization supports the unification and equality of women. The organization strives to succeed as a group within the university, which will in turn bring success to Rutgers University.",
+    "contact_name": "Srinidhi Rajaraman",
+    "contact_position": "Business Manager",
+    "contact_email": "sr2097@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    317
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 275.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Art supplies, poster board, fliers, programs, etc. for involvement fair."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 75.0,
+          "description": "Candy, pens, small gifts to distribute at involvement fair."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 317,
+        "submission_id": 89669626,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Winter Coffee House",
+      "total_requested": 525.0,
+      "details": {
+        "description": "This is a performance that we do annually in the wintertime. We have a number of solo, small group, and full group performances to showcase the work we do throughout the semester. This is usually hosted somewhere on campus.",
+        "dates": "12/1-12/10",
+        "attendance": "50",
+        "location": "TBD",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Sound equipment rentals (two mics and speakers)"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "We provide food and drinks at this event"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 75.0,
+          "description": "Decorations for the room, tablecloths and utensils/dishes for food."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 317,
+        "submission_id": 89669626,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

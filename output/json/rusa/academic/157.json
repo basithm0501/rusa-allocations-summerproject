@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "157",
+    "name": "Debate Union",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to promote, participate, and complete in various formats of parliamentary debate.",
+    "contact_name": "Pranav Garigipati",
+    "contact_position": "Treasurer",
+    "contact_email": "pg541@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    115
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 7650.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "We need to have rental tech because we need to have practice rounds and scrimmages online with other schools, coaches, judges, etc. When we have multiple rounds going at once with 10+ people, we need rooms that have the tech to support this."
+        },
+        {
+          "category": "advertising",
+          "amount": 700.0,
+          "description": "We spend money printing, getting food, and other things to attract members for recruitment"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 4800.0,
+          "description": "Our general meetings are quite frequent with an attendance of roughly ~30. They happen at dinner time, so we require food for all of them. We have roughly 15 general meetings each semester, and $15 per person per meal."
+        },
+        {
+          "category": "software_website",
+          "amount": 50.0,
+          "description": "Our go-daddy is $50 for 6 months"
+        },
+        {
+          "category": "other",
+          "amount": 900.0,
+          "description": "Club merch -- We'd like to have money for consolidus merch for all our competing members. We estimate this will be ~20 people. We'd like a quarter zip for each one, which on Consolidus Custom Rutgers Swag is about $45."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 115,
+        "submission_id": 88696233,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers APDA Tournament",
+      "total_requested": 27180.0,
+      "details": {
+        "description": "We are hosting an APDA tournament in November. We need money to run the tournament",
+        "dates": "11/13-14/2026",
+        "attendance": "370",
+        "location": "College Avenue Campus",
+        "admission_fee": "Charge for non-rutgers students is $140/team or $70/person"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "We need to set up tech in each tournament room so judges can communicate with each other for scoring. We also might have some online judges for which we'd need rooms equipped with microphones and speakers for"
+        },
+        {
+          "category": "food",
+          "amount": 19980.0,
+          "description": "We need to provide 3 meals (friday dinner and saturday breakfast and lunch) to every person. When we cater, we estimate this large order being $18 per meal, per person, this will be $19980."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "We will do some slight decorations of our general assembly because tournaments get awards for how 'on-theme' they are. This tournament incentivizes more people to come the following year. We will spend ~200 on decor."
+        },
+        {
+          "category": "other",
+          "amount": 6200.0,
+          "description": "We pay judges. Judges that are graduates get paid. This is 1/3 of the judging pool and we have to pay them $40 per round. There are 5 preliminary rounds and 4 elimination rounds. Each graduate judge judges all 5 preliminary rounds and 2-3 elimination rounds because they are sometimes conflicted out of some rounds due to their teams being in those rounds. Therefore we estimate paying judges $5,100. We will also pay for portions of the transportation and lodging of the judges who request it. Last year, we only had 8 judges request this. We'll put groups of 4 in the same hotel since most of them know each other from their college days. Most of them are from DC or Boston (the ones from NYC tend to pay on their own), and the norm is only paying up to $100 each for travel. We estimate this, along with the hotels (2 hotels at 150/night) will total to $1100."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 115,
+        "submission_id": 88696233,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Debate Coach for the Semester",
+      "total_requested": 3000.0,
+      "details": {
+        "description": "We want to hire a coach for our program to be more successful. This year, two of our seniors, Shruti Narayanabhatla and Pranav Garigipati are currently ranked 4th nationally on the team of the year standings and the Shruti is currently top 3 on speaker of the year. Our club does well because of them, but they hire their own external coaches and it doesn't trickle down to the rest of the club. Now that they're graduating we want to hire a coach to help the rest of the team. Typically APDA graduates come back to coach teams by zooming into their practices, doing debrief calls after rounds, etc. They tend to charge $3,000 per semester.If it helps, when Rutgers won team of the year in the 2016-17 season, we also had a coach named Storey Clayton.Sorry, we're not sure which category to file this in and are happy to answer any questions that aren't perfectly answered in this form.",
+        "dates": "9/15-12/5/2026",
+        "attendance": "20",
+        "location": "Zoom/online",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "contracts_and_rights",
+          "amount": 3000.0,
+          "description": "The description of the coach is in the top text box"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 115,
+        "submission_id": 88696233,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Debate tournaments",
+      "total_requested": 20890.0,
+      "details": {
+        "installments": "6",
+        "location": "Bates College, Boston University, Harvard University, University of Virginia, Brown University, Northeastern University",
+        "description": "There are American parliamentary debate association tournaments held at each of these tournaments.",
+        "attendance": "5 teams of 2, so 10 people",
+        "dates": "9/11/26 Bates College, 10/2/26 Boston University, 10/9/26 Harvard University, 10/16/26 University of Virginia, 10/23/26 Brown University, 11/16/26 Northeastern University"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 10830.0,
+          "description": "For Bates we are renting a car for two days. Car rentals for 2 days tournaments tend to be $180. The insurance is $50 per day, the gas is ~$100, and the tolls are ~$60. We get 2 cars (two 5 seaters for 10 people), so these costs are doubled. The ubers to get to and from the rental car location (Enterprise East Brunswick) is $20 each way. Bates transportation will cost $880.For the rest of the tournaments, we'll be taking public transit (Amtraks). Separately from transport to these cities, we need ubers/lyfts to get from train station to tournament venue, tournament venue to hotel after day 1, hotel to tournament venue on day 2, and tournament venue to train station at the end of day 2. Each of these will be approximately $30 for the uber x, and $50 for the uber xl (we get an uber xl and an uber x to fit all 10 people). This means a total of $320 in ubers/lyfts per tournament that we're taking public transit.For BU, Harvard, and Northeastern, we'll be taking Amtraks. I'll group the costs here since they're all in Boston. The Amtrak will be from Metropark to Boston South Station (the NB amtrak station doesn't do frequent trips to boston). NJ transit from NB to/from Metropark are $10 round trip (x10 for 10 people). The Amtraks cost $150 round trip (x10 for 10 people). Transportation for BU, Harvard, and Northeastern will be $1600 each. Adding the ubers/lyfts these will be $1920 each.Brown and UVA will also be via Amtrak, but are different distances so I'll do these costs separately. Brown: Same metropark trip: $10 round trip (x10 for 10 people). The Amtraks will cost $100 round trip (x10 for 10 people). Transportation for Brown will be $1100. Adding the lyfts/ubers this will be $1420. UVA: Anchor stop will be Trenton instead of metropark: $20 round trip (10x for 10 people). The Amtraks will cost around $225 round trip (x10 for 10 people). Transportation for UVA will be $2450. Adding the lyfts/ubers this will be $2770."
+        },
+        {
+          "category": "parking",
+          "amount": 40.0,
+          "description": "Since we're only driving to one tournament, we expect to only pay $40 in parking."
+        },
+        {
+          "category": "food",
+          "amount": 2400.0,
+          "description": "The tournament provides meals on Friday dinner and Saturday breakfast and lunch. Because of our travel, we need to get Friday lunch and Saturday dinner as well. 10 people, 2 meals, $20 per meal ends up at $400 in food for each tournament. At 6 tournaments that's $2400"
+        },
+        {
+          "category": "lodging",
+          "amount": 1920.0,
+          "description": "As of late, almost every tournament refuses to offer more than 2-3 spots of crash housing. This means we have 7-8 people unhoused and need 2 hotels for that. Each hotel is ~$160 per night. 6 tournaments need 2 hotels for one night. This totals to $1920"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 5700.0,
+          "description": "Each tournaments cost $160 per team (each team is 2 people, so we send 5 teams per tournament). For the 6 tournaments we will be spending $800 per tournament, $4800 total. We will also be charged missing judge fees since we are not bringing enough judges -- we would rather pay these fees since they cost less than spending money on the transportation to bring the judge. We will owe 2 judges at most tournaments, which will cost $150 per tourney, or $900 in total."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 115,
+        "submission_id": 88696233,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

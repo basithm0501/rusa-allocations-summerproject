@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1662",
+    "name": "Dental Scarlets Knights Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Dental Knights Association at Rutgers University is dedicated to fostering interest in dentistry and oral health among students while serving our community. Our mission is to provide pre-dental students with meaningful exposure to the dental field through educational workshops, shadowing opportunities, and networking events with dental professionals. We are equally committed to giving back through volunteer initiatives that promote oral health awareness and provide dental hygiene resources to underserved populations. By combining professional development with community service, Dental Knights prepares aspiring dental professionals while making a positive impact on oral health in our community.",
+    "contact_name": "Nicole Pasie",
+    "contact_position": "President",
+    "contact_email": "np842@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    150
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1250.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "We would need to rent a room for this event in the Busch Student Center which costs around 100-150."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 250.0,
+          "description": "We would need supplies for events such as paper, stickers, pens and pencils."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "For our two overhead events we will order Boba or Pizza from GERLANDA'S and SZECHWAN ICHIBAN. To order enough food for an estimate of 60 people it would cost $800 for both events combined."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 150,
+        "submission_id": 88955840,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Spanish for Dentistry Meeting",
+      "total_requested": 800.0,
+      "details": {
+        "description": "We're hosting a Spanish for Dentistry Meeting in collaboration with Latinos in Healthcare and the Dental Knights Association, where we'll teach young dental and medical students essential Spanish medical terminology through interactive role-playing scenarios in simulated clinical environments. This hands-on event will help future healthcare professionals develop the language skills they need to effectively communicate with Spanish-speaking patients and provide culturally competent care.",
+        "dates": "September 2026",
+        "attendance": "60",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "We would need to rent a room for this event in the Busch Student Center which costs around 100-150"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food",
+          "amount": 450.0,
+          "description": "Spanish Food from The Food Architects, Snacks, and Waters"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Bienvenidos Banner, Hispanic country flags, Table cloths, Wall and Table Decor"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 150,
+        "submission_id": 88955840,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Hygiene Kit Assembly Care Collective",
+      "total_requested": 1200.0,
+      "details": {
+        "description": "Hygiene Kit Assembly Care Collective brings community members together to pack essential hygiene supplies, soap, toothpaste, shampoo, and more, for local shelters and outreach programs. Volunteers of all ages and skill levels sort, assemble, and box donations to help neighbors in need.",
+        "dates": "December",
+        "attendance": "60",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "We would need to rent a room for around 150 dollars, and 50 for equipment."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "We would supply pizza, water, and snacks for all the pre-dental students who come to help make these care packages."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "We would need 500 dollars to get all the different supplies needed to make a hygiene kit. Such as toothbrushes, toothpaste, floss, and mouthwash."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 150,
+        "submission_id": 88955840,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

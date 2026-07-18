@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1775",
+    "name": "Accounting Association (Rutgers University)",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Our mission is to provide our students with the professional network of excelling in the accounting industry amongst high-qualified alumni, recruiters, and more!",
+    "contact_name": "Abigail Vogel",
+    "contact_position": "Treasurer",
+    "contact_email": "arv88@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    138
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "We book our meetings at RBS or the Livingston Student Center, which cost $100 per meeting, and we plan to have 7 meetings"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "This includes the cost of a 4-month subscription for Canva pro ($18/month), which will be used to make our weekly fliers. We will also use these funds for purchasing business cards from Consolidus which cost $38."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 138,
+        "submission_id": 88919746,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "General Interest Meeting-RUAA",
+      "total_requested": 100.0,
+      "details": {
+        "description": "This meeting provides students with a general overview of what our club has to offer. The E-board members will introduce themselves and discuss the benefits of becoming a member of our organization. Our club's mission is to bring professionals in touch with students to help expand their network and opportunities in the business world and that is what will be explain during the meeting. We will also give students an opportunity to network with one another to form friendships and professional connections.",
+        "dates": "9/7/2026",
+        "attendance": "45",
+        "location": "RBS or Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "We book our meetings at RBS or the Livingston Student Center, which cost $100 per room booking."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 138,
+        "submission_id": 88919746,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Scheduling Meeting",
+      "total_requested": 510.0,
+      "details": {
+        "description": "This meeting will provide the members with the opportunity to hear about the accounting major timeline, with what classes to take in their specific order. An upper-class E-board member will talk about their scheduling situation, mentioning any difficult semester they had or classes they would recommend. The members will be provided with an excel sheet to plan out their remaining years at Rutgers, determining what classes they should take each semester. Once the presentation is complete (which will take about half the time), members will be able to ask the E-board individual questions to help them finalize their schedule.",
+        "dates": "10/20/2026",
+        "attendance": "45",
+        "location": "Livingston Student Center/RBS",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "We book our meetings at RBS or the Livingston Student Center, which cost $100 per booking."
+        },
+        {
+          "category": "food",
+          "amount": 310.0,
+          "description": "We will be ordering food from Gerlanda's. This will include 9 pizza pies, 40 garlic knots, and 30 drinks. The pizzas will include 7 plain pies costing $19.25 per and 2 pepperoni pies costing $22.25 per. The garlic knots are $1 per knot, and the drinks cost $2 per. This totals to $279.25, before delivery fee, which is 10% of the total."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "This will include purchasing pens, notebooks, and post it notes for students to take notes on during the meeting. We will also purchase tablecloths to keep our food and supplies organized."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 138,
+        "submission_id": 88919746,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Final Semester Meeting",
+      "total_requested": 460.0,
+      "details": {
+        "description": "This meeting will be our final meeting of the fall semester. Since this event will take place before finals, this will be a way for members to destress before finals. We will provide them with different ways to get into a calmer mindset with coloring pages, puzzles, games, or some ice breaker activities. This will also give members the opportunity to ask any last-minute questions for the semester regarding accounting, school, or other topics.",
+        "dates": "12/1/2026",
+        "attendance": "45",
+        "past_attendance": "45",
+        "location": "RBS or Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "We book our meetings at RBS or the Livingston Student Center, which cost $100 per booking."
+        },
+        {
+          "category": "food",
+          "amount": 310.0,
+          "description": "We will be ordering food from Gerlanda's. This will include 9 pizza pies, 40 garlic knots, and 30 drinks. The pizzas will include 7 plain pies costing $19.25 per and 2 pepperoni pies costing $22.25 per. The garlic knots are $1 per knot, and the drinks cost $2 per. This totals to $279.25, before delivery fee, which is 10% of the total."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "We will provide the students with markers and pencils to help them destress before finals."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 138,
+        "submission_id": 88919746,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "series event",
+      "name": "Company (TBD) X RUAA",
+      "total_requested": 200.0,
+      "details": {
+        "event description": "Weekly meeting where professionals present to our members, discussing their experience in accounting",
+        "Number of installments": "2",
+        "location": "RBS",
+        "admission fee": "0",
+        "attendance": "45",
+        "Dates": "11/17/2026 and 11/10/2026"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 200.0,
+          "description": "cost for room booking at RBS"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 138,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 5
+    }
+  ]
+}

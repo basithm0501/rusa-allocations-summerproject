@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "481",
+    "name": "Voorhees Choir",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be the cultivation of interest in women’s choral repertoire. Through the performance of such repertoire before the University community, the people of New Jersey, and the global community, the members will continue the tradition of Women in Song since 1927. The Voorhees Choir performs two major concerts and for a number of related Douglass Campus traditions throughout the year.",
+    "contact_name": "Sonya He",
+    "contact_position": "treasurer",
+    "contact_email": "sh1912@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    144
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 970.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Cost for music, folders"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Cost for flyers, instagram advertisements"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Cost for food provided for 70+ during long and dress rehearsals"
+        },
+        {
+          "category": "software_website",
+          "amount": 10.0,
+          "description": "Cost for website domain"
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "Cost for concert and event programs"
+        },
+        {
+          "category": "uniforms",
+          "amount": 410.0,
+          "description": "80+ customized enamel pins (according to swag it's 2.73 for 150)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 144,
+        "submission_id": 88941961,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Concert and Alumni Reception",
+      "total_requested": 3150.0,
+      "details": {
+        "description": "This is the annual Voorhees Choir Fall Concert. This is one of the concerts held before the end of the semester to showcase the performer's skills, dedication, and hard work.",
+        "dates": "Dec 10, 2026",
+        "attendance": "400",
+        "location": "Voorhees Chapel",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "Reserving the Ludwig Global Village Conference Room for the Alumni Reception after the Concert or the Student Center which should be free."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "instagram advertisements and flyers"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Pizzas and water for 75+ members (500) Alumni Light Reception food and drinks (500)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 600.0,
+          "description": "20 Voorhees Labeled Music Choral Books"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "Percussionists (250 each contract), Quartet (250 each contract), Other Possible instrumentalists."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 144,
+        "submission_id": 88941961,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Voorhees Fall Retreat",
+      "total_requested": 1100.0,
+      "details": {
+        "description": "A 5-6 hour program where the goal is to foster camaraderie, enhance musical cohesion, and strengthen team dynamics within the group. This weekend retreat will be filled with team-building activities, vocal workshops, and collaborative practice sessions that allow choir members to deepen their connections while refining their familiarity with their repertoire. This is an educational event for all members of the choir.",
+        "dates": "September 20, 2026",
+        "attendance": "70+",
+        "location": "Schare Recital Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 900.0,
+          "description": "Pizzas/food for 70+ members to cover 2 meals (700) Coffee and water (80) Donuts and other Snacks (120)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Decorations, Materials for Games, Materials and Art Supplies"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 144,
+        "submission_id": 88941961,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1036",
+    "name": "Material Advantage",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The purpose of this organization shall be to promote among its members a self-sought increasing knowledge of metallurgy, ceramics, materials science and engineering and all its branches and to instill a professional pride in their chosen life work.",
+    "contact_name": "Jessica Chang",
+    "contact_position": "Treasurer",
+    "contact_email": "jessica.chang@rutgers.edu"
+  },
+  "source_rows": [
+    69
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Painting supplies, canvases, paper, and other stationery supplies for our destress events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1400.0,
+          "description": "Gerlanda’s pizzas and drinks are served at the biweekly meetings for members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 69,
+        "submission_id": 88442224,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "MSE Networking Night",
+      "total_requested": 600.0,
+      "details": {
+        "description": "The MSE Networking Night is intended to allow students to reach out to faculty to discuss the research they do.  This will allow underclassmen to learn more about their professors and the research they conduct.  This will help them create a more informed decision on the type of research they may be interested in joining. This event will also help upperclassmen in finding faculty advisors for their capstone projects.",
+        "dates": "11/11/2026",
+        "attendance": "50",
+        "past_attendance": "Up to 10 faculty members have attended this event in previous years, and graduate students are invited to discuss their research as well. Undergraduate students in the MSE department account for most of the attendance, with more than 35 students having attended the event in Fall 2025.",
+        "location": "Fiber Optics Lobby",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "This includes dinner for attendees.  This typically includes catered food from Chipotle and drinks purchased for the attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 69,
+        "submission_id": 88442224,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "CMC Steel Mill Trip",
+      "total_requested": 800.0,
+      "details": {
+        "installments": "No",
+        "location": "CMC Steel Mill, Sayreville, NJ",
+        "description": "We will attend an industry tour of the CMC Steel Mill, where students will learn more about the process of making industrial steel, expanding their knowledge of metals and the mechanical behavior of materials.",
+        "attendance": "25",
+        "dates": "12/02/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 300.0,
+          "description": "This will cover the bus transportation needed to bring students to the steel mill."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "This will cover a group meal for all of the students, allocating $20 per student."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 69,
+        "submission_id": 88442224,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "MS&T Conference",
+      "total_requested": 12500.0,
+      "details": {
+        "installments": "No",
+        "location": "Pittsburgh, Pennsylvania",
+        "description": "Material Advantage will bring students to the annual MS&T Conference, where they can meet other Materials Science & Engineering students, faculty from other universities, and industry professionals.  Students can also take part in poster contests and the Mug Drop competition, as well as attend lectures hosted by professors and industry members.",
+        "attendance": "20",
+        "dates": "10/4/2026-10/7/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 4000.0,
+          "description": "We plan on taking a plane to Pittsburgh through Newark Airport.  Each ticket costs around $200, and this cost would cover the flight expense for 20 members."
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "We anticipate spending around $25 per person on a group meal per day of the conference."
+        },
+        {
+          "category": "lodging",
+          "amount": 5500.0,
+          "description": "Lodging per person costs $275, which constitutes for 20 people."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1500.0,
+          "description": "The admission fee to attend the MS&T conference is $75 per person."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 69,
+        "submission_id": 88442224,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

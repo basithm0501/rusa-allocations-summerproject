@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2039",
+    "name": "Swift Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students with a strong interest in Taylor Swift's music, by providing a forum for students to discuss, debate and socialize over their love for Taylor Swift.",
+    "contact_name": "Prithish Srinivasan",
+    "contact_position": "Treasurer",
+    "contact_email": "ps1401@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    283
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1717.96,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 577.5,
+          "description": "CASC 411AB Rental/Equipment $192.5 x * 3 general meetings = $577.5"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 799.63,
+          "description": "3 budgeted general body meetings Plain notebooks - $21.99 Plain planners - $27.99 Pencils - $7.59 Friendship bracelet making kit - $34.99 Cups - $54.99 Paper plates + napkins - $47.97 Tablecloths - $30.66 Post it notes - $16.99 Jewel Stickers - $19.94 Ribbon of jewel stickers - $29.79 Markers - $28.98 Poster board - $10.00 Backdrops - $45.00 Fresh flowers - $76.93 Filler pieces - $19.95 Bouquet wrapping paper - $11.99 Flower Making Kit - $41.98 Origami paper - $7.98 Records -$55.98 T-shirts (S) - $45.98 T-shirts (M) - $45.98 T-shirts (L) - $45.98 Jewels - $10.00 Patterned paper - $20.00 Alphabet Letter Stickers - $10.00 Streamers - $10.00 Balloons - $10.00"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 340.83,
+          "description": "3 budgeted general body meetings Pizza - $234.6 Drinks - $42.00 Snacks - $64.23"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 283,
+        "submission_id": 89600754,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Birthtay Partay",
+      "total_requested": 895.56,
+      "details": {
+        "description": "A themed social event where attendees can enjoy a cozy evening of crafting, music, refreshments, and activities. All materials will be provided, along with snacks, treats, and a photo booth for attendees to enjoy a festive and relaxed atmosphere.",
+        "dates": "December 10, 2026",
+        "attendance": "48",
+        "location": "College Ave Student Center 411AB",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 192.5,
+          "description": "CASC 411AB Charge - $192.50"
+        },
+        {
+          "category": "food",
+          "amount": 397.3,
+          "description": "Pizza - $182.30 Snacks - $110.00 Drinks - $20.00 Cups - $35.00 Paper plates - $35.00 napkins - $15.00"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 305.76,
+          "description": "Washi tape - $30.00 Terrariums - $150.00 Sand - $28.78 Sea shells - $17.00 Pressed flowers - $20.00 Seashell lights for decor - $19.99 backdrop - $19.99 balloons - $20.00"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 283,
+        "submission_id": 89600754,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Showgirl Cabaret Night",
+      "total_requested": 817.83,
+      "details": {
+        "description": "A theatrical, performance-style event inspired by Taylor Swift’s The Life of a Showgirl concept. The event will feature student performances, including lip syncs, dance routines, and skits, along with coordinated music and lighting transitions to enhance the experience.",
+        "dates": "November 19, 2026",
+        "attendance": "50",
+        "location": "College Ave Student Center 411AB",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 192.5,
+          "description": "CASC 411AB - $192.50"
+        },
+        {
+          "category": "food",
+          "amount": 240.0,
+          "description": "Pizza - $120.00 Prepackaged snacks - $60.00 Prepackaged refreshments - $60.00"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 385.33,
+          "description": "Poster boards - $10.00, Tablecloths - $30.66, Balloons - $10.00, Jewel stickers - $19.94, Ribbon of jewel stickers - $29.79, Assorted jewels - $20.00, Notebooks - $21.99, Friendship bracelet kits - $24.99, Flower making kits - $41.98, Vinyl records - $55.98, Costumes - $60.00, Props $60.00"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 283,
+        "submission_id": 89600754,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1759",
+    "name": "Muslim Public Relations Council",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Muslim Public Relations Council (“MPRC”), in coalition with Rutgers University (Rutgers) student organizations, endeavors to provide the diverse Muslim community at Rutgers with a unified representative voice on campus by maintaining activecommunication with the larger Rutgers community and administration.",
+    "contact_name": "Saif Nabi",
+    "contact_position": "Treasurer",
+    "contact_email": "sn858@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    391
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 7000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 4000.0,
+          "description": "Cost of room bookings for the semester - We will be having weekly meetings which will need equipment such as projectors, speakers, chairs, screens, extensions, etc. We also have two meetings a week on occasional weeks (coalition meetings)."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 2000.0,
+          "description": "We will need: - Writing Instruments: Pens, Pencils, Highlighters, Markers, Erasers, Chalk -Paper Products: Printer Paper, Sticky Notes,Notebooks, Legal Pads, Envelopes, Posters -Folders & Binders: File folders, binders, binder clips, dividers -Stapling & Punching Tools:Staplers, Staples, Staple Removers, and Hole Punchers -Adhesives: Tape, Glue, Paper Clips - Miscellaneous: Scissors, Rulers,Correction Fluid/Tape, and Rubber Bands"
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "Flyers for events, duplication costs, videographers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2000.0,
+          "description": "Weekly meetings for a board of 30 people, plus biweekly meetings for 70+ people (coalition members)"
+        },
+        {
+          "category": "software_website",
+          "amount": 2000.0,
+          "description": "Subscription costs (Capcut, Canva pro), website domain hosting"
+        },
+        {
+          "category": "duplications",
+          "amount": 500.0,
+          "description": "Laminated flyer copies for tabling, meetings, events, and event advertisment at student centers"
+        },
+        {
+          "category": "other",
+          "amount": 700.0,
+          "description": "Currently do not have any approved-campus storage, and as such, purchase large gallon totes for storage as well as storage boxes."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 391,
+        "submission_id": 89832195,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Islam in America (formerly a mental health event)",
+      "total_requested": 32400.0,
+      "details": {
+        "description": "The MPRC intends to foster a safe environment for Muslim students on campus by creating educational initiatives regarding misinformation on Islam and the Muslim identity in the 21st century. We hope to educate and inform the larger community and local authorities by meeting regularly with the Rutgers University Police Department (RUPD) and Rutgers administration, as well as host regular events that bring local officials such as the RUPD, upper administration of the university, local lawyers, political experts, world renowned activists, and all people who can educate the community and help us understand why minorities need to work in unison.",
+        "dates": "10/14/2026",
+        "attendance": "250",
+        "location": "Trayes Hall, Douglass Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "The room requires the lectern package and the seats need to be arranged theater-style. We will need multiple microphones for the question and answer section of the event, in addition to the projector in the MPR. Stage - $150 Speaker Package MPR A- $150 Lectern Microphone House Sound 4 Microphone Wireless Handheld - $200 Setup Charge-$100 Projector- $100 =$700. Any extra money is for unexpected costs and a rise in costs."
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "This amount is used for posters and flyers to be printed for advertising the event. As the event is mainly directed towards Rutgers University students and faculty and, they will mostly receive the flyers. We would also like a big banner at every event. 500 Flyers - $500 20 Posters - $200 Banner - $ 300 =$1000"
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "The food served at this event will be of an ethnic origin and will provide a culture-based experience for the students, faculty, and staff that choose to attend. As shared food is appreciated by all cultures and its significance provides a uniting bond between members of every community, we believe that presenting food of culture will give way to educating our guests on the importance of embracing diversity. Rutgers University highlights its stand against discriminatory practices of any nature including practices that make it difficult for the Muslim community to have access to Halal food. With inclusive, cultural foods as a highlight at our events, we attempt to embody a unifying presence that Rutgers University will be proud of and act as a template for the use of student fees in enacting positive change in the local community."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 600.0,
+          "description": "We need to provide plates, cups, and utensils. The combined cost of all these supplies totals the amount listed and it is itemized below: Plates $75 Cups $50 Bowls $25 Utensils $25 Napkins $25 Burners $ 100 Foil trays $ 25 =$400 The Duplications we need for the event include the informational pamphlets that we give to the attendees of the event. 400 Pamphlets- $200"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 5000.0,
+          "description": "Prospectives: Noura Erakat, Linda Sarsour, Noor Tagouri, Khalid LatifWealso  plan on contacting Mohamed Sanu, a former NFL wide receiver. He is a Rutgers Alumni and can relate to allmembers of the Rutgers community - inviting him here will attract many Muslims and even Non-Muslims to our event so that they can find out more about our organizations."
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "any potential day-of expenses (burners, waters, etc.)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 391,
+        "submission_id": 89832195,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Palestine Panel (formerly stories of resilience)",
+      "total_requested": 28000.0,
+      "details": {
+        "description": "Stories of Resilience is an annual MPRC event whereby an activist speaks regarding the advocacy of a given country or region. Lastyear's topic was Palestine, and an array of guest speakers came to speak and engage with the audience.",
+        "dates": "12/1/2026",
+        "attendance": "300",
+        "location": "College Avenue Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "The cost associated with the removal of furniture and items from the MPR, as well as items needed such as speakers and mics."
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "Need money to create custom fliers, posters, and banners which will be used both before and during the event. As well as a glass orplexi board welcome sign"
+        },
+        {
+          "category": "food",
+          "amount": 5000.0,
+          "description": "Food to cater to all attendees; typically food invoices from our halal vendors amount to this much (proof can be provided)."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Given that the recurring theme is Palestine, we need flags and kaffiyehs to decorate the venue, We will also require disposable items such as cups, plates, cutlery, garbage bags, table covers, aluminum foil, plastic wrap, burners/sternos, coffee cups, straws..."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 6000.0,
+          "description": "Speakers typically charge the above amount for this event, and we are looking to bring Taimaa HouriZada (who spoke at the event last year in 2025)"
+        },
+        {
+          "category": "other",
+          "amount": 1000.0,
+          "description": "For videographer and photographer for the event. We have all of our big events videographed and photographed. The video getsuploaded onto our instagram and tiktok page as a promotion for the event for next year and to show off the event itself, and thephotographs are uploaded on our getinvolved page where attendees and students can view and cherish the photos for their memories. A select few photos are posted on instagram."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 391,
+        "submission_id": 89832195,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Coalition Dinner",
+      "total_requested": 3600.0,
+      "details": {
+        "event description": "A dinner introducing all coalition organizations to MPRC.",
+        "location": "Livingston Gathering Lounge",
+        "admission fee": "$0",
+        "attendance": "100"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 400.0
+        },
+        {
+          "category": "Food",
+          "amount": 3000.0
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 200.0
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 391,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1369",
+    "name": "Ahlul-Bayt Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Ahlul-Bayt Student association (ABSA) caters to the needs of and serves the people of Rutgers University. ABSA utilizes the teachings of Islam's holy book, Prophet Muhammad, and his family to educate, inspire, promote civic responsibility, build communities through volunteer work, create academic and professional networks, support diversity and inclusiveness, and formally represent the voice of social justice. ABSA works for not only the Shia Muslims from which we derive our values, but also each and every demographic whether it be a religious, cultural, racial, ethnic, or social minority. As an Islamic organization adhering to the messages of the Thaqalayn, ABSA strives to revolutionize the understanding of Islam at Rutgers, fostering fair, open dialogue and relations among the students and faculty of the University.",
+    "contact_name": "Akbar Rizvi",
+    "contact_position": "Treasurer",
+    "contact_email": "arr257@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    375
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 8285.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1660.0,
+          "description": "Room Rental $1660 We have 4 General body Meetings per semester in which we require a projector, computer speakers for videos, and HDMI to Projector Converters. General Body meeting Requirements Projector and Screen: $100 USB to HDMI Converters: $10 Computer Speakers: $50 Replacing cables: $60 $160 x 4 GBMs = $860 These GBMs allow students to present topics that they are passionate about and help them develop their presentation skills while allowing for group discussions among attendees to help to advance our knowledge and encourage critical thinking. We also meet every other week in a program called Dua & Discussion. During this program weget together on a biweekly basis to recite a common Dua (Supplication/Prayer). Afterwards we will have an open discussion about an issue/topic affecting Rutgers students on a small or large scale. The purpose of this program is to help us get more in touch with our spirituality as a community as well as to foster communication between and strengthen our community here at Rutgers. Many students have stated that this program has helped them develop and grow through serious issues and topics like dealing with Islamophobia, fitting into the college experience as Muslims students, and growing more aware of the socio-political world around them. Like all of our events/meetingsthis program is also open to anyone and we have boasted a multicultural and multi-faith audience in the past. Dua & Discussion Requirements Projector and Screen: $100 * 8 D&Ds = $800 $800+$860= $1660"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 1500.0,
+          "description": "These office supplies are necessary to facilitate organization of the club and enable us to create and spread information to a wider audience in regards to spreading information about our organization. They are also used for community service activities such as making holiday cards for terminally ill children and elderly at St. Peter’s University Hospital. We also have activities at our large events where people are able to write on poster boards on a topic that relates to the event. The needs are enumerated as: 6 scissors 2 Left Handed scissors 1 fabric scissors 1 platinum for our various centerpiece and decoration needs 2 rolls of tape (one sided) 2 rolls of tape (double sided) Assorted Pens and Pencil Cardstock paper Thank You Cards Colored Markers Spray Paint. Our general meeting creative activities to foster a sense of community require arts and crafts supplies on a consistent basis."
+        },
+        {
+          "category": "advertising",
+          "amount": 800.0,
+          "description": "This money is used for posters and flyers to be printed to advertise the event, the event is mainly directed towards Rutgers University students and faculty and they will mostly receive the flyers. We also want to have a Banner with all our GBM and big event dates at every event and meeting. GBM Advertising: 400 Flyers - $400 10 Posters - $100 Banner - $200 Canva advertising - $100 =$800"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 3000.0,
+          "description": "The food for our general meetings costs about $200 per meeting and we will usually have one meeting a month in which members of Rutgers University students, faculty and staff will often attend. The cost to get food for the Dua and Discussions is usually $200 per meeting. Food is needed to facilitate a comfortable academic environment where attendees learn about the topics through PowerPoint presentations, speeches and peer interactions. Since we are a Muslim group, we are restricted to eating only certified Halal food and therefore have a contract in place to get Halal pizza for our members and guests. We have a contract in place with Kabab and Curry Express as their restaurant meets the Halal certification required by the Shia Islamic school of thought. We get pizza and other food items from them. We also need to provide options for our vegetarian guests and members to ensure comfort amongst all. For some students, this may be the only time they are able to have a full meal due to financial constraints. We would appreciate a larger budget for food as we have run into issues in the past with students with very specific dietary restrictions (gluten allergies, veganism, etc). being unable to have certain foods thus feeling excluded. Rutgers has little to none halal caterers, which takes away the social enjoyment that students have at our meetings. Specialty caterers charge more than catering from the student center. Halal Pizza from Contracted Caterer: $200/8 Pizzas for GBM x 7 GBMs x 8 D&Ds = $3000"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 925.0,
+          "description": "In order to foster unity among the Shia student community, we would like to give out shirts that members wear at general meetings and events, as well as other promotional items such as customized pens to increase engagement. $12 per shirt = $12 * 50 = $600 $6.50 per pen $6.50 * 50 = $325 total = $925"
+        },
+        {
+          "category": "duplications",
+          "amount": 400.0,
+          "description": "This is needed for the duplications at the events which include, but are not limited to, pamphlets, charity donation forms, information forms, which are distributed at each event. Pamphlets = $2 * 200 = $400"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 375,
+        "submission_id": 89798471,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Islam and Its Challenges in the Modern World",
+      "total_requested": 20600.0,
+      "details": {
+        "description": "With the modern world evolving ever-so-quickly, this is an educational event designed to engage and support Muslim students in understanding the role of Islam in navigating modern societal issues. The event will feature distinguished speakers, Sheikh Mountather al-Kerbalai, Sheikh Bilal Hussain, and Sheikh Faiyaz Jaffer, each bringing unique expertise in Islamic scholarship and relevant contemporary insights. The speakers will explore how Islamic teachings offer not only spiritual guidance but also practical frameworks for addressing complex modern issues, including social justice, mental health, and the ethical implications of technology. This event will provide students with a balanced perspective on maintaining their Muslim identity within the broader multicultural and secular environment of university life. Our speakers will also address key challenges that young Muslims encounter, such as maintaining mental resilience, engaging ethically in a digital age, and leading with integrity amidst evolving social norms. Bysituating Islamic values within the context of current global challenges, the event aligns with the university’s mission to foster critical thinking and global awareness among students. Furthermore, this program encourages inclusivity and a sense of community by providing a space for students to discuss their faith and identity openly, promotinggreater understanding and dialogue among diverse groups on campus. This event will foster Muslim students’ personal growth, empower them to navigate challenges confidently, and reinforce the university’s commitment to creating an environment that respects and reflects the diversity of its student body.",
+        "dates": "8/5/2026",
+        "attendance": "500",
+        "location": "College Avenue MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "The room requires the lectern package and the seats need to be arranged theater style. We will need multiple microphones for the question and answer section of the event, we also need the projector in the MPR. In the effort to invite international speakers of such a caliber that is necessitated by the gravity and significance of the subject, we hope to make the event aesthetically appealing to all who attend. Specifically, to take inspiration from events that are professionally planned such as national speeches and events at other prestigious universities such as ivy league schools. We would like to at least attempt to meet these standards in order to truly demonstrate the quality of Rutgers University and hope to encourage him/her to return for future events."
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "This money is used for posters and flyers to be printed to advertise the event, the event is mainly directed towards Rutgers University students and faculty and they will mostly receive the flyers. We would also like a big banner at every event."
+        },
+        {
+          "category": "food",
+          "amount": 5500.0,
+          "description": "The food served at this event will be ethnic and will provide an experience for the students, faculty and staff that choose to attend. The food makes a cultural statement that provides a different perspective on how other cultures live. It provides an appreciation of minority culture and helps meet one of the event's goals and our mission statement ofpromoting the acceptance of diversity in our society. Allowing this cultural food at this event also shows how Rutgers University appreciates different cultures and stands against discriminatory practices that make it hard for people to get Halal food. The menu will consist of rice, assorted chicken dishes, salad, naan (cultural bread), a vegetarian, vegan, and gluten free dish to ensure that all members are able to have food, and gulab jamun which will serve to end the night full of learning new perspectives on a sweet note. This will create an event that Rutgers University will be proud of, and will act as a highlight of where student fees go to, and serve as a beacon and the quintessence of examples of events that cause true, positive change in the local community by utilizing famous and inclusive international food. As specialty caterer prices are rising, our previously allocated expenses for food are insufficient and the proposed higher amount is necessary for adequate catering."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1400.0,
+          "description": "We need to provide plates, cups, utensils, also for tasteful centerpieces and decorations fit for an Academic speech and discussion. The combined cost of all these supplies totals the amount listed and it is itemized below: Plates $75 Cups $70 Bowls $30 Utensils $25 Napkins $25 Burners $ 100 Foil trays $ 25 Table covers $75 Glass vases $100 Circular mirrors $125 Fabric flowers $ 75 Metal lanterns $ 125 Pillar candles $50 Tea lights $50 Percolator rental $50 =$1000 The Duplications we need for the event include the informational pamphlets that we give to the attendees of the event. 400 Pamphlets- $200 400 Charity Donation Forms - $200 = $1400"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 12000.0,
+          "description": "Speaker(s): Shia Muslim-American Scholar Sheikh Mountather al-Kerbalai, Shia Muslim-American Scholar Sheikh Bilal Hussain, Shia Muslim-American Scholar Sheikh Faiyaz Jaffer - $12,000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 375,
+        "submission_id": 89798471,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mental Health and Psychology in Islam",
+      "total_requested": 20800.0,
+      "details": {
+        "description": "This is an event designed to provide students with insights into the intersection of Islamic teachings and psychological well-being. The event will address key topics such as the role of mindfulness in Islamic prayer (Salah), the importance of building social bonds and healthy relationships, and finding contentment in life—a foundational principle in both Islam and psychology. The speakers will share insights on how Islamic practices promote mindfulness and emotional resilience, grounding students in practices that can help them manage the stresses of modern academic life. They will explore how Salah, as an established form of mindfulness, can encourage stability and tranquility in daily routines, while the value placed on social bonds in Islam highlights the importance of nurturing healthy relationships as a core part of mental health. Furthermore, the concept of contentment, deeply rooted in Islamic teachings, will be discussed in terms of fostering gratitude and balance, offering students practical approaches to achieve satisfaction and purpose. By framing psychological well-being within an Islamic context, this event serves to support Shia Muslim students in understanding and integrating aspects of mental health that are relevant to their faith. It also fosters inclusivity by promoting open dialogue around mental health, helping to normalize these discussions within the community. This event also aligns with the university’s commitment to student wellness and diversity, providing valuable resources to students navigating the unique challenges of their college experience. This program will feature respected speakers, Moulana Moustafa Qazwini, Dr. Shabbir Kirmani, and Sayed Jawaad Qazwini, each offering unique perspectives on mental health through the lens of Islamic philosophy and practice. Each speaker will give their own insight on navigating mental health in their own experiences and studies, then we will open the panel for a question and answer session to foster intellectual dialogue between students, attendees, and the speakers.",
+        "dates": "11/9/2026",
+        "attendance": "500",
+        "location": "College Ave MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "The room requires the lectern package and the seats need to be arranged theater style. We will need multiple microphones for the question and answer section of the event, we also need the projector in the MPR. In the effort to invite international speakers of such a caliber that is necessitated by the gravity and significance of the subject, we hope to make the event aesthetically appealing to all who attend. Specifically, to take inspiration from events that are professionally planned such as national speeches and events at other prestigious universities such as ivy league schools. We would like to at least attempt to meet these standards in order to truly demonstrate the quality of Rutgers University and hope to encourage him/her to return for future events."
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "This money is used for posters and flyers to be printed to advertise the event, the event is mainly directed towards Rutgers University students and faculty and they will mostly receive the flyers. We would also like a big banner at every event."
+        },
+        {
+          "category": "food",
+          "amount": 5500.0,
+          "description": "The food served at this event will be ethnic and will provide an experience for the students, faculty and staff that choose to attend. The food makes a cultural statement that provides a different perspective on how other cultures live. It provides an appreciation of minority culture and helps meet one of the event's goals and our mission statement of promoting the acceptance of diversity in our society. Allowing this cultural food at this event also shows how Rutgers University appreciates different cultures and stands against discriminatory practices that make it hard for people to get Halal food. The menu will consist of rice, assorted chicken dishes, salad, naan (cultural bread), a vegetarian, vegan, and gluten free dish to ensure that all members are able to have food, and gulab jamun which will serve to end the night full of learning new perspectives on a sweet note. This will create an event that Rutgers University will be proud of, and will act as a highlight of where student fees go to, and serve as a beacon and the quintessence of examples of events that cause true, positive change in the local community by utilizing famous and inclusive international food. As specialty caterer prices are rising, our previously allocated expenses for food are insufficient and the proposed higher amount is necessary for adequate catering."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1600.0,
+          "description": "We need to provide plates, cups, utensils, also for tasteful centerpieces and decorations fit for an Academic speech and discussion. The combined cost of all these supplies totals the amount listed and it is itemized below: Plates $75 Cups $70 Bowls $30 Utensils $25 Napkins $25 Burners $ 100 Foil trays $ 25 Table covers $75 Glass vases $125 Circular mirrors $125 Fabric flowers $ 75 Metal lanterns $ 200 Pillar candles $50 Tea lights $50 Percolator rental $50 =$1000 The Duplications we need for the event include the informational pamphlets that we give to the attendees of the event. 400 Pamphlets- $200 400 Charity Donation Forms - $200 = $1600"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 12000.0,
+          "description": "Speaker(s): Shia Muslim-American Scholar Moulana Moustafa Qazwini, Shia Muslim-American Scholar Dr. Shabbir Kirmani, and Shia Muslim-American Scholar Sayed Jawaad Qazwini - $12000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 375,
+        "submission_id": 89798471,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Interfaith Workshop",
+      "total_requested": 22450.0,
+      "details": {
+        "description": "As our world grows more and more divisive over socio-political and economic lines, we believe that it is incredibly important to create opportunities to unite different communities. A college campus, specifically the Rutgers campus, is the best place to do this as we have people from all walks of life here. We would like to host more interfaith workshops where our Muslim population can interact with cultures and religions outside of Islam to encourage friendship and peace among all. These would be informal but also discussion-heavy and an opportunity for people from different walks of life to interact with one another.",
+        "dates": "12/7/2026",
+        "attendance": "500",
+        "past_attendance": "We have not held this exact program in the past, but we always expect around 500 attendants for our large scale events.",
+        "location": "College Ave MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "The room requires the lectern package and the seats need to be arranged theater style we will need multiple microphones for the question and answer section of the event, we also need the projector in the MPR. In the effort to invite international speakers of such a caliber that is necessitated by the gravity and significance of the subject, we hope to make the event aesthetically appealing to all who attend. Specifically, to take inspiration from events that are professionally planned such as national speeches and events at other prestigious universities such as ivy league schools. We would like to at least attempt to meet these standards in order to truly demonstrate the quality of Rutgers University and hope to encourage him/her to return for future events. Stage - $150 Speaker Package MPR A- $150 Lectern Microphone House Sound 4 Microphone Wireless Handheld - $200 Setup Charge- $100 Projector- $100 =$700"
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "This money is used for posters and flyers to be printed to advertise the event, the event is mainly directed towards Rutgers University students and faculty and they will mostly receive the flyers. We would also like a big banner at every event. 500 Flyers - $500 20 Posters - 200 Banner - $ 300 =$1000"
+        },
+        {
+          "category": "food",
+          "amount": 5350.0,
+          "description": "The food served at this event will be ethnic and will provide an experience for the students, faculty and staff that choose to attend. The food makes a cultural statement that provides a different perspective on how other cultures live. It provides an appreciation of minority culture and helps meet one of the event's goals and our mission statement of promoting the acceptance of diversity in our society. Allowing this cultural food at this event also shows how Rutgers University appreciates different cultures and stands against discriminatory practices that make it hard for people to get Halal food. The menu will consist of rice, assorted chicken dishes, salad, naan (cultural bread), avegetarian, vegan, and gluten-free dish to ensure that all members are able to have food, and gulab jamun which will serve to end the night full of learning new perspectives on a sweet note. This will create an event that Rutgers University will be proud of, and will act as a highlight of where student fees go to, and serve as a beacon and the quintessence of examples of events that cause true, positive change in the local community by utilizing famous and inclusive international food. Since specialty catering prices"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1400.0,
+          "description": "We need to provide plates, cups, utensils, also for tasteful centerpieces and decorations fit for an Academic speech and discussion. The combined cost of all these supplies totals the amount listed and it is itemized below: Plates $75 Cups $70 Bowls $30 Utensils $25 Napkins $25 Burners $ 100 Foil trays $ 25 Table covers $75 Glass vases $100 Circular mirrors $125 Fabric flowers $ 75 Metal lanterns $ 125 Pillar candles $50 Tea lights $50 Percolator rental $50 =$1000 $400 The Duplications we need for the event include the informational pamphlets that we give to the attendees of the event. 400 Pamphlets- $200 400 Charity Donation Forms - $200"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 14000.0,
+          "description": "For this Event we would like to invite any of the following individuals and cover their speaking fee as well as travel/accommodations: Sociologist Dr. William Barylo, Scholar and intellectual historian of Islam Hadi Qazwini, researcher on the Islamic world and western influence Nadia B. Ahmad, and American Muslim theologian Amina Wadud - $14,000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 375,
+        "submission_id": 89798471,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

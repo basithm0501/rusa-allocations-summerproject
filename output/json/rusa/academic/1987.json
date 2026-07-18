@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1987",
+    "name": "MedicZero",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to create a community of students interested in emergency and prehospital medicine. This organization shall aim to make an impact in the implementation of emergency care on the Rutgers campus and surrounding communities. This mission will be accomplished through our weekly meetings, public first aid classes, and training members in bystander CPR. MedicZero Rutgers’ ultimate goal is to increase survival rates of medical and traumatic emergencies in the community through bystander education.",
+    "contact_name": "Smithika Reddy Karru",
+    "contact_position": "President",
+    "contact_email": "sk2563@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    175
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 7809.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 1305.0,
+          "description": "During our tabling events, MedicZero distributes CPR wallet cards that provide a clear guide to performing hands-only CPR and recognizing stroke symptoms. According to our participants, this information has been one of the most valuable tools in understanding the critical skills we teach. Ensuring proper comprehension of these skills can be the difference between life and death in critical situations. This year, we expect higher demand for these cards as we expand the number of trainers, events we hold, and bystanders we educate. This initiative, used as a supplement to our Train-the-Trainer program, empowers bystanders to act in emergencies, creating a more educated and safer community. The production cost of these wallet cards is approximately $65 per 500 units, and we distribute 8,500 per semester to Rutgers students and faculty ($ 1,105 total).Additionally, our weekly meetings have unique agendas that require supplemental equipment on a week-to-week basis. For example, card-making: these cards are critical for promoting our organization at community events. This will increase our club's visibility, attract more members and trainers, and ultimately broaden our impact within the community. We also host events for destressing during exams. This semester, we held an Easter event to paint eggs with EMS-related themes. Another example of our unique meetings would be our Bed Races Preparation meeting. This is a longstanding tradition for MedicZero, and guaranteeing we have enough budget to decorate our bed will drastically improve our member engagement. The equipment for these events averaged $100 per meeting, and we typically hold them twice a semester, totaling $200."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2500.0,
+          "description": "We aim to provide food at all of our meetings to foster a welcoming environment and enhance member participation and attendance. Our weekly meetings are on Thursdays from 9-10 PM at the Hatchery on College Ave. Our demographic consists of busy students with classes and other extracurricular activities; this meeting time has been the most effective in maximizing our attendance. However, many students eat dinner at this time and often have to attend our meetings directly after class, which severely hinders involvement. Students have often informed us that by serving pizza, they no longer have to stress about dinner. We hope to continue to alleviate worry for our members and boost our outreach by offering food at our weekly meetings. Additionally, we host credentialed and accomplished guest speakers, so offering food conveys our gratitude for taking time out of their busy lives. This includes ER Resident Physicians, EMS dispatchers from Atlantic Health, and DAISY award-winning nurses. Fortunately, compared to last year, our general membership and attendance numbers continue to increase, so to satisfy that demand, we request more funds. Additionally, Gerlanda’s is the cheapest and most efficient pizza option at Rutgers, but their prices rose from $18.25 to $19.25, and we expect them to rise again this upcoming semester. https://docs.google.com/spreadsheets/d/1JZWgOtbXGovmVjRxPyXi5ier6CY-QiRI3fAypkcYABY/edit?usp=sharing"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 4004.0,
+          "description": "Our club's success depends on the dedication of our members, whose commitment enables our community to learn lifesaving skills. To show our support and retain members who continue contributing to our noble cause, we plan to distribute merchandise. Because of our predicted increase in membership, we expect to hand out 1000 hoodies, which would be around $30 per item according to the preliminary invoice. In previous semesters, we handed out 65, but many of our members were left empty-handed. This comes to $ 3,000 for crewneck purchases. Additionally, we hope to purchase MedicZero-branded pens and key chains. These items are easy to hand out during our training events, and both provide an effective way to raise awareness of our organization. According to the Swag by Consolidus website, 1000 units of the pens at $0.56 per unit will cost $560. 400 units of the keychains at $0.80 will cost $400 plus a $44 setup cost. In total th, it will cost $1004. Larger orders would be the most cost-effective option and would also allow us to prepare for future training. Our merchandise will prominently feature both \"MedicZero\" and \"Rutgers,\" reinforcing our organization's and the university's shared commitment to lifesaving interventions and advancements in pre-hospital care. It conveys that both MedicZero and Rutgers truly care about their students' and surrounding communities' health, and are making every effort to contribute to safety. By distributing branded merchandise, MedicZero Rutgers can boost campus visibility, attract more trainers, and expand its impact in promoting lifesaving education."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 175,
+        "submission_id": 89085547,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "CPR Training Program",
+      "total_requested": 5942.42,
+      "details": {
+        "description": "MedicZero Rutgers oversees a CPR Training program in which members visit local communities to educate passersby on recognizing cardiac arrest and performing hands-only CPR. This initiative aims to raise awareness about medical emergencies while enhancing bystander education to encourage timely intervention and improve prehospital care. We also teach walk-by, hands-only CPR at various locations and events as part of the CPR Training program to further increase awareness, in addition to full-length presentation-style events. We also incorporate other lifesaving skills, including stroke presentation, bleeding control, Narcan, and EpiPen use. At one of these salient events, an older lady finally learned CPR after 20 years of trying.Additionally, a bystander told us a story of how he needed to provide CPR to his daughter and saved her life because he learned skills at a station similar to ours. These are just two of the many appreciative messages we’ve received on and off campus, reflecting the meaningful impact our organization continues to make. Furthermore, stroke presentations in lecture halls are one of the main ways we increase our visibility on campus and expand our outreach to students across various majors and backgrounds. In these quick presentations, our trainers highlight the criticality of rapid prehospital response to time-limited emergencies. Retaining and recruiting strong members allows us to equip more individuals with lifesaving skills, further strengthening our impact by teaching bystander CPR and empowering bystanders to create a safer community. Our overarching goal is to create a safer, better-prepared environment at Rutgers and in surrounding communities by equipping individuals with the knowledge and confidence to respond effectively in emergencies",
+        "installments": 6,
+        "dates": "9/28/2026, 10/2/2026, 10/3/2026, 11/14/2026, 11/21/2026, 12/5/2026",
+        "attendance": "600",
+        "location": "All CPR Trainings will be at The Hatchery in Archibald S. Alexander Library for all weekly meetings, Rutgers Classrooms for stroke presentations (specific location depends on the professor and class), and Student Centers for walk-by tabling training events. We collaborate with organizations and groups on campus, such as HOSA, AMSA, APRU, APAMSA, Muslims in Medicine, Rutgers Gymnastics, BEST residence hall, and FIGS courses among others. Additionally, we also do walk-by trainings and presentation-style events in locations off-campus, such as the Middlesex OEM, RWJMS HIPHOP/Lazos, RWJ New Moms/Parents Group, and New Brunswick Health Sciences Technology High School. Our off-campus outreach focuses on schools, libraries, parks, and any organizations.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "To strengthen contributions during our CPR Training sessions, MedicZero Rutgers wants to offer food. However, given our current programming budget, this is not feasible. To support this initiative, we require $1,200 to fund six training sessions at the Hatchery, each including 10 pizzas from Gerlanda’s for $20.00 per pie. At our collaborative sessions, tablings, and other Community Training events, we strive to engage and educate as many people as possible. Providing food at our CPR/Stroke/First Aid training sessions has significantly increased attendance, attention, and participation among our membership. The promise of food makes an invaluable difference, allowing us to train more people. A major draw for interested students at our meetings is the free meal at the end of the night, which helps many of our commuters and students on different campuses justify the trip. The exponentially increasing interest in our club necessitates greater funding to ensure we can offer food to everyone who attends our meetings and events. The better we’re able to retain our members, the larger our membership, the stronger our ability to teach life-saving skills to a broader audience."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2742.42,
+          "description": "Many of our bystander CPR training sessions follow a walk-by format, where we engage with others in a public forum to attract those interested in learning hands-only CPR, Stroke recognition, and many other life-saving skills. To this end, we need high-quality, custom-printed posters to draw attention and convey our mission most effectively! These visual anchors draw in participants while highlighting our organization’s purpose and initiatives. However, due to our current budget, we are unable to fund their purchase. Each custom poster costs about $100, and we plan to purchase 3 this year, totaling $300. Similarly, MedicZero Rutgers requires $1,125 to provide uniform training shirts for our expanding training team. With 45 new trainers expected to join, we aim to supply each with a $25 shirt to ensure professionalism at all our events. These uniforms not only enhance our visibility but also strengthen our credibility and commitment to our mission. Additionally, we will need to purchase new equipment to sustain our growing training initiatives. Specifically, we plan to purchase 2 Hemorrhage Control Training Kit w/Combat Gauze LE by Z-Medic, at $ 550.00 each pre-tax, for our bleeding control stations. Moreover, we plan to make 2 purchases of WNL Products Practi-MASK® - Bag Valve Training Mask, which are $108.71 each, to teach adequate rescue breaths. We can not reuse these for biosafety purposes. Additionally, each training participant can keep the masks. Previously, these types of training were not in as high demand, but we need to make sure our equipment is ready for what the community expects. Both of these will help simulate real-life emergency scenarios and improve proficiency and confidence. Investing in high-quality training equipment is essential for ensuring that our skills training remains effective, professional, and aligned with current standards. In total, we are requesting $2,742.42 to fund all of our posters, training equipment, and shirts. This funding and equipment will allow MedicZero to continue expanding its life-saving education initiatives across Rutgers and strengthen community preparedness."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2000.0,
+          "description": "Kelly Li - AHA CPR Instructor: $2000Although our training teaches CPR to the community, offering certification from nationally recognized organizations allows students to join our TTT program (which requires CPR certifications) and advance themselves in healthcare roles  Each semester, MedicZero Rutgers sponsors CPR certifications to incentivize members to participate in our programs, by removing a significant barrier otoentry (cost of certification)  Other squads offer these certifications at an expensive rate, which could deter students from obtaining this lifesaving skill  Fortunately, we have contracted a CPR instructor (Kelly Li) who charges $80 per person  We train 25 members each semester, across three sessions of 8-9 members each  We request $2000 to certify 25 people. In doing so, we help prepare the next generation of healthcare professionals and create a safer environment for Rutgers faculty, staff, and students. Training summaries from our previous events are attached in the file above."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 175,
+        "submission_id": 89085547,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

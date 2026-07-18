@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1023",
+    "name": "Cabaret Theatre",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Cabaret has continuously left a positive impact on hundreds of students and alumni by providing meaningful, hands-on theatre experience. We welcome students of all levels to participate, learn, and grow as artists. Beyond developing their craft, members are encouraged to take on leadership roles within the organisation, helping them build valuable professional and organisational skills that benefit them long term. In addition to serving our members, Cabaret provides high-quality entertainment to hundreds of audience members each semester. As the most versatile theatre group on campus, we produce plays, musicals, and sketch comedy. We also host an open mic event once a semester called Cafe Cab, which is open to the entire community. Cabaret fosters creative expression, strengthens connections among students, and helps build a stronger Rutgers community.",
+    "contact_name": "Kayla Lewis",
+    "contact_position": "Finance Director",
+    "contact_email": "kal346@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    237
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5450.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 5000.0,
+          "description": "Cabaret Musicals require our organization to rent sound equipment for both spring and fall musicals. On average, one retail is $2500."
+        },
+        {
+          "category": "software_website",
+          "amount": 250.0,
+          "description": "Cabaret Theatre pays $250 annually for our website, through Square."
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "Cabaret members make programs in-house. Paper costs us around $50, and printer ink costs another $50 for the entire season. (Fall and Spring Semesters)"
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "At Cabaret Theatre, we build multiple sets during the fall and spring semesters. Once in awhile our tools and equipment need to be replaced to further enhance students' creative visions. I propose an additional hundred to cover occasional upgrades to our shop equipment."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 237,
+        "submission_id": 89444458,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "capital",
+      "name": "52nd  Season",
+      "total_requested": 5450.0,
+      "details": {
+        "project description": "Cabaret Theatre produces four main stages, four side stages, and three events, from the start of Fall semester to the end of the spring semester.",
+        "active member count": "30 Members",
+        "stage (new build, iteration, maintenance, etc.)": "We build sets for each mainstage production.",
+        "expected outcome (competition, prototype, research, etc)": "Theater Production",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 5000.0,
+          "description": "Two of Cabaret's mainstage are musicals, which require us to rent sound equipment. Each rental is around $2500."
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 100.0,
+          "description": "This $100 will be used for purchasing any updates equipment needed to build sets for our productions."
+        },
+        {
+          "category": "other",
+          "amount": 350.0,
+          "description": "Cabaret actively updates and pays for our website, through Square.; external services: Website Payment; Supplies for Cabaret members to make playbills in house. The $100 should cover printer ink and paper, for the entire season. (Fall and Spring Semesters); other: Playbill Production"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 237,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 2
+    }
+  ]
+}

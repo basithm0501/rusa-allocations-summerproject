@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "128",
+    "name": "QSA",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The QSA is a political, social, cultural, and educational organization that will provide an open and safe atmosphere for students of Rutgers University who identify with non-normative sexual preferences or identities to meet for discussion and general information. The organization will be specifically inclusive of, but not limited to, all individuals who identify as lesbian, gay, bisexual, transgender, transsexual, queer, questioning, intersex, asexual, pansexual, genderqueer, polyamorous, and/or a straight ally. The QSA will protect the rights and welfare of these individuals and also reach out to the greater Rutgers University community regarding queer issues.",
+    "contact_name": "Pavel Sverdlov",
+    "contact_position": "Co-President",
+    "contact_email": "ps1329@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    99
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 300.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 99,
+        "submission_id": 88580981,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Queer Rodeo Barbecue",
+      "total_requested": 350.0,
+      "details": {
+        "description": "A community building event for the end of September allowing a safe space for queer people to get together and enjoy a barbecue, on some of the last warm days of the year.",
+        "dates": "9/30",
+        "attendance": "40",
+        "location": "SJE Backyard",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Getting a grill for the barbecue"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "Meat for grilling, vegetables, beverages, Ice and a cooler."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Outdoor decorations, games, photo props"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 99,
+        "submission_id": 88580981,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Gender Affirming Clothing Swap",
+      "total_requested": 150.0,
+      "details": {
+        "description": "An event allowing folks of varying gender expression to exchange clothing.",
+        "dates": "11/16",
+        "attendance": "30",
+        "location": "SJE",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Posters, flyers"
+        },
+        {
+          "category": "food",
+          "amount": 50.0,
+          "description": "Snacks and beverages"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "We want to have some supply of clothing available as a base in addition to what members would bring to the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 99,
+        "submission_id": 88580981,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Queer Horror Screening",
+      "total_requested": 500.0,
+      "details": {
+        "description": "We would like to try to rent out the rutgers cinema to hold a screening of a queer horror film for our membership",
+        "dates": "10/28",
+        "attendance": "40",
+        "location": "Rutgers Cinema",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "I do not have concrete information on how much Rutgers Cinema charges for theater rental, but prior renters I have spoken to have put the estimate around 500$."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 99,
+        "submission_id": 88580981,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

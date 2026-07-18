@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "224",
+    "name": "Association of Undergraduate Geneticists",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this association is to establish a network of future colleagues in the biological science related fields, particularly genetics.  AUG will aid those undergraduate students interested in genetics by raising awareness of the opportunities available to them during and after their undergraduate careers.  The association will serve as a forum for social and intellectual interaction, and will organize various science-related events both on- and off-campus.  By providing a forum for undergraduate geneticists to foster professional relationships and discuss happenings in the professional and academic world, AUG will contribute to the mission of Rutgers University.",
+    "contact_name": "Anna Chen",
+    "contact_position": "Treasurer",
+    "contact_email": "ac2643@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    47
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 10100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Sticker Paper, Tape, Glue, Scissors, Poster Boards, Paper (White, Colored), Table Clothes"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 5000.0,
+          "description": "Since, our meetings are at night around dinner time, we like to have food available for our members. This would involve pizza, water, coke beverages, pre-packaged snacks, plates, napkins, utensils, cups. We will also try other catering options/cuisines that are found in Busch Student Center. During special seasonal events, we will also need money for candies, chocolates, other individually packaged treats. We would need at least $100 per catering order per meeting."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 5000.0,
+          "description": "T-shirts and tote bags. Since we have more career specific and non-career specific members in the club we would like to design t-shirts and tote bags for them."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 47,
+        "submission_id": 88332569,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Biosciences Mixer",
+      "total_requested": 700.0,
+      "details": {
+        "description": "The goal is for different biosciences clubs to come together and get to know each other. Our club is connected to many other bioscience clubs like Designer Genes, GH Cook, CBN society, Ostem, etc. The clubs will come together to talk about their goals and their opportunities. It will also allow the members to make connections and get to know one another.",
+        "dates": "10/06/2026",
+        "attendance": "80",
+        "location": "Rutgers Life Sciences building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Colored Flyers"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Rutgers catering, drinks, snacks, and entrees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 47,
+        "submission_id": 88332569,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Exploring Genetics and Research Beyond the Classroom",
+      "total_requested": 1725.0,
+      "details": {
+        "installments": "No",
+        "location": "TBD",
+        "description": "Students will be able to observe genetics in action outside of the classroom. Most likely in an industry or within a research lab. This will also allow them to better prepare and make connections for their future careers.",
+        "attendance": "25",
+        "dates": "TBD"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Color Flyers"
+        },
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1000.0,
+          "description": "Rental for buses and to pay for tolls"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 625.0,
+          "description": "$25 dollar admission fee per person"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 47,
+        "submission_id": 88332569,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

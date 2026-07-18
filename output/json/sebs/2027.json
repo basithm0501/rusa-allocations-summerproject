@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2027",
+    "name": "MANRRS",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The mission of MANRRS (Minorities in Agriculture, Natural Resources, and Related Sciences) is to promote academic and professional advancement by empowering minorities in agriculture, natural resources, and related sciences. The organization is dedicated to increasing diversity within these fields by providing mentorship, scholarships, leadership development, and career opportunities. Through its strong network of students, professionals, and industry partners, MANRRS supports members in achieving their academic goals while preparing them for successful and impactful careers.",
+    "contact_name": "Jalen Lucien",
+    "contact_position": "Secretary",
+    "contact_email": "jl3263@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    39
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 7200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "We will be renting rooms in the student center biweekly for our general meetings, which will also require us to rent equipment. (Projector, screen, speakers) We will also be renting rooms for other programs that aren’t general meetings, such as special events."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "We will need office supplies such as paper, writing utensils, arts and craft supplies etc. for the activities we will partake in during general meetings."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We will occasionally advertise our club’s flyers in the student centers and will have to pay for supplies to print out some flyers."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 5000.0,
+          "description": "We order food for general meeting attendees, which is typically around 30-40 people per meeting."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "We need promotional giveaways to hand out during the involvement fair and tabling events in order to increase interest in our club."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 39,
+        "submission_id": 88292610,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Halloween event: Harvest & Halloween Networking Night",
+      "total_requested": 3300.0,
+      "details": {
+        "description": "The “Harvest & Halloween Networking Night” is a hybrid social-professional event where members, alumni, and industry guests come together in a relaxed, festive environment. Attendees are encouraged to dress in costumes related to agriculture, science careers, or creative themes (e.g., “future veterinarian,” “plant scientist,” “beekeeper,” etc.).",
+        "installments": 1,
+        "dates": "10-28-2026",
+        "attendance": "40",
+        "location": "Livingston Student Center: Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "We will need to rent a projector and speaker for this event, along with some table cloths."
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "We will be purchasing food and snacks for this event for 40+ people."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Since this is a Halloween event, we will need to purchase decorations and supplies for our activities."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 39,
+        "submission_id": 88292610,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "MANRRS Regional Conference",
+      "total_requested": 20400.0,
+      "details": {
+        "installments": "2",
+        "location": "TBD",
+        "description": "The goal of the MANRRS regional conference is to support the academic, professional, and personal development of its members at a more localized level. These conferences bring together students, professionals, and industry partners within a specific region to create opportunities for networking, career exploration, and mentorship. They are designed to help members build essential skills through workshops, competitions, and leadership development sessions while also exposing them to internships, graduate programs, and job opportunities. Additionally, regional conferences foster a sense of community among chapters, encouraging collaboration, cultural awareness, and a shared commitment to increasing diversity and inclusion in agriculture, natural resources, and related sciences.",
+        "attendance": "15",
+        "dates": "TT/ BB/ DDDD"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 10000.0,
+          "description": "We will need to purchase train tickets for all15 students, as well as renting a bus to transport students from the airport and to the hotel both ways. We will also need allocations for uber expenses in case some students aren’t housed in the main hotel."
+        },
+        {
+          "category": "food",
+          "amount": 1350.0,
+          "description": "Each person gets 30 dollars per day. The duration of the conference is 3 days, meaning that it’ll be 90 dollars per person, equating to 1350 in total."
+        },
+        {
+          "category": "lodging",
+          "amount": 4800.0,
+          "description": "There will be 2 students to a room, and hotel rooms average about 600 dollars for 2 nights. If we take 15 students, we will need to pay for 8 rooms. (600 x 8 =4,800)"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 2250.0,
+          "description": "150 per person, 15 people: 150 x 15 =2,250"
+        },
+        {
+          "category": "other",
+          "amount": 2000.0,
+          "description": "To make our team identifiable, we will need to purchase merch (red RU MANRRS shirts) for our students to wear."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 39,
+        "submission_id": 88292610,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

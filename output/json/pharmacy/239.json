@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "239",
+    "name": "New Jersey Society of Health-System Pharmacy",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "The mission of the student society is to make students aware of pharmacy practice in healthsystems, provide information to students about career directions in and credentials needed forpharmacy practice in health systems, and encourage membership and participation in the statesociety and ASHP as a student and upon graduation.",
+    "contact_name": "Francine Chuy",
+    "contact_position": "President",
+    "contact_email": "fsc32@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    191
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "For renting Busch Student Center Multipurpose Rooms A and B for general events and purchasing equipment such as speakers and projectors."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "For printing materials such as posters and tablecloths."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "For posters and flyers."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 350.0,
+          "description": "To feed 75 students."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "For involvement fairs, tabling, and general interest meetings."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 191,
+        "submission_id": 89185045,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Clinical Skills Competition",
+      "total_requested": 400.0,
+      "details": {
+        "description": "The Clinical Skills Competition is a team-based event where participants develop a treatment plan for a patient case, which is evaluated by EMSOP clinical faculty. The winning team earns the opportunity to represent our school at the ASHP Clinical Skills Competition during Midyear Conference.",
+        "dates": "10/27/2025",
+        "attendance": "100",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "For flyers and posters."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Food to feed 75 people."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "To print out the case materials."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 191,
+        "submission_id": 89185045,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pharmacy Blood Drive",
+      "total_requested": 650.0,
+      "details": {
+        "description": "The blood drive was an opportunity for individuals to donate blood to a good cause and fight cancer, and all donations were received by the New York Blood Center.",
+        "dates": "11/10/2025",
+        "attendance": "50",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Rented Busch Student Center Multipurpose Rooms A and B."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "For flyers and posters"
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Food, drinks, and snacks to support people donating blood."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Shirts given for free to those donating blood"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 191,
+        "submission_id": 89185045,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Clincial Skills Competition",
+      "total_requested": 400.0,
+      "details": {
+        "event description": "The Clinical Skills Competition is a team-based event where participants develop a treatment plan for a patient case, which is evaluated by EMSOP clinical faculty. The winning team earns the opportunity to represent our school at the ASHP Clinical Skills Competition during Midyear Conference.",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission fee": "0",
+        "attendance": "100"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 50.0,
+          "description": "Fliers, posters"
+        },
+        {
+          "category": "Food",
+          "amount": 300.0,
+          "description": "Food to feed 75 people"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "To print out cases"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 191,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pharmacy Blood Drive",
+      "total_requested": 650.0,
+      "details": {
+        "event description": "The blood drive was an opportunity for individuals to donate blood to a good cause and fight cancer, and all donations were received by the New York Blood Center.",
+        "location": "BSC MPR A/B",
+        "admission fee": "0",
+        "attendance": "100"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 250.0,
+          "description": "BSC MPR A & B"
+        },
+        {
+          "category": "Advertising",
+          "amount": 50.0,
+          "description": "For promotional flyers and posters"
+        },
+        {
+          "category": "Food",
+          "amount": 250.0,
+          "description": "Food, drinks, and snacks to support people donating blood"
+        },
+        {
+          "category": "Other",
+          "amount": 100.0,
+          "description": "shirts given for free to those donating blood"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 191,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "series event",
+      "name": "Residency Ready Workshop Series",
+      "total_requested": 450.0,
+      "details": {
+        "description": "The goal of the Residency Ready series is to highlight pharmacy professions that are involved with pharmacy residencies and inform post-graduate residency training to students.",
+        "installments": 2,
+        "dates": "11/06/2025 and 11/21/2025",
+        "attendance": "60",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "For flyers and posters."
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Food to feed 60 people."
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "For appreciation gifts to give to speakers that present at the events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 191,
+        "submission_id": 89185045,
+        "request_slot": 2
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "series event",
+      "name": "Residency Ready Series",
+      "total_requested": 450.0,
+      "details": {
+        "event description": "The goal of the Residency Ready series is to highlight pharmacy professions that are involved with pharmacy residencies and inform post-graduate residency training to students.",
+        "Number of installments": "2",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission fee": "0",
+        "attendance": "60",
+        "Dates": "11/06/2025, 11/21/2025"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 50.0,
+          "description": "For fliers and posters"
+        },
+        {
+          "category": "Food",
+          "amount": 250.0,
+          "description": "To provide food and refreshments for participants"
+        },
+        {
+          "category": "Other",
+          "amount": 150.0,
+          "description": "For appreciation gifts for guest speakers"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 191,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 7
+    }
+  ]
+}

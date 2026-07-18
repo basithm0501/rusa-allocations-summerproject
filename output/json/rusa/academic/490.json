@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "490",
+    "name": "Alpha Epsilon Delta (Health Preprofessional Honor Society)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "AED functions both as an honor society and a service organization. The mission of the society is to encourage excellence in pre-professional health scholarship, to stimulate an appreciation for the importance of pre-health education and mentorship in students pursuing a career in the health professions, to promote partnership between pre-health students and educators to develop an adequate program of pre-health education and to create opportunities for students to use their knowledge to benefit Rutgers health organizations, charities, and the community.",
+    "contact_name": "Abhirami Siju",
+    "contact_position": "Treasurer",
+    "contact_email": "as4300@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    323
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1350.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Room, tables, chairs, projector, laptop, proper connections to display laptop on projector,"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Catering from Gerlandas or other approved Rutgers Vendors"
+        },
+        {
+          "category": "software_website",
+          "amount": 250.0,
+          "description": "Canva Pro Subscription for Events & Meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 323,
+        "submission_id": 89691945,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "General Meeting",
+      "total_requested": 400.0,
+      "details": {
+        "description": "General meeting for all AED members and prospective members. Introduces the organization, the requirements to join, and everything that entails being a member of Alpha Epsilon Delta. Goes over events for the semester and benefits in joining.",
+        "dates": "09/15/25",
+        "attendance": "100",
+        "location": "BSC 116",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Room reservation, tables, chairs, projector, connections to projector"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Gerlandas Pizza or other approved Rutgers vendors"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Napkins, plates, utensils, stationary items"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 323,
+        "submission_id": 89691945,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Kaplan: Building Your MCAT Study Plan",
+      "total_requested": 350.0,
+      "details": {
+        "description": "Associates from Kaplan will speak to members of AED who are primarily pre-med regarding the MCAT. This includes what the MCAT entails, best strategies to prep, and the best resources to use to acheive an optimal score. The goal is to inform students with information regarding the MCAT and what they can do to succeed.",
+        "dates": "09/23/26",
+        "attendance": "50",
+        "past_attendance": "50",
+        "location": "BSC 116",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Room reservation, chairs, tables, projector, proper connections for projector"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Gerlandas pizza or approved Rutgers vendors"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "plates, napkins, utensils, stationary items, MCAT resources"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 323,
+        "submission_id": 89691945,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "AED Peer Mentorship",
+      "total_requested": 1350.0,
+      "details": {
+        "description": "Mentor–mentee events for Alpha Epsilon Delta are designed to create a supportive and welcoming environment where experienced members guide newer or prospective students interested in healthcare careers. These events typically begin with casual introductions or icebreakers to help participants feel comfortable, followed by small group or one-on-one discussions where mentors share advice on topics such as succeeding in challenging science courses, finding research or shadowing opportunities, managing time effectively, and preparing for exams like the MCAT. The atmosphere is relaxed and conversational, encouraging mentees to ask honest questions and gain real insight from students who have already navigated similar paths. Many events also include goal-setting activities or open Q&A sessions, allowing mentees to reflect on their own plans while receiving personalized feedback. Overall, these gatherings blend professional development with social connection, helping mentees build confidence, gain clarity about their academic and career goals, and form meaningful relationships within the organization.",
+        "installments": "5",
+        "dates": "10/08 10/15 10/29 11/12 12/04",
+        "attendance": "200",
+        "location": "BSC 116",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Room, tables, chairs, projector, laptop, proper connections to display laptop on projector,"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Food from Gerlandas or other approved vendors for our members, guest speakers, board members, etc"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Napkins, Plate, Utensils for event"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 323,
+        "submission_id": 89691945,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

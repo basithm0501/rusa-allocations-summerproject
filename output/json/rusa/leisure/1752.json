@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1752",
+    "name": "Origami Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of our club is to share our love and knowledge of origami, and use it to give back in every way that we can. We hope to build a welcoming and inclusive organization that gives back to the local New Brunswick area while providing students with diverse resources to utilize and a strong support system. In this way, our passion for origami can continue to do more good in the world",
+    "contact_name": "Trevor Lee",
+    "contact_position": "Treasurer",
+    "contact_email": "tcl73@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    241
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2105.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 515.0,
+          "description": "Room Rentals for Busch Student Center"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 210.0,
+          "description": "Supplies for origami paper and other stationery supplies"
+        },
+        {
+          "category": "advertising",
+          "amount": 155.0,
+          "description": "Wristbands/Fliers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 750.0,
+          "description": "Pizza/Other food from Rutgers approved vendors"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 315.0,
+          "description": "Origami promotional pens/hats/other giveaways"
+        },
+        {
+          "category": "software_website",
+          "amount": 160.0,
+          "description": "Website Fees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 241,
+        "submission_id": 89472711,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

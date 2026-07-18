@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "568",
+    "name": "Muslim Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the RU-MSA will be to provide all members of the Rutgers Community with an understanding of Islam according to the Qur’an and thepractices of the beloved Prophet Muhammad (peace and blessings of Allah be upon him). The RU-MSA is committed to the unity of all Muslims standingunder the banner of “There is no God but Allah and Muhammad is His final messenger.” The primary goal of the RU-MSA will be to serve the best in Islamby interests of the students of Rutgers University from within the framework adhering to the guidelines provided in the Quran and the Sunnah. Thespecific goals of the RU-MSA include, but are not limited to, creating and raising awareness and understanding of Islam on campus as well as fostering asense of community and brotherhood and sisterhood among Muslims. The RU-MSA will also promote a sense of appreciation of the core Islamicteachings to both Muslims and non-Muslims through its events and activities while providing services to facilitate a comfortable, safe, and peacefulcampus environment. Towards this end, the RU-MSA shall provide services that are: Educational, Social, Philanthropic/Community Service Oriented.",
+    "contact_name": "Shaheer Saud",
+    "contact_position": "Treasurer",
+    "contact_email": "shaheersaud2004@gmail.com",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    420
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 10200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2500.0,
+          "description": "Our Organization has General Body Meetings every Thursday night usually held at the Livingston Student Center ($100 per night without including mic and other expenses). In addition to that we have weekly E-board meetings and monthly Specialty E-Board meetings in Tillet hall, CILRU, Or College Ave Student Center (about $50-$75 per night)."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Our most commonly purchased supplies: physical tickets, folders, pens, scissors, glue, pins, staples, rubber bands, and paperclips."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Our Major Events require us to buy physical flyers to post around campus. Also running adds"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 6000.0,
+          "description": "Our General Body Meetings tend to have between 100-200 students weekly and our Specialty E-Board meetings consist of about 30 students. We like to provide food at all of these meetings/events. which is typically Pizza or sandwiches with drinks and snacks. These are catered from Rutgers approved vendors: Douglass Pizza, Al Basha, and Efe's"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "We give MSA stickers  + cords to everyone at our bigger End-of-Semester events"
+        },
+        {
+          "category": "software_website",
+          "amount": 300.0,
+          "description": "Canva Pro for one year = $15/monthCapcut Pro for one year = $15/month"
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "We provide copies of programs our club hosts to students throughout all our events to increase our overall reach of attendance and interest in MSA."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 420,
+        "submission_id": 89853036,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Charity Art Gala",
+      "total_requested": 12590.25,
+      "details": {
+        "description": "Our annual Charity Art Gala is an event where we auction off artworks collected from our community over several weeks leading up to the event. At the beginning, we invite a speaker from the selected charity to share their organization’s history, purpose, goals, and how our donations will support both their mission and the broader community. After the auction concludes, all proceeds are donated directly to the charity.This event reflects the core purpose of the Muslim Student Association, which is to encourage good works, selflessness, and meaningful impact—especially by helping those in need. Over the years, the gala has continued to grow significantly. Three years ago, we raised over $37,000, followed by $40,000 the next year, and this past year we reached a new milestone of $50,000.With continued support, this event has the potential to grow even further. In previous years, proceeds have been donated to organizations such as Helping Hand Relief & Development and Al-Shehzori House, supporting disaster relief efforts and providing shelter for women and children in need.",
+        "dates": "11/16/25",
+        "attendance": "400",
+        "location": "Busch MPR",
+        "admission_fee": "$10/15"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1890.25,
+          "description": "Art Gala typically takes place at the Busch MPR and the following data is the breakdown of the room/equipment fee from the previous one: - Busch Equipment (Speaker and Presentation Package A, Medium Stage Package, 28 Round Tablecloths) = $665.25, Miscellaneous Charges = $150, Room Charge = $1075. Total Booking Charge = $1890.25"
+        },
+        {
+          "category": "advertising",
+          "amount": 1200.0,
+          "description": "This figure is to ensure we have enough funding for posters, flyers, and other print advertisements - this is our highlight event of the Fall Semester, and because it has been growing year to year, we aim to advertise it further. Anyone is allowed to attend Art Gala, but the vast majority of attendees are Rutgers students and faculty, so these print advertisements will help. Also, we hope to have a focal banner at the event. - 500 Flyers x $1.5: $750 - 20 Posters x $15: $300 - Banner: $150 - Total: $1200"
+        },
+        {
+          "category": "food",
+          "amount": 6000.0,
+          "description": "Last Art Gala, we spent about $6000 on food ($4500 for dinner, $600 on drinks, $900 on desserts). Catering was from Al-Basha. Drinks included water, soda, refreshers, and coffee. Desserts were provided by Khyber."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 3000.0,
+          "description": "We need to provide plates, cups, utensils, and other food serving supplies. The combined cost of these supplies for around 350 people totals about $700. Additionally, we always have a set theme for this event—for example, last year our theme was Light upon Light. To match the aesthetic and quality of the event, we invest in decor such as archway materials, backdrops, balloons, table centerpieces, streamers, curtains, string lights, spray paints, DIY art supplies, and fake flowers. Last year we spent roughly $1,300 on decor.Furthermore, a duplication budget of about $200 allows us to provide program booklets to all attendees. Marketing expenses are around $800, which includes flyers distributed within and outside the Rutgers community, such as local mosques, Islamic centers, and schools."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 500.0,
+          "description": "Mr. Ayan Sayyed, who we intend to contract as our professional auctioneer for our charity event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 420,
+        "submission_id": 89853036,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Revitalization Series",
+      "total_requested": 36591.75,
+      "details": {
+        "description": "A series consisting of 7 different in-person events with renowned speakers who will come speak on topics that are relevant to college students in terms of how we can incorporate Islamic values and principles into our everyday lives, especially in times when Muslims are heavily misunderstood by our peers and colleagues. Our aim of this series is to provide a platform for our organization to host events in which both Muslims and anyone interested in Islam can learn more about our faith's teachings and the true meaning of our religion. This will include, but is not limited to, how to interact with others and treat them with kindness and respect, how to have an impact in your community and do good works, the benefits and significance of keeping good company, learning about prayer and the Qur'an more deeply and spiritually, and learning about our beloved Prophet (peace be upon him) and his companions.",
+        "installments": 7,
+        "dates": "9/18/2026, 10/2/2026,,10/16/2026, 10/30/2026, 11/6/2026, 11/20/2026, 12/4/2026",
+        "attendance": "2500 (350-400 per event)",
+        "location": "College Ave MPR, Livingston Gathering Lounge, Trayes Hall, Cook MPR, Busch MPR, Livingston MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2591.75,
+          "description": "The rooms require the following set-up: MPR equipment (Speaker and Presentation Package) = $320.25, Set Up charges = $50. Total is $370.25 x 7 events = $2591.75"
+        },
+        {
+          "category": "advertising",
+          "amount": 6000.0,
+          "description": "This amount is the funding needed for posters, flyers, banners, and expanded promotional efforts across Rutgers, as our events are primarily targeted toward the Rutgers student body. Given that this is a multi-event series with 7 large-scale programs, we aim to significantly increase outreach and visibility to ensure strong attendance and engagement at each event.In addition to standard print materials, we plan to increase distribution volume and include higher-quality promotional materials to maintain consistency and professionalism across all events.2000 Flyers x $1.50: $300080 Posters x $15: $12007 Banners x $150: $1050Additional promotional/printing costs (reprints, table signage, large-format materials): $750Total: $6000"
+        },
+        {
+          "category": "food",
+          "amount": 7000.0,
+          "description": "We typically cater food from Douglass Pizza & Grill or Efes for our events. With an expected attendance of around 300 people per event and 7 total events, we aim to provide consistent, sufficient, and higher-quality food options to accommodate attendance growth and ensure all attendees are served.In addition to our standard setup, we are accounting for increased portions, slight price fluctuations, and additional items such as extra drinks and desserts to better serve attendees.Per Event Breakdown:Pizza: 30 Pies x $25 = $750Dessert: 3 sheet cakes x $30 = $90Water: 12 cases of 32 bottles x $7 = $84Additional food/drink buffer (extra pies, snacks, price variation): $76Total per event: $1000Total for 7 events: $7000"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 5000.0,
+          "description": "The supplies will be used for tablecloths, utensils, platters, photobooth setup, and stage decor according to the theme of each event to create a welcoming and engaging environment for attendees (about $3500). As this is a multi-event series, we are accounting for higher-quality and reusable decor materials, as well as additional setup elements to maintain consistency across all events.The duplications will include pamphlets distributed to attendees at each event to provide key information and enhance engagement.2000 pamphlets x $0.75 = $1500Total: $5000"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 16000.0,
+          "description": "Sheikh Dr. Yasir Qadhi (out of state, TX): $4000 - Youssra Kandil: $1500 - Sheikh Omar Suleiman (out of state, TX): $4000 - Mufti Niaz Hannan: $700 - Ustadh Majed Mahmoud (out of state, MI): $2000 - Imam Asif Hirani (out of state, TX): $2800 - Dr. Shadee Elmasry: $1000Speaker Fee Total: $16,000"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 420,
+        "submission_id": 89853036,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

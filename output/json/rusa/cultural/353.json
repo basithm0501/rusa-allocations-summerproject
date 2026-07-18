@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "353",
+    "name": "Vietnamese Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of the Vietnamese Student Association (VSA) at Rutgers University is to promote an awareness and appreciation of Vietnamese culture. VSA is open to people of all cultures, ethnicities, and backgrounds, and encourages any person that isinterested in Vietnamese culture to join. VSA serves to create culturally, socially, and educationally significant events that stimulate understanding among the Vietnamese people and their communities. Furthermore, VSA provides its members with an opportunity to interact and exchange ideas vital to the growth and prosperity of their communities. VSA offers guidance and provides a supporting network for all students. VSA is dedicated to serving the public through community service, teaching of the Vietnamese language and culture.",
+    "contact_name": "Emily Nguyen",
+    "contact_position": "Treasurer",
+    "contact_email": "edn24@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    79
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "Livingston MPR and Busch MPR, room charge, speaker, and presentation packages."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 1200.0,
+          "description": "Gift bags, Tissue paper, light decorations, trolley, tape, stickers, construction paper, banner, name tags"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "Snacks including Hi-Chew, Pocky, rice crackers, juice boxes, fruit jelly would be given to our general members in each of our 6 general interest events."
+        },
+        {
+          "category": "duplications",
+          "amount": 500.0,
+          "description": "Printed pamphlets that advertise our events, members, and sponsorships."
+        },
+        {
+          "category": "uniforms",
+          "amount": 500.0,
+          "description": "For our Vietnamese Cultural Dance Crew to have costumes and dresses, Ao Dai, to perform in."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 79,
+        "submission_id": 88485494,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Spill The Tea",
+      "total_requested": 20500.0,
+      "details": {
+        "description": "Spill The Tea is our largest event of the fall semester. We invite students to join us in the premiere of our student-led film that highlights key themes of Vietnamese culture. Our event is highly interactive. We host cultural performances, games, food catering, and a voting period for students to vote on the outcome of the film. Our goal this year is to raise money, through ticketing, to donate 100% of the proceeds to the charity.",
+        "dates": "11/14/2026",
+        "attendance": "380",
+        "location": "Livingston Multipurpose Room",
+        "admission_fee": "9"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 8000.0,
+          "description": "Livingston Multipurpose room  2-day booking for set up and the event date. K Sound LLC audio and lighting rental equipment and services."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Printed pamphlets showcasing the film credits and event sponsorships"
+        },
+        {
+          "category": "food",
+          "amount": 6000.0,
+          "description": "Banh mi baguettes catered from Baguette Bistro, water cases, and canned beverages given out to all attendees"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 6000.0,
+          "description": "Event supplies: wrist-bands. Decoration supplies: balloons, origami paper, tape, batteries, LED Bulbs, hot glue sticks, cardboard, Tri-fold posters, gift bags, entrance archways, interactive pin boards, photo booth backdrop, event banner, colorful curtains, string lights, stage decorations, craft supplies Tablecloths, wood, string lights, printed banner, photo booth backdrop Film Supplies: film props, lighting equipmentFood supplies: plastic forks, napkins, paper towels, gloves, food containers."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 79,
+        "submission_id": 88485494,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mid Autumn Festival",
+      "total_requested": 1600.0,
+      "details": {
+        "description": "Mid-Autumn Festival is our annual fall event, hosted at the beginning of the semester. We showcase Vietnamese culture through interactive station games, such as drumming and lantern-making. Additionally, we invite our cultural dance club—including fan dancers and lion dancers—to perform their choreography and interact with attendees.",
+        "dates": "09/10/2026",
+        "attendance": "250",
+        "location": "Livingston Multipurpose room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Livingston Multipurpose room and presentation package B with sound system and projector."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Bubble Tea and snacks given to general attendees"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Posterboard, paints, table cloths, craft materials, whiteboard, lanterns, cardboard, plastic crates"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 79,
+        "submission_id": 88485494,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

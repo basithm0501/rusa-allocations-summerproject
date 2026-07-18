@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "677",
+    "name": "Liberated Gospel Choir",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose (s) of the organization shall be to evangelize to the student body and public interest through creative outlets. This includes, but is not limited to, music and dance. This will allow students to have a space to learn and grow in Christ with one another. This body of believers is grounded in love, truth, and worship. Love is the commandment which Jesus Christ leaves for us, which we express through actions and words. Truth is the gospel of Jesus Christ on which we build our foundation. Worship is the posture of our hearts from which we worship God and minister to His people. Liberated sets an atmosphere where believers, at any point in their walks with Christ, can find family. We are seeking to live and go forward in the promises of Christ by cleansing ourselves of everything that is unpleasing in His sight to be holy and acceptable. We aim to gain spiritual growth and release, relation cohesiveness, and souls for the kingdom.",
+    "contact_name": "Samira Exantus",
+    "contact_position": "Treasurer",
+    "contact_email": "sme159@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    359
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1900.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Room rental costs are mostly covered, so funds are needed only for props such as sound equipment for musicians, a stage, and chairs, which incur an out-of-pocket charge."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Posters for different events, as well as stationery"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Many flyers are created each year to advertise the organizations events"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "We typically have two general body meetings per semester, or more if needed, where catering is provided."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "At general meetings and/or the involvement fair, we hope to include imprinted t-shirts or pen giveaways for games/activities to draw attention to the organization."
+        },
+        {
+          "category": "uniforms",
+          "amount": 600.0,
+          "description": "Both dance and choir have several uniforms, worn in rotation, for our yearly concert. These uniforms are also worn at other events in which the organization was invited to perform. There is also a purchase of dance flags, which are essential to many dance performances."
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "Required for a Liberated Gospel Banner and merchandise for the organization."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 359,
+        "submission_id": 89742004,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Liberated Gospel Experience",
+      "total_requested": 450.0,
+      "details": {
+        "description": "Our end-of-the-semester event is a joyful gathering to reflect on the year's blessings, share powerful music, and engage in meaningful reflection. This event will feature inspiring messages, opportunities, and activities to connect with one another, creating a space for gratitude and renewal as we end the semester. The goal of the event is to bring our community together in a spirit of unity and worship, providing a space to celebrate God's goodness and foster connections within our gospel family.",
+        "dates": "12/09/2026 (ESTIMATED)",
+        "attendance": "40-50",
+        "past_attendance": "~40",
+        "location": "Rutgers University (Campus TBD)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Room setup, Musical and Sound equipment"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Advertising done online through social media"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Approved vendors will be chosen to provide catering for guests"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Decor to match the theme of the event"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 359,
+        "submission_id": 89742004,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Liberated Gospel Fellowship/Concert",
+      "total_requested": 4850.0,
+      "details": {
+        "description": "This program showcases Liberated Gospel as an organization. The main goal of this gospel concert is to inspire and uplift the audience through singing and dancing, sharing messages of faith and hope. It's about creating a powerful, uplifting experience that brings people together.",
+        "installments": 0,
+        "dates": "04/26/2027, 11/20/2026 (ESTIMATED)",
+        "attendance": "100-150",
+        "location": "Rutgers University (Campus location undecided)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "AV Equipment, Room and stage set-up payment"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Flyer and Social Media advertising"
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Food and beverage are provided for all members of the org prior to event time, as call time is usually very early in the day."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1100.0,
+          "description": "Room and stage decor to match given concert theme- roughly $200 for dance uniforms, and $900 dance leotards"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3050.0,
+          "description": "JAZMINE (Photographer)- $450JESSE NWADIOZOR (Pianist)- $250NELSON VAL (Bassist)- $250MUSIC DIRECTOR & SOUND- $1000JEFFREY BRASIER (Drums)- $250VIDEOGRAPHER- $650SPEAKER- $200"
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Program Booklets"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 359,
+        "submission_id": 89742004,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

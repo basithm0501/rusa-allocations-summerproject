@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2300",
+    "name": "RU Telugu",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RU Telugu aims to protect and promote Telugu culture to the people trying to learn the language and culture but cannot be engaged due to the lack of resources, so we are here to make sure that more than 2500-year-old language reaches all its followers and also unite the different variants of the Telugu history and culture. RU Telugu is dedicated to preserving and promoting Telugu culture, ensuring accessibility for individuals eager to learn the language and heritage but hindered by limited resources. Our mission is to bridge this gap by making the rich, 2,500-year-old Telugu language and its diverse cultural history more accessible to a global audience. We also strive to unite the various regional and historical variations of Telugu heritage, fostering a deeper connection among its followers worldwide.”",
+    "contact_name": "Sai Chethan Dandamudi",
+    "contact_position": "President",
+    "contact_email": "sd1538@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    89
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "AV setup, speakers"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Writing tools"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Food from RU approved dining services."
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "Zoom, Claude"
+        },
+        {
+          "category": "uniforms",
+          "amount": 250.0,
+          "description": "Club imprinted merch"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 89,
+        "submission_id": 88519937,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Dussehra Dhamaka",
+      "total_requested": 4050.0,
+      "details": {
+        "description": "Dussehra Dhamaka is an immersive celebration of the \"Victory of Light over Darkness.\" It transforms a Rutgers multipurpose room or plaza into a vibrant Telugu street festival. The event blends the spiritual significance of the holiday with the high-energy entertainment of Tollywood. It’s not just a seated performance; it’s an interactive experience where students can move between food stalls, dance floors, and cultural exhibits. The goal is to host aroud 250 people, and get them close to the traditions and culture by elaborating on how culture works by how victory of light took over darkness. We're going to personalize traditional values with modern day activities by co-sponsoring with other Rutgers organizations and doing dance performances, skits, and other performances.",
+        "dates": "10/22/2026",
+        "attendance": "250",
+        "location": "College Ave Multi-Purpose room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Stage, AV setup, sound system, light setup, photographer/videographer, table setup (banquet)"
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Videographer, photo editor, video editor, social media marketing"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Catering from RU Approved diners, like, Arusuvai and Guru Palace, water and drinks (Coca-Cola products)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Table decor, stage decor, table cloth/runner, backdrop, photobooth"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1000.0,
+          "description": "Speaker Fee - $400DJ Fee - $600"
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "Misc (Utensils, plates, paper towels)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 89,
+        "submission_id": 88519937,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Kithakithalu Talent House",
+      "total_requested": 750.0,
+      "details": {
+        "description": "Kithakithalu Talent House is Rutgers’ premier Telugu-centric comedy and performance lounge. Moving beyond just traditional dance or singing, this event focuses on the wit, humor, and storytelling of the Telugu community. It’s an evening of stand-up comedy, high-speed improv skits, \"roast\" battles (lighthearted campus-themed banter), and \"Mass\" cinematic parodies. The goal is to host around 150 people.",
+        "dates": "11/12/2026",
+        "attendance": "150",
+        "location": "BSC Cove",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Light setup, AV setup, stage setup"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Videographer, editor, graphic designer"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "RU approved snacks, drinks, chai, and mango lassi"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Stage decoration, room decor"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 100.0,
+          "description": "Speaker  Fee - 75, Mic - 25,"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 89,
+        "submission_id": 88519937,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "General Interest Meeting",
+      "total_requested": 600.0,
+      "details": {
+        "description": "\"New to Rutgers? Or just looking for the best Telugu community in Jersey?  is where it’s happening.The Scoop: Preview our Fall '26 lineup (Festivals, Formals, and Fun).The Perks: Exclusive info on performance opportunities and committee apps.The Food: Yes, there will be snacks.See you there—bring a friend, or find ten new ones when you get here!\"",
+        "dates": "09/24/2026",
+        "attendance": "100",
+        "past_attendance": "75",
+        "location": "College Ave Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Videographers, editor, graphic designer"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Catering from RU approved diners, snacks and drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "tablecloths, posters, writing tools"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 150.0,
+          "description": "Speaker fee - 75, Gifts: 75"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 89,
+        "submission_id": 88519937,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

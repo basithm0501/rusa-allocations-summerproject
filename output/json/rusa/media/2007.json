@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2007",
+    "name": "Routure Magazine",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Fashion is conceptual art that's defined by the artist who practices it. Routure expresses the art of fashion with a spread magazine that showcases the minds & self-expression of the Rutgers students & staff. This fashion magazine will have photography work, editorial journal pieces, magazine print covers, student product advertisements, and many more, all completely run by the students who attend this school. Our organization will also offer leadership and opportunities to explore self-discovery and confidence to Rutgers students through a print magazine, also offered online. Routure is centered on fashion and the diversity within the style and creativity of Rutgers students, staff, and alumni. We value creativity, self-care/beauty, leadership, culture, and of course, fashion.",
+    "contact_name": "Kapil Rajpopat",
+    "contact_position": "Treasurer",
+    "contact_email": "ktr43@scarletmail.rutgers.edu",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    377,
+    389
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4555.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "average cost per meeting comes out to $100, we will have two to four meetings a month, coming out to $800-1600, averaging out to $1200. the extra $300 is to account for price variations."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "We will have a poster for each meeting ($30) as well as pens, tape, and other general tools (prices will vary)."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 240.0,
+          "description": "food and drinks will be supplied for each meeting ($20 per meeting)."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "Throughout our coming stand alone events we give away gift bags, issues of our magazine, and a candle, which will come out to $400 total."
+        },
+        {
+          "category": "software_website",
+          "amount": 15.0,
+          "description": "Website Domain costs 12 dollars a year off of vercel"
+        },
+        {
+          "category": "other",
+          "amount": 2000.0,
+          "description": "Props for photoshoots will cost $480 ($160 per issue), articles of clothing will cost $870 total (clothes $120, shoes $70, fabric $100 - $290 per issue), and backdrops for photoshoots will cost $150 ($50 per issue). In total, that will amount to $1,500.00, rounding up to the nearest four figure number gives us 2,000 (the extra fluff is to account for price variances due to changes in the miscellaneous equipment needed as listed above)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 377,
+        "submission_id": 89805327,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4840.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "average cost per meeting comes out to $100, we will have two to four meetings a month, coming out to $800-1600, averaging out to $1200. the extra $300 is to account for price variations."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "We will have a poster for each meeting ($30) as well as pens, tape, and other general tools (prices will vary)."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 240.0,
+          "description": "food and drinks will be supplied for each meeting ($20 per meeting)."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "Throughout our coming stand alone events we give away gift bags, issues of our magazine, and a candle, which will come out to $400 total."
+        },
+        {
+          "category": "software_website",
+          "amount": 300.0,
+          "description": "15 dollars a year for domain (routuremag.com) - 240 for vercel hosting membership (20 a month), 45 for AWS S3 storage and database"
+        },
+        {
+          "category": "other",
+          "amount": 2000.0,
+          "description": "Props for photoshoots will cost $480 ($160 per issue), articles of clothing will cost $870 total (clothes $120, shoes $70, fabric $100 - $290 per issue), and backdrops for photoshoots will cost $150 ($50 per issue). In total, that will amount to $1,500.00, rounding up to the nearest four figure number gives us 2,000 (the extra fluff is to account for price variances due to changes in the miscellaneous equipment needed as listed above)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 389,
+        "submission_id": 89829547,
+        "request_slot": "OM"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Project Routure-way",
+      "total_requested": 3040.0,
+      "details": {
+        "description": "Project Routure-way is a collaborative fashion-design hackathon, potentially in partnership with MGSA's costume design department. Up to 10 teams of 4-5 members (2 designers/stylists, 2 models, 1 photographer) will compete over 12-24 hours, creating two distinct looks from identical sets of materials provided (fabric, sewing supplies, mannequins). Each team interprets a given theme, designing and constructing outfits on-site. The event concludes with a photoshoot or runway show, judged by a panel. Winners may receive magazine coverage or a comparable prize.",
+        "dates": "December 1st, 2026",
+        "attendance": "80",
+        "location": "College Avenue MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 340.0,
+          "description": "200 for CASC MPR booking, 140 for audio setup package"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Food catered from a pre-approved vendor"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1700.0,
+          "description": "Rolls of fabric (1000), supplies, rent sewing machines, tape (500) mannequins (200)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 377,
+        "submission_id": 89805327,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Project Routure-way",
+      "total_requested": 3040.0,
+      "details": {
+        "description": "Project Routure-way is a collaborative fashion-design hackathon, potentially in partnership with MGSA's costume design department. Up to 10 teams of 4-5 members (2 designers/stylists, 2 models, 1 photographer) will compete over 12-24 hours, creating two distinct looks from identical sets of materials provided (fabric, sewing supplies, mannequins). Each team interprets a given theme, designing and constructing outfits on-site. The event concludes with a photoshoot or runway show, judged by a panel. Winners may receive magazine coverage or a comparable prize.",
+        "dates": "December 1st, 2026",
+        "attendance": "80",
+        "location": "CASC MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 340.0,
+          "description": "200 for CASC MPR booking, 140 for audio setup package"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Food catered from a pre-approved vendor"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1700.0,
+          "description": "Rolls of fabric (1000), supplies, rent sewing machines, tape (500) mannequins (200)"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 389,
+        "submission_id": 89829547,
+        "request_slot": 2
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Routure Thrift Blowout",
+      "total_requested": 840.0,
+      "details": {
+        "description": "Routure hosts a thrift market at the end of the semester to sell all the props, clothes, accessories, and set designs accumulated through the semester to clean out our closet and start fresh for the coming semester.",
+        "dates": "December 5th, 2026",
+        "attendance": "100",
+        "past_attendance": "never hosted before",
+        "location": "CASC MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 340.0,
+          "description": "200 for MPR and 140 for audio"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "snacks and drinks bought from coca-cola and companies in partnership with rutgers"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "posters, tablecloths, rentable clothing racks"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 377,
+        "submission_id": 89805327,
+        "request_slot": 3
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Routure Thrift Blowout",
+      "total_requested": 640.0,
+      "details": {
+        "description": "Routure hosts a thrift market at the end of the semester to sell all the props, clothes, accessories, and set designs accumulated through the semester to clean out our closet and start fresh for the coming semester.",
+        "dates": "December 5th, 2026",
+        "attendance": "100",
+        "past_attendance": "never hosted before",
+        "location": "CASC MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 340.0,
+          "description": "200 for MPR and 140 for audio"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "snacks and drinks bought from coca-cola and companies in partnership with rutgers"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "posters, tablecloths, rentable clothing racks"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 389,
+        "submission_id": 89829547,
+        "request_slot": 3
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "publication",
+      "name": "Routure Magazine",
+      "total_requested": 2179.75,
+      "details": {
+        "description": "Fashion is conceptual art that's defined by the artist who practices it. Routure expresses the art of fashion with a spread magazine that showcases the minds & self-expression of the Rutgers students & staff. This fashion magazine will have photography work, editorial journal pieces, magazine print covers, student product advertisements, and many more, all completely run by the students who attend this school. Our organization will also offer leadership and opportunities to explore self-discovery and confidence to Rutgers students through a print magazine, also offered online. Routure is centered on fashion and the diversity within the style and creativity of Rutgers students, staff, and alumni. We value creativity, self-care/beauty, leadership, culture, and of course, fashion.",
+        "publication_type": "Magazine",
+        "magazine_journal_number_of_issues": 2,
+        "magazine_journal_copies_per_issue": 40,
+        "magazine_journal_pages_per_issue": 80,
+        "magazine_journal_cost_per_page": 0.34,
+        "magazine_journal_cost_per_issue": 27.2
+      },
+      "line_items": [
+        {
+          "category": "magazine_journal_printing",
+          "amount": 2176.0
+        },
+        {
+          "category": "magazine_journal_delivery",
+          "amount": 3.75
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 377,
+        "submission_id": 89805327,
+        "request_slot": 1
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "publication",
+      "name": "Routure Magazine",
+      "total_requested": 2179.75,
+      "details": {
+        "description": "Fashion is conceptual art that's defined by the artist who practices it. Routure expresses the art of fashion with a spread magazine that showcases the minds & self-expression of the Rutgers students & staff. This fashion magazine will have photography work, editorial journal pieces, magazine print covers, student product advertisements, and many more, all completely run by the students who attend this school. Our organization will also offer leadership and opportunities to explore self-discovery and confidence to Rutgers students through a print magazine, also offered online. Routure is centered on fashion and the diversity within the style and creativity of Rutgers students, staff, and alumni. We value creativity, self-care/beauty, leadership, culture, and of course, fashion.",
+        "publication_type": "Magazine",
+        "magazine_journal_number_of_issues": 2,
+        "magazine_journal_copies_per_issue": 40,
+        "magazine_journal_pages_per_issue": 80,
+        "magazine_journal_cost_per_page": 0.34,
+        "magazine_journal_cost_per_issue": 27.2
+      },
+      "line_items": [
+        {
+          "category": "magazine_journal_printing",
+          "amount": 2176.0
+        },
+        {
+          "category": "magazine_journal_delivery",
+          "amount": 3.75
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 389,
+        "submission_id": 89829547,
+        "request_slot": 1
+      },
+      "sequence": 8
+    }
+  ]
+}

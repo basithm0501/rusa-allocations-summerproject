@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1672",
+    "name": "The Rutgers University Bachata Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Mission Statement: Promoting Cultural Appreciation. The Bachata club provides a platform for students to explore and appreciate the history, music, dance, and cultural aspects of bachata. Socializing and Building Community: The club provides a space for like-minded individuals who share an interest in bachata to come together, socialize, and form a sense of community. Learning and Skill Development: A bachata club provides opportunities for students to learn and improve their bachata dancing skills through workshops, classes, and practice sessions. Performance and Showcase Opportunities: The club may organize events, showcases, or performances where members can demonstrate their bachata skills to a wider audience. Cultural Exchange and Collaboration: A bachata club can collaborate with other dance clubs or cultural organizations within the university or in the surrounding community to organize joint events, workshops, or performances.",
+    "contact_name": "Andreina Ortiz",
+    "contact_position": "Treasurer",
+    "contact_email": "ao559@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    210
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 6090.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Spaces such as Livingston Student Center Coffee House price ranges from $50-$80 due to equipment cost. Livi circle price ranges from $500- $600 due to equipment cost.  Multipurpose rooms price ranges from $140-$200. Student Center equipment including mics, projectors, etc. cost around $50-$80 depending on what equipment is actually being requested."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "Office supplies include Notepads, Pens, Pencils, Highlighters, Markers, Name Tags, Folders, Desk Organizers, Tape, Double Sided Tape, Post-its, Scissors, and Storage Containers."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Printing paper copies of flyers for events"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 900.0,
+          "description": "Dasani Mini Water Bottle for GBMS 32 pack for $5.50 from BJ's 16 Packs (4 per each GBM) total = $132. Frito-Lay Snacks Flavor Mix, 42 Count for $19.50 from Walmart 8 packs (2 per each GBM) total = $312. Merey’s Venezuelan Cuisine (4 trays of mixed empanadas + 8oz of pink sauce)= $310. Pack of 500 disposable paper plates from Amazon ($60.00 each) (2 packs for the semester)= $120.00"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 3000.0,
+          "description": "All of these are quotes from Swag Consolidus 1. (12x) 60 Graduation Stoles for a total of $454.84 2. (250x) 8 Silicone Wristband - Debossed with Color Fill for a total of $572.50 3. (1x). Pen with stylus (200x) total of $224.00. Stanley/Stella Uniesex Creator 2.0 Tee (50x) for a total of $268.00."
+        },
+        {
+          "category": "software_website",
+          "amount": 40.0,
+          "description": "Monthly subscription of $10 for QR Code making website, QR Code Creator."
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "Copies of event itinerary for each event. Usually have around 70-150 people in attendance."
+        },
+        {
+          "category": "uniforms",
+          "amount": 950.0,
+          "description": "District V.I.T. Fleece Hoodie from Consolidus for 31 hoodies a total of $522.00 ($16.85 per hoodie). Port & Company Core Fleece Sweatpants, 31 sweatpants ($13.32 each) for a total of $412.92."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 210,
+        "submission_id": 89255680,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Comenzando Bailando",
+      "total_requested": 1462.0,
+      "details": {
+        "description": "Comenzando Bailando is our annual introductory program designed to educate students, more specifically incoming students on the history, music, and techniques of bachata. The program includes a guided dance lesson led by an our team choreographers, followed by a structured open dance session and lastly we will be providing food.This event aims to:-Promote cultural awareness and appreciation of bachata- Encourage new students to join- Provide an accessible and welcoming environment for students of all backgrounds and skill levels",
+        "dates": "09/10/2026",
+        "attendance": "200",
+        "location": "The Center of Latino Arts & Culture",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "There are no room charges. Only equipment needed to purchase are microphones. JBL Wireless Speakers for $170 from Amazon."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "This includes printed out flyers to hand out"
+        },
+        {
+          "category": "food",
+          "amount": 902.0,
+          "description": "Mini empanadas tray (60 count, $72 each) for a total of $288Mini arepas tray (25 count, $51.72 each) for a total of $4082 bottles of pink sauce ($6.50 each) for a total of $136 packs of mini coca-cola cans (30 count for $22) for a total of $148Dasani mini water bottle pack (24 count, $5 each) for a total of $45."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 10.0,
+          "description": "Latin America Flags banner from Amazon for $8.99"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 300.0,
+          "description": "DJ Vega ($150 per hour) for a total of $300"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 210,
+        "submission_id": 89255680,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rep Your Flag",
+      "total_requested": 2000.0,
+      "details": {
+        "description": "This program is an interactive bachata choreography workshop where students will learn a full routine while gaining a better understanding of bachata’s rhythm, partnerwork, and cultural roots.The event will begin with guided instruction breaking down the choreography step-by-step, making it accessible for all skill levels. After learning the routine, participants will have the opportunity to practice and participate in a competition, the top couple will receive a gift card.To further highlight the cultural aspect of the program, participants will be provided with flags representing different countries. This allows students to represent their own backgrounds while also celebrating the diversity within the bachata community. The use of these cultural materials helps create a more immersive and inclusive experience throughout the event.",
+        "dates": "09/22/2026",
+        "attendance": "150",
+        "location": "Bishop Quads",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers printed for event"
+        },
+        {
+          "category": "food",
+          "amount": 1800.0,
+          "description": "Food will be from Merey’s Venezuelan Cuisine.5 quantities of Papelon con limón ($25 each) for a total of $1255 quantities of passion fruit juice ($25 each) for a total of $1256 trays of white rice ($27 each) for a total of $2162 trays of yellow rice ($27 each) for a total of $544 servings of black beans ($30 each) for a total of $1204 trays of Shredded chicken ($110 each) for a total of $4402 trays of shredded beef ($110 each) for a total of $220.4 trays of potato salad ($45 each) for a total of $1802 trays of garden salad ($45 each) for a total of $906 trays of sweet plantains ($38 each) for a total of $228"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "200 countries international flags of the world small mini hand held flags on stick ($38 each) for a total of $762 $20 gift cards for winning couple."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 210,
+        "submission_id": 89255680,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Spooky Pintura",
+      "total_requested": 550.0,
+      "details": {
+        "description": "Spooky Pintura is a creative, hands-on art workshop where students will paint album covers from their favorite Latin American and Caribbean artists, reimagined with a spooky or Halloween-inspired twist.The event combines artistic expression with cultural appreciation, allowing participants to explore influential Latin music and artists while creating their own personalized artwork. Guided inspiration and examples will be provided to help participants bring their ideas to life, regardless of prior painting experience.",
+        "dates": "10/27/2026",
+        "attendance": "50",
+        "past_attendance": "50",
+        "location": "Livingston Coffee House",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Funds will cover equipment usage at Livingston Coffee House, including projector and speakers to display visual references and music."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers printed for event"
+        },
+        {
+          "category": "food",
+          "amount": 40.0,
+          "description": "25 pack of mini Coca Cola cans for $1625 pack of mini Sprite cans for $1625 pack Dasani mini water for $5"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 310.0,
+          "description": "All items from AmazonShuttle Art 15 Colors Acrylic Paint Set, 33.8oz/1000ml Large Capacity Pump Bottles, Rich Pigments, High Coverage Paint, Fast Drying, Non-Toxic, for Canvas Wood Ceramic Rock Painting & DIY Crafts for $8950Pcs Paint Palette Trays, 10-Well Plastic Paint Tray with Central Mixing Area For $183 packs of Acrylic Paint Brush Set, (20 Packs /200 pcs) Nylon Hair Brushes for Oil and Watercolor for a total of $75Bounty Select-A-Size Paper Towels for $7Black Plastic table clothes from dollar tree ($1.50 each) for a total of $453 packs of PHOENIX Painting Canvas Panels 8x8 Inch, 24 Bulk Pack (Amazon) ($24 each) for a total of $72"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 210,
+        "submission_id": 89255680,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

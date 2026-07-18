@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1989",
+    "name": "RU Thrifty",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The purpose of RU Thrifty is to educate the Rutgers community about textile waste and clothing disparity that exists around the world. RU Thrifty will work towards creating events that allow for students and faculty to practice sustainable fashion choices. RU Thrifty will also function as a community space for all Rutgers members to express creativity through clothing and art.",
+    "contact_name": "Lillian Simhon",
+    "contact_position": "President",
+    "contact_email": "lms566@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    123
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1168.39,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 48.99,
+          "description": "Sewing Kits: 48.99"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 477.0,
+          "description": "Pizza: 12 boxes, 19.25 each, = $231 +$30 service feechips  and soda, coke, water (for 5 meetings): $216.45"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 147.0,
+          "description": "300 stickers ($0.49 per, from SWAG website)"
+        },
+        {
+          "category": "software_website",
+          "amount": 50.0,
+          "description": "website domain, website builder"
+        },
+        {
+          "category": "duplications",
+          "amount": 25.0,
+          "description": "100 copies of colored paper"
+        },
+        {
+          "category": "other",
+          "amount": 419.95,
+          "description": "$99.99- clear bins , $319.96- shelves (1 per room *4 = 4 shelves)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 123,
+        "submission_id": 88799741,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "RU Thrifty Prom",
+      "total_requested": 1805.22,
+      "details": {
+        "description": "RU Thrifty holds an annual winter prom with various dance clubs at Rutgers to foster community with our group. We've built connections with the Salsa, Bachata, and Haru Club who volunteer their time to perform and give a dance lesson. Our prom is a night of fun and relaxation, much needed during the upcoming finals season.",
+        "dates": "10/13/26",
+        "attendance": "75",
+        "location": "Trayes Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 213.75,
+          "description": "For speaker package and stage: invoice"
+        },
+        {
+          "category": "advertising",
+          "amount": 12.5,
+          "description": "50 sheets colored paper"
+        },
+        {
+          "category": "food",
+          "amount": 1536.0,
+          "description": "food architects invoice:Gourmet Dinner  - 1,349.02TGourmet Desserts - 58.99Rentals - 42.99PM Delivery / Set Up - 75.00Equipment Pick Up - 10.00"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 42.97,
+          "description": "decor, balloons, crowns"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 123,
+        "submission_id": 88799741,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fundraiser Gala",
+      "total_requested": 2347.0,
+      "details": {
+        "description": "We will raise money for a local non-profit that is aligned with our goals of promoting sustainable and circular fashion. There will be guest speakers, possibly a creator on instagram who started her own sustainable fashion company. We will also get a professor at Rutgers who leads an upcycling class to come talk.",
+        "dates": "11/22/26",
+        "attendance": "75",
+        "location": "Livingston Student Center Hall A",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 180.0,
+          "description": "speaker package and projector"
+        },
+        {
+          "category": "advertising",
+          "amount": 12.5,
+          "description": "50 sheets colored paper"
+        },
+        {
+          "category": "food",
+          "amount": 1536.0,
+          "description": "Food Architect Invoice:Gourmet Dinner  - 1,349.02TGourmet Desserts - 58.99Rentals - 42.99PM Delivery / Set Up - 75.00Equipment Pick Up - 10.00"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 118.99,
+          "description": "decor , thrifted table cloths/decor: $100"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 500.0,
+          "description": "Olive Eng-Canty: sustainable fashion creator"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 123,
+        "submission_id": 88799741,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "RU Thirfty Pop-up Clothing Swaps",
+      "total_requested": 204.5,
+      "details": {
+        "description": "At RU Thrifty Pop-ups, we give away free clothes that were donated to us, and we also take new donations. We are promoting shopping second-hand and practicing circular economics.",
+        "installments": 3,
+        "dates": "2/13/26, 3/13/26, 4/10/26",
+        "attendance": "250",
+        "past_attendance": "200 average",
+        "location": "DSC Lounge 2, Livingston Coffeehouse, College Avenue Campus Voorhees Mall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 50.0,
+          "description": "DSC Room setup charge"
+        },
+        {
+          "category": "advertising",
+          "amount": 12.5,
+          "description": "50 colored pages"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 142.0,
+          "description": "3 foldable tables: $40 each from target, 22- 2 clothing racks: $11 each from target"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 123,
+        "submission_id": 88799741,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "trip",
+      "name": "Philly Thrift Trip",
+      "total_requested": 400.4,
+      "details": {
+        "Description of Trip": "We are taking our members thrifting in Philadelphia to promote second-hand shopping. We want our members to be more mindful of their shopping habits and shop more sustainably.",
+        "Number of installments (1 if it is not a series)": "1",
+        "Location": "Philadelphia, Pennsylvania",
+        "Date(s)": "2026-03-28 00:00:00",
+        "Attendance": "25"
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 150.4,
+          "description": "5 cars: 63 miles from here to philly, about $4/gallon, $10.08 for each car assuming it has a fuel efficiency of 25 mpg = $50.4, parking: about $20 per car = $100"
+        },
+        {
+          "category": "Food",
+          "amount": 250.0,
+          "description": "$10/person for pizza and bev"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 123,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 5
+    }
+  ]
+}

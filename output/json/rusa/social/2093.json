@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2093",
+    "name": "Together Educating all Children in Hospitals",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students with a strong interest in teaching STEM topics to children in hospitals by providing lessons plans, experiment handouts, and the required materials to run a module in the hospital.",
+    "contact_name": "Ananya Puligilla",
+    "contact_position": "Treasurer",
+    "contact_email": "ap2361@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    320
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2150.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "Room rental is $100, we will have 8 meetings so 100 * 8 = 800."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 150.0,
+          "description": "Posters, Markers, Paper plates (pack of 100), Red solo cups (2), Actual cutlery (1), Pens, and Paper."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "Catering Panera, Pizza, Snacks for general meetings. Usually around 50-75 people show up with more showing up for larger meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "Purchase promotional pens and shirts for general members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 320,
+        "submission_id": 89680336,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "TEACH Paint & Sip",
+      "total_requested": 500.0,
+      "details": {
+        "description": "A relaxing community event that allows like minded club members to socialize while raising money for children hospitals science kits!",
+        "dates": "10/21/2026",
+        "attendance": "30-50 people",
+        "location": "Busch Student Center",
+        "admission_fee": "$5"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Pizza, snacks, and beverages for students!"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Tote bags, paints, brushes, and mats."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 320,
+        "submission_id": 89680336,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Hospital Visits",
+      "total_requested": 164.0,
+      "details": {
+        "installments": "Yes, 6 1-2 per month",
+        "location": "New Brunswick and Montclair (CSH Mountainside and CSH New Brunswick)",
+        "description": "During these 6 programs we will have multiple parts starting with the initial meeting where we have our members create science kits, in this meeting we will provide food and supplies to create the science kits. The second part is choosing the volunteers usually around 5-8 people, we will meet online through zoom to update the volunteers. Finally, we will go to the hospital and teach the children the activity we created.",
+        "attendance": "8",
+        "dates": "09/22/25, 10/08/25, 10/22/25, 11/05/25, 11/20/25, 12/05/25"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 114.0,
+          "description": "Mountainside: Tolls: $4.29 Mileage per trip: 2*34 = 68 Gas: $3.50 a gallon 1 gallon = 25 miles 6 trips = 6*68 = 408 408/25 = 17 gallons 17 gallons * $3.50 = $60 Tolls per trip = $9 Tolls total for 6 trips: 9*6 = 54 Cost total = 60+54 = $114"
+        },
+        {
+          "category": "food",
+          "amount": 50.0,
+          "description": "Chips, Water, other snacks"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 320,
+        "submission_id": 89680336,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1318",
+    "name": "United Mission for Relief & Development",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our mission is to make a difference in the lives of people in our local community and those affected by domestic and international crises by helping them build their capacity toward resilience. We seek to accomplish this mission through awareness raising, leadership development, youth mobilization, community outreach and service, and fundraising efforts.",
+    "contact_name": "Sarah Amin",
+    "contact_position": "President",
+    "contact_email": "sa2145@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    393
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "room rental: chairs and setupsound package: mics, speakers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 320.0,
+          "description": "Food from sizzle and slice (pizza) for around 100 people"
+        },
+        {
+          "category": "other",
+          "amount": 70.0,
+          "description": "We have been paying out of pocket because there is a lack of RU official storage."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 393,
+        "submission_id": 89836294,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Chai and Charity / Service Event",
+      "total_requested": 1750.0,
+      "details": {
+        "description": "This is a community service event where attendees will be making care packages to be donated to a distribution center. Participants will draw cards for the recipients, decorate the bags, and pack items at a designated station. The event is designed to have people drop in and out between classes, so the flow will be steady but casual. There will also be snacks for the people who make the packages at the event.",
+        "dates": "10/26/2026",
+        "attendance": "150",
+        "location": "Livingston MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Speakers and Microphone"
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "150 for \"chai\" plus 100 dollars on cookies"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1300.0,
+          "description": "backdrop, table covers, photo propscanned food, snacks, water, paper bags, markers, stickers, cardstock, tape, cookies, juice, packed rice, canned beans"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 393,
+        "submission_id": 89836294,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "RU Reppin on the RUnway",
+      "total_requested": 4542.0,
+      "details": {
+        "description": "UMR’s Annual Fashion Show is one of our biggest fundraisers of the semester, bringing together fashion, culture, and community for a meaningful cause.The night will feature a full runway show, live DJ, great food, a photobooth, and more—all in a high-energy, engaging atmosphere. Most importantly, all proceeds from the event go directly toward supporting UMR’s mission of the year.By attending or supporting this event, you’re not just enjoying the experience—you’re actively contributing to impactful humanitarian work.",
+        "dates": "11/30/2026",
+        "attendance": "225",
+        "location": "College Ave MPR",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 752.0,
+          "description": "equipment (speakers, mics, stage, screen, projector, laptops, audio) + misc charges: 401room (tables, chairs, cashbox, stage): 350"
+        },
+        {
+          "category": "food",
+          "amount": 1540.0,
+          "description": "douglass: gyro and pasta"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 900.0,
+          "description": "backdrop, photowall, tableclothes, decor, flowers, stage decor, lights, umr letters, mirror, easel, vases"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1350.0,
+          "description": "800"
+        },
+        {
+          "category": "other",
+          "amount": 550.0,
+          "description": "DJ: Music from 7pm-10pm (F1C Events)Photobooth: backdrop, camera, prints, props, 360 camera setup"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 393,
+        "submission_id": 89836294,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

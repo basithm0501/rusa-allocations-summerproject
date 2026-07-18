@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1319",
+    "name": "Rutgers Consulting Group",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "RCG provides students with the foundation and resources necessary in order to thrive within their future consulting careers through general opportunity meetings, the Consulting Analyst Program, and the recently crafted Research segment. The general meetings inform students of upcoming events and deadlines, as well as supply individuals with information on frameworks, fundamental consulting principles, and application advice. The Consultant Analyst Program, however, allows students to participate in a hands-on client interaction and project over the course of a semester, truly embodying the role of a future consultant. Lastly, the Research Analyst Program, the newest addition to our offerings, gives students the opportunity to conduct both primary and secondary research for the development of thought leadership.",
+    "contact_name": "Zain Sohail",
+    "contact_position": "Co-Vice President",
+    "contact_email": "zs360@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    433
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2746.6,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 491.0,
+          "description": "This includes costs for room rentals for multiple events throughout the semester, including E-board panels, program kickoffs, team building events, etc."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 180.0,
+          "description": "Office supplies for various networking and team building events (name-tags, markers, etc.). This alongside supplies for involvement fairs"
+        },
+        {
+          "category": "advertising",
+          "amount": 462.0,
+          "description": "Mailchimp Subscription (Summer + Fall)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 900.0,
+          "description": "Including food for various events throughout the semester (ex: team building events)"
+        },
+        {
+          "category": "software_website",
+          "amount": 413.6,
+          "description": "Squarespace Subscription (Summer + Fall, and Yearly September Payment); Crunchbase (Financial research tool for our Research Analyst Program) for $116, Notion (Project management tool for our CAP and RAP programs) for $48"
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "This entry is for a workshop that will each be led by an industry speaker for 1-2 hours which we are budgeting approximately $300 per session in speaker fees inclusive of all costs incurred for the speaker's time, as well as materials. All Rutgers students with an interest in consulting are welcome. The speaker will primarily focus on strategies for passing a case interview."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 433,
+        "submission_id": 89857216,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Consulting/Research Analyst Program",
+      "total_requested": 2333.0,
+      "details": {
+        "description": "RCG provides students with the foundation and resources necessary in order to thrive within their future consulting careers through general opportunity meetings, the Consulting Analyst Program, and the recently crafted Research segment. The general meetings inform students of upcoming events and deadlines, as well as supply individuals with information on frameworks, fundamental consulting principles, and application advice. The Consultant Analyst Program, however, allows students to participate in a hands-on client interaction and project over the course of a semester, truly embodying the role of a future consultant. Lastly, the Research Analyst Program, the newest addition to our offerings, gives students the opportunity to conduct both primary and secondary research for the development of thought leadership.",
+        "installments": "7",
+        "dates": "09/07/2026, 09/10/2026, 09/21/2026, 10/08/2026, 10/15/2026, 10/22/2026, 11/16/2026",
+        "attendance": "55",
+        "location": "Rutgers Business School",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 491.0,
+          "description": "Room rentals for CAP and RAP events"
+        },
+        {
+          "category": "advertising",
+          "amount": 462.0,
+          "description": "Mailchimp Subscription (Summer + Fall)"
+        },
+        {
+          "category": "food",
+          "amount": 900.0,
+          "description": "Food for CAP/RAP team-building and kick off events"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 180.0,
+          "description": "Supplies for networking night, kickoff, and involvement fair"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 300.0,
+          "description": "This entry is for a workshop that will each be led by an industry speaker (Joe Verde) for 1-2 hours which we are budgeting approximately $300 per session in speaker fees inclusive of all costs incurred for the speaker's time, as well as materials. All Rutgers students with an interest in consulting are welcome. The speaker will primarily focus on strategies for passing a case interview."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 433,
+        "submission_id": 89857216,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2260",
+    "name": "Twese Dance Troupe",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "African Dance Team at Rutgers University New Brunswick. The goal is to share an art formthat is an essential component of African history. Our journey as a dance team is filledwith hard work, appreciation for our heritage, and love for dance.",
+    "contact_name": "Wuraola Daramola",
+    "contact_position": "President",
+    "contact_email": "swdola636@gmail.com",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    425
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 11960.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1960.0,
+          "description": "college avenue recreational dance studio $70 x 28 rehersals per semester"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "trifold x 2, pens, pecils, highlighters, paper, planner, 3 ring binder, organizationalbusiness cards, table cover"
+        },
+        {
+          "category": "advertising",
+          "amount": 350.0,
+          "description": "Staples Big Posters, Lawn Signs, Facebook & Instagram Ads, Printing Handouts,Promotion on Student Center Screens, Event Banners"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "First General Body Meeting Mixer – An interactive session designed to introduce new andreturning members to TDT. This event will include icebreakers, team-building activities,and discussions on the history and cultural significance of AfroDance. Attendees willlearn about TDT’s mission, values, and upcoming opportunities while fostering a sense ofcommunity within the team."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "T-shirts: 50 x $20 = 1000"
+        },
+        {
+          "category": "software_website",
+          "amount": 1000.0,
+          "description": "photographer($450) /videographer (ajfilmss_ $450): A professional photoshoot anddance video production at the beginning of the year to introduce the TDT team andexecutive board. This content will be used for marketing, recruitment, and social mediapromotion."
+        },
+        {
+          "category": "duplications",
+          "amount": 250.0,
+          "description": "300 copies of programs from elevation printing"
+        },
+        {
+          "category": "uniforms",
+          "amount": 7000.0,
+          "description": "Funding for team attire essential for performances, competitions, and teamrepresentation. This includes sweatsuits (20 sets at $65 each) to ensure uniformity whenarriving at outside performances and competitions, African fabric uniforms (36 sets total– $600 for 60 yards of African fabric and $95/set for tailoring) specifically for culturalperformances and the cultural round of competitions, jerseys (20 at $30 each)designated for the creative round, and vests (20 at $40 each) worn for the final round ofcompetitions."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 425,
+        "submission_id": 89854432,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Dancing with TDT Fall Showcase",
+      "total_requested": 10424.32,
+      "details": {
+        "description": "Dancing With TDT Fall Showcase is a celebration of African dance, culture, andstorytelling, presented by Twese Dance Troupe at Rutgers University – New Brunswick.This showcase highlights the choreography our dancers have worked on throughout thesemester, featuring traditional and contemporary styles from South Africa, Nigeria,Ghana, the Democratic Republic of the Congo, Côte d'Ivoire, and more. Dance in Africa ismore than movement, it is a vital expression of history, identity, and resilience. Throughthis event, we aim to honor the rich cultural traditions of African dance while embracingits modern influences that have shaped dance worldwide. The event will take place onNovember 21st from 3:00 PM – 7:00 PM at Trayes Hall, with doors opening at 3:00 PM forcheck-in and a welcome reception. During this time, attendees will have the opportunity to donate to The African Children's Fund, a foundation dedicated to empowering Africanyouth through education, arts, and cultural programs.https://www.africanchildrensfund.org At 3:30 PM, we will begin with an introduction toAfrodance, highlighting its deep historical roots and its evolution into the globallyrecognized movement it is today. This segment will set the stage for the performances tofollow, helping the audience appreciate the significance of each style. Beginning at 4:00PM, the showcase will feature a dynamic lineup of performances, with dancers wearingtraditional attire representing their respective regions. The performances will includestarring movement from South Africa, legwork from Nigeria, and a fusion of styles suchas Azonto from Ghana, Ndombolo from the Democratic Republic of the Congo, andCoupé-Décalé from Côte d'Ivoire. Following the performances, at 5:15 PM, we arehonored to welcome Prince Abimah, an esteemed Afrodance choreographer and culturaladvocate, as both a guest speaker and workshop instructor. Prince will deliver aninsightful talk on Africa’s role as the blueprint for many dance styles around the world,exploring how traditional African movement has influenced hip-hop, salsa, jazz, andeven ballet. He will discuss the global impact of African rhythms and movement,highlighting how African dance techniques have shaped contemporary styles andcontinue to influence music and choreography today. At 5:45 PM, Prince will lead a 30-minute interactive dance workshop, where attendees can learn authentic African dancemoves and engage directly with an expert in the field. At 6:15 PM, we will transition into acultural experience and refreshment break, where attendees can enjoy traditionalAfrican snacks such as pu!-pu!, suya, plantain, and jollof rice while mingling withdancers, speakers, and fellow guests. This moment will serve as a chance to reflect onthe performances, connect with like-minded individuals, and celebrate African culture ina communal setting. The night will conclude at 6:45 PM with closing remarks from theTDT President, an acknowledgment of our donors and sponsors, and a final high-energydance performance to leave the audience on an unforgettable note. Throughout theevent, donations will be encouraged to support The African Children's Fund, helping tofund creative arts and education programs for children in Africa. As an organization,Twese Dance Troupe is committed to preserving and sharing African dance as anessential component of history and cultural identity. Our journey as a dance team isrooted in hard work, appreciation for our heritage, and love for movement. Thisshowcase is not just an evening of performances, but an opportunity to honor ourancestors, celebrate our present, and inspire future generations through dance. We inviteall students, faculty, and community members to join us for this dynamic and immersivenight of African culture, rhythm, and unity!",
+        "dates": "november 21st",
+        "attendance": "150",
+        "location": "Trayes Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Room Rental: $700, Chairs (150): $225, 6' x 30 Rectangular Tables (5): $36, 5' RoundTables (15): $100, Data Projector (Ceiling Mounted): Included, Large Screen (1):Included,Stage (4' x 8' panels, 8 total): $320, House Sound System: Included, WirelessHandheld Microphones (2): $50, Microphone Floor Stands (2): $20, Tablecloths forRectangular Tables (5): $30."
+        },
+        {
+          "category": "advertising",
+          "amount": 400.0,
+          "description": "We will create a professional promo dance video with @AJFilmss_ for $400 to buildexcitement and boost attendance. The video will showcase TDT’s energy and be sharedon social media to promote the event."
+        },
+        {
+          "category": "food",
+          "amount": 3024.32,
+          "description": "Olaide’s Kitchen Jollof Rice (2 Coolers, $500), Fried Rice (2 Coolers, $540), SautéedChicken (2 Trays, $320), Suya (Beef & Chicken Mix, 2 Trays, $480), Garden Salad (1 Tray,$120), Fried Plantain (2 Trays, $220), Pu! Pu! (2 Trays, $180), Spring Roll (Veggie, 1 Tray,$200), Samosa (Veggie, 1 Tray, $200). 3 platters ($3.75), 3 large foil pans for water ($3.75),a 12-pack of food warmers ($22.99), 1 set of food stands ($20), 2 packs of serving spoonsand tongs ($7.50), and 1 pack of containers ($6.25). Beverages from BJ’s include 2 packsof Coca-Cola (35 cans each) for $39.98, 2 packs of Sprite (35 cans each) for $42.98, 1 packof Schweppes (36 cans) for $15.99, 1 pack of Fanta (24 cans) for $12.99, 2 packs of MinuteMaid (12 cans each) for $15.16, and 2 packs of Dasani water bottles (32 bottles each) for$13.98. Ice will be purchased from Exxon, with 3 small bags totaling $9.00, and a coolerfor $50.00."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "Napkins (300-pack, $15), plates (150-count, $24), silverware (150-set, $15), glue guns (2for setup, $30 total, plus glue sticks $10), food labels (6-pack, $12), tablecloths (10 plasticor fabric, $50), centerpieces (flowers, candles, LED lights, $100), banners/posters (printedsignage, $30), printing costs (flyers, programs, menus, $20), balloons (pack of 100, $25),miscellaneous (tape, markers, ribbons, $20), costume rental fee (20 styles from Africancountries for performances, $1500)."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3000.0,
+          "description": "Speaker/Guest Choreographer Prince Bimah ($750), Photography and Videography by AJFilmss_ ($950), DJ Bolz Breezy ($1300)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 425,
+        "submission_id": 89854432,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "TDT Afrofest",
+      "total_requested": 8571.32,
+      "details": {
+        "description": "AfroFest is a vibrant celebration of African culture, bringing together Africans and friends of Africa for a night of music, dance, and community. Hosted by Twese Dance Troupe, the event centers around Afrobeats and other sounds from across the continent, creating a space where culture can be experienced, not just observed.The goal of AfroFest is to showcase the richness, diversity, and energy of African music and dance while fostering unity and cultural appreciation on campus. Through performance and shared celebration, we aim to challenge stereotypes and highlight Africa as a source of creativity, joy, and influence.At its core, AfroFest reflects our mission as a dance team: honoring our heritage, expressing ourselves through movement, and creating an inclusive environment where everyone can connect through rhythm and culture.",
+        "dates": "october 16",
+        "attendance": "200",
+        "location": "trayes hall",
+        "admission_fee": "ru $5 non ru $7"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1481.0,
+          "description": "Room Rental: $700, Chairs (150): $225, 6' x 30 Rectangular Tables (5): $36, 5' RoundTables (15): $100, Data Projector (Ceiling Mounted): Included, Large Screen (1):Included,Stage (4' x 8' panels, 8 total): $320, House Sound System: Included, WirelessHandheld Microphones (2): $50, Microphone Floor Stands (2): $20, Tablecloths forRectangular Tables (5): $30."
+        },
+        {
+          "category": "advertising",
+          "amount": 400.0,
+          "description": "We will create a professional promo dance video with @AJFilmss_ for $400 to buildexcitement and boost attendance. The video will showcase TDT’s energy and be sharedon social media to promote the event."
+        },
+        {
+          "category": "food",
+          "amount": 3024.32,
+          "description": "Olaide’s Kitchen Jollof Rice (2 Coolers, $500), Fried Rice (2 Coolers, $540), SautéedChicken (2 Trays, $320), Suya (Beef & Chicken Mix, 2 Trays, $480), Garden Salad (1 Tray,$120), Fried Plantain (2 Trays, $220), Pu! Pu! (2 Trays, $180), Spring Roll (Veggie, 1 Tray,$200), Samosa (Veggie, 1 Tray, $200). 3 platters ($3.75), 3 large foil pans for water ($3.75),a 12-pack of food warmers ($22.99), 1 set of food stands ($20), 2 packs of serving spoonsand tongs ($7.50), and 1 pack of containers ($6.25). Beverages from BJ’s include 2 packsof Coca-Cola (35 cans each) for $39.98, 2 packs of Sprite (35 cans each) for $42.98, 1 packof Schweppes (36 cans) for $15.99, 1 pack of Fanta (24 cans) for $12.99, 2 packs of MinuteMaid (12 cans each) for $15.16, and 2 packs of Dasani water bottles (32 bottles each) for$13.98. Ice will be purchased from Exxon, with 3 small bags totaling $9.00, and a coolerfor $50.00."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1816.0,
+          "description": "Napkins (300-pack, $15), plates (150-count, $24), silverware (150-set, $15), glue guns (2for setup, $30 total, plus glue sticks $10), food labels (6-pack, $12), tablecloths (10 plasticor fabric, $50), centerpieces (flowers, candles, LED lights, $100), banners/posters (printedsignage, $30), printing costs (flyers, programs, menus, $20), balloons (pack of 100, $25),miscellaneous (tape, markers, ribbons, $20), costume rental fee (20 styles from Africancountries for performances, $1500)."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1850.0,
+          "description": "Speaker/Guest Choreographer Prince Bimah ($350), Photography and Videography byAJFilmss_ ($500), DJ Bolz Breezy ($1000)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 425,
+        "submission_id": 89854432,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "164",
+    "name": "Korean Students Organization",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Korean Students Association is a Korean-Interest group that serves as a voice for the Korean Community here at Rutgers University and exposes students to traditional and modern day Korean Culture. The mission of our organization is to promote Korean-American awareness to the different ethnic groups on campus, as we strive to be a leading organization in uniting students on campus and raising future leaders. Furthermore, the Organization will serve as a resource platform and tend to the needs of its general members by means of academic, cultural, and social events. Though focused on Korean-American issues and causes, our board and general members are comprised of students of all backgrounds.",
+    "contact_name": "Yeseul Cha",
+    "contact_position": "Treasurer",
+    "contact_email": "yc1492@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    67
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Tables, Chairs, Projector screen"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "Staples, tape, paper, pens, nametags, markers, pencils, paperclips, scissors"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Printing Fees, Flyers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "Korean Snacks from approved vendors, Drinks, Water"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "Raffle/Giveaways of Korean snacks and cultural memorabilia for general members to spread Korean culture"
+        },
+        {
+          "category": "other",
+          "amount": 400.0,
+          "description": "Cost of attending annual Korean-culture conferences consisting of a wide variety of schools across the east coast"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 67,
+        "submission_id": 88433708,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "KSA New Student Orientation",
+      "total_requested": 6700.0,
+      "details": {
+        "description": "The Rutgers Korean Students Association (KSA) New Student Orientation is a fun and exciting event designed to help new andreturning students connect through the vibrant and rich culture of Korea. Whether attendees are freshmen, transfer students, orreturning upperclassmen, this event is the perfect opportunity to meet fellow students and dive into Korean traditions, games, andmore. Our event celebrates the unique aspects of Korean culture, including traditional music, art, food, and interactive games.Attendees can take part in icebreakers and team-building activities that will introduce you to both new faces and long-time friends, allwhile learning about the KSA and the diverse community it fosters.",
+        "dates": "9/3/2026",
+        "attendance": "350",
+        "location": "Busch Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "Sound System, Spotlight, Extra Microphones, Tables, Chairs, Stage, Projector, Storage, Room Rental"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Paper, Flyers, Writing supplies"
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "KBG Catering (around $10 per person): chicken wings, fries, rice, Kimchi, Bubble Tea, Korean-style dishes"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Posters, streamers, balloons, balloon arch, construction paper, fairy lights, tablecloths, utensils, markers, paintbrushes, paint, LED lights, spotlight, fog machine"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 67,
+        "submission_id": 88433708,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Midnight in Myeongdong",
+      "total_requested": 12200.0,
+      "details": {
+        "description": "Join us this fall for a vibrant celebration of Korean and Asian cultures, featuring thrilling performances from Rutgers' diverse Asian culture clubs and talented Korean performance groups from across New Jersey. Immerse yourself in the energy of traditional and contemporary performances, then indulge in delicious Korean cuisine catered just for you. Want to win big? Play exciting games to earn tickets for exclusive raffles with amazing prizes! Don’t forget to capture the memories—take fun photos with friends at our themed photo booth!",
+        "dates": "11/14/26",
+        "attendance": "300",
+        "past_attendance": "250",
+        "location": "Busch Student Center MPR",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "LSC/BSC MPR Booking costs + Sound System, Spotlight, Extra Microphones, Tables, Chairs, Stage, Projector, and other necessities"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Decorative supplies, paper, and printing costs for promotional material(s) to distribute around campus"
+        },
+        {
+          "category": "food",
+          "amount": 4500.0,
+          "description": "KBG (Korean Cultural Approved Vendor) Catering (around $12 per person): Bubble Tea, other beverages/refreshments (Yakult, water,etc.), and Korean cultural snacks for attendees to enjoy throughout the event as well as during activities"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Posters, streamers, balloons, balloon arch, construction paper, fairy lights, tablecloths, utensils, napkins, markers, paintbrushes,paint, LED lights, tape, tissue paper, glue"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 5000.0,
+          "description": "K-Sound Contracted Audio Engineering and Lighting: $5000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 67,
+        "submission_id": 88433708,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1124",
+    "name": "JBIZ",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Founded at Rutgers University in 2019, J-Biz is a club designed to bring motivated, business-minded students to the audience of accomplished Jewish leaders in the business world. The speakers are from industries in Healthcare, Finance, Real Estate, Risk Management, AI and Big Data, Entrepreneurship, and much more. Students get to hear the experiences of these individuals and are given opportunities to ask questions and have one-on-one conversations. Aside from regular speaker meetings, J-Biz will also provide 1-2 workshops per semester. These workshops aim to enhance the practical skill set of each aspiring business person, whether through resume building, elevator pitching, or navigating the internship process. Additionally, there are one or two large events per semester where students are given the opportunity to visit companies and interact with executive employees in a more intimate and personal setting.",
+    "contact_name": "Ashley Katz",
+    "contact_position": "President",
+    "contact_email": "aek157@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    171
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "Speaker Series",
+      "total_requested": 3500.0,
+      "details": {
+        "description": "The JBIZ Club Speaker Series brings accomplished Jewish professionals from a wide range of industries to share their career journeys, insights, and advice with students. Through engaging and candid conversations, speakers reflect on their professional paths, challenges, and successes, while offering practical guidance on internships, job searches, and navigating the workplace. The series aims to expose members to diverse career opportunities, foster mentorship and networking connections, and strengthen a sense of community within the Jewish business world. Ultimately, it seeks to inspire students by connecting them with relatable role models and equipping them with the tools and confidence to pursue their own professional goals.",
+        "installments": "7",
+        "dates": "09/14/2026, 10/05/2026, 10/19/2026, 11/02/2026, 11/16/2026, 12/07/2026, 12/14/2026",
+        "attendance": "25-35",
+        "location": "Casc 108",
+        "admission_fee": "$0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 71.0,
+          "description": "$71 to reserve room 108 at casc"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "We send out a flyer on our GroupMe and post it on Instagram as well."
+        },
+        {
+          "category": "food",
+          "amount": 380.0,
+          "description": "We order dinner from a kosher resteraunt for dinner. It usually costs around $380 because it is kosher."
+        },
+        {
+          "category": "other",
+          "amount": 3185.0,
+          "description": "Costs per meeting: $380 for food, $71 for room reservation380x71=3185"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 171,
+        "submission_id": 89053706,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Speaker Series",
+      "total_requested": 1971.0,
+      "details": {
+        "event description": "The JBIZ Club Speaker Series brings accomplished Jewish professionals from a wide range of industries to share their career journeys, insights, and advice with students. Through engaging and candid conversations, speakers reflect on their professional paths, challenges, and successes, while offering practical guidance on internships, job searches, and navigating the workplace. The series aims to expose members to diverse career opportunities, foster mentorship and networking connections, and strengthen a sense of community within the Jewish business world. Ultimately, it seeks to inspire students by connecting them with relatable role models and equipping them with the tools and confidence to pursue their own professional goals.",
+        "Number of installments": "5",
+        "location": "casc 108",
+        "admission fee": "$0",
+        "attendance": "25-35",
+        "Dates": "10/12/2026, 10/26/2026, 11/09/2026, 11/23/2026, 11/30/2026"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 71.0,
+          "description": "Room Reservation for casc 108"
+        },
+        {
+          "category": "Food",
+          "amount": 1900.0,
+          "description": "cost of catering is $380 and $380 x 5 meetings is $1,900"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 171,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 2
+    }
+  ]
+}

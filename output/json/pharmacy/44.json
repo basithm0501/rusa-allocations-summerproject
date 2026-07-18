@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "44",
+    "name": "Phi Delta Chi",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "To provide a lifelong home for pharmacy professionals inspiring Brotherhood, Leadership, Service, and Scholarship.",
+    "contact_name": "Zachary Chung",
+    "contact_position": "Treasurer",
+    "contact_email": "zsc9@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    379
+  ],
+  "requests": []
+}

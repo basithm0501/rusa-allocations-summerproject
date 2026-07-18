@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1210",
+    "name": "Sigma Tau Delta, the International English Honors Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to uphold and carry out the objectives outlined in Article I of the national Sigma Tau Delta Constitution: 1. To confer distinction for high achievement in English studies; 2. To provide intellectual experiences beyond the classroom; 3. To serve society by fostering, in local communities, an interest in reading, writing, and the English language; 4. To encourage exemplary character and good fellowship among its members; and 5. To support opportunities for scholarship, leadership, and service.",
+    "contact_name": "Nikhita Kumar",
+    "contact_position": "Treasurer",
+    "contact_email": "nlk46@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    318
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 300.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 50.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 318,
+        "submission_id": 89674815,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Blind Date with a Book",
+      "total_requested": 170.0,
+      "details": {
+        "description": "The English Honors Society will host a “Blind Date with a Book” event designed to promote recreational reading, literary exploration, and community engagement among students. Books will be wrapped in paper so that their titles and covers are hidden, and each will include a few intriguing “clues” about the story (such as genre, themes, or tone). Participants will select a book based solely on these hints, encouraging them to step outside their comfort zones and discover new authors and perspectives.This event aims to foster a love of reading beyond the classroom while creating an interactive and accessible literary experience. It also aligns with the goals of the English Honors Society by celebrating literature, promoting critical thinking, and building a stronger reading culture on campus.",
+        "dates": "10/01/2026",
+        "attendance": "20",
+        "location": "Murray Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 20.0
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 318,
+        "submission_id": 89674815,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Panel Discussion",
+      "total_requested": 300.0,
+      "details": {
+        "description": "The English Honors Society will host a panel discussion bringing together students, faculty, and invited speakers to explore the relationship between literature, identity, and social change. Panelists will share their perspectives on how texts shape our understanding of culture, history, and lived experiences, followed by an open Q&A session to encourage student engagement and dialogue.This event is designed to create an inclusive academic space where students can critically engage with diverse voices and ideas beyond the classroom. By connecting literary study to real-world issues, the panel fosters deeper analytical thinking, interdisciplinary learning, and meaningful conversation within the campus community.",
+        "dates": "11/1/26",
+        "attendance": "30",
+        "location": "Murray Hall/Academic Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 100.0
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Purchasing goodie bags for the graduate students and professors' participation."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 318,
+        "submission_id": 89674815,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

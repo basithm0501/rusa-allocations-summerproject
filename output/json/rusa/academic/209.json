@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "209",
+    "name": "Women in Computer Science",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Women in Computer Science provides a community in which women feel empowered tocreate with code. Our network connects female undergraduates to a social community,professional opportunities and each other. Throughout our mentorship program and communitydiscussions, we are able to foster a sense of belonging and solidarity, creating a strong sisterhoodfor Rutgers women in tech. We encourage and promote educational and professionaldevelopment through various networking events and tech talks. With the continuous supportfrom our alumni, we are able to connect undergraduates with professional women in the industrythrough our alumni panels. It is a widely known fact that men far outnumber women in the fieldof computer science. WiCS was created as a result of this gender gap, to encourage theparticipation of women in computer science. We provide support and empower our members toovercome barriers and break the glass ceiling.",
+    "contact_name": "Sara Deshmukh",
+    "contact_position": "President",
+    "contact_email": "snd83@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    219
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2764.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1400.0,
+          "description": "We hold 8 meetings per semester, and each meeting requires AV setup, which costs $175 permeeting."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "We would use funds to print flyers and posters to advertise our events, while also sending outweekly newsletters. We also want to purchase t-shirts, pens, and graduation cords from Rutgers-approved to advertise our club."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 864.0,
+          "description": "We would like to have pizza at all of our general meetings. We expect attendance of around 30-40people, thus we will need to order 6 pies for every meeting. The average cost of a pie atGerlanda's Busch is $18, so $18 * 6 (pies) * 8 = 864."
+        },
+        {
+          "category": "software_website",
+          "amount": 400.0,
+          "description": "We would use $400 to fund our website. We need to renew our domain for the upcoming year viaGoDaddy.com and pay for Squarespace's service"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 219,
+        "submission_id": 89328273,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Ladies Sleepover",
+      "total_requested": 3900.0,
+      "details": {
+        "description": "The ladies' sleepover is a WiCS event that is focused on providing a bonding environment forfemale students within the computer science department. Women students account for themajority of college graduates, but they only make up about 19% of computer sciencedegrees. The purpose of this event would be to allow female computer science students to bond withfellow students and ultimately become more comfortable within the Rutgers computer sciencecommunity.",
+        "dates": "10/23/2026",
+        "attendance": "100",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1400.0,
+          "description": "This event will be held in Busch Student Center and will require funding in order to rent thespace. Moreover, we would like to set up tables, projectors, and chairs"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "We would like to utilize funding to print posters, fliers, and advertise online via Facebook andInstagram."
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "This event will serve two meals, dinner, breakfast, and snacks for the following day for 100attendees. We would like to provide snacks and meals from a Rutgers Student Center-approved vendors."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0
+        },
+        {
+          "category": "other",
+          "amount": 600.0,
+          "description": "This event is an overnight event, we would require security from the RUPD. This moneywould go towards funding security."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 219,
+        "submission_id": 89328273,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "WiCS Coffee Night",
+      "total_requested": 1900.0,
+      "details": {
+        "description": "This event would serve as a networking event for members of the Rutgers Computer Science community. In this event, we would provide an opportunity for women in computer science students, who make up about 19% of the computer science community, and women in computer science faculty, to network with each other and learn more about the opportunities at Rutgers, as well as learn more about the Computer Science program.",
+        "dates": "11/13/2026",
+        "attendance": "150",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1400.0,
+          "description": "We would like to hold this event in the Busch Student Center Cove, which would require a roomrental fees, as well as setup fees for projectors, chairs, and tables."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "We would like to advertise this event using posters, fliers, and advertise this event via Facebook,Instagram, GroupMe, and Discord"
+        },
+        {
+          "category": "food",
+          "amount": 1400.0,
+          "description": "We would like to provide snacks, pastries, and beverages for attendees of this meeting. We wantto create a comfortable atmosphere for students and faculty to attend."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "We would like to purchase tablecloths, cups, posters, and more to create a more engagingenvironment for these networking events."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 219,
+        "submission_id": 89328273,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

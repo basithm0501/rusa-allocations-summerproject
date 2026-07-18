@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1008",
+    "name": "Undergraduate Food Science Club",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The purpose and aims of the Rutgers University Undergraduate Food Science Club are: To maintain those standards set forth for student member chapters of the Institute of Food Technologists; to advance the profession of food science and to develop professional, academic, and personal relations among members; to continue professional, personal, and academic relationships among past members through email, club updates, and alumni events; to promote cordial relations with the faculty and food science students of Rutgers University; and to cooperate with the Department of Food Science in carrying out extra-curricular student functions and activities on campus.",
+    "contact_name": "Daniel Burd",
+    "contact_position": "Treasurer",
+    "contact_email": "db1523@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    340
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Need equipment and space to hold club meetings and events. Events can range from 100 to 500 people. We have to supply tables, chairs, and eating utensils for events and meetings. We have to book our room."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Supplies such as crafts for creating posters and tri-folds for academic events"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Need supplies to showcase the club through posters and tabling at events"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2000.0,
+          "description": "Ordering Gerlanda's pizza and other food items for club meetings with expected attendance of 50 people per meeting. Being the Food Science Club we go through a lot of food supplies, such as for pickling meetings, sourdough starter meetings, pizza making meetings, etc"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "We have Food Science merch annually for club members and students. Such as quarter-zips, stickers, cups, oven mitts, etc."
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "For software licenses required for club meetings that involve engagement through programs such as Kahoot, making presentations with Canva, and software like Jeopardy."
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 340,
+        "submission_id": 89733343,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Alumni Night",
+      "total_requested": 3500.0,
+      "details": {
+        "description": "Alumni Night is an annual event in collaboration with Rutgers Food Science Alumni. These alumni work in industry, research, and academia. It is an invaluable networking event for our food science students. Aside from networking, companies such as PepsiCo, Symrise, Ingredion, Allen Flavors, and more attend and allow for students to hear about potential internships and future employment opportunities. Additionally, current students are able to display their research and other projects at the event via poster boarding and are able to discuss them with alumni and industry professionals. We also have interview workshops, a discussion panel, and other networking opportunities. We provide the space, catering, and all set up and registration for the event.",
+        "dates": "10/21/2026",
+        "attendance": "100",
+        "location": "IFNH",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "To provide equipment for speaker / panel discussions such as audio equipment, tabling, chairs. Poster boards, nametags, and room rental if necessary."
+        },
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "Catering from Food Architects, invoice is attached"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 250.0,
+          "description": "Anything for decorating the space during the event. Typically we are able to use past supplies, but last year we had to buy decorations such as lights, tableclothes, and some utensils / cups for food and beverage not supplied by Food Architects."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 250.0,
+          "description": "Industry Speaker"
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "To create awards, signage for companies, parking passes for alumni"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 340,
+        "submission_id": 89733343,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Turkey Hill",
+      "total_requested": 4500.0,
+      "details": {
+        "installments": "No",
+        "location": "301 Linden St, Columbia, PA 17512",
+        "description": "Allow students to experience ice cream making, production, and sale of turkey hill ice cream. We educate trip attendees on the food science behind the ice creaming making at Turkey Hill. We try to tie the fun of the experience with education on the science.",
+        "attendance": "50",
+        "dates": "9/14/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 2100.0,
+          "description": "We use Academy Express bus services for our trip back and forth from the Turkey Hill Experience. Past invoice is attached."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 1500.0,
+          "description": "For buying admission tickets for the trip. With an expected attendance of 50 people and at 25 tickets it usually averages out to around $1500."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Breakfast is catered for the morning bus ride to Turkey Hill."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 340,
+        "submission_id": 89733343,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Women in Food Science",
+      "total_requested": 3900.0,
+      "details": {
+        "installments": "No",
+        "location": "IFNH (Institute of Food Nutrition & Health)",
+        "description": "To empower women in the career of Food Science. This includes women in industry, academia, and Rutgers faculty. They present speeches and advice in the male-dominated scientific field. We provide catering and the academic space for this conference.",
+        "attendance": 15,
+        "dates": "12/12/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 0.0,
+          "description": "It is located at IFNH"
+        },
+        {
+          "category": "parking",
+          "amount": 200.0,
+          "description": "We provide parking for visiting speakers, estimated at around 200 in parking fees"
+        },
+        {
+          "category": "food",
+          "amount": 3200.0,
+          "description": "We cater for the event using Food Architects. Past year's invoice will be attached."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 0.0,
+          "description": "Registration is free"
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "For tabling, posters, equipment (audio, etc) required for the speakers."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 340,
+        "submission_id": 89733343,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

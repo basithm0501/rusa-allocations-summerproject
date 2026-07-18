@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "833",
+    "name": "Seeing Eye Puppy Raising Club",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The purpose of this organization is to:Sec. 1. \tStimulate an interest in The Seeing Eye, Inc. and educate the public of The Seeing Eye Puppy Raising Program.Sec. 2.\tAdvance the mission of our mother organization, The Seeing Eye: to enhance the independence, dignity, and self-confidence of blind people through the use of Seeing Eye dogs.Sec. 3.\tRaise puppies for The Seeing Eye in a nurturing family environment, in order to give them a firm foundation of love and trust, and to expose them to different daily stimuli, such as traffic, stores, people, and animals.Sec. 4.\tHold obedience training sessions for the puppy raisers and their puppies, certified puppy sitters, and general members; to give them guidance, advice, and support.Sec. 5.\tPromote intellectual, social and recreational activities.",
+    "contact_name": "Logan Mac Pherson",
+    "contact_position": "Treasurer",
+    "contact_email": "ruseprc.treasurer@gmail.com"
+  },
+  "source_rows": [
+    270
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 17069.41,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 10672.0,
+          "description": "General Meeting Rental: $290 x 35 = $10,150Raiser interest meeting room booking: $87 x 2 = $174New Sitter Handling room bookings: $87 x 4 = $348"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 44.97,
+          "description": "Astrobrights Colored Paper: $14.99 x 3 = $44.97"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2207.25,
+          "description": "Food for general meetings (We will be hosting 3 meetings that will include food): Gerlanda’s Plain pizza pie $17.50 x 15= $262.50Gerlanda’s Topping pizza pie $21.25  x 15 = $318.75Coca-Cola products $2 x 50 people= $100Water bottles $ 2 x 20 = $40ServewarePaper Plates $6.00 x 1 pack = $6.00Napkins $3.00 x 1 pack = $3.00$25.00 service fee"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 745.0,
+          "description": "Stickers: $0.22 x 500 = $110https://www.swagbyconsolidus.com/stickers-magnets/removable-stickers/1-x-1-custom-die-cut-round-stickers/202108 Pens: $0.52 x 1000 = $520https://www.swagbyconsolidus.com/campus-activities/social-distancing/la-jolla-stylus/108950 Business Cards: $0.23 x 500 = $115https://www.swagbyconsolidus.com/classroom--and--office/print-material/one-sided-full-color-matte-business-card/135434"
+        },
+        {
+          "category": "software_website",
+          "amount": 179.95,
+          "description": "Website maintenance: $100Zoom Pro: $15.99/month = $79.95https://zoom.us/pricing"
+        },
+        {
+          "category": "other",
+          "amount": 3220.24,
+          "description": "Sterilite 160 Qt. Wheeled Storage Box: $29.98 x 3 = $89.94https://www.walmart.com Toy bin for bark yard (current one is broken) $249.99https://www.amazon.comTraining collars: $12.91 x 10 = $129.1https://www.chewy.com Martingales: $27.99 x 5 = $139.95https://www.chewy.comLarge crates: $104.99 x 5 = $524.95https://www.chewy.com/midwest-icrate-fold-carry-double-door/dp/45377 Naming leashes: $65 x 6 = $390https://boldleaddesigns.com/shop/guide-dog-lead/ Frisco Small Breed Puppies Rope & TPR Variety Pack Puppy Toy, 18 count (naming toys): $23.99 x 5 = $119.95https://www.chewy.com/frisco-small-breed-puppies-rope-tpr/dp/384775 Dog waste disposal station: $197.40https://www.amazon.com12-in L x 12-in W x 2-in H Square Gray Concrete Patio Stone: $2.08 x 20 = $41.60https://www.lowes.com/pd/Square-Gray-Concrete-Patio-Stone-Common-12-in-x-12-in-Actual-11-7-in-x-11-7-in/3018983Poop bags: $16.79 x 20 = $335.80https://www.amazon.comUmbrella cover: $27.99 x 1 = $27.99https://www.amazon.comPicnic table: $169 x 1 = $169https://www.homedepot.com   Bench: $84.99 x 1 = $84.99 https://www.homedepot.com Hand sanitizer: $5.49 x 10 = $54.9https://www.staples.comTrash bags: $9.99 x 2 = $19.98https://www.target.com  Garden trash bags: $9.76 x 1 = $9.76https://www.walmart.com/ Invisible Goose Deterrent System: $86.00https://www.amazon.comStepping Stones Outdoor: $49.98 x 3 = $149.94https://www.amazon.comOutdoor shed: $399https://www.amazon.comItems listed in this category are things needed for upkeep of our puppies and their amenities."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 270,
+        "submission_id": 89567484,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Seeing Eye Puppy Raising Club Boston Trip",
+      "total_requested": 28060.0,
+      "details": {
+        "installments": "1",
+        "location": "505 Washington Street, Theater District, Boston, MA 02111, United States",
+        "description": "To raise awareness about The Seeing Eye and RUSEPRC at Rutgers. This trip will provide our puppies with experience working in a busy city environment, addition to crowds, children, high-stress environments, and new smells. The whale watching trip will be a great place for our dogs to get used to being comfortable with being on a boat. The Salem witch exhibits is good by bringing the dogs to a separate location to allow our dogs practice being in a loud environment where they have to stay calm and settle. When we take a trip to the Trolley-Tour, our dogs can practice settling in a tense and stimulating environment. The agenda of our Boston trip is very well-rounded in terms of what we are exposing our dogs to. We’ve got a little bit of everything that will be good for our dogs.",
+        "attendance": "40",
+        "dates": "11/14/26-11/15/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1000.0,
+          "description": "Gas money for driver: $100 x 10 (drivers)"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 15960.0,
+          "description": "Salem Witch Exhibits: $190 x 40 Donut Tour: $70 x 40 Trolley-Tour: $53 x 40 Boston Whale watching cruise: $86 x 40"
+        },
+        {
+          "category": "food",
+          "amount": 2400.0,
+          "description": "Meal for club members: $30 x 40 people x 2 meals"
+        },
+        {
+          "category": "lodging",
+          "amount": 8700.0,
+          "description": "Godfrey Hotel: $435 x 20 rooms"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 270,
+        "submission_id": 89567484,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Seeing Eye Puppy Raising Club New York Trip",
+      "total_requested": 11616.8,
+      "details": {
+        "installments": "1",
+        "location": "New York, NY",
+        "description": "To raise awareness about The Seeing Eye and RUSEPRC at Rutgers. This trip will expose our puppies to new sights, sounds, and crowds in New York City. The dogs can practice settling in a dark environment with the Broadway musical. They will also experience lots of sights, music, and people during the Wicked performance. The train ride is also a great exposure experience for the dogs, allowing them to settle on a moving train ride. To round everything off the skyline tour will give the puppies exposure to a boat.",
+        "attendance": "40",
+        "dates": "10/24/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1324.0,
+          "description": "Train Tickets: $33.10 x 40"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 9092.8,
+          "description": "Boat Tour: $78.57 x 40  Wicked: $148.50 x 40"
+        },
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "Meal for club members $30 x 40"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 270,
+        "submission_id": 89567484,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Seeing Eye Puppy Raising Club Six Flags Trip",
+      "total_requested": 3359.6,
+      "details": {
+        "installments": "1",
+        "location": "Jackson, NJ",
+        "description": "To raise awareness about The Seeing Eye and RUSEPRC at Rutgers. This trip will provide our puppies with experience working in a busy amusement park setting at Six Flags, including exposure to crowds, children, high-stress environments, loud noises, rides, and new smells. This experience will help them build confidence and practice calm behavior in stimulating environments.",
+        "attendance": 40,
+        "dates": "11/29/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1000.0,
+          "description": "Gas money for driver: $100 x 10 (drivers)"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 1560.0,
+          "description": "Ticket cost: $39 x 40"
+        },
+        {
+          "category": "food",
+          "amount": 799.6,
+          "description": "Meal Deal vouchers: $19.99 x 40"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 270,
+        "submission_id": 89567484,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

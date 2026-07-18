@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2083",
+    "name": "NAfME",
+    "governing_council": "Mason Gross Student Government Association",
+    "governing_council_folder": "mgsga",
+    "mission": "The Rutgers University National Association for Music Education’s mission is as follows: to promote the happenings of, distinguish our own philosophies from, and grow our passion for music education through the National Association for Music Education (NAfME).",
+    "contact_name": "Clark Mitchell",
+    "contact_position": "President",
+    "contact_email": "cm1547@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    380
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 619.2,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 19.2,
+          "description": "$9 for white trifold poster (via cheapest Amazon option)$9 for colored charpie set +taxThis would be used for advertising our club at events (like the MGSGA Club fair, etc.)"
+        },
+        {
+          "category": "advertising",
+          "amount": 5.0,
+          "description": "Flyers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Pizza for our general interest meeting (we got around 35 students at our fall general meeting in 2025) and our general meetings which occur every week we don't have a professional development event for a total of 7 general meetings (averaging 20-25 people for the normal general meeings)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 380,
+        "submission_id": 89818655,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Anti-Recital",
+      "total_requested": 260.0,
+      "details": {
+        "description": "In contrast to the typical recital, which is very formal, at the NAfME antirecital we encourage students to shuck their fears of performing (not great for a teacher) and perform some silly music. Whether it be a recorder ensemble with crash cymbals playing the 'Star Spangled Banner,' switching instruments with your fellow chamber partners, or something else, this is our most popular event of the semester, bringing in not just music education students, but Rutgers students at large.",
+        "dates": "12/8/2026",
+        "attendance": "50",
+        "location": "Rehearsal Hall 104",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 5.0,
+          "description": "Flyers for the event"
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Pizza to the 50 or so people attending the event"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 5.0,
+          "description": "Recital programs for the event"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 380,
+        "submission_id": 89818655,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Dictation Event",
+      "total_requested": 115.0,
+      "details": {
+        "description": "Mason Gross' aural skills program is very difficult (its our version of orgo). So, Rutgers NAfME puts on an event each semester to offer more dictation (writing down what notes and chords are played on a piano by ear) practice to music students taking Fundamentals of Aural Skills, Aural Skills I, II, III, IV, or V, and anyone who wants to join in. We invite several peer tutors to help as well.",
+        "dates": "10/15/2026",
+        "attendance": "30",
+        "past_attendance": "30-40",
+        "location": "Marryott Music Building 109",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 5.0,
+          "description": "Flyers"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Pizza"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 10.0,
+          "description": "Staff paper for students to use (two sets each costing $5 on Amazon)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 380,
+        "submission_id": 89818655,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Professional Development Series",
+      "total_requested": 1750.0,
+      "details": {
+        "description": "We bring in speakers, typically working music educators or researchers, to discuss a particular topic within music education. In particular, we strive to cover topics that the Rutgers music education curriculum generally leaves undiscussed, (in the past this has included instrument repair events, how to put on a musical at your school, arranging for marching band, teaching in an urban school district, proper dictation skills, teaching orchestra (given the instrumental curriculum focuses primarily on bands), and more)",
+        "installments": "7",
+        "dates": "9/15/2026, 9/29/2026, 10/13/2026, 10/27/2026, 11/10/2026, 12/1/2026, 12/15/2026",
+        "attendance": "150",
+        "location": "Marryott Music Building 109",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "$100 in pizza (or other food via a Rutgers approved caterer) per event"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1050.0,
+          "description": "Francois Suhr-$150, speaker feeSean Ferguson-$150, speaker feeSophia Ennocenti-$150, speaker feeSungwon Hwang-$150, speaker feeNikhil Bartolomeo-$150, speaker feeLarissa Skinner-$150, speaker feeAnthony Paterno-$150, speaker fee"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 380,
+        "submission_id": 89818655,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

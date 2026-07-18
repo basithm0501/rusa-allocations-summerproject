@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1813",
+    "name": "(Rutgers) E-nable",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "e-NABLE is an online global community of “Digital Humanitarian” volunteers from all over the world who are using their 3D printers to make free and low-cost prosthetic upper limb devices for children and adults in need. The open-source designs created by e-NABLE Volunteers help those who were born missing their fingers and hands or who have lost them due to war, natural disaster, illness or accidents.",
+    "contact_name": "Manish Nyayapati",
+    "contact_position": "Treasurer",
+    "contact_email": "mrn93@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    176
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1150.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Filament for 3D Printer"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Gerlandas Pizza and snacks/drinks for general meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "Pens, Stickers, Shirts"
+        },
+        {
+          "category": "software_website",
+          "amount": 250.0,
+          "description": "Canva Subscription and Solidworks License (unknown value)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 176,
+        "submission_id": 89087670,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Limb Loss Awareness: One-Handed Gingerbread Prosthetics Challenge",
+      "total_requested": 270.0,
+      "details": {
+        "description": "The Limb Loss Awareness Gingerbread Challenge is an interactive, hands-on event where students design and build gingerbread figures with prosthetic-inspired features while using only their non-dominant hand. This activity simulates the challenges faced by individuals with limb differences and encourages participants to think about accessibility, adaptability, and prosthetic design.Through this experience, participants will:Gain awareness of limb loss and accessibility challengesEngage in creative, problem-solving design thinkingDevelop empathy through hands-on simulationParticipate in a fun, social, and collaborative environment",
+        "dates": "12/02/2026",
+        "attendance": "50",
+        "location": "BME 116",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Gingerbread kits, hot chocolate, icing, and candy materials will be provided for participants to build and decorate prosthetic-themed gingerbread figures during the challenge. These materials are essential to the hands-on activity and participation in the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 70.0,
+          "description": "Additional supplies including plates, napkins, gloves, utensils, and structural materials needed for building and supporting the gingerbread designs."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 176,
+        "submission_id": 89087670,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "RU e-NABLE: Prosthetic Design & Impact Series",
+      "total_requested": 1600.0,
+      "details": {
+        "description": "The RU e-NABLE Prosthetic Design & Impact Series is a multi-session, hands-on program focused on educating students about limb loss, prosthetic design, and the role of biomedical engineering in improving accessibility. Through interactive workshops, build sessions, and guest speakers, participants will gain both technical skills (CAD, 3D printing, design iteration) and empathy-driven understanding of the challenges faced by individuals with limb differences. This series aims to:Teach students how to design and assemble low-cost 3D-printed prostheticsPromote awareness of limb loss and accessibility challengesProvide hands-on experience with CAD software and rapid prototypingFoster collaboration and innovation in biomedical engineeringConnect students with professionals in prosthetics and rehabilitation",
+        "installments": "7",
+        "dates": "09/08/2026 09/22/2026 10/06/2026 10/20/2026 11/03/2026 11/17/2026 12/08/2026",
+        "attendance": "200",
+        "location": "BME 116",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "Pizza will be provided for the events, and catering will be provided by Panera for the guest speaker event. Assorted snacks and beverages will be provided for CAD workshops and other events in the series as well."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Napkins/Plates/Cups/Utensils for events"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 176,
+        "submission_id": 89087670,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

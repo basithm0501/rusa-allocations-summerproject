@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "767",
+    "name": "Arab Cultural Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "ACC is a student-run organization that celebrates the richness and diversity of Arab culture through a variety of activities, from lively parties to laid-back charity events. Our club invites people of all backgrounds to learn about and celebrate this beautiful culture's food, music, expression, and way of life. We strive to eliminate any stereotypes about Arabs within communities outside of our own, while tackling the most important issues we face within our culture. Through our social and philanthropic events, we work hard to be positive impact on not only the Arab community, but also the local, regional, and national community and conversation. Follow us on Instagram @accrutgers for up to date information about upcoming events!",
+    "contact_name": "Aly Okasha",
+    "contact_position": "Secretary",
+    "contact_email": "acc.rutgers@gmail.com",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    302
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Room sound, microphones, projectors, and set-up/room charges for multiple events in the MPR on College Ave. Student Center or Trayes Hall in Douglass Student Center.Furthermore, there are similar charges for other rooms such as The Cove in Busch Student Center"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 600.0,
+          "description": "Total cost for decorations for small and big events such as general body meetings or larger scale events."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Advertising on Instagram and Facebook promoting the event"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2000.0,
+          "description": "Pizza from Gerlanda's or chai from Khyber for our fall general body meetings plus snacks was $2000, totaling about $500 spent per each general meeting."
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "extra organizational maintenance based off of events"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 302,
+        "submission_id": 89612441,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Hafla",
+      "total_requested": 17100.0,
+      "details": {
+        "description": "Hafla is a celebration to raise awareness of Arab culture and bridge the gap between various cultures while attempting to reduce cultural misconceptions. Furthermore, we encourage people from different cultures to join us and represent their culture through their clothing and traditions. Guests will be provided with food, music, and entertainment. The goal is to raise more awareness around the culture and create an inclusive community. Hafla typically attracts 300+ people, and we hope to appeal to members from all cultures so Arabs and non-Arabs alike can foster a sense of community in the entire Rutgers student body. This is especially important given that a safe space at Rutgers is crucial for the Arab student body. Furthermore, funding for this program is crucial since we would like the proceeds from ticket sales for the event to beentirely donated to charity.",
+        "dates": "11/13/2026",
+        "attendance": "250",
+        "location": "Trayes Hall",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "Room sound, microphones, projectors, and set-up/room charges for Trayes hall"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Facebook and Instagram advertising for the event"
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "We typically cater from Khorasan and our last invoice for 325 people was around 4000"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Balloons, table cloths, lights, belly dancing scarfs, table centerpieces, flags, cultural decoration"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 6000.0,
+          "description": "DJ: (Bright Loud Entertainment): $2000 Performance: Dalouna Dabke team: $2500"
+        },
+        {
+          "category": "other",
+          "amount": 5700.0,
+          "description": "Photographer/videographer $1500 Henna artists: $500 Local NJ Photobooths and 360 camera: $3000Tanoora Team: 700"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 302,
+        "submission_id": 89612441,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Comedy Show",
+      "total_requested": 25100.0,
+      "details": {
+        "description": "Special Guest Arab comedian performing live audience comedy show for an evening of laughter, community, and purpose at our upcoming comedy show featuring a talented Arab comedian. This event brings people together to celebrate the power of humor as a way to connect across cultures, uplift one another, and create moments of joy during challenging times. Comedy has long been a space where stories, identities, and shared experiences come to life, reminding us that laughter can be both healing and unifying.Beyond entertainment, this event is also an opportunity to give back. All proceeds from the show will support charitable initiatives dedicated to providing relief and resources to communities in need. By attending, guests are not only supporting the arts and Arab creative voices, but also contributing to meaningful efforts that make a positive impact beyond the stage.Forming a welcoming environment where people can gather, enjoy good company, and experience the joy that comes from collective laughter. Whether you come to support the cause, celebrate Arab creativity, or simply take a break and enjoy a night of comedy, your presence helps make this event both memorable and meaningful.Come laugh, connect, and contribute to a cause that reminds us how powerful community can be when we come together with compassion and joy.",
+        "dates": "10/17/2026",
+        "attendance": "450",
+        "past_attendance": "10/16/2026",
+        "location": "Nicholas Music Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 4500.0,
+          "description": "3500 for Rental of Nicholas Music Center + 1000 dollars for equipment for pre-bazaar in courtyard outside the music center before the event"
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Advertising on Instagram and Facebook promoting the event. Money for photographers and videographers day of."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Includes printing of flyers and arab decor"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 20000.0,
+          "description": "Minimum payment for comedian and agency = 10000Comedian usually brings opening act (payment varies)Honorarium for comedian/guest speaker/guest performers = 1000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 302,
+        "submission_id": 89612441,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

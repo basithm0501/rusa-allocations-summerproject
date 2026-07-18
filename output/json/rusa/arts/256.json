@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "256",
+    "name": "Verbal Mayhem",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Verbal Mayhem’s mission is to provide local and national opportunities of poetic performance, artistic growth and competition for Black, Brown and Marginalized students at Rutgers University. Verbal Mayhem is a community already, and would like to continue to ensure this community remains as a vital and lively part of Rutgers.",
+    "contact_name": "Michael Rodriguez",
+    "contact_position": "Co-President",
+    "contact_email": "mr1777@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    266
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "$200 for purchase of a microphone and microphone stand, which we use every week for our general body meetings. We currently have a microphone that is broken and are looking to replace it."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "We purchase, through Consolidus, pens, pins, stickers and t-shirts to give away during Rutgers Day and other promotional events, all branded with the Verbal Mayhem logo."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 266,
+        "submission_id": 89556794,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Jazz and Java",
+      "total_requested": 1150.0,
+      "details": {
+        "description": "Jazz and Java is an open mic event that Verbal Mayhem hosts every semester, usually within the last month. We decorate the Douglass student center based on a previously decided theme, and invite alumni to do special performances. The goal of Jazz and Java is to get people within the Rutgers student body to do open mic poetry alongside a Jazz band, carrying on the legacy of this decades long tradition. Coffee and small refreshments are served.",
+        "dates": "Around late November",
+        "attendance": "50",
+        "location": "Douglass Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Use about $100 to rent the room at the Douglass Student center"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "Purchase coffee, tea and small bakery items, enough for about 100 people, each time we host this event"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 350.0,
+          "description": "We purchase decor from Amazon and dollar stores, which has historically added up to around $300 to $400. We decorate the Douglass student center depending on the theme of the Jazz and Java"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 300.0,
+          "description": "Adisa Terry-Jazz Musician: $100Ansel Mapp-Jazz Musician: $100Colin Duncan-Jazz Musician: $100"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 266,
+        "submission_id": 89556794,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Jazz and Java - Spring Semester",
+      "total_requested": 1150.0,
+      "details": {
+        "description": "We host another Jazz and Java in the spring semester, with the same goals and structure as the one in the fall semester",
+        "dates": "Around mid april",
+        "attendance": "50",
+        "location": "Douglass Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "We use about $100 to rent the room in the Douglass Student Center"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "Purchase coffee, tea and small bakery items, enough for about 50-100 people, each time we host this event"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 350.0,
+          "description": "We purchase decor from Amazon and dollar stores, which has historically added up to around $300 to $400. We decorate the Douglass student center depending on the theme of the Jazz and Java"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 300.0,
+          "description": "Adisa Terry-Jazz Musician: $100 Ansel Mapp-Jazz Musician: $100 Colin Duncan-Jazz Musician: $100"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 266,
+        "submission_id": 89556794,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

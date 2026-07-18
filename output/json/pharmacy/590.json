@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "590",
+    "name": "National Community Pharmacist Association",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "Rutgers NCPA Student Chapter is a diverse organization with the following key pillars, derived from our exceptional committees:1. We are dedicated to fostering young leadership through the trademark NCPA Leadership & Development Program and professional events.2. We advocate for patient care by hosting outreach and community events. 3. We promote independent pharmacy, entrepreneurship, and creativity in the National NCPA Business Plan Competition that takes place every spring semester. 4. We inform members and the pharmacy student body of key legislative events and policies.5. We value innovation and raising funds for our organization through creative fundraisers, such as apparel sales and care grams to grow our organization.6. We connect with and influence the pharmacy student body through engaging posts on social media.",
+    "contact_name": "Abanoub Ghabrous",
+    "contact_position": "Treasurer",
+    "contact_email": "aa2376@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    251
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 644.04,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 150.85,
+          "description": "Organization stickers, Advertising for Blood Drive"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 493.19,
+          "description": "September E-Board and Coordinator DinnerAdvocacy Letter Writing WorkshopNCPA and APhA Policies & TestimoniesFall GIMSpring GIMNovember E-board and Coordinator Meeting For EMSOP Involvment Fair"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 251,
+        "submission_id": 89493998,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall General Interest Meeting",
+      "total_requested": 84.65,
+      "details": {
+        "description": "This event serves as an introduction for Rutgers pharmacy students to learn about the organization and its involvement with the National Community Pharmacists Association. Attendees will be provided with information on the organization’s mission, upcoming events, and opportunities for professional development and engagement in community pharmacy.The meeting will also highlight how students can get involved in NCPA initiatives, including advocacy and networking. This event aims to recruit new members, increase awareness of community pharmacy, and foster early student engagement. Food will be provided to encourage attendance and support an inclusive and welcoming environment.",
+        "dates": "09/23/2025",
+        "attendance": "40",
+        "past_attendance": "40",
+        "location": "Pharmacy Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food",
+          "amount": 84.65,
+          "description": "Food provided for all attendees"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 251,
+        "submission_id": 89493998,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Field of Pharmers",
+      "total_requested": 80.0,
+      "details": {
+        "event description": "Event to educate pharmacy students on different career paths.",
+        "location": "Pharmacy Building",
+        "admission fee": "0",
+        "attendance": "30"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 40.0,
+          "description": "Pizza to Attendees"
+        },
+        {
+          "category": "Other",
+          "amount": 40.0,
+          "description": "Gifts"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 251,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "NCPA Advertistments Across Pharmacy School",
+      "total_requested": 141.0,
+      "details": {
+        "description": "This event is designed to educate Rutgers pharmacy students about the National Community Pharmacists Association and its role in supporting independent pharmacy and patient care. By using these stickers to garner interest, we can engage students in conversation about NCPA's mission.As part of the engagement efforts, org themed stickers will be distributed to promote awareness and encourage student participation. The event aims to foster interest in community pharmacy and provide students with accessible information about how to get involved in NCPA.This program will be open to all Rutgers students and will serve as both an educational and community-building initiative aligned with the organization’s mission.",
+        "installments": "2",
+        "dates": "04/16/2026, 04/17/2026",
+        "attendance": "20",
+        "location": "Pharmacy Building Atrium (New Brunswick)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 141.0,
+          "description": "Stickers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 251,
+        "submission_id": 89493998,
+        "request_slot": 1
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "series event",
+      "name": "E-Board and Coordinator Meeting",
+      "total_requested": 147.18,
+      "details": {
+        "description": "These meetings are held to facilitate executive board and coordinator communication and evaluation of organizational activities. During these sessions, members discuss event logistics, review past events, plan future initiatives, and ensure alignment with the organization’s mission.Food is provided to support extended meeting times and encourage attendance. These meetings are essential for maintaining effective internal operations and ensuring the successful execution of programs and events throughout the semester.",
+        "installments": 2,
+        "dates": "09-12-2025, 11/17/2025",
+        "attendance": "15",
+        "location": "Rutgers Pharmacy Building and Fat Cactus restaurant",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food",
+          "amount": 147.18,
+          "description": "Includes food purchased for both events"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 251,
+        "submission_id": 89493998,
+        "request_slot": 2
+      },
+      "sequence": 5
+    }
+  ]
+}

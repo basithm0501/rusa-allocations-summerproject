@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "265",
+    "name": "American Pharmacists Association -  Academy of Student Pharmacists",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "As the voice of pharmacy, the American Pharmacists Association leads the profession and equips members for their role as the medication expert in team-based, patient-centered care.APhA achieves our Mission by:Advancing pharmacists' optimal roles in team-based, patient-centered care.Providing opportunities for professional development, recognition, differentiation, and leadership.Disseminating timely relevant information and state-of-the-art tools and resources.Raising societal awareness about the role of pharmacists as essential in patient care for optimal medication use.Creating unique opportunities for members to connect and share with peers across practice settings.",
+    "contact_name": "Doyoun Kim",
+    "contact_position": "President",
+    "contact_email": "dk1040@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    394
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "We need supplies for fundraisers, and trifolds that is used to advertise our organization"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 350.0,
+          "description": "We have around 70-80 attendants per general meetings per semester"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "Small branded items are distributed to all attendees at chapter meetings and events to increase engagement of our organization"
+        },
+        {
+          "category": "software_website",
+          "amount": 150.0,
+          "description": "Canva subscription will be used to support the creation of promotional and educational materials for our organization, including flyers, social media graphics, and presentation content. This platform will allow multiple members to collaborate efficiently and maintain consistent, professional-quality designs across all communications."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 394,
+        "submission_id": 89837360,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Career Fair",
+      "total_requested": 560.0,
+      "details": {
+        "description": "The goal of this program is to provide student pharmacists with opportunities for professional development, career exploration, and networking through a collaborative career fair organized by the APhA-ASP Professional Affairs Vice President and committee chairs.This event will connect students with pharmacists, residency representatives, and industry professionals, allowing them to gain insight into various career paths within pharmacy. It also supports students in developing essential skills such as communication, professionalism, and career readiness.This program aligns with our organization’s mission to support the professional growth of student pharmacists and prepare them for successful careers in the evolving field of pharmacy.",
+        "dates": "02/12/2027",
+        "attendance": "80",
+        "location": "Busch Student Center Multipurpose Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 260.0
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Gerlanda's catering for the event."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 394,
+        "submission_id": 89837360,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Patient Care Events",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "The goal of our patient care programs is to improve community health outcomes while developing student pharmacists’ clinical and communication skills through active participation in local initiatives. Our chapter organized and participated in various patient care committees, including Operation Diabetes, Operation Heart, Operation Immunization, Operation Reproductive Health, Operation Substance Use Disorders, and OTC Medicine Safety, as well as chapter-specific initiatives such as Lung Health, Mental Health & Wellness, and Project Pediatrics.Through these events, members provided patient education, promoted disease prevention, and increased awareness of important public health topics within the community. These programs align with our organization’s mission to advance patient care, promote public health, and prepare student pharmacists to become competent and compassionate healthcare professionals.",
+        "installments": 7,
+        "dates": "10/15/2026, 11/10/2026, 12/02/2026, 2/09/2027, 03/11/2027, 04/12/2027, 05/03/2027",
+        "attendance": "200",
+        "past_attendance": "200",
+        "location": "EMSOP",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Food provided to attendants/ speakers"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Supplies needed in preparation for events"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 394,
+        "submission_id": 89837360,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Student Pharmacists Day NYC Today Show Trip",
+      "total_requested": 500.0,
+      "details": {
+        "installments": "No",
+        "location": "New York City Rockefeller Center",
+        "description": "The goal of this trip is to provide APhA-ASP student pharmacists with the opportunity to participate in national-level advocacy and public outreach during Student Pharmacists Day. By attending the Today Show in New York City, students will help raise awareness about the role of pharmacists in healthcare, promote public health initiatives, and represent the profession on a broader platform.This experience aligns with our organization’s mission to advance the profession of pharmacy, develop leadership and advocacy skills, and engage with the community. Participating in this event allows students to actively contribute to increasing visibility of the pharmacy profession while fostering professional identity and teamwork among members.",
+        "attendance": "15",
+        "dates": "10/03/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 500.0,
+          "description": "NJ transit train ticket payment"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 394,
+        "submission_id": 89837360,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

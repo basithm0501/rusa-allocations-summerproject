@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1429",
+    "name": "Drug Information Association (DIA)",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "DIA is the leading global multidisciplinary life science membership association. We drive collaboration in drug, device, and diagnostic development in pursuit of a healthier world. We harness knowledge exchange to solve global problems while advancing science and healthcare.Provide a nurturing environment where students can learn and exchange information about contemporary  drug products and other medical advancements. Serve as a bridge for bringing together students interested in careers in drug and medical information, medical affairs, clinical research, regulatory affairs, value and access and academia with DIA members practicing in these fields.Act as a resource for students interested in learning about career opportunities in drug and medical information, medical affairs, clinical research, and academia.Facilitate and build trusted relationships with and among individuals and organizations that share DIA values.Provide an opportunity for student chapter members to become familiar with the affairs of DIA as well as have representation in its affairs.",
+    "contact_name": "Anirudh Vasanth Krishnan",
+    "contact_position": "President Elect",
+    "contact_email": "av811@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    224
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1169.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 44.0,
+          "description": "HDMI adapter cables to project information on the projector screen. Speaker to amplify volume of speakers and guests who join over zoom."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 80.0,
+          "description": "(40) Pencils and notepads for students to take notes during professional events and to write down networking information about professionals."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 925.0,
+          "description": "Food for : Monthly General member meetings : 50 members attendingQdoba : 200 (supplied once)Gerlandas Pizza (10 boxes) : 250 per event (supplied twice)Total : 700Monthly Eboard Meetings : 10 members attendGerlandas Pizza (3 boxes) : 75 (3x a sem)Total : 225"
+        },
+        {
+          "category": "software_website",
+          "amount": 120.0,
+          "description": "Canva subscription (120 for year subscription)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 224,
+        "submission_id": 89340973,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Internship Panel",
+      "total_requested": 700.0,
+      "details": {
+        "description": "This internship panel features pharmacy interns sharing their experiences, application tips, and advice on securing internships in various pharmacy settings. Attendees will have the opportunity to participate in an open Q&A session to ask questions and gain personalized insights. The event will conclude with time for networking, allowing students to connect with panelists and build professional relationships.",
+        "dates": "11/17/2026",
+        "attendance": "50",
+        "location": "EMSOP",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 550.0,
+          "description": "Qdoba, build-your-own taco/burrito bowl bar for 50 attendees, panelists, and Eboard members. The catering package includes rice, beans, grilled protein options, tortillas or chips, and assorted toppings such as cheese, salsa, sour cream, and guacamole. This style of catering allows guests to customize their meals and is suitable for accommodating dietary preferences. Food will be delivered and set up prior to the event."
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "Panelist Gifts : $25 thank you gift for each panelist member (6 panelists)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 224,
+        "submission_id": 89340973,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Midyear Frightfest",
+      "total_requested": 525.0,
+      "details": {
+        "description": "This panel features pharmacy residents and fellows who will share their experiences pursuing residency and fellowship training, including the steps they took to achieve their positions and the paths that led them there. Panelists will provide feedback and insights on preparation, applications, and career planning. The session will include both planned questions and an open Q&A, allowing attendees to ask additional questions and gain personalized advice. The goal of this event is to educate pharmacy students about residency and fellowship pathways by providing firsthand insights from current residents and fellows, while offering guidance on preparation, applications, and career planning.",
+        "dates": "10/29/2026",
+        "attendance": "60",
+        "past_attendance": "Variety of pharmacy students from all years. Approx 60 total.",
+        "location": "EMSOP",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 375.0,
+          "description": "Gerlandas Pizza (15 boxes $25 each) for 60 attendees, Eboard, and panelists"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "Panelist Gifts (6 panelists)- $25 for each gift as a thank you for coming to the event and for their time and support"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 224,
+        "submission_id": 89340973,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Mentorship Program",
+      "total_requested": 1100.0,
+      "details": {
+        "description": "The Mentorship Program pairs each mentee with an experienced mentor to support their professional and academic development throughout the year. Mentors and mentees meet monthly at scheduled sessions and are encouraged to connect on their own time to build strong professional relationships and develop their professional portfolios. The program includes interactive activities such as mock interview rounds, Pharmacy Jeopardy, resume and CV review sessions, and other professional development workshops. This program is designed to help students strengthen their skills, gain confidence, and prepare for future pharmacy career opportunities.",
+        "installments": 4,
+        "dates": "10/07/2026, 10/28/2026, 11/18/2026, 12/10/2026",
+        "attendance": "40",
+        "location": "EMSOP for every event",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1100.0,
+          "description": "Tigers Sugar bubble tea for 2 events (40 attendees each) : 600Gerlandas Pizza for 2 events (40 attendees and 10 boxes) : 500"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 224,
+        "submission_id": 89340973,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

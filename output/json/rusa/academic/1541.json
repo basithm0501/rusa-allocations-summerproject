@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1541",
+    "name": "BRAIN-Building Research, Advocacy, and Innovation in Neuroscience",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Modern medicine, supported by the advancements in technology and access to health care, has increased life expectancy across the globe and rid the world of the diseases that once threatened human livelihood. However, as we age, the risk of acquiring life-threatening and terminal conditions such as cancer, cardiovascular and neurodegenerative diseases rises. A great deal of attention is given to cancer and cardiovascular disease as they both are not only predominant in our country-as they are the leading causes of death in the US- but both feature visible symptoms to the condition as well as the agonizing pain the patient is endures. The latter, neurodegenerative diseases, shows very few, if any, outward symptoms or signs of pain thereby drawing less attention. Although there are very few physical cues of neurodegenerative and neurological diseases, they are life-altering and often terminal. However, it does not stop at neurodegenerative diseases, there are several categories of virulent diseases and disorders that affect the nervous system, including but not limited to: neurobehavioral disorders, neuroinfectious diseases, neurovascular disorders, neurological trauma, neuro-oncologic diseases, and neuroimmune diseases. Many of these categories of diseases are widely unknown to the general public, which serves as a community health issue as individuals with such complications do not seek medical attention in the early, critical stages of the disease/disorder. We, as BRAIN believe it beneficial, if not necessary, for the Rutgers and New Brunswick community to understand the factors, risks and outlook associated with neurological diseases/disorders. Along with raising awareness on the contemporary issues surrounding neurological diseases and disorders, we seek to raise funds for ongoing research in the field as well as help families who have loved ones suffering from a disease/disorder.",
+    "contact_name": "Christina Regazzi",
+    "contact_position": "Treasurer",
+    "contact_email": "cmr438@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    408
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 900.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Our organization rents different rooms for certain general member meetings, as well as use projectors, HDMI connectors, and TVs provided in student center rooms."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "We cater food, such as pizza from Gerlanda's, for each of our biweekly general member meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "We anticipate to create t-shirts with our organization's logo on them."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 408,
+        "submission_id": 89849384,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Rutgers BRAIN Immersive Field Trip",
+      "total_requested": 400.0,
+      "details": {
+        "installments": "No",
+        "location": "TBD (typically either Philadelphia or NYC)",
+        "description": "Our field trip for the Fall 2026 semester will be to a museum or immersive activity pertaining to neuroscience and the healthcare field. Our past trips include the Franklin Institute and Liberty Science Center. This trip will enhance our members' understanding of topics in neuroscience and research.",
+        "attendance": "20",
+        "dates": "11/06/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 200.0
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 200.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 408,
+        "submission_id": 89849384,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

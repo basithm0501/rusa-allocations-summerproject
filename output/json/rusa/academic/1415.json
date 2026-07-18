@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1415",
+    "name": "Society of Human Resources Management - Undergraduate Chapter",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RU SHRM Undergraduate Chapter is a student organization that reports to the national Society for Human Resource Management. It is managed by an executive board under the guidance of a faculty advisor, and chapter membership is composed of undergraduates who are interested in the field of Human Resources. RU SHRM UG’s mission is to cultivate HRM leaders of the future while developing relationships with other undergraduate students, professors, and HR professionals. Rutgers’ SHRM undergraduate chapter provides growth and development opportunities, as evident by its 2024-2025 Superior Merit Award designation by the national Society for Human Resource Management (SHRM).",
+    "contact_name": "Kavya Upadhyaya",
+    "contact_position": "Treasurer",
+    "contact_email": "ku82@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    63
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2025.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 230.0,
+          "description": "Markers, pens, name tags, and potentially office furniture for the new office."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Canva Plus, Fliers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1720.0,
+          "description": "3 finger sandwich platters= $200 X 4 event = $800 Soda and Beverages = $45 x 4 = $180 Chips and snacks = $20 x 4= $80 Pizza= $220x3= $660"
+        },
+        {
+          "category": "other",
+          "amount": 25.0,
+          "description": "For the Superior Merit Award, a requirement is to contribute $25 from our chapter's fund to a SHRM foundation program to further develop the experience for future SHRM members"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 63,
+        "submission_id": 88424953,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "HR Pathways, Careers, and Experiential Learning",
+      "total_requested": 1780.0,
+      "details": {
+        "description": "The goal of this program is to increase students' professional skills and better prepare them for early careers. The program also has the added benefit of allowing companies to come and recruit students. Students may also have the opportunity to visit workplaces for hands-on learning.",
+        "installments": "5",
+        "dates": "9/9- 12/9",
+        "attendance": "180",
+        "location": "JLB 003",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Canva Plus, Flyers, etc."
+        },
+        {
+          "category": "food",
+          "amount": 1720.0,
+          "description": "3 finger sandwich platters = $200 x 4 Events = $800, Soda and Beverages = $45 x 4 = $180, Chips and Snacks = $20 x 4 = $80, Pizza= $220 x 3 = $660"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 63,
+        "submission_id": 88424953,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

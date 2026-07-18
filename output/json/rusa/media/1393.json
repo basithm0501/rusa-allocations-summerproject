@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1393",
+    "name": "Animation and Illustration Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Animation club teaches every aspect of 2D animation, including character design, storyboarding, storyboard revisions, sound design, and of course, the actual animation process. We spend each year working on and producing an original 2Danimated short film. In Fall semester, we work on story development, character design, and storyboarding. We finish up animation, sound design, and post-production in the spring. The completed short film is then shown at Rutgers Day and various film festivals.",
+    "contact_name": "Melanie Toledo",
+    "contact_position": "Treasurer",
+    "contact_email": "mt1361@scarletmail.rutgers.edu",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    230
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Funds will primarily be used to pay for equipment such as drawing tablets, which can be used by members who do not own a tablet, cannot afford one, or has one that is currently not functioning. We've had an influx of new members who are requesting these, and would like to accommodate the members of our growing club. We also intend to purchase certain supplies such as scissors, paper, and art books, such as the Animator's Survival Guide, which is an extremely beneficial reference book that members can view while at club to gain a better understanding of how to animate certain parts."
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "At the end of the year, we make posters and flyers to advertise the film we've made that year. In addition, we use the rest of the funds to produce stickers and small trinkets people can collect after they finish watching the film, all of which are given freely. We'd like to expand our advertising and make more long-lasting, high-quality banners and posters for club recognizability."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "As we approach the end of the semester, we tend to have more late-night meetings, so we'd like to provide food like pizza and caffeinated drinks for our members to enjoy while working on their animation segments."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 800.0,
+          "description": "We will be making t-shirts with our logo and will be themed around the film we'll be working on throughout the year. We have around 50 active members, and shirts will be given to them along with others who are interested in the club."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 230,
+        "submission_id": 89398406,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "New York Comic Con",
+      "total_requested": 5008.5,
+      "details": {
+        "installments": "No",
+        "location": "Jacob K. Javits Convention Center - 429 11th Ave, New York, NY 10001",
+        "description": "There is a significant overlap in industry skills when it comes to comics and animation, like shot framing, compelling storytelling, and proper marketing for wide appeal. Through this trip, we aim to give the members a better understanding of these aspects of the comics industry in the US, and more. Through workshops and exposure to a multitude of different artists, this will be a valuable educational and bonding experience for our existing and new members, aiding in the further development of our yearly film, and especially in getting newer members to bond outside of the campus environment. In Fall of 2025, we were unable to purchase tickets for Comic Con due to our oversight on its popularity and how quickly they would be sold out, but this year we will purchase them in a timely manner to ensure we can go on this trip.",
+        "attendance": "35",
+        "dates": "10/11/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1158.5,
+          "description": "The festival is held in NYC, so the funds listed here is intended to cover travel. We'll be taking the train in College Avenue, New Brunswick to Penn Station, NYC. From there, we'll be walking to the convention. Round trip tickets are $33.10. If 35 people were to attend, then we'll need about $1,158.50 to cover traveling fees for everyone."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 3150.0,
+          "description": "An admissions ticket is required to enter Comic Con. Last year, the Sunday ticket price was $90. 90 x 35 = $3150"
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "Since the trip will cause us to be off-campus, we'd like to at least cover one meal for our members, be it breakfast or lunch, with $20 for each member. 20 x 35 = $700"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 230,
+        "submission_id": 89398406,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": null,
+      "total_requested": 5008.5,
+      "details": {},
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 1158.5,
+          "description": "The festival is held in NYC, so the funds listed here is intended to cover travel. We'll be taking the train in College Avenue, New Brunswick to Penn Station, NYC. From there, we'll be walking to the convention. Round trip tickets are $33.10. If 35 people were to attend, then we'll need about $1,158.50 to cover traveling fees for everyone."
+        },
+        {
+          "category": "Admission/Registration Fees",
+          "amount": 3150.0,
+          "description": "An admissions ticket is required to enter Comic Con. Last year, the Sunday ticket price was $90. 90 x 35 = $3150"
+        },
+        {
+          "category": "Food",
+          "amount": 700.0,
+          "description": "Since the trip will cause us to be off-campus, we'd like to at least cover one meal for our members, be it breakfast or lunch, with $20 for each member. 20 x 35 = $700"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 230,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 3
+    }
+  ]
+}

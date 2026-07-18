@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1141",
+    "name": "Swing Dance Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Swing Dance Club is a place to learn to swing dance, meet great people and dance off the stress ofschool. This is an inclusive community, geared toward beginners, where you can learn to swingdance with no prior experience.",
+    "contact_name": "Chance Perez",
+    "contact_position": "President",
+    "contact_email": "ruswingclub@gmail.com",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    25
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1250.0,
+          "description": "Room rentals for general meetings & events."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 750.0,
+          "description": "Office supplies for general meetings. Such as pens, notebooks, and posters for club meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1250.0,
+          "description": "Food for catering at certain club meetings, such as first and final lessons, and snacks provided at clubmeetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1250.0,
+          "description": "Swing Dance clubs provides Tshirts, Stickers, cups as well as other merchandise that are given tomembers."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 25,
+        "submission_id": 88273288,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers Intercolligate Lindy Exchange (RILE)",
+      "total_requested": 3900.0,
+      "details": {
+        "description": "It is a swing dance event where everyone can enjoy themselves and dance freely. West Coast Swing is a modernization of Lindy Hop, a style of swing dancing that originated in African American communities in the 1930s and became a national sensation in the early 1940s, and includes various forms of music such as blues, rock, r&b, jazz, and country. As an integral part of American history, Rutgers Swing Dance Club is excited to host the spring fling with the funding received by RUSA and the hard work of our executive board. West coast is will be the highlight of this dance, as a counterpart to our Lindy hop event, RILE, in the spring semester.",
+        "dates": "December 11 2027",
+        "attendance": "30+",
+        "location": "NJC Lounge, Douglass Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "We plan on renting audio and lighting equipment for this event."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "We plan to print posters to advertise the event. As well as producing advertisements on Instagram."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "This event will be catered with vegan, vegetarian, and gluten free options."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "NJC Lounge will be decorated for this event."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2000.0,
+          "description": "Instructor - Brandon Rasmussen - 1000 Photographer - 1000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 25,
+        "submission_id": 88273288,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Flow Friday",
+      "total_requested": 2600.0,
+      "details": {
+        "installments": "no",
+        "location": "Danzik Studio - 240 W 37th St 2nd Floor, New York, NY 10018",
+        "description": "The goal of this event is to visit a popular dance location for West Coast Swing and expose students to a more active community-based dance environment. Flow Friday is open to all skill levels and serves as a fun and unique experience for our students / members.",
+        "attendance": "15",
+        "dates": "10/23/2027"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 450.0,
+          "description": "These fees will cover each event attendee's train ticket from New Brunswick Station to New York Penn Station."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 800.0,
+          "description": "These fees are to be used to fund each trip attendee's ticket for admission to the event Flow Friday."
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "These fees are to be used to purchase meals for our club members prior to the event."
+        },
+        {
+          "category": "other",
+          "amount": 750.0,
+          "description": "Rutgers shirts, stickers, or merchandise to represent our club at this event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 25,
+        "submission_id": 88273288,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

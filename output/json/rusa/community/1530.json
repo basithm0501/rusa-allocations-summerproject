@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1530",
+    "name": "Youth Empowerment Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Youth Empowerment Club is volunteer-oriented with a mission to provide youth in the New Brunswick community the life skills needed to achieve their highest potential. Through the variety of programs offered at our club including, but not limited to tutoring through our Reading Buddies Program and our X-Cite Night events, it is our ultimate goal for youth to become self-sufficient individuals and in turn enhance the lives of those around them. The purpose of bringing our club to life on campus is not only to create awareness of the need for direct service to the local community but also to provide an outlet for students to volunteer where their service will make long lasting, life-transforming changes.",
+    "contact_name": "Riya Desai",
+    "contact_position": "Treasurer",
+    "contact_email": "rmd254@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    72
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 450.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "We have general meetings every Monday from 8-9 pm to work on our Reading Buddies program curriculum, for which we would like to provide pizza for our members."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "We would like to have t-shirts available to hand out to students who come to our table and engage with us as a giveaway during the Fall involvement fair."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 72,
+        "submission_id": 88444777,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "X-Cite Night",
+      "total_requested": 350.0,
+      "details": {
+        "description": "X-Cite Night is a two-hour event where we invite the kids from the New Brunswick area and their families to the library for food, games, activities, and a talent show. This is a great opportunity for our student volunteers and the children to have fun and celebrate all the hard work they have put in during the semester.",
+        "dates": "10/28/2026",
+        "attendance": "15",
+        "location": "New Brunswick Free Public Library",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "We order at least five pizza pies, provide snacks, and beverages to the children attending the event, their families, and our student volunteers."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "We decorate the room to match the theme of X-cite. Previously, we've done a Halloween theme which included balloon ghosts, paper decorations, and fake spider webs for example."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 72,
+        "submission_id": 88444777,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Student Teachers Advancing Readiness (STAR)",
+      "total_requested": 350.0,
+      "details": {
+        "description": "This is an after school program at a local elementary school where members of the Youth Empowerment Club can teach students new skills whether that's basketball, origami, or anything in between!",
+        "dates": "10/5/2026",
+        "attendance": "15",
+        "location": "Greater New Brunswick Charter School",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 350.0,
+          "description": "We need to pay for background checks for our students in order to run the program at the charter school. Each background check is around $35."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 72,
+        "submission_id": 88444777,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Reading Buddies",
+      "total_requested": 300.0,
+      "details": {
+        "description": "Reading Buddies is our program that takes place weekly at the New Brunswick Free Public Library for the local kids to receive one-on-one tutoring with our student volunteers. The volunteers help the kids with their reading comprehension, analysis skills, and do crafts with them.",
+        "installments": 7,
+        "dates": "10/07/2026, 10/14/2026, 10/21/2026, 10/28/2026, 11/04/2026, 11/11/2026, 11/18/2026",
+        "attendance": "70",
+        "location": "New Brunswick Free Public Library",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "We offer each of the kids participating in reading buddies a bag of chips and a bottle of water during our sessions as encouragement for reading."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "To make the theme of the week really come alive for the kids, we do crafts each session that correlate with the theme. For these, we utilize art supplies ranging from colored pencils and markers to stickers, beads, string, and much more."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 72,
+        "submission_id": 88444777,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

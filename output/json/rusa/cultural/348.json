@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "348",
+    "name": "Ukrainian Students Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the Rutgers Ukrainian Students Club shall be to promote Ukrainian cultural awareness among the Rutgers University community; engage in Ukrainian Cultural activities; promote the Ukrainian language and to build camaraderie amongst its members; and to maintain a link between itself and other Ukrainian organizations",
+    "contact_name": "Mariya Dunda",
+    "contact_position": "Treasurer",
+    "contact_email": "mmd313@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    83
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 561.82,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 199.5,
+          "description": "For room rental within the student center; past semester we were charged $87, and $56.25 dollars for a projector system as our meetings usually include visual aids (power points). Will host at least 3 meetings with a projector"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "supplies like posters, paper, paint for club meetings"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 212.32,
+          "description": "($18.25*2) + ($21.25*2)=79 - Catered Pizza from Gerlanda's; drinks (Coke Products): ($2.79*4)=11.16This food will be hosted twice for the semester Additionally, chips will be purchased: 16 x 2 = 32 32+180.32"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 50.0,
+          "description": "Giveaways for club fair; give out Ukrainian candy/sweets"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 83,
+        "submission_id": 88498310,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Holodomor Speaker Event",
+      "total_requested": 197.16,
+      "details": {
+        "description": "Goal is to inform students about the historical background/impact of the Holodomor that happened in Ukraine in 1932-1933. The speaker event will also spread awarness of the events of Holodomor within the club members.",
+        "dates": "estimated: 11/27/2026",
+        "attendance": "15",
+        "location": "Livingston Board Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 70.0,
+          "description": "Projector Cost"
+        },
+        {
+          "category": "food",
+          "amount": 27.16,
+          "description": "Dinks and Snacks will be offered 16+ 11.16"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 100.0,
+          "description": "Dr. Michael Andrec : $100; The contracted speaker asked for the payment to be made in the form of a donation to the Ukrainian History and Education Center (classified as 501c(3) status by IRS)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 83,
+        "submission_id": 88498310,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Visit to the St. Andrew Cemetery",
+      "total_requested": 200.0,
+      "details": {
+        "installments": "no",
+        "location": "280 Main St, South Bound Brook, NJ 08880",
+        "description": "To educate the club on influential historical/cultural Ukrainians who are buried at the cemetery.",
+        "attendance": 15,
+        "dates": "10/29/26"
+      },
+      "line_items": [
+        {
+          "category": "admission_registration_fees",
+          "amount": 200.0,
+          "description": "Fee for the Cemetery tour"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 83,
+        "submission_id": 88498310,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

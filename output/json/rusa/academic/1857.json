@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1857",
+    "name": "Pre-Physician Assistant Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Pre-PA club is intended to guide students who are interested in the Physician Assistant profession. We cover everything from how to obtain proper clinical/healthcare hours for PA school applications to the daily life of PAs in different specialties.",
+    "contact_name": "Raymond Lin",
+    "contact_position": "President",
+    "contact_email": "rl983@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    133
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Room, screen, projector, adapter"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Pizza and drinks for end of semester meeting, snacks for Rutgers 3+3 PA Panel meeting to promote engagement and comfort among members."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "T-shirts to promote club community and support"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 133,
+        "submission_id": 88866843,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Vision Board Meeting",
+      "total_requested": 300.0,
+      "details": {
+        "description": "We will host a collaborative meeting where members can work together and create a vision board for their Pre-PA journey. We will create templates with sections for prerequisites to complete, patient care, shadowing, and volunteer hours to earn, PA programs of interest, etc. We will provide paper, pens, markers, tape, scissors, etc. needed to complete the vision boards. This will be an interactive meeting where members can work together and gain perspective from one another.",
+        "dates": "10/27/26",
+        "attendance": "30",
+        "location": "TBD",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Includes the charge to rent a room in one of the student centers as well as the charge for a projector."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "We will get boba for the meeting to increase engagement for the interactive meeting."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Poster boards, markers, pens, tape, glue for the making of the vision boards."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 133,
+        "submission_id": 88866843,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Personal Statement Workshop and Editing",
+      "total_requested": 200.0,
+      "details": {
+        "description": "We will hold a meeting going over the basics of a PA school personal statement and how to make yours perfect for admissions committees. We will show examples and offer editing if members want to bring their drafts to the meeting. We will invite a speaker who works with PA students and helps edit personal statements.",
+        "dates": "11/10/26",
+        "attendance": "25",
+        "location": "TBD",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Room rental charge, projector equipment"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Chips and drinks to promote engagement and community."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 133,
+        "submission_id": 88866843,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pumpkin Painting and Open Q&A",
+      "total_requested": 230.0,
+      "details": {
+        "description": "To welcome members back into the semester and help members meet each other, we will host a meeting where members can paint pumpkins together. E-board members will be available throughout the meeting to answer any questions members may have. E-board members will include some who have already applied to PA school and completed multiple prerequisites and will be available to answer any questions.",
+        "dates": "10/30/26",
+        "attendance": "40",
+        "past_attendance": "40",
+        "location": "TBD",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 80.0,
+          "description": "Room rental charge"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Pumpkins, paint, paintbrushes"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 133,
+        "submission_id": 88866843,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

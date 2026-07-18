@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2089",
+    "name": "American Railway Engineering and Maintenance-of-Way Association (AREMA Rutgers Student Chapter)",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The purpose of this Chapter shall be to promote the advancement of railway related engineering by fostering the close association of students with the railway engineering profession and AREMA; to acquaint students with topics of interest in railway engineering through the medium of competent speakers and of Chapter-sponsored trips; to foster the development of professional spirit, to promote common interests among students and to encourage the enhancement and optimization of facilities for railway engineering study.",
+    "contact_name": "Haseeb Rehman",
+    "contact_position": "President",
+    "contact_email": "hsr37@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    284
+  ],
+  "requests": [
+    {
+      "request_type": "capital",
+      "name": "Portable Railroad Exhibitions",
+      "total_requested": 3000.0,
+      "details": {
+        "project description": "This project develops a suite of high-impact, reusable demonstration assets for outreach and showcase events, including club fairs, open houses, conferences, and Rutgers Day. The core deliverables include a model train display designed to illustrate rail operations and infrastructure concepts, alongside advanced AI-enabled demonstration systems showcasing cutting-edge research from the Rutgers Rail and Transit Lab. These displays are intended to provide clear, visual, and interactive representations of real-world rail challenges and solutions, enabling effective engagement with students, industry partners, and the public. All components are selected for durability and modularity to support repeated use, iterative improvement, and expansion across future events. By investing upfront in a well-designed prototype, future costs are reduced through reuse rather than repeated one-off purchases for each event.",
+        "active member count": "4",
+        "stage (new build, iteration, maintenance, etc.)": "New build / early-stage prototype development",
+        "expected outcome (competition, prototype, research, etc)": "Working prototypes and live demonstrations for public showcase; foundational systems that can support future research, outreach, and iterative development",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 2800.0,
+          "description": "Funds will be used for model train components, track systems, control electronics, sensors, and AI demonstration hardware, including computer systems, cameras, and processing units. Purchases are selected to balance cost and reusability, prioritizing modular components that can support multiple future projects and demonstrations."
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 200.0,
+          "description": "Multimeter will be purchased to build the equipment safely."
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 0.0,
+          "description": "No significant safety-related purchases required beyond standard existing lab provisions."
+        },
+        {
+          "category": "maintenance & repairs",
+          "amount": 0.0,
+          "description": "Not applicable for initial build phase."
+        },
+        {
+          "category": "external services",
+          "amount": 0.0,
+          "description": "No external services required; all development performed in-house."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 284,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers Rail Day",
+      "total_requested": 3600.0,
+      "details": {
+        "description": "Rutgers Rail Day is an emerging forum that brings together students and industry leaders to align real-world rail industry needs with ongoing research and innovation. The event features project showcases, demonstrations, and discussions led by the Rutgers Rail and Transit Lab, creating a direct exchange between practitioners and researchers. It also serves to elevate Rutgers’ visibility in the rail and transit space, positioning it as a hub for applied research and industry collaboration, with the potential to grow into a more formal conference over time.",
+        "dates": "12/01/2026",
+        "attendance": "50",
+        "location": "Rutgers Busch Student Center - Campus",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 900.0,
+          "description": "Costs minimized by using Rutgers-owned spaces and existing A/V infrastructure. External venue rental is avoided; only minimal fees are included in case of extended hours or specialized equipment needs."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Primarily digital outreach (email lists, social media, partner organizations) to reduce cost. Limited printing of essential posters/flyers only, including banners for the event itself"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Restricted to essential items (name tags, minimal signage). Materials kept simple, with preference for digital distribution over printed handouts."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 500.0,
+          "description": "Minimized by inviting industry speakers to participate voluntarily. Only modest honoraria included if necessary."
+        },
+        {
+          "category": "other",
+          "amount": 250.0,
+          "description": "Small contingency for unforeseen expenses or minor reimbursements,"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 284,
+        "submission_id": 89601317,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Industry Series",
+      "total_requested": 800.0,
+      "details": {
+        "event description": "Thrice a semester, AREMA will host industry speakers to lecture on topics relating to the industry and technical knowledge. These speaker events will be larger in scale than a normal general meeting but smaller than our annual Rail Day event.",
+        "Number of installments": "3",
+        "location": "Fiber Optics Lecture Hall",
+        "admission fee": "0",
+        "attendance": "30",
+        "Dates": "9/23, 10/20, 11/18"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 600.0,
+          "description": "$200 per room booking*3 sessions"
+        },
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "2 Large and 1 small appetizer platters from Gerlanda's"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 284,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Local Museum & Railroad Attractions Series",
+      "total_requested": 2080.0,
+      "details": {
+        "installments": "6",
+        "location": "Varies - NY/NJ Region",
+        "description": "This series of trips involves visits to local museums, historical sites, and organizations focused on railroads, transit systems, and model engineering. Planned destinations include the New York Society of Model Engineers (NYSME), the New York Transit Museum, the New Jersey Live Steamers, and guided visits to local railroad stations and infrastructure. Additional similar sites may be included as opportunities arise. Participants will observe historical and modern transit systems, explore model engineering practices, and engage with exhibits and practitioners in the field. The series is intended to provide exposure to transportation systems, mechanical and electrical engineering concepts, and real-world infrastructure. These visits support academic enrichment, career exploration, and a practical understanding of rail and transit operations through both hands-on and observational learning experiences.",
+        "attendance": "4",
+        "dates": "09/19/2026, 10/03/2026, 10/17/2026, 10/31/2026, 11/07/2026, 11/21/2026"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Posters & Signup Materials"
+        },
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1400.0,
+          "description": "Aggregate travel costs across the full series, including transit fares, parking, and tolls."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 230.0,
+          "description": "NYTM museum tickets at $15 per person, NYSME tickets at $8 per person."
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "4 events with meals at $10 per meal per person"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 284,
+        "submission_id": 89601317,
+        "request_slot": 2
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "trip",
+      "name": "Local Museum & Railroad Attractions Series",
+      "total_requested": 2080.0,
+      "details": {
+        "Description of Trip": "This series of trips involves visits to local museums, historical sites, and organizations focused on railroads, transit systems, and model engineering. Planned destinations include the New York Society of Model Engineers (NYSME), the New York Transit Museum, the New Jersey Live Steamers, and guided visits to local railroad stations and infrastructure. Additional similar sites may be included as opportunities arise. Participants will observe historical and modern transit systems, explore model engineering practices, and engage with exhibits and practitioners in the field. The series is intended to provide exposure to transportation systems, mechanical and electrical engineering concepts, and real-world infrastructure. These visits support academic enrichment, career exploration, and a practical understanding of rail and transit operations through both hands-on and observational learning experiences.",
+        "Number of installments (1 if it is not a series)": "6",
+        "Location": "Varies - NY/NJ Region",
+        "Date(s)": "6/2026 - 12/2026",
+        "Attendance": "10"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 50.0,
+          "description": "Posters & Signup Materials"
+        },
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 1400.0,
+          "description": "Aggregate travel costs across the full series, including transit fares, parking, and tolls."
+        },
+        {
+          "category": "Admission/Registration Fees",
+          "amount": 230.0,
+          "description": "NYTM museum tickets at $15 per person, NYSME tickets at $8 per person."
+        },
+        {
+          "category": "Food",
+          "amount": 400.0,
+          "description": "4 events with meals at $10 per meal per person"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 284,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "AREMA Annual Conference 2026",
+      "total_requested": 6160.0,
+      "details": {
+        "installments": "No",
+        "location": "Kansas City, MO",
+        "description": "The AREMA 2026 Annual Conference & Expo is the premier professional development and educational event for the railway industry, focusing on technical innovation and career advancement. The conference’s primary goal is to educate attendees on cutting-edge technologies and best practices, specifically regarding automation, artificial intelligence, and new emergency response methods.As an official Student Chapter of the national AREMA organization, attending this national event is uniquely critical to our mission. Our group serves to bridge the gap between academic research and industry practice; this conference provides the direct, essential link to our parent organization’s experts, vendors, and professional resources. By participating in specialized technical presentations and the Young Professionals networking events held from September 13-15, our members will gain first-hand insights into industry trends and can earn up to 12 Professional Development Hours.This request supports participation in a professional event outside the university that is directly relevant to our organization's mission. The experience will allow our members to collaborate with industry peers, explore innovative solutions at the Expo, and bring back vital knowledge to our chapter. Securing this budget ensures our chapter maintains its active standing within the national AREMA community while preparing our members for future careers in railway engineering.",
+        "attendance": 6,
+        "dates": "09/13/2026, 09/14/2026, 09/15/2026, 09/16/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 2900.0,
+          "description": "Air Tickets: $2400 in total on a round-trip between New York and Kansas City. $400 per person.Car Rental: $300 for 4-day car rental at Kansas City AirportTrain: $180 for round trip NJ Transit between New Brunswick and EWR Airport"
+        },
+        {
+          "category": "parking",
+          "amount": 120.0,
+          "description": "$30 for one-day parking at the hotel"
+        },
+        {
+          "category": "food",
+          "amount": 720.0,
+          "description": "$30 for dinner per person. Breakfast and Lunch is for free. $30 x 4 days x 6 people = $720"
+        },
+        {
+          "category": "lodging",
+          "amount": 2420.0,
+          "description": "3 rooms for 3 nights at the hotel next to the conference center."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 284,
+        "submission_id": 89601317,
+        "request_slot": 3
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "TransportationCamp NYC",
+      "total_requested": 675.0,
+      "details": {
+        "Description of Competition/Conference": "TransportationCamp is an unconference - every session is planned, proposed, and led by attendees like you. It's the perfect opportunity to share your transportation passion with a diverse gathering of individuals from our multidisciplinary industry. TransportationCamp welcomes all attendees, whether you're a planner, software developer, engineer, student, transportation professional, community member, policymaker, or just excited about mobility!",
+        "Location": "New York City",
+        "Date(s)": "2026-10-01 00:00:00",
+        "Attendance": 10
+      },
+      "line_items": [
+        {
+          "category": "Transportation **Per Trip if Series",
+          "amount": 375.0,
+          "description": "Most students typically ride NJT+Subway there at a round-trip cost of $30 per person * 10 people = 300. However, we have historically had one student use their personal vehicle, which costs about $75 for mileage/tolls, in which case they may carpool and reduce public transit costs. $375 offers us transportation flexibility."
+        },
+        {
+          "category": "Parking **Per Trip if Series",
+          "amount": 50.0,
+          "description": "Cost of parking for 1 car for 1 day in NYC"
+        },
+        {
+          "category": "Food **Per Trip if Series",
+          "amount": 200.0,
+          "description": "TransportationCamp is an all day event; lunch is covered but students typically eat a group meal afterwards as the event ends late."
+        },
+        {
+          "category": "Lodging",
+          "amount": 0.0,
+          "description": "Local event, no lodging needed."
+        },
+        {
+          "category": "Registration Fees",
+          "amount": 50.0,
+          "description": "Typical student tickets are $5 per person."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 284,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 7
+    }
+  ]
+}

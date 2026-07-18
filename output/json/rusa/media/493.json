@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "493",
+    "name": "Rutgers Review (The)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Founded in 1982 as a weekly newspaper for Rutgers College, The Rutgers Review is committed to providing the Rutgers and New Brunswick communities with a semesterly arts and opinions magazine and thriving columnist program, featuring news (both fictional and factual) and opinions of an entertaining, informative, and/or stylistically experimental nature.",
+    "contact_name": "Amber Safeer",
+    "contact_position": "President",
+    "contact_email": "amber.safeer@rutgers.edu",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    20
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1185.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 700.0,
+          "description": "We run 14 meetings every semester, with each meeting averaging 20-30 attendees . We intend to provide snacks/beverages at most of our meetings and cater some of our more involved events, like Friendsgiving and our Launch Party."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "For 200 Rutgers Review branded stickers."
+        },
+        {
+          "category": "software_website",
+          "amount": 385.0,
+          "description": "$35 is to keep our domain, TheRutgersReview.org. $205 is to help build and maintain our website, which hosts our columnist program, our magazines, and information about our events. $145 is for a Canva Pro subscription, so that we have more flexibility in designing our magazine."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 20,
+        "submission_id": 88271328,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Rutgers Review Fall 2026 Trip",
+      "total_requested": 2559.0,
+      "details": {
+        "installments": "No",
+        "location": "McCarter Theater in Princeton",
+        "description": "Members will have the opportunity to immerse themselves in the arts and culture of Princeton via a tour through the art museum and watching the stage production \"A Beat of Our Own\" at McCarter Theater. If time permits, we may also visit the book store to buy and discuss literary works, or head to an art market to engage with the local artisans of the area. Ideally, watching the production at the Theater will fuel a collaborative article to be written in our magazine.",
+        "attendance": "30",
+        "dates": "10/17/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 549.0,
+          "description": "Each round-trip adult NJ Transit ticket from New Brunswick to Princeton is $18.30. For 30 individuals, that is $549."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 2010.0,
+          "description": "Admission to the McCarter show is $67 per person. With 30 individuals (20 eboard members + 10 general members), that is $2010 total."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 20,
+        "submission_id": 88271328,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "publication",
+      "name": "The Rutgers Review",
+      "total_requested": 1868.75,
+      "details": {
+        "description": "The Rutgers Review has been a vital platform for arts, culture, and creative expression at Rutgers since 1982. Our semesterly magazine is dedicated to sharing thought-provoking journalism, experimental writing, and visually compelling art, and we strive to engage and inspire Rutgers and the New Brunswick communities. To further our impact, we require high-quality print editions of our magazine to distribute across campus.",
+        "publication_type": "Magazine",
+        "magazine_journal_number_of_issues": 1,
+        "magazine_journal_copies_per_issue": 125,
+        "magazine_journal_pages_per_issue": 12000,
+        "magazine_journal_cost_per_page": 0.15,
+        "magazine_journal_cost_per_issue": 1800
+      },
+      "line_items": [
+        {
+          "category": "magazine_journal_printing",
+          "amount": 1800.0
+        },
+        {
+          "category": "magazine_journal_delivery",
+          "amount": 68.75
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 20,
+        "submission_id": 88271328,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

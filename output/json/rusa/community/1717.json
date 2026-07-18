@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1717",
+    "name": "Healthy Kids of New Brunswick",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Healthy Kids of New Brunswick is an organization that aims to promote health and wellness to youth in New Brunswick. We believe that education and volunteerism are powerful avenues for promoting awareness and fostering healthy lifestyles in this community. Weekly, we volunteer to provide students with educational materials and activities on nutrition, mental/emotional wellness, hygiene, and physical fitness. By developing our own lessons and collaborating with other Rutgers organizations, we can educate and engage the children we work with. This year, the club continued to volunteer weekly at Lincoln Elementary School and began volunteering biweekly with the Salvation Army of New Brunswick during the spring semester. During our biweekly general meetings, we have activities focused on building community among volunteers, providing a space for students to destress between exams, and fostering discussions about health among members.",
+    "contact_name": "Jaelyn Velasquez",
+    "contact_position": "President",
+    "contact_email": "jrv113@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    201
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "markers, pencils, construction paper, art supplies (paint, individual kits, tote bags, t-shirts), tape, scissors, glitter, stickers, notebooks, balloons, paper plates, straws"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "fliers (paid promotion through LinkedIn and Instagram), 7 general meetings a semester ($70 allocated for advertising each meeting)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "pizza for each meeting is about $100, allocate extra for Panera catered meeting (about $300)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "stress balls, Healthy Kids merchandise (crewnecks, T-shirts, etc.)"
+        },
+        {
+          "category": "software_website",
+          "amount": 500.0,
+          "description": "domain fees ($20 a month for 5 months), web design and upkeep fees ($400)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 201,
+        "submission_id": 89234740,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Yoga Night Event",
+      "total_requested": 1200.0,
+      "details": {
+        "description": "Host a relaxing event for general members during the midterms period, with a yoga instructor leading us through a yoga program and a meditation at the end. We promote wellness amongst students on campus, showing them, through movement, ways they can prioritize self-care and mindfulness during their stressful exam periods. These events also help us promote a sense of community among general members, as they connect during this session through yoga and over food afterward.",
+        "dates": "10/20/2026",
+        "attendance": "30",
+        "past_attendance": "30",
+        "location": "College Avenue Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "fliers (paid promotion through LinkedIn and Instagram)"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "about 20 students, provide pizza and/or Panera catering for members after yoga program"
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "Yoga Instructor Fee through Rutgers recreational services"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 201,
+        "submission_id": 89234740,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Salvation Army of New Brunswick Volunteering",
+      "total_requested": 700.0,
+      "details": {
+        "event description": "Engage with other community youth organizations in New Brunswick by volunteering with the Salvation Army of New Brunswick afterschool program students. Educate students about MyPlate through engagign activities and play.",
+        "location": "The Salvation Army of New Brunswick",
+        "admission fee": "0",
+        "attendance": "20"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 200.0,
+          "description": "paid promotion through LinkedIn and Instagram"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 500.0,
+          "description": "toy food, paper plates, art supplies, educational print outs"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 201,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Lincoln Elementary School Weekly Volunteering",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "Weekly, we volunteer to provide students with educational materials and hands-on activities on nutrition, mental/emotional wellness, hygiene, and physical fitness. By developing our own lessons and collaborating with other Rutgers organizations, we can educate and engage the children we work with. This year, the club continued to volunteer weekly at Lincoln Elementary School and began volunteering biweekly with the Salvation Army of New Brunswick during the spring semester.",
+        "installments": 7,
+        "dates": "10/09/2026, 10/16/2026, 10/23/2026, 10/30/2026, 11/06/2026, 11/13/2026, 11/20/2026",
+        "attendance": "150",
+        "location": "Lincoln Elementary School",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "fliers (paid promotion through LinkedIn and Instagram), 7 volunteering sessions a semester ($70 allocated for advertising each meeting)"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "snacks for students (pre-packged food), pizza and/or Panera for volunteers prior to volunteering session, 50 kids every volunteering session, 15-20 volunteers per session"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "markers, pencils, construction paper, art supplies (paint, individual kits, tote bags, t-shirts), tape, scissors, glitter, stickers, notebooks, balloons, paper plates, straws, fidget toys, gym equipment (pinnies, cones, balls)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 201,
+        "submission_id": 89234740,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

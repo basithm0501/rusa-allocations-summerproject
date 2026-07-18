@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2000",
+    "name": "Aviation Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Aviation Club aims to provide a forum for students to discuss aviation-related topics with their peers. The organization will explore various opportunities, network with industry representatives, and encourage students to engage with the diverse world of aviation. You don't have to be a pilot or have any knowledge about the aviation industry - this is the place to learn more!",
+    "contact_name": "Jeffrey Tan",
+    "contact_position": "President",
+    "contact_email": "jt1185@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    233
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Room rental, projector, sound equipment"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Pizza, drinks, snacks"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 300.0,
+          "description": "T-shirts, water bottles, pens"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 233,
+        "submission_id": 89414937,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Guest Speaker Event",
+      "total_requested": 600.0,
+      "details": {
+        "description": "Networking with industry representatives to learn more about the aviation field and opportunities within it, offering ways for students to get involved in the diverse world of aviation.",
+        "dates": "09/24/2026",
+        "attendance": "30",
+        "location": "BSC 115",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Projector, television, sound equipment"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Pizza, drinks, snacks"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 200.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 233,
+        "submission_id": 89414937,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Trivia Night",
+      "total_requested": 400.0,
+      "details": {
+        "description": "Improve your knowledge of various aviation skills and information, which can be applied to the real world.",
+        "dates": "10/29/2026",
+        "attendance": "30",
+        "location": "BSC 115",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Projector, television, whiteboard markers"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Pizza, drinks, snacks"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 233,
+        "submission_id": 89414937,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Presentation Night",
+      "total_requested": 400.0,
+      "details": {
+        "description": "Learn more about the aviation industry while honing your communication skills by working in small groups to develop and present a pitch given a predetermined prompt. Demonstrate your creativity and teamwork in an interactive setting!",
+        "dates": "12/03/2026",
+        "attendance": "30",
+        "location": "BSC 115",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Projector, television, sound equipment"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Pizza, drinks, snacks"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 233,
+        "submission_id": 89414937,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

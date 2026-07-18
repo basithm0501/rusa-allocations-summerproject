@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2287",
+    "name": "Synapse",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Synapse is a student-led chapter of Synapse National dedicated to supporting individuals with brain injuries and preparing future leaders in brain injury care. The organization’s mission is two-fold: to provide social support for individuals with brain injuries and to educate, equip, and inspire the next generation of clinicians, researchers, and advocates.Guided by the core values of community, compassion, and education, Synapse emphasizes the importance of meaningful connection in promoting healing and growth. The organization addresses the isolation often experienced by individuals with brain injuries through structured programming, including peer support groups, a Buddy Program, and educational events.Rooted in service learning, Rutgers Synapse engages students in direct community involvement, encouraging reflection on the challenges individuals with brain injuries face. This experiential approach fosters a deeper understanding of patient-centered care and promotes the development of informed, empathetic professionals.The chapter also participates in national initiatives such as the Future Leaders in Brain Injury Conference, offering students educational resources and professional development opportunities to further their commitment to advancing care for individuals with brain injuries.",
+    "contact_name": "Amrita Zama",
+    "contact_position": "President",
+    "contact_email": "rutgerssynapse@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    111
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Guest Speakers: neurologists, occupational therapists, and counselors / Career Panel",
+      "total_requested": 365.5,
+      "details": {
+        "description": "Hear from a panel of professionals—including neurologists, occupational therapists, and counselors—who work directly with individuals affected by brain injuries. Speakers will share insights into their career paths, day-to-day work, and the impact they make in supporting patients and their families. This session offers students a valuable opportunity to learn about diverse career options in healthcare, ask questions, and gain inspiration from experienced professionals in the field.",
+        "dates": "10/6/26",
+        "attendance": "50",
+        "location": "ABW 1150A",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "1 projectors total for 1 guest speaker talks (1 x $200 = $200)"
+        },
+        {
+          "category": "food",
+          "amount": 115.5,
+          "description": "6 pizzas for each guest speaker event (50 people) (each pizza has 8 slices) (19.25 from Gerlanda's x 6 total pizzas = $115.50)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "4 packs of water each guest speaker event (50 people) (pack of 24) ($7.00 x 4 packs of water = $28)1 pack of paper plates for each guest speaker event (50 people) ($10 x 1 packs of paper plates = $10)1 packs of red solo cups for drinks for each guest speaker event (50 people) ($12 x 1 packs = $12)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 111,
+        "submission_id": 88665896,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "General Interest Meeting",
+      "total_requested": 1096.5,
+      "details": {
+        "description": "Host a general interest meeting to introduce students to RU Synapse, highlight our programs and initiatives, and inspire them to get involved in supporting the brain injury community.",
+        "dates": "10/6/26, 11/2/26, 12/7/26",
+        "attendance": "50",
+        "past_attendance": "50",
+        "location": "ABW 1150A",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "3 projectors total for 3 guest speaker talks (3 x $200 = $600)"
+        },
+        {
+          "category": "food",
+          "amount": 346.5,
+          "description": "6 pizzas for each guest speaker event (50 people) (each pizza has 8 slices) (19.25 from Gerlanda's x 18 total pizzas = $346.5)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "4 packs of water each guest speaker event (50 people) (pack of 24) ($7.00 x 12 packs of water = $84)1 pack of paper plates for each guest speaker event (50 people) ($10 x 3 packs of paper plates = $30)1 pack of red solo cups for drinks for each guest speaker event (50 people) ($12 x 3 packs = $36)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 111,
+        "submission_id": 88665896,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "RU Synapse Journal Club Researcher Guest Talk",
+      "total_requested": 731.0,
+      "details": {
+        "description": "RU Synapse Journal Club brings together researchers exploring breakthroughs in brain injury research and interested students. During these sessions, researchers present slideshows to explain their work and engage in Q&A discussions with journalists. This open dialogue fosters stronger connections between students and researchers, encourages collaboration, and future involvement in brain injury research.",
+        "installments": "2",
+        "dates": "10/20/2026, 11/24/2026",
+        "attendance": "50",
+        "location": "Academic Building West 1150A",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "2 projectors total for 2 guest speaker talks (2 x $200 = $400)"
+        },
+        {
+          "category": "food",
+          "amount": 331.0,
+          "description": "2 guest speaker talks:6 pizzas for each guest speaker event (50 people) (each pizza has 8 slices) (19.25 from Gerlanda's x 12 total pizzas = $231)4 packs of water each guest speaker event (50 people) (pack of 24) ($7.00 x 8 packs of water = $56)1 pack of paper plates for each guest speaker event (50 people) ($10 x 2 packs of paper plates = $20)1 packs of red solo cups for drinks for each guest speaker event (50 people) ($12 x 2 packs = $24)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 111,
+        "submission_id": 88665896,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1585",
+    "name": "Packaging Engineering Club",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "Our mission is to connect packaging engineering students with real-world opportunities, events, and workshops that build skills, spark creativity, and prepare them for success in the industry.",
+    "contact_name": "Layla Mourisseau",
+    "contact_position": "President",
+    "contact_email": "lam600@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    106
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "General Meetings usually host at least 40 people and most often 50Catered food such as Gerland's, Chick-fil-A, General meetings occur once a week"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "Rutgers Packaging t-shirts, pens are given away 3 times a semester to members who consistently show up to general and themed club meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 106,
+        "submission_id": 88639197,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Paint and Sip",
+      "total_requested": 800.0,
+      "details": {
+        "description": "The Paint & Sip Social is an interactive, student-centered event designed to bring participants together through creativity, relaxation, and community building. Attendees are guided step-by-step in creating their own painting while enjoying light refreshments in a fun and welcoming environment—no prior artistic experience required. Occasionally meant to be a space where department heads paint with club members.",
+        "dates": "4/16/26",
+        "attendance": "15",
+        "location": "Core 401",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Food typically catered from Gerlanda's, Taco Bell, Olive Garden ( when department head attend)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Art Supply Paint Kits Paint by Number KitsPaint Brushes KitsCanvasesTapeStaplersScissors PaperCardboardplastic covers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 106,
+        "submission_id": 88639197,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Packaging Pals",
+      "total_requested": 1900.0,
+      "details": {
+        "description": "PackPals is a student-centered mentorship initiative designed to connect upperclassmen with incoming students within the same academic major. Through this program, experienced students serve as mentors, offering guidance, insight, and support to help new students successfully navigate their academic and professional journeys.Mentors provide valuable advice on coursework, time management, internships, and career pathways, while also sharing personal experiences and strategies for success within the major. Mentees benefit from a supportive, approachable resource who can help ease the transition into college life and foster a sense of belonging within the academic community.",
+        "installments": "6",
+        "dates": "1/30/26;2/12/26;2/25/26;3/10/26;3/26/26;4/9/26",
+        "attendance": "30",
+        "location": "Core 401",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1800.0,
+          "description": "6 events times 30 people times ~$10/person is 1800; Catering locations include: Gerlanda's, Chick-fil-A, Taco BellVegan and vegetarian options provided"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Eboard members create origami as decor"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 106,
+        "submission_id": 88639197,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

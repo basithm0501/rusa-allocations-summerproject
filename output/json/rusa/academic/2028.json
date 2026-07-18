@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2028",
+    "name": "Minority Men in Medicine",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to provide an academic and social supportnetwork to increase the number of underrepresented minority men from Rutgers Universitymatriculating into medical school and other health professions.Rationale: A report by the Association of American Medical Colleges (AAMC, 2016)indicates an alarming trend in the numbers of minority men applying to and matriculatinginto medical schools. In 2014, there were less Black/African American men applying tomedical school than in 1978, and the latest numbers indicate that Black/African Americanand Latino men represent only 2% and 3% respectively, of all medical school matriculantsfor the 2019-2020 application cycle (AAMC, 2020). The underrepresentation of minoritymen applying/matriculating to medical school will continue unless efforts are made at everylevel to address the problem. Research suggests that increasing physician diversity isassociated with improving access to care for patients of low income, racial and ethnicminority groups, and non-English speaking patients, thus addressing the issue of healthcare disparities among these populations (Williams, Walker, & Egede, 2016). Although thenumber of Black/African American and Latino male college graduates have increased overthe last 20 years, the number of applicants to medical schools have not kept pace (AAMC,2016). Findings documented in the AAMC (2016) report indicate that underrepresentedminority men have unique needs, and several critical factors have been identified for themto be successful medical school applicants/matriculants. These factors include knowledge ofthe career pathway, academic preparation and socialization to the pre-med process, peersocial support and the presence of Black/African American and Latino physician rolemodels (AAMC, 2016; Thomas, et al, 2011).",
+    "contact_name": "Dami Egbejoda",
+    "contact_position": "President",
+    "contact_email": "ove5@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    309
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 600.0,
+          "description": "Pens, Pencils, Cards, Envelope, Tape, Markers, Posterboard for the Involvement Fair to help promote the organization to the incoming freshman, supplies for our general body meetings in case we need to do hands on events,"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "Food and Drink for every General Body Meeting in the Fall Semester"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "Shirts/merch to get the general body members and executive board members"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 309,
+        "submission_id": 89618894,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Healing Hands: Minority Men in Medicine Community Service Event",
+      "total_requested": 900.0,
+      "details": {
+        "description": "The Goal of the event is to write cards for children in the hospital and we bring it to them to help them feel better and know that everything is ok and it will all work out",
+        "dates": "September 21, 2026",
+        "attendance": "40",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "A couple of boxes of pizza from Gerlanda's and Chinese Food from Szechuan Ichiban"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "Posterboards, Pen, Pencils, Markers, Cards, Envelopes to write the cards for the kids in the hospital"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 309,
+        "submission_id": 89618894,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Minority Men in Medicine Bonding Event",
+      "total_requested": 800.0,
+      "details": {
+        "description": "Help potential medical students get aquainted with each other as well gain commodity for the rest of the semester and have different activities to make sure everyone has fun",
+        "dates": "October 12, 2026",
+        "attendance": "40",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "Food from the various vendors that are on campus in the student center making sure that everyone is comfortable and everyone has food suited for their diet"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 800.0,
+          "description": "Suturing kit activities, writing utensils to write stuff on cards, materials to get to simulate real health issues"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 309,
+        "submission_id": 89618894,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Medical School Tour",
+      "total_requested": 600.0,
+      "details": {
+        "installments": "No",
+        "location": "Rutgers Medical School",
+        "description": "The goal is to show the potential medical students a taste of the medical schools of what they have to offer and to excite them and get them ready for what is to come, kind of as a motivational workshop",
+        "attendance": 20,
+        "dates": "12/7/2026"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "sandwiches and pizza from approved rutgers vendors"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 309,
+        "submission_id": 89618894,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

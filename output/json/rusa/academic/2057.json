@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2057",
+    "name": "Women in Product",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students, especially those who self-identify as female, with a strong interest in the product field, a suitable environment to learn more about the field and find a community for advice or exchange of information. The organization will help equip women to thrive in male-dominated product roles at all levels. The organization will also advocate for a more diverse workplace environment.",
+    "contact_name": "Mishal Khan",
+    "contact_position": "Treasurer",
+    "contact_email": "mishal.khann90@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    337
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Each room cost is $125, we plan to have around 15 meetings/events for general members and E-board/committee members."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "Had about 21 people attend the last GBM, expecting more people next fall now that we have committees filled up and more people to take care of marketing, professional development, etc. Consistently have had 15-20 ppl per meeting in attendance for following meetings. Furthermore, we hosted our first official product competition this semester (spring 2026) where 30 people registered, getting us a lot of new members. This competition was also sponsored by Microsoft Copilot, and we plan to continue such sponserships to increase members."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "software_website",
+          "amount": 400.0,
+          "description": "We formed a new committee this called the Web Dev Committee where students from technical backgrounds are creating a website for our club. We using Framer which is $20/month at the moment. For a club focused on product that is especially focused on technology and business, it’s important we have a well-made website that advertises what we do as a club, the people involved in each of our committees and E-board, resources/toolkits for product management (podcasts, books, websites, youtube channels, tools), past meeting/events galleries + descriptions, a contact page, and an FAQ for suggestions/feedback."
+        },
+        {
+          "category": "other",
+          "amount": 800.0,
+          "description": "Need $800 this semester to buy stoles for the seniors and merch for both the board and general members after the complete rebranding of our club's linkedin and instagram. Especially with newly formed committees, and the increase in members from the business school rather than just technical/comp-sci backgrounds, we would love to create merch that shows this new brand/change for our club."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 337,
+        "submission_id": 89723332,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Breaking into Product Workshops and Speaker Series",
+      "total_requested": 5000.0,
+      "details": {
+        "description": "Professional Development events such as speaker events with product managers or startup founders, resume reviews, mock interviews, PM-simultations, AI-marketing challenges, collabs with clubs such as Hack4Impact and Women in ITI for networking and vibe coding workshops. More specifically, these are the events we will surely host: Resume + Linkedin Review, Alumni Panel, Mock Interviews and Mocktails, Product Manager Speaker, Product Sprint collab, Workshop for Agile Methodology & other PM frameworks, Vibe coding workshop (AI-assisted software development, prompting). We hosted our first official product competition this semester (spring 2026) where 30 people registered, getting us a lot of new members. This competition was also sponsored by Microsoft Copilot, and we plan to continue such sponserships to increase members.",
+        "installments": "7",
+        "dates": "09/09/2026, 09/16/2026, 09/23/2026, 10/7/2026, 10/14/26, 10/28/26, 11/4/26",
+        "attendance": "25",
+        "location": "Busch Room 115",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2500.0,
+          "description": "Each room costs $125, we did not have enough money this semester and have to move some meetings online for the second half of the semester. We hope next semester we have enough money for rooms so that we can have all of our meetings in person. For this series there will be 7 installments."
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "Considering attendance of 15-20 people and a total of 7 installments, will need sufficient funds to provide food and snacks for all meetings. Usually ranges from Gerlandas pizza, panera, boba, and snacks."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 337,
+        "submission_id": 89723332,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

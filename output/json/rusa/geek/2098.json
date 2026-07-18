@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2098",
+    "name": "Genshin Impact Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our purpose is to foster a welcoming and friendly community for Genshin Impact players, providing and hosting events for all types of players. As an inclusive community, members can interact with other players, share their love for the game, find friends to play with and attend many events themed around Genshin Impact.",
+    "contact_name": "Jack Lau",
+    "contact_position": "Treasurer",
+    "contact_email": "jel269@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    275
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "Markers, colored pencils, cardstock, paint, paintbrushes, canvases, perler beads, essential oils, etc. Any materials we need for people to use at our events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Assorted candy, chips, drink pouches, etc that we can give out at meetings"
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Materials used for Involvement Fair table and poster (markers, stickers, glue sticks, scissors, candy, etc.)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 275,
+        "submission_id": 89575239,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Derpycon",
+      "total_requested": 100.0,
+      "details": {
+        "installments": "No",
+        "location": "Hyatt Regency, New Brunswick NJ",
+        "description": "We have previously hosted panels at this convention and would like to promote an easy way for some of our members to attend and experience some of the events there that are related to Genshin Impact that are going to be there. This is especially true considering how close the event is being held and can act as a first convention for some of the less-experienced members of our club.",
+        "attendance": "5 eboard members plus",
+        "dates": "10/30/2026"
+      },
+      "line_items": [
+        {
+          "category": "admission_registration_fees",
+          "amount": 150.0,
+          "description": "Derpycon is quite a bit more expensive than the spring convention we panel at (Kogaracon), so would like to provide tickets to three club members so that they can go without worrying about the cost (each ticket is about $50)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 275,
+        "submission_id": 89575239,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

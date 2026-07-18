@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1995",
+    "name": "Peruvian American Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Peruvian American Student Association is a non-profit organization based at Rutgers, The State University of New Jersey. Our mission is to:Unite and empower all Peruvian Americans within Rutgers University.Educate our community about Peruvian culture and traditions.Form lifetime connections and relationships with outside Peruvian Organizations.Increase the recruitment and retention of Peruvian Americans at Rutgers.",
+    "contact_name": "Ryan Collado",
+    "contact_position": "Treasurer",
+    "contact_email": "rc1415@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    343
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1431.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Four non-program events to be held at Livingston Student Center Coffeehouse. No costs for roomreservation, but the equipment Presentation Package is $150 x 4 = $600. This includes tech and house speakers fee"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 589.0,
+          "description": "Non-program event 1: Karaoke Night, an event to introduce the student body to Peruvian genres ofmusic. $40 for 2 boxes of variety of chips, $12 for 2 packs of water bottles. Total = $52. Non-program event 2: Mes Morado, celebrating the Peruvian traditions of the Saint of October, educating general body of ways it is celebrated in Peru. 5 mixed candy bags = $25, 4 bottles of purple corn juice = $16, 2 12-pack cupcakes = $24. Total = $65Non-event program 3:  Esto es Guerra, as event modeled after Esto es Guerra (This is War), a Peruvian youth reality competition show in which two teams (the Cobras/Blue Team and the Lions/Yellow Team) who fight in different types of tests to become champions. 1 full tray of chicken empanadas = $72, $12 for 2 packs of water bottles, 2 boxes of variety of chips = $40. Total = $124Non-program event 4: Pijamada y Panetón ; an event to introduce the student body to Peruvian Christmas traditions and celebrations, especially its European and Italian-Peruvian origins. 10 Peruvian panettones (sweet bread/fruit cake) $70, Peruvian chocolate bars for hot chocolate $20, arroz con leche (from a rutgers caterer) + catering fee $128, butter (panettone topping) $5, marshmallows (hot chocolate topping) $5. 10 gingerbread houses = $120. Total = $348Total = $589"
+        },
+        {
+          "category": "other",
+          "amount": 242.0,
+          "description": "Non-program event 2: Mes Morado, 100 pack of bandanas = $40, 32 color pack of tie dye kit = $17. Total = $57Non-event program 3:  Esto es Guerra, colored wristbands = $15, 2 pack colored streamers = $25, 2 pack of plastic trophies = $22. Total = $62Non-program event 4: Pijamada y Panetón ; 2 12 pack of tablecloths = $25, 2 5-pack of aluminum trays = $15, 2 packs of 100 red paper plates pack = $24, 2 packs of plastic forks and spoons = $8, 2 packs of plastic knives = $8, 1 pack of napkins = $3, 2 packs paper cups = $40 Total = $123Total = $242"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 343,
+        "submission_id": 89735274,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Piqueos con PASA",
+      "total_requested": 764.0,
+      "details": {
+        "description": "This is the first anticipated event of the fall to introduce the student body to PASA, Peruvian culture, and one of Peru's most famous dishes salchipapa (grilled sliced hot dogs and fries) as well as doing blind painting with duos.",
+        "dates": "09/10/2026",
+        "attendance": "76",
+        "location": "Deiner Park",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 360.0,
+          "description": "For this event we would rent Deiner Park, which would be $480 dollars for 2 hours."
+        },
+        {
+          "category": "food",
+          "amount": 240.0,
+          "description": "For food, the fries for the salchipapa were catered and came out to $160, then for the 5 packs of chicken hot dogs were $30 and 2 cases of water $10, then the condiments (aji, mayo, ketchup, and mustard), 2 inka kolas, and 2 chicha moradas with a total of $30, total was $240"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 54.0,
+          "description": "For supplies and decor a 5-pack of trays was bought for $8, and canvases were $10, 2 Full size wire chafer kit with wick fuel - $36 Total = $54"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 343,
+        "submission_id": 89735274,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "PASA la Calabazas",
+      "total_requested": 677.0,
+      "details": {
+        "description": "An event held around Halloween where attendees learn about Peruvian Halloween traditions andtheir indigenous, Afro-Peruvian, and European roots. Attendees will learn of Peruvian cryptids,mythological creatures, and famous paranormal phenomena, from which they will derive inspirationto decorate pumpkins.",
+        "dates": "10/27/2026",
+        "attendance": "70",
+        "location": "Livingston Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "No room charge for student organizations. Equipment Presentation = $150"
+        },
+        {
+          "category": "food",
+          "amount": 248.0,
+          "description": "Candy $40 - large packs of assortments of canday, chocolates, and Peruvian candy. Drinks $20 - 8liter-bottles of Peruvian soda Inca Kola. Food $188 - 5 half trays Mini-empanadas (150 total) $180,catering fee $8."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 279.0,
+          "description": "15 large pumpkins - $75 2 Colored pipe cleaners packs for decoration of pumpkins - $15 4 packs ofdecorating kits - $10 3 packs of red tablecloths (18 units total) - $9 2 packs of paint brush kits - $20 3paint kits - $60 2 halloween decoration sets - $30 15 pumpkin carving kits - $60"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 343,
+        "submission_id": 89735274,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

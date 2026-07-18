@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1489",
+    "name": "Enactus (Rutgers)",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Enactus (Rutgers) is a social entrepreneurship club and a chapter of Enactus, a worldwide organization that is dedicated to creating a better world while developing the next generation of leaders and social innovators. The Enactus network of global business, academic and student leaders are unified by the vision to create a better, more sustainable world. Our vision is to have young leaders everywhere use innovation and business skills to ensure that all people thrive in a sustainable world. We educate, inspire, and support young people to use innovation and entrepreneurship to solve the world's biggest problems.",
+    "contact_name": "Paul Kim",
+    "contact_position": "Treasurer",
+    "contact_email": "psk107@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    105
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 744.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "We will be booking the Hatchery in Alexander Library on College Avenue for our weekly general meetings but that does not incur any cost."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "We will utilize this money for our first general meeting of the semester and our last general meeting. The food cost is based off of the expected member count of 60, which is based off of previous membership counts. Gerlandas will be served with around 6 to 7 cheese pies at $19.25 per pie. We plan to host this event in the Hatchery where all of our other general meetings take place."
+        },
+        {
+          "category": "software_website",
+          "amount": 344.0,
+          "description": "Our Wix website annual subscription cost is $204 and will be up for renewal during the Fall semester. Our Canva Premium annual subscription is $119.99 and Google One (Drive) Premium subscription is $19.99."
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "Supplies for Fall 2026 Involvement fair based on previous involvement fair materials cost"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 105,
+        "submission_id": 88620176,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Alumni Fireside Chat",
+      "total_requested": 610.0,
+      "details": {
+        "description": "Rutgers Enactus will be hosting a Alumni Fireside chat to help bring together former Enactus members to reflect on their personal experience and growth in the organization. This event will help current students learn how alumni students have shaped their careers using skills they've learned in Enactus. From the projects and initiatives they've been a part of, to their personal experiences at Rutgers, our alumni will facilitate discussions on how they've been prepared for the real world. For current Enactus members, this is an opportunity to see the payoff of the work they do within Enactus and build connections with alumni.",
+        "dates": "10/14/26",
+        "attendance": "30",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Average room rental cost for events of this size in student center spaces is $150"
+        },
+        {
+          "category": "food",
+          "amount": 460.0,
+          "description": "First speaker series will have catering from Panera and the total expected cost is $460 with 30 boxed lunches varying between $13.49 and $14.99 depending on flavor and a $25 delivery fee."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 105,
+        "submission_id": 88620176,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Competition Prep Reception Banquet",
+      "total_requested": 2400.0,
+      "details": {
+        "description": "The Rutgers Enactus Competition Prep Reception is a critical semi-annual milestone in our organization’s function, directly shaping the quality, rigor, and progress of our student projects. This fall reception is an opportunity for our members to reflect on what they accomplished over the summer and fall timeframe, and plan out what they want to work on next. This is a structured working session designed to refine, pressure-test, and elevate each team’s strategy ahead of the busy winter and spring competition season.As Enactus projects move into competition season, which is when ideas must transition into clearly articulated, evidence-backed ventures, this reception serves as a formal checkpoint. During the session, projects present their progress, impact metrics, and strategic direction to a panel of alumni and our faculty advisor, Eugene Gentile. These stakeholders provide experience-driven feedback, identify project gaps, and guide the teams toward stronger, more credible positioning.Ultimately, the Rutgers Enactus Competition Prep Reception is essential to maintaining our high standard of excellence and camaraderie within our chapter. It ensures that every project entering is not only well-developed, but also aligned with the expectations and impact required to perform at regional and national levels.",
+        "dates": "12/02/2026",
+        "attendance": "45",
+        "past_attendance": "45",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Average room cost in a student center for an event of this size is $400"
+        },
+        {
+          "category": "food",
+          "amount": 1800.0,
+          "description": "$1800 for food is based off the food cost from Food Architects and previous semester's costs with an expected event attendance of 45 and including delivery and labor costs."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "This is to account for any required set-up supplies and/or decorations for the event including balloons, streamers, tinsel, tablecloths, and table center pieces."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 105,
+        "submission_id": 88620176,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Speaker Series",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "This fall, Rutgers Enactus will be hosting a three-part speaker series to bring together some of the most innovative and impact-driven leaders across the healthcare, tech, and entertainment industries. Each event is designed to help bridge the gap between entrepreneurial ambition and real world social change, the very goal of what Enactus stands for. In September, we'll be introducing Iqram Magdon-Ismail, the co-founder of Venmo before it was acquired. His story is an example of being able to identify a real problem and building a solution that scaled globally. He represents exactly what Enactus stands for, entrepreneurial action that creates tangible impact in everyday life. In October, we will be speaking with Stephanie Rawlings, the former Executive Director of the NBA Foundation. As the former Mayor of Baltimore, she led one of America's most complex urban environments, tackling issues of poverty, public safety, and community development head on. Her transition shows how leadership and social change intersect at the highest level. Finally, in December, we will be having Deborah McCloskey as a guest speaker who leads corporate giving operations at Bristol-Myers Squibb. Her work focuses on the intersection of business and community impact, directing resources toward initiatives that improve lives at scale. These three speakers will give students unforgettable evenings of inspiration, conversation, and community.",
+        "installments": "3",
+        "dates": "09/23/2026, 10/21/2026, 11/18/2026",
+        "attendance": "30",
+        "location": "Livingston or College Ave Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 450.0,
+          "description": "Average room cost for an event of this size is around $150 based on previous bookings. Since this event occurs three times, $450 was requested."
+        },
+        {
+          "category": "food",
+          "amount": 1050.0,
+          "description": "The first speaker series will have catering from Panera and the total expected cost is $460 with 30 boxed lunches varying between $13.49 and $14.99 depending on flavor and a $25 delivery fee. The second speaker series will have catering from Gerlanda's and the total expected cost is $130 with a $15 delivery fee and 5 pizza pies varying between $19.25 to $23 depending on flavor. The third speaker series will have catering from Qdoba and the total expected cost is $460 with 40 boxed meals varying between $12.65 to $15.40 depending on the flavor and a $40 delivery fee."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 105,
+        "submission_id": 88620176,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

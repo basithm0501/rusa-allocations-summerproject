@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "414",
+    "name": "Chess Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers University Chess Club seeks to enrich the lives of Rutgers New Brunswick students, faculty, and local community through the game of chess. Practice and study of the game of chess confers a variety of benefits, namely bestowing a more peaceful and controlled temperament, increased strategic awareness and prowess especially in negotiation, level-headedness, better study habits, and even increased self-confidence and interest in intellectual activities such as academics. We seek to bring these benefits to our community, while also competing with other universities, colleges, and clubs representing Rutgers. By making our presence known as a university club we enhance the image of the university as a whole.",
+    "contact_name": "Vaibhavi Borra",
+    "contact_position": "President",
+    "contact_email": "vb465@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    339
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1950.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "we would like to book two big rooms to have two big collegiate tournaments during the semester. this will cost quite a lot, as we need to have room for"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "printing money, posters money, printing posters, pencils, scissors"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "fliers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "pizza"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "sweatshirts, tshirts, merch in general"
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "chess tournament system, hosting official website, renewal of chess club on official chess federation page"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 339,
+        "submission_id": 89729436,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers Collegiate Chess Tournament",
+      "total_requested": 1050.0,
+      "details": {
+        "description": "To enhance the competitive chess and hosting our own tournament, with other universities coming to play.",
+        "dates": "11/10/2026",
+        "attendance": "100",
+        "past_attendance": "48",
+        "location": "CASC",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "For the room and also the equipment set up (chairs) We want a larger room next semester as well"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "pizza, garlic knots, and soda"
+        },
+        {
+          "category": "other",
+          "amount": 50.0,
+          "description": "uscf (united states chess federation) club page renewal"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 339,
+        "submission_id": 89729436,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Quads",
+      "total_requested": 2220.0,
+      "details": {
+        "installments": "6",
+        "location": "Westfield, West Orange, Morris Town",
+        "description": "To make Rutgers Chess Club of more competitive nature and to play chess.",
+        "attendance": "10",
+        "dates": "09/20/2026, 10/18/2026, 11/15/2026, 12/13/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 400.0
+        },
+        {
+          "category": "parking",
+          "amount": 20.0
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "15 per person per trip"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1200.0,
+          "description": "30 per person per tournament"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 339,
+        "submission_id": 89729436,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Pan-Ams Chess Tourmament",
+      "total_requested": 2100.0,
+      "details": {
+        "installments": "No",
+        "location": "TBD",
+        "description": "To win the biggest collegiate / team tournament in the Pan Ams continent.",
+        "attendance": 4,
+        "dates": "01/10/2027"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1000.0,
+          "description": "Plane tickets + Ubers"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "4 people for 4 days"
+        },
+        {
+          "category": "lodging",
+          "amount": 500.0,
+          "description": "hotel room for three nights"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 200.0,
+          "description": "registration fee for one team"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 339,
+        "submission_id": 89729436,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

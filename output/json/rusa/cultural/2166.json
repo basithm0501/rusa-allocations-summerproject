@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2166",
+    "name": "Salvadoran Students Assocation (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Salvadoran-American Student Association seeks to engage, teach, and allow individuals to connect on a personal and cultural level. While the name may indicate a singular ethnic identity, the Salvadoran-American Student organization doesn’t aim to limit club engagement to solely Salvadoran-American students, rather it aspires to provide a safe space for Salvadoran Students, Latinx Students, and other individuals to share their cultural experiences or to learn and discover one they may not otherwise have known. This club would then provide educational opportunities and cultural opportunities to learn about the rich history and culture of El Salvador, which would ultimately include topics such as: indigenous history, food, the people, and its numerous and abundant resources. Members will get the opportunity at times to try Salvadoran cuisine, which would be purchased from smaller Salvadoran businesses within the local community, while also having the chance to learn about its music, and the common dances that are practiced there. (Disclaimer: There will be no association/discussions regarding any current politics and discourse in relation to the government of El Salvador) The Rutgers Salvadoran-American Student Association's intent is to create a rapport between its students and delve more into their own culture, or into another’s as a method of understanding the unique identity of being both, at heart, an American as well as Salvadoran.",
+    "contact_name": "Iris Camero",
+    "contact_position": "Co-President",
+    "contact_email": "iic10@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    421
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "Our organization hosts a wide range of interactive and culturally focused activities throughout the semester that rely heavily on accessible and well-prepared materials. For example, a single event such as a clay art workshop centered on Salvadoran cultural expression involves providing supplies for over 20 members, including clay, sculpting tools, protective coverings, and cleaning materials to ensure a smooth and organized experience. This is just one type of event, as we also plan educational sessions, games, and community outreach initiatives that require consistent use of general supplies like paper, markers, and printed materials. Having these resources readily available allows each event to run efficiently while maintaining a welcoming and engaging environment for all participants."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Insta post, insta stories, groupme"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Usually chips and canned beverages. However, homemade Salvadoran food/treats end up costing a bit more to make and therefore provide. Funds for food would allow consistent inclusion of traditional Salvadoran items such as pupusas, quesadillas, and cultural drinks. This would support both general attendance and opportunities to incorporate food as part of cultural engagement at select events."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "We usually do not give giveaways as we like everyone to have an equal opportunity of gaining something from our events whether it be an art craft, cultural food, snack, or accessory"
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "We use free version of Canva"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 421,
+        "submission_id": 89853415,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Cultura Salvadoreña",
+      "total_requested": 160.0,
+      "details": {
+        "description": "This program is designed to provide an interactive cultural experience that highlights Salvadoran traditions through both movement and art. Attendees will learn basic steps of traditional Salvadoran dances while also engaging in a guided folk art activity inspired by Salvadoran cultural designs. The goal is to create an educational and hands-on environment that encourages cultural appreciation, creativity, and community building among students.",
+        "dates": "October 15, 2026",
+        "attendance": "30–40 students",
+        "location": "CASC",
+        "admission_fee": "$0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 120.0,
+          "description": "Quesadillas and pupusas homemade by us along with cultural drinks, and some general snacks like chips."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 40.0,
+          "description": "Tablecloths, posters, streamers, and baloons"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 421,
+        "submission_id": 89853415,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "292",
+    "name": "Habitat for Humanity",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Through Rutgers Habitat for Humanity, we have three consistent goals that we strive to achieve. We aim to build and rehabilitate houses in partnership with our Habitat for Humanity affiliates, including Morris Habitat for Humanity and Somerset Habitat for Humanity, and with homeowners, sending student volunteers to build homes on every available weekend. In addition, we fundraise $10,000 year-round to donate to our affiliate (Morris Valley Habitat for Humanity). We educated the causes and the local community about Habitat and affordable housing issues.",
+    "contact_name": "Estefany Baeza Torres",
+    "contact_position": "President",
+    "contact_email": "egb70@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    189
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1976.75,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 682.5,
+          "description": "For an estimated 7 meetings, the costs for projector and screen rental are = ($130 * 0.75) * 7 meetings = $682.50"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "Our club uses a different range of materials for each meeting. Based on Fall 2025 meetings, our total expenses for the semester were around $320.00. The projection for Fall 2026 thus far amounts to a higher expense, around $350.00. In order to account for an increase in prices (inflation) and any potential club collaborations, our organization would like to request $400.00 for our general meetings supplies for Fall 2026."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 894.25,
+          "description": "Our organization would like to request an additional $894.25 for food for general meetings. Theestimated expenses are as follows: Gerlanda's Pizza ($18.25 per cheese pizza)*(7 per meeting)*(7 meetings with food)= $894.25. As many organizations experience, there is often a greater turnout in meetings when there is free food available for members. This is extremely important for our organization because more people at our meetings are correlated with more signups for events, ultimately increasing the pool of people who are willing to attend builds."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 189,
+        "submission_id": 89183793,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Gingerbread Habitats",
+      "total_requested": 812.95,
+      "details": {
+        "description": "Attendees will be able to create their own gingerbread houses for a holiday event, with the intention of raising money to donate to Morris Habitat for Humanity.",
+        "dates": "Not yet determined, estimated some time in December",
+        "attendance": "40",
+        "location": "Livingston Student Center, Coffeehouse",
+        "admission_fee": "7"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "This is the room charge fee for half-day bookings ($200)"
+        },
+        {
+          "category": "food",
+          "amount": 542.5,
+          "description": "This will include: Gingerbread house kits (40pcs * $5.50 per kit = $220), Gerlanda's Pizza Pies (10pcs * $18.25 per plain pie = $182.50), and for drinks, we would like to get hot chocolate (4 boxes of hot chocolate * $35 = $140)."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 70.45,
+          "description": "This will include: 50x Plates (1 pack * $5.16 = $5.16), 400x Napkins (1 pack * $6.79 = $6.79), tablecloths (10 pieces* $1.25 = $12.50), 50x cups (1 pack * $6.00 = $6), and funds for decorations ($40.00)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 189,
+        "submission_id": 89183793,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Weekend Builds",
+      "total_requested": 780.0,
+      "details": {
+        "installments": "6",
+        "location": "Rockaway",
+        "description": "We drive volunteers to a build site determined by Morris Habitat for Humanity to help homeowners by sending student volunteers to physically build homes every available weekend. We build/rehabilitate homes, up cycle, help with clean up, and volunteer with anyadditional help needed. Additionally, we focus on educating our volunteers and club members about Habitat for Humanity's mission by speaking to the local community and to our site supervisor, who speaks about the families involved and affordable housing issues.",
+        "attendance": "10",
+        "dates": "Not determined yet."
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 300.0,
+          "description": "Based on the Fall 2025 location (99 Pearl Place, Perth Amboy NJ 08861), the average transportation is about 32 miles roundtrip (30 and 40 miles roundtrip average respectively). To take 10 people, there are two cars expected. The calculation for transportation is: 2 cars * (32 miles * $0.67 IRS reimbursement rate) * 6 builds = $257.28. However, because the build site is is in an area that is continuously under construction, and several detours may have to be taken, we are requesting $300 to make up for unforeseen travel expenses."
+        },
+        {
+          "category": "food",
+          "amount": 480.0,
+          "description": "Our organization is requesting $480 for food throughout the series program. We purchase food (pizza or a local store) after each build, with an average of $80 (based on Fall 2025 and Spring 2026 build food expenses). These expenses are necessary for volunteer build members who are on site for several hours, working nonstop. The calculation for food is: expenses are $80.00/build * 6 builds =$480.00."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 189,
+        "submission_id": 89183793,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

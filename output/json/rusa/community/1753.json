@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1753",
+    "name": "American Preventive Screening and Education Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "APSEA is an organization whose purpose is to raise awareness of diabetes andhypertension, while also providing the diagnostic and educational tools necessary tolead a preventative lifestyle.The purposes of this Organization shall be:A. To raise awareness about hypertension and metabolic syndrome through preventativeworkshops, medical tables, and educational programs offered throughout NJ.B. To educate students about blood pressure measurements, blood glucose measurements,and the changing diagnostic criteria and prognostics of hypertension, Type II diabetes, andmetabolic syndrome.C. To promote communication and interaction with the community, student organizations,and medical field by providing advice from medical and dental students.D. To conduct basic epidemiological research pertaining to Type II diabetes andhypertension and teach students the basics of biostatistical analysis.E. To promote leadership and student involvement in the community.F. To increase knowledge of common preventative and treatment practices forhypertension and metabolic syndrome.G. To understand the latest research and studies concerning Type II diabetes andhypertension protocols and diagnostics",
+    "contact_name": "Nicole Cruz-Morales",
+    "contact_position": "Treasurer",
+    "contact_email": "nicole.cruzmorales@rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    49
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5340.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "Use of projectors and audio/video equipment (100 dollars per event x 8 events). Rental of larges spaces in LSC with round table setup and extra chairs ($400) for the APSEA Fall Research Night"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 390.0,
+          "description": "Carbon Copy forms for data collection and analysis (250), 200 (70). printing costs (40), paper (30)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 900.0,
+          "description": "15 pizzas per meeting for 3 meeting (1.5 slices per person for 80 people). Gerlanda's cheese pizzas=20 dollars (tax inclusive) 15*3=900"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 850.0,
+          "description": "APSEA branded shirts ($850 for 100 shirts on Consolidus with printed APSEA logo). Unit price 5.84."
+        },
+        {
+          "category": "software_website",
+          "amount": 400.0,
+          "description": "Website domain name: 200, Domain subscription: 200"
+        },
+        {
+          "category": "duplications",
+          "amount": 1000.0,
+          "description": "High quality printing of informational bifolds for screening participants that will last the semester. Along with high quality printing of business cards."
+        },
+        {
+          "category": "other",
+          "amount": 600.0,
+          "description": "Research abstract submissions for research conference organizers such as APHA, CDC Preventing Chronic Disease, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 49,
+        "submission_id": 88333273,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "APSEA Fall Research Night",
+      "total_requested": 2154.0,
+      "details": {
+        "description": "APSEA Pre-Professionals/ Professionals Speake Event: Rutgers APSEA Students will showcase their research through multiple poster presentations and research talks, highlighting Rutgers as a leading body of student researchers. APSEA Volunteers, Rutgers medical students, physicians, and researchers, and leader of other public health organization will attend this event to discuss and explore research topics, findings,  and insights about future research in public health and medicine. Please note that the getInvolved data will only reflect Rutgers Undergraduates' attendance. However, we have physicians, leader in the public health field, and other individuals  (unaffiliated with Rutgers) attending.",
+        "dates": "11/21/2026",
+        "attendance": "120",
+        "location": "LSC Gathering Lounge",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Extra chairs and tables, use of projectors, speaker/stage package for room rentals. Round tables, \"banquet style setup\"."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Instagram, Facebook , Youtube Advertisements. Printing of flyers and promotional material."
+        },
+        {
+          "category": "food",
+          "amount": 1204.0,
+          "description": "Twin oaks catering (Rutgers approved catering) costs to cater for 85 people. This includes appetizers and entrees while accommodating for all dietary restriction of our APSEA Members, researchers, and guest speakers."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 350.0,
+          "description": "High-quality printing of research posters, printing/distribution of fliers, and printing of business cards."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 49,
+        "submission_id": 88333273,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "NADI/APSEA Theoretical and Practical Training, Assessment, Screening Series",
+      "total_requested": 8045.0,
+      "details": {
+        "description": "Start a new line of health assessment series in the form of screenings to the Hispanic population of New Brunswick, with a focus on detecting undiagnosed HTN. Detect undiagnosed high blood pressure and uncontrolled blood sugar in the New Brunswick and the greater NJ area and refer to clinics that do not require insurances for basic work-up. Perform a basic HbA1c examination, blood pressure, blood glucose readings, fat percentage, body mass index, and pulse. Training APSEA Members regarding all the criteria listed above and assessing them of competency. In addition, training members on providing lifestyle advices to individuals with vital signs in critical ranges. We have trained over 150 student last semester and are on track to train more than that this upcoming semester! We are the most active student organization on the Rutgers Give Pulse Volunteer website, having 726 active student members volunteering regularly through our organization. We have generated more than 1,900 volunteer hours for Rutgers student with a direct economic impact of more than $148,179 since Fall 2024. As our student volunteer population grows , we want to better serve the community and extend our services to more of the central NJ population. Please note that the attached PDF attached with GetInvolved attendance data (events from current semester, S26, arranged first. The attached PDF also includes attendance and engagement for out screenings, with over 200 waitlists due to limited screening resources.",
+        "installments": "7",
+        "dates": "09/12/2026, 09/18/2026, 09/21/2026, 09/22/2026, 09/26/2026, 10/01/2026, 10/03/2026",
+        "attendance": "600",
+        "location": "RWJMS East Lecture Hall, BSC 116 ABC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "Extra chair and tables, rentals of larger rooms in BSC for assessment days, use of BSC projectors and audio equipment ($100 each day)"
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "Pizza (Gerlanda's large cheese pizza) and fountain drinks for members who attend trainings and assessments."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 6345.0,
+          "description": "BP cuffs ($25 each) and t-shirts for members to wear ($15 each) for 100 new members. Purchase of blood glucose monitors/test strips ($25 each/ $25 for 100 strips/ $15 for 50 lancets) for 500 screening participants (12 glucose e monitors, 700 test strips , and 700 lancets). Body Composition Machines (90 each x6). Blood pressure training arm with programmable blood pressure ($1500). Teaching stethoscopes ($20 each x 6)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 49,
+        "submission_id": 88333273,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

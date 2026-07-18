@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "211",
+    "name": "Commuter Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Commuter Student Association (formerly Off-Campus Students’ Association) is an inclusive volunteer student organization whose primary role is to serve commuter students’ needs and interests while building a community on campus. RCSA promotes commuter student integration into the larger Rutgers population through programming and advocacy with other student organizations, committees and departments.",
+    "contact_name": "Romesa Naeem",
+    "contact_position": "Treasurer",
+    "contact_email": "rn484@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    306
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 15980.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 1395.0,
+          "description": "Includes office supplies for member and also office supplies needed for commuter lounges."
+        },
+        {
+          "category": "advertising",
+          "amount": 1075.0,
+          "description": "Includes posters, flyers, brochures, social media advertising, etc."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 865.0,
+          "description": "Food is occasionally provided as an incentive for members and at election meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 745.0,
+          "description": "Includes giveaway items for events, promotions, etc."
+        },
+        {
+          "category": "uniforms",
+          "amount": 1000.0,
+          "description": "Cost of uniforms for upcoming members, with many current members graduating."
+        },
+        {
+          "category": "other",
+          "amount": 10900.0,
+          "description": "Includes summer and winter trainings, recruitment costs, and repair costs for lounges."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 306,
+        "submission_id": 89615567,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Commuter Welcome",
+      "total_requested": 4200.0,
+      "details": {
+        "description": "Commuter Welcome provides incoming commuter students with the opportunity to socialize and meet one another before classes begin. Because commuters have fewer opportunities to meet fellow students before the semester begins than on-campus residents, this event provides a vital environment for commuter students to form social bonds. The budget for this event was originally set at $3,100; however, due to a much larger first-year commuter class, vendor costs alone totaled $2,689 in 2025, before factoring in food costs. As Rutgers's commuter population continues to grow, a significant budget increase is necessary to sustain this event effectively.",
+        "dates": "08/31",
+        "attendance": "315",
+        "location": "Livingston Hall, Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "Includes cost of room rental."
+        },
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "Includes food, drinks, and other snacks."
+        },
+        {
+          "category": "other",
+          "amount": 3000.0,
+          "description": "Students attending this event are given free t-shirts. Cost is based on previous years' spending."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 306,
+        "submission_id": 89615567,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Wellness Wednesday",
+      "total_requested": 1350.0,
+      "details": {
+        "description": "Wellness Wednesday offers students amenities such as massages and information resources, including department representatives from VPVA, CAPS, RUPD, ODS, and more. This event is intended to address the physical and mental well-being of the commuter population and to inform students about the resources available to support their overall health. The cost of catering for this event has risen amid budget constraints, making it difficult to offer a diverse selection of healthy options.",
+        "dates": "11/19/2025",
+        "attendance": "85",
+        "past_attendance": "73",
+        "location": "Gathering Lounge, Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 350.0,
+          "description": "Includes cost of room rental."
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "Includes cost of food, drinks, and other snacks."
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "Includes vendors i.e massagist, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 306,
+        "submission_id": 89615567,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Sunny-Side Start-Up",
+      "total_requested": 17400.0,
+      "details": {
+        "description": "Students attend a free brunch while meeting University administrators and fellow students. The administrators from different departments, including Career Services, CAPS/HOPE, RUPD, and more, speak with students about the services and resources they provide. A largely successful branding event for RCSA, it provides convenience and information-sharing for all students and administrators. This series of events has amassed its own following, attracting up to 301 commuters. This event has suffered the brunt of the budget cuts, with rapidly rising costs of food. In November 2025, the program was nearly cancelled due to lack of funding. This event only survived with out-of-pocket funding from RCSA leadership. This emergency contribution is neither sustainable nor an appropriate long-term solution. Not only that, with instances of running out of food early, it is necessary for us to increase refreshment offered for future events. Thus, to ensure the continuity of our most sought-after program, our budget must reflect the market costs of catering and our large increase in student attendance. We are requesting an increase per session above prior allocations to meet these costs.",
+        "installments": "6",
+        "dates": "10/09/2025, 11/03/2025, 12/09/2025, 02/04/2026, -3/10/2026, 04/08/2026",
+        "attendance": "772",
+        "location": "Busch Student Center, Busch Student Center, Douglass Student Center,  Livingston Student Center, Busch Student Center, Douglass Student Center,",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2400.0,
+          "description": "Includes cost of renting room for all events in series."
+        },
+        {
+          "category": "food",
+          "amount": 15000.0,
+          "description": "Catering provided at each event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 306,
+        "submission_id": 89615567,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

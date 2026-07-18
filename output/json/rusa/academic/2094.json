@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2094",
+    "name": "NORU",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "NORU is a club that aims to provide a space and community for students of Rutgers University who are interested in Korean Pop music. It aims to provide a friendly and fun environment to the students at Rutgers University. Additionally, the club aims to create awareness about various issues within the industry.",
+    "contact_name": "Ria Shah",
+    "contact_position": "Fundraising chair",
+    "contact_email": "Rvs90@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    121
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 735.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Room booking, audio package, room setup fee"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Paper, pens, scissors, glue, painting supplies, markers, coloring pencils."
+        },
+        {
+          "category": "advertising",
+          "amount": 35.0,
+          "description": "Printing fliers to promote club, club business cards, printing posters for club event activities."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "Asian Snacks and Drinks for club events and meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "Club keychains, stickers, etc."
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "already counted in advertising request amount"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 121,
+        "submission_id": 88788453,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "NORU Cup Sleeve Event",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "The cupsleeve event is NORU’s most significant open, free event for RU students. Our members come together to decorate cup sleeves for the provided drinks at our event, encouraging community engagement and a safe, welcoming environment for fans of all kinds to connect. Members will have the chance to play interactive mini-games, discuss the latest K-pop trends/culture, and discuss relevant social issues within Korea/the Korean pop community. The cupsleeve events often attract students passing by and support the organization's long-term growth within the RU community. As it is the highlight of the semester, the organization strives to provide an inclusive space where our mission can spread.",
+        "dates": "11/12/2026",
+        "attendance": "120",
+        "past_attendance": "103",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Room booking (the multipurpose room), setup fee, audio package, screen package"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Fliers, printing, and promotional items"
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "Bubble tea (catered at every NORU cupsleeve event) (75 bubble teas comes out to $475 every semester from gongcha) - Korean-inspired drinks (e.g., boba tea, traditional teas) and light snacks for attendees. - Catered Korean food and snacks for attendees"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "'- Themed decorations, backdrops, and props for a visually appealing photozone.Themed Decorations + Photobooth"
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "'- Design and printing of exclusive cupsleeves featuring popular K-Pop groups. - K-Pop merchandise (e.g., albums, photocards, posters) for raffle prizes and giveaways.Etsy - Cupsleeve Design 75 pieces\tExpense 5 Cost:300"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 121,
+        "submission_id": 88788453,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "General Information Meetings",
+      "total_requested": 1350.0,
+      "details": {
+        "description": "Each of our interest meetings have different themes, but this is what each event may look like. - A twist on Rutgers Game Night with an introduction and blend of popular Korean cultural games that is open and free to returning and incoming RU students! This event serves as a lighthearted general body meeting focused on the core themes of community building, member retention, and attracting new prospective members for the club's future events. Through the variety of mixed games, members of all years can interact in a low-pressure environment that encourages team building, a sense of belonging, and friendly competition.- A lot of our activity meetings are craft or game-based events. As a club focused on K-pop culture, the activities are typically based on top-loader decorating, merch decorating, and designing. This would require the club to provide supplies such as toploaders, transparent fans, color paper, stickers, sequins, bracelet-making supplies, and props for games. Additionally, we plan on diversifying our activities as we focus on making our advocacy-focused meetings more hands-on through scrapbooking and exploring traditional Korean forms of art, which can be seen in K-pop.",
+        "installments": "3",
+        "dates": "09/17/2026, 10/15/2026, and 11/05/2026",
+        "attendance": "245",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 450.0,
+          "description": "Room booking , setup costs,"
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "promotional fliers and items"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Asian Snacks and Drinks for club events and meetings.times 3"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Paper, Games, Cards, Scissors, banners,"
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "Activities/Decor: - Table Cloth x 9 - Flower Centerpieces = $150Movies/games Rental : $60Utensils,napkins,cups,servingdishes: $90"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 121,
+        "submission_id": 88788453,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Advocacy Events",
+      "total_requested": 410.0,
+      "details": {
+        "description": "The club's purpose is to provide a space and community for students of Rutgers University to find others with similar interests in Korean Pop music. The club will focus on sharing the music of various artists within the KPOP music space and finding others who like and share an interest in the same artist(s). The club also hopes to expand its knowledge about Korean culture and is open to collaborating with other relevant clubs. Additionally, the club hopes to become a space to understand and educate the community about important and serious issues brought up in the KPOP industry. Finally, the club aims to be a safe and comfortable space for exploring Korean Pop music while providing opportunities to learn about specific issues that can enhance their interest.These advocacy events are a space for students to interact and openly share their opinions on controversial topics within the KPOP community/space. The purpose of this advocacy meeting is to promote and raise awareness of social issues prevalent in the K-POP industry and culture. These critical discussions introduce ideas such as mental health, industry contracts, netizen ethics, parasocial relationships, and more. Our mission encourages ethical fandom practices and media literacy through interactive discussions and activities that inform and empower individuals to stay aware of current issues. The supplies and food for this event tend to be significant and are themed to the meeting topic as tools for engagement.",
+        "installments": 2,
+        "dates": "09/17/2026 and 11/19/2026",
+        "attendance": "40",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Room booking, setup fees, and audio package"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "fliers and promotional items"
+        },
+        {
+          "category": "food",
+          "amount": 60.0,
+          "description": "snacks, beverages, waters"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 270.0,
+          "description": "Expense 2 Description: Blank, customizable totebags Expense 2 Cost: $60Expense 3 Description: Picket Deco SuppliesExpense 3 Cost: $180Expense 4 Description: Paint Supplies Expense 4 Cost: $30"
+        },
+        {
+          "category": "other",
+          "amount": 30.0,
+          "description": "utensils, table cloths, cups, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 121,
+        "submission_id": 88788453,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

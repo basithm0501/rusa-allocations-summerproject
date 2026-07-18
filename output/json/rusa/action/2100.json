@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2100",
+    "name": "Hope4Spandana",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of Hope4spandana at Rutgers University is to raise awareness and fundraise for individuals affected by developmental disabilities such as autism, cerebral palsy, and down syndrome. Our mission is to improve the lives of these individuals and their families by providing assistance and opportunities to live better lives. As a student-led organization, we aim to provide opportunities for the Rutgers community to engage in charitable events and philanthropic activities. Through multiple fundraising events, such as charity galas and other activities around campus, we aim to generate funds to support our cause. We are proud to serve Rutgers University and its students by creating a culture of inclusivity and support on campus. We are affiliated with a larger organization, and we are committed to supporting their cause through fundraising and awareness-building initiatives. Hope4spandana at Rutgers University is unique in that we are the only organization on campus that specifically focuses on improving the lives of developmental disabilities. We believe that everyone deserves the opportunity to live a fulfilling and meaningful life, and we are dedicated to making a difference in the lives of those affected.",
+    "contact_name": "Jayden Shah",
+    "contact_position": "Treasurer",
+    "contact_email": "js3682@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    109
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "Getting a multipurpose room to host meetings since we have 50+ members in club."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Snacks like chips and water bottles."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 109,
+        "submission_id": 88661291,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rose and Tote Bag Event",
+      "total_requested": 3598.58,
+      "details": {
+        "description": "In this event, students come together to create and design personalized tote bags while also receiving roses to give to others or keep for themselves. The goal of this event is to promote creativity, self-expression, and kindness within the community. By encouraging participants to make something meaningful and share a rose, the event aims to foster connection, gratitude, and positivity among students while supporting our nonprofit’s mission of spreading joy and community engagement.",
+        "dates": "09/18/2026",
+        "attendance": "200",
+        "location": "College Ave Multipurpose Room or Busch Multipurpose Room",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "We will need to rent a large multipurpose room in Busch or College Ave and also use multiple speakers, microphones, projectors as we have over 50 members in our club and at the rose and tote bag event, there will be about 150 people there."
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "We will need to get pizza, chips, water for the people attending this event"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1998.58,
+          "description": "We will need to get roses for about 150+ people and we need to buy table cloths, tote bags, markers, pens, pencils, paint, tissue paper, and pipe cleaners."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 109,
+        "submission_id": 88661291,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "5k Walk/Run",
+      "total_requested": 2000.0,
+      "details": {
+        "description": "The 5k Walk/Run is a community-centered event aimed at promoting wellness, unity, and charitable giving. Participants will engage in a non-competitive 5k walk or run to raise awareness and support for our nonprofit’s mission. This event encourages healthy lifestyles while fostering a sense of togetherness among students and community members. The goal is to raise funds for ongoing outreach initiatives, increase visibility for our cause, and inspire participants to stay active while contributing to a meaningful purpose.",
+        "dates": "10/9/2026",
+        "attendance": "275",
+        "location": "College Ave",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Getting tents because of weather and organization."
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Getting chips, water, gatorade, pizza for runners and attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 900.0,
+          "description": "Will need decorations like an arch and banners. We will also need speakers and microphones for outside. Table cloth, markers, name tags, water jugs, tables."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 109,
+        "submission_id": 88661291,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Candle Making for a Cause",
+      "total_requested": 3000.0,
+      "details": {
+        "description": "Candle Making for a Cause is a hands-on, community-building workshop where students design and craft their own scented candles while learning about mindfulness and the importance of giving back. Participants can choose fragrances, colors, and containers that reflect their personal style, and each candle will include an uplifting message or affirmation tag to either keep or gift to someone else. The goal of this event is to promote relaxation, creativity, and emotional well-being while connecting students to a larger purpose. By engaging in a calming, sensory-focused activity, participants can decompress from academic stress while supporting our nonprofit’s mission to foster compassion and mental health awareness on campus. Ultimately, Candle Making for a Cause seeks to bring students together in a warm, inclusive environment where they can create something meaningful- both for themselves and for others- while reinforcing the nonprofit’s values of empathy, wellness, and community impact.",
+        "dates": "11/20/2026",
+        "attendance": "200",
+        "location": "College Ave Student Center",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Booking a room plus getting projector, speakers, and miocrophones."
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "Buying, chips, pizza, snacks, and water for the attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1700.0,
+          "description": "Buying the candle materials like wax, oils for scents, dye, markers, pens, table cloths, wicks, candle containers, thermometer, stir sticks, labeling materials, stickers, aprons."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 109,
+        "submission_id": 88661291,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

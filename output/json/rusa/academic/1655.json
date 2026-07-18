@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1655",
+    "name": "Active Minds",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Active Minds Rutgers is dedicated to promoting mental wellness on campus and in the community. We arm students with the techniques to help them manage stress and encourage students to be advocates and support systems for their peers by having open and honest discussions about how to be a good listener, how to start a conversation about mental illness, how to reach out to someone as a friend, and other ways in which students can promote a healthy environment. We also aim to create spaces to talk about how mental health issues affect marginalized communities specifically, including hosting an annual Minority Mental Health Conference every Spring semester. Active Minds will also work towards reducing the gap between students and the mental health community by providing information about CAPS and other mental health resources on- and off-campus. Active Minds will promote self-care, outreach, and education in order to encourage a healthy mindset about mental health in the Rutgers Community.",
+    "contact_name": "Alvira Vahora",
+    "contact_position": "Co-President",
+    "contact_email": "activeminds.ru@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    434
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1170.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 812.0,
+          "description": "Workshop package- data projector, screen, computer speakers"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "basic supplies (markers, glue, stickers, tape, color pencils, paint, brushes, paper)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 434,
+        "submission_id": 89857288,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

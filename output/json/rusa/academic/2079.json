@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2079",
+    "name": "Organization of Cloud Computing",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students with a strong interest in cloud computing by providing a forumand meetings for students to discuss,debate, and socialize over the knowledge and skills necessary to break into the industry. ROCC will also help students develop theirprofessional skillset in terms of resumebuilding and host speaker events for students to network with cloud professionals. Our main goal is to inform students about thecareers in cloud computing as well as teachskills necessary in order to land a job working with cloud technologies.",
+    "contact_name": "Shishir Yelameli",
+    "contact_position": "Co-President",
+    "contact_email": "rucloudcomputing@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    416
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2050.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "General Meeting Room Reservations; Weekly Meeting Room Reservations (over 15 weeks)"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Ad price for flyer distribution and printing,Online editing tool price for creating advertisements and infographics"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Meetings for large events eg. General Interest Meeting, Cloudathon, Hackathon, Speaker events"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 300.0,
+          "description": "hoodies, backpacks, pens for active members"
+        },
+        {
+          "category": "software_website",
+          "amount": 150.0,
+          "description": "AWS billing, OpenAI tokens, Azure Billing, GCP Billing"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 416,
+        "submission_id": 89852014,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Cloudathon",
+      "total_requested": 250.0,
+      "details": {
+        "description": "● Hackathons/Cloudathons are events where students come together to compete and build using technologies covered in previousworkshops to create meaningful and impactful projects with prizes given to the best project.",
+        "dates": "12/16/26",
+        "attendance": "35",
+        "location": "Busch Student Center (room tbd)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "for room rental and projector equipment"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Instagram and Discord ads and flyers"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "gerlandas large pizzas for club members during event"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 416,
+        "submission_id": 89852014,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Cloudathon",
+      "total_requested": 250.0,
+      "details": {
+        "event description": "● Hackathons/Cloudathons are events where students come together to compete and build using technologies covered in previous workshops to create meaningful and impactful projects with prizes given to the best project.",
+        "location": "Busch Student Center (room tbd)",
+        "admission fee": "0",
+        "attendance": "35"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 100.0,
+          "description": "for room rental and projector equipment"
+        },
+        {
+          "category": "Advertising",
+          "amount": 50.0,
+          "description": "Instagram and Discord ads and flyers"
+        },
+        {
+          "category": "Food",
+          "amount": 100.0,
+          "description": "gerlandas large pizzas for club members during event"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 416,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "ROCC General Workshop/Meeting",
+      "total_requested": 200.0,
+      "details": {
+        "description": "The Rutgers Association of Cloud Computing will hold events such as:● Virtual Machine Workshops are nights where student members gather to learn the essentialconcepts of virtual machines and how to deploy them to fulfill various tasks.● Web App Workshops are nights filled with various projects surrounding the concepts of webapps inside cloud computing services, including tutorials on how to build and deploy Web Apps.● Speaker Events are networking nights where student members can ask questions to people ofhigher companies working in the technology or banking industry with their jobs surroundingsome IT knowledge around cloud computing.",
+        "installments": "7",
+        "dates": "09/02/2026, 09/16/2026, 09/30/2026, 10/07/2026, 10/21/2026, 11/18/2026, 12/09/2026",
+        "attendance": "210",
+        "location": "Busch Student Center (for all meetings, rooms tbd)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "For Room Rentals"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 416,
+        "submission_id": 89852014,
+        "request_slot": 1
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "series event",
+      "name": "ROCC General Workshop/Meeting",
+      "total_requested": 200.0,
+      "details": {
+        "event description": "some IT knowledge around cloud computing.",
+        "Number of installments": "7",
+        "location": "Busch Student Center (for all meetings, rooms tbd)",
+        "admission fee": "0",
+        "attendance": "210",
+        "Dates": "09/02/2026, 09/16/2026, 09/30/2026, 10/07/2026, 10/21/2026, 11/18/2026, 12/09/2026"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 200.0,
+          "description": "For Room Rentals"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 416,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 5
+    }
+  ]
+}

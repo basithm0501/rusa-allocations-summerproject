@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2030",
+    "name": "Rollerskating Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to provide a network and community for students with an interest in roller skating androllerblading, by providing opportunities to meet up to skate and to learn about the history of skate culture. The goal of RutgersRoller Skating Club is to create a supportive, welcoming, and safe environment for all students that are interested in roller skatingand rollerblading. The organization will provide a positive environment for students to build friendships and meet others withcommon interests. No prior experience in skating will be required to be a member of the organization.",
+    "contact_name": "Presley Nolf",
+    "contact_position": "President",
+    "contact_email": "pcn34@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    370
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 495.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 20.0,
+          "description": "Printing out flyers for advertising"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "We would like to be able to buy food for our members that attend our regular skate meetups.  This will be for 4 of the skate meetups."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 75.0,
+          "description": "We will give away rollerskating-themed stickers, laces, and also candy during events like the Involvement Fair."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 370,
+        "submission_id": 89786775,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Karaoke Skate Nights",
+      "total_requested": 450.0,
+      "details": {
+        "description": "We will skate around while doing karaoke for club bonding and to attract more members.",
+        "installments": "7",
+        "dates": "09/08/2026, 09/22/2026, 09/29/2026, 10/13/2026, 10/27/2026, 11/10/2026, 12/1/2026",
+        "attendance": "100",
+        "location": "Outdoor roller rink by Cook Recreational Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "We would like to be able to buy food for our members that attend our regular skate meetups. This will be for 7 of the skate meetups."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Decorations for our themed skate meetups programs (Projected to be $50), such as our halloween meetup."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 370,
+        "submission_id": 89786775,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Trip to roller rink",
+      "total_requested": 425.0,
+      "details": {
+        "installments": "No",
+        "location": "South Amboy Arena Roller Magic",
+        "description": "The purpose of this trip is to allow members that do not own rollerskates to participate in the club and experience rollerskating, as well as to bond outside of campus and experience a real roller rink.",
+        "attendance": "15",
+        "dates": "11/15/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 75.0,
+          "description": "Gas reimbursement for drivers"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 200.0,
+          "description": "This is the cost for members to enter the rink."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "This is to cover lunch at the rink for our members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 370,
+        "submission_id": 89786775,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "675",
+    "name": "Astronomical Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to inform the Rutgers student body and the public about astronomy and physics, invitethem to use available equipment and opportunities to foster their own passion while uniting them with other like-minded individualsthrough activities for members who, additionally, will also have access to several special events. All activities include, but are notlimited to:1. Public Observing Nights2. Talks by members3. Talks by Professors4. Field Trips5. Training sessions on astronomical equipment and astrophotography",
+    "contact_name": "Nancy Zhang",
+    "contact_position": "Treasurer",
+    "contact_email": "nz217@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    264
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Gerlanda's catering for high-attendance meetings such as professor guest lectures, academic seminars, and unique space events, approximately $100 per meeting. High-attendance meetings can have up to 100+ attendees of both Rutgers and non-Rutgers participants. Pizza costs factor in potential need for speciality pizzas (i.e. vegetarian, gluten-free, etc.)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "Rutgers Astronomical Society gives away custom merchandise such as shirts and hoodies at events and meetings. Apparel merchandise ranges from $35 - $15 per piece. Limited addition apparel has also been added this semester."
+        },
+        {
+          "category": "other",
+          "amount": 600.0,
+          "description": "Supporting the repair, maintenance, and acquisition of telescopes, eyepieces, and observatory components so more officers can access reliable, improved instruments and deliver higher-quality observing and for Rutgers students, alumni, and the general public.We are currently in the process of repairing multiple telescopes, and request additional funding."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 264,
+        "submission_id": 89555869,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "STAR Party",
+      "total_requested": 320.0,
+      "details": {
+        "description": "STAR Party is a collaboration event between RAS, STAR, SPS, and AIAA at Passion Puddle encouraging student participation in physics, astronomy, and engineering. The event will consist primarily of observing of the night sky using astronomical equipment. RAS members will set up telescopes around Passion Puddle for students to view a curation of astronomical objects, such as Solar System planets, stars, galaxies, and whatever may be visible that night during the hours of 7PM to 11 PM. During this time, students are encouraged to mingle, set up picnic blankets, and roam the area with lawn games and a projected movie playing during the night, as well as any other activities that any of the organizations may promote. Pizza and hotbeverages are provided for students. The goal of this event is to introduce students with limited knowledge in astronomy or physics to engage in these fields by observing and build a community of astronomers on a casual scale.",
+        "dates": "10/23/2026",
+        "attendance": "130",
+        "location": "Passion Puddle",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 40.0,
+          "description": "Equipment not normally available to RAS includes the following: a portable projector and screen, tables, chairs."
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Gerlanda's catering will be provided for all guests; this amount represents RAS's contribution to catering in this collaboration event. This amount is meant to cover, in addition to regular cheese pizzas, specialty pizzas for those with food restrictions. Additional refreshments such as hot chocolate may be served."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 30.0,
+          "description": "Supplies and handouts include: glowsticks/rings, goodie bags (candy, snacks, etc.), trash bags, lawn games."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 264,
+        "submission_id": 89555869,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "RAS Art Night",
+      "total_requested": 960.0,
+      "details": {
+        "description": "Art Night is a new initiative by RAS to encourage members to create and showcase all sorts of astronomy and space related media. Members will be able to participate in a night of drawing, sketching, painting, etc., as well as view submissions by Rutgers students of their artwork, photography, videos, etc.",
+        "dates": "10/08/2026",
+        "attendance": "50",
+        "location": "Room 330W, Serin Physics Building, Busch Campus",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Equipment such as a small projector and speakers will be needed to project and display digital media. Additional costs include tablecloths and canvas drop clothes to prevent paint or other materials from staining the floor. We plan on purchasing/renting 1 small projector, 1-2 speakers, approximately 10 tablecloths, and 5 canvas drop cloths."
+        },
+        {
+          "category": "food",
+          "amount": 410.0,
+          "description": "RAS plans to provide light catering and refreshments for members participating in Art Night, which will potentially include pizza, soft drinks/juice/water, and chips. We plan on ordering ~15 pizzas (~$330) from Gerlanda's including speciality pizzas for dietary restrictions. The other money will be allocated for items such as (~$25) soda/juice, (~$10) water, and approximately 2 cases of chips (~$50)."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 250.0,
+          "description": "Supplies will include paints, brushes, canvas paper/small canvases, colored pencils, pencils, papers, cups for washing brushes, plates for mixing paints, and utensils for mixing paints. We are estimating approximately $100 for paints/pencils/crayons/etc., approximately $100 for canvas paper and mini-canvases, and $50 for remaining cups, plates, napkins, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 264,
+        "submission_id": 89555869,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

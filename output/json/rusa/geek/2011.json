@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2011",
+    "name": "Women's Gaming League",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Women’s Gaming League strives for inclusivity and equality in video gaming and to provide a safe and quality environment for gamers of all identities while uplifting women. We prioritize creating a space where everyone can express themselves, have people to share their hobbies with, all whilst supporting all genders in participating in both competitive and non-competitive gaming. We aim to hold various video gaming-related events and regular meetings to create a close group of students who can play together in a safe space.",
+    "contact_name": "Lana Minato",
+    "contact_position": "Treasurer",
+    "contact_email": "lcm183@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    15
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1825.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 125.0,
+          "description": "scissors, papers, markers, posterboard, name tags, tape, pens, pencils, and organizational folders"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "social media advertising for sponsored ads on Instagram to spread the wrod for our events"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "We have weekly Friday meetings around dinner time at 8:30. We usually order 3 to 4 cheese pizzas for the 35-40 people who attend each meeting. Ordering 4 pizzas costs about $75. $75 * 11 in-person meetings = $825. The remaining $25 will cover snacks and drinks"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "We would like to give away promotional customized merch that represents our club's mission and values, tailored to our female video-game enjoying demographic. This could include t-shirts, sweatshirts, insulated cups, stickers, and pens."
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "We host a Minecraft server and utilize premium bot hosting that costs $8 a month to run. $8 * 12 months = $96/year (rounded to $100)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 15,
+        "submission_id": 88270105,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Respawn and Relax",
+      "total_requested": 340.0,
+      "details": {
+        "description": "Hi gamers! Join us for a night of girly fun! Here we celebrate our lovelies with a night filled with girl-talk, crafts, and snacks! Here we want to celebrate amazing women in our community, so grab your bestie and join us as we make jewelry, perler beads, and yap. We'll have face masks, nails DIY, pizza, and cozy games!",
+        "dates": "12/4/26",
+        "attendance": "50",
+        "location": "SERC 208",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 40.0,
+          "description": "We will use the remaining $40 to run a targeted sponsored post on Instagram to reach more female gamers within the Rutgers community."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "We need to order pizza for around 50 people which would be 6 pies from Gerlanda's, totaling about $105. We also need drinks and cups. Four two-liter bottles of juice or soda from Walmart will cost $11, and cups will be around $9. Snacks like chips and cookies would be about $25, making the total cost about $150."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Since this will be our last event for the fall semester, we want to celebrate with a lot of cute decorations such as streamers, banners, table decor, and signs. We also want to get craft items like perler beads, resin flower coasters, and DIY jewelry craft kits. We will also need to buy nail polish/nail filers, and skincare/makeup items and tools."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 15,
+        "submission_id": 88270105,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Minecraft and Mocktails",
+      "total_requested": 315.0,
+      "details": {
+        "description": "Join us for a relaxing night of block-building and beverage-mixing! We will be hosting a multiplayer Minecraft session where members can collaborate on a creative server build while enjoying a DIY mocktail bar. It's a great opportunity for our community to bond, share gaming tips, and unwind with delicious, custom non-alcoholic drinks in a safe and inclusive space.",
+        "dates": "10/23/26",
+        "attendance": "50",
+        "location": "SERC 208",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 40.0,
+          "description": "We will use $40 to run a targeted sponsored post on Instagram to reach more female gamers within the Rutgers community."
+        },
+        {
+          "category": "food",
+          "amount": 175.0,
+          "description": "We need to order pizza for around 50 people which would be 6 pies from Gerlanda’s, equaling $105. For the mocktail bar, we will purchase various juices, sodas, syrups, and fruit garnishes from Walmart costing around $40. Fancy plastic cups and ice will cost $10. We also need snacks like chips and cookies, which will cost $20. The total will cost $175."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "We want to decorate the room with Minecraft-themed decor such as pixelated banners, block centerpieces, and themed photo props. We will also purchase some small gift items like stickers, keychains, and perler beads as prizes for a friendly Minecraft build competition."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 15,
+        "submission_id": 88270105,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Calcifer's Cozy Kitchen",
+      "total_requested": 365.0,
+      "details": {
+        "description": "Come warm up by the fire at our Studio Ghibli-themed cozy night! We will be screening Howl's Moving Castle while enjoying warm, comforting food and drinks inspired by the films. Members can relax, chat, and participate in Ghibli-themed crafts like painting mini canvases and making soot sprite pom-poms. It's the perfect way to unwind, de-stress, and bond with fellow gaming and anime fans in a safe, welcoming space!",
+        "dates": "11/13/26",
+        "attendance": "50",
+        "location": "SERC 208 on Busch",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 40.0,
+          "description": "We will use $40 to run a targeted sponsored post on Instagram to reach more female gamers within the Rutgers community."
+        },
+        {
+          "category": "food",
+          "amount": 175.0,
+          "description": "We need to order pizza for around 50 people which would be 6 pies from Gerlanda’s, equaling $105. To match the cozy theme, we want to set up a hot cocoa and tea bar with marshmallows and whipped cream from Walmart, which will cost $30. Cups, plates, and napkins will be $15. Additional snacks and cookies will be $25. The total will cost $175."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "We want to decorate the room to feel like a magical Ghibli cottage with warm string lights, star garlands, and soot sprite decorations. We will also purchase craft supplies including mini painting canvases, acrylic paints, brushes, black yarn for pom-poms, and googly eyes for the attendees to make their own Studio Ghibli crafts."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 15,
+        "submission_id": 88270105,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "98",
+    "name": "South Asian Acapella",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of R.A.A.G. is to introduce and create a medium for the students, faculty, and community of Rutgers University to learn and expose themselves to the art of fusing Western Music and South Asian music into an a cappella fashion (without instruments). This organization is developed to promote unity among the various cultures present on the university’s campuses along with giving students an opportunity to develop their talents in music from the region of South Asia.",
+    "contact_name": "Naren Karthikeyan",
+    "contact_position": "Treasurer",
+    "contact_email": "nnk29@scarlemail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    360
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 567.98,
+      "details": {},
+      "line_items": [
+        {
+          "category": "uniforms",
+          "amount": 567.98,
+          "description": "RAAG purchases new uniforms every year during the fall semester. We purchase uniforms depending on the theme of our set and to represent Rutgers at every competition we go to. We also wear our uniforms at the events of other clubs which we cosponsor during the fall and spring semesters of the academic year. Next year we are planning to wear jerseys, and the cost of one on consolidus is $40.57 per person, which would total to $40.57 * 14 people = $567.98 total."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 360,
+        "submission_id": 89742197,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "RAAG Rendezvous",
+      "total_requested": 800.0,
+      "details": {
+        "description": "RAAG Rendezvous serves as our team's fall showcase to our parents, friends, and the general public of Rutgers. We perform our set as well as several mashups of Indian and American songs, fostering a local community while increasing our musicality in the preparation to the event. We started it last year and it quickly became a hit, selling out our venue that fit 100. We plan to host it this coming year at Rutgers in early December, to give the Rutgers community night of good food, vibes, and Indian-American fusion music.",
+        "dates": "12/06/2026",
+        "attendance": "100",
+        "location": "Tentative- CASC Multipurpose Room",
+        "admission_fee": "Students: $10, Non-rutgers guests: $20"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 450.0,
+          "description": "Last year, our room rental was $275 and sound $375. We plan to use a superior sound system, and reserving an appropriate room from Rutgers should be free."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Last year snacks totalled out to $225 yet there was still not enough for everyone. Therefore we want to spend a little more on food this year."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "We would like to purchase a few decorations and 3d print the RAAG logo, which should be around $50 of budget."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 360,
+        "submission_id": 89742197,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "All American Awaaz",
+      "total_requested": 3500.0,
+      "details": {
+        "installments": "No",
+        "location": "San Francisco, California",
+        "description": "All-American Awaaz (A3) is the nation's national South Asian acapella competition, which RAAG has attended for 6 of the last 7 years, and placed in the top 3 three times. In order to attend, RAAG must first apply to bid (qualifier) competitions, which after participating in can only secure qualification to A3. While nationals (A3) and the bid competitions are in Spring 2027, applying to bid competitions and paying registration fees is only possible during the fall semester. Typically, RAAG applies to 8 bid competitions, of which we attend two; they charge $100 per application. Bid competition applications open in waves; Last year, the deadline to apply for wave 1 was 10/30/2025 and wave 2 11/14/2025. Thus we are listing the competition date in this form at 10/30/2026 as there was a misunderstanding last year where allocations board saw the competition was in the spring semester and gave us no funding. Finally, registration fees for bid competitions are due during the fall semester, and they are around $90 per team member RAAG has. These bid competitions serve as invaluable opportunities, enabling us to enrich our experience in the realm of South Asian fusion music as well as represent Rutgers nationally. They serve as a platform for us to expand our understanding and proficiency in both Western and South Asian musical genres. Participating in these events not only allows us to establish connections with judges and executive boards across the nation but also facilitates networking with individuals linked to record labels, nationally recognized producers, and musicians, many of who are Rutgers and New Jersey-linked, fostering a local community of musicians.",
+        "attendance": "15",
+        "dates": "10/30/2026"
+      },
+      "line_items": [
+        {
+          "category": "registration_fees",
+          "amount": 2700.0,
+          "description": "Registration fees for bid competitions are due during the fall semester. They are $90 per person on the team. Given we are going to two bid competitions, and funding can only be supported for 15 people max, fees will be 90* 15 + 90 * 15 = $2700."
+        },
+        {
+          "category": "other",
+          "amount": 800.0,
+          "description": "Application fees for bid competitions are $100 per application. RAAG typically applies to 8 competitions, of which 2 will accept and offer admission to participate in."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 360,
+        "submission_id": 89742197,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "International Collegiate Championship of Acapella",
+      "total_requested": 425.0,
+      "details": {
+        "Number of installments": 3,
+        "Location": "TCNJ, Wilmington DE, New York City",
+        "Date(s)": "2027 but applying to ICCAs is due October 2026",
+        "Attendance": 15
+      },
+      "line_items": [
+        {
+          "category": "Registration Fees",
+          "amount": 425.0,
+          "description": "Application fee"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 360,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 4
+    }
+  ]
+}

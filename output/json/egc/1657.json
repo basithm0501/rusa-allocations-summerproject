@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1657",
+    "name": "Engineers in Action",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "Engineers In Action is an international non-proft organization whose goal is to connect vital resources to isolated communities in developing countries. These communities often have difficulties getting to infrastructure such as schools, hospitals or even work due impassable rivers during the rainy season. The EIA Rutgers University chapter was established in the Spring of 2016 to help fight the problem. Every Summer, we send students out to a foreign country to construct pedestrian footbridges.",
+    "contact_name": "Ula Sokolowski",
+    "contact_position": "President",
+    "contact_email": "us131@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    397
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 12620.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 120.0,
+          "description": "We order pizza from Gerlanda's Pizza for the first interest meeting."
+        },
+        {
+          "category": "other",
+          "amount": 12500.0,
+          "description": "Engineers in Action require that the University chapters pay Bridge Project contributions in so that Engineers in Action is able to buy materials to build the bridge. They require use to pay $6,250 per person and we plan to send 4 travelers next year. We are only required to send half that amount during the fall semester so that would come out to $12,500."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 397,
+        "submission_id": 89840813,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Team bonding meetings",
+      "total_requested": 100.0,
+      "details": {
+        "description": "We have team bonding meeting in the fall. This allows us to get to know each other better so that when it becomes time to fundraise and design the bridge in the general meetings, we can work better as a team. We have a sign attendance form which is used so the attendance you see will include spring meetings attendance.",
+        "installments": 7,
+        "dates": "Last year they were on:  9/24/2025, 10/1/2025, 10/15/2025, 10/22/2025, 10/29/2025, 11/12/2025, 11/19/2025",
+        "attendance": "160",
+        "location": "BME building room 128",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 80.0,
+          "description": "We once bought arts and crafts materials, such as glue, paper, and decorations for a vision board. We often reuse the materials we bought."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 20.0,
+          "description": "We bought spaghetti and marshmallows for a bridge building competition one time last year and we will do it again next fall."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 397,
+        "submission_id": 89840813,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "2026 EIA Conference",
+      "total_requested": 4590.0,
+      "details": {
+        "installments": "Conference",
+        "location": "University of Colorado Boulder",
+        "description": "The EIA Conference is a two-day gathering of past, current, and future bridge and WASH builders participating in the Engineers in Action program. It will be hosted at the University of Colorado Boulder and focus on educating and empowering university teams and industry mentors to effectively complete EIA infrastructure projects from project inception to project inauguration.",
+        "attendance": "6",
+        "dates": "Last year it was on October 17th and 18th"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 2600.0,
+          "description": "It cost $400 per person for the flights going from EWR to DEN. The Uber rides costed $200 in total for the rides from the airport to the hotel and from the hotel to the university."
+        },
+        {
+          "category": "food",
+          "amount": 360.0,
+          "description": "We get $30 per person per day for food and we have 6 people and this is a 2 day conference."
+        },
+        {
+          "category": "lodging",
+          "amount": 880.0,
+          "description": "It costed $440 for a guest room with 2 queen size beds at Courtyard by Marriott Boulder last year."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 750.0,
+          "description": "It costs $750 to register a chapter to go to the conference."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 397,
+        "submission_id": 89840813,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

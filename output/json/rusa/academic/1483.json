@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1483",
+    "name": "Criminal Justice Organization",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To inform and inspire students who are interested in the field of criminal justice. To provide and maintain a network of future colleagues in the criminal justice field.  To aid students interested in the field by providing a forum to discuss relevant issues and to assist those individuals in career-related opportunities such as interviewing, internship information, guest speakers, and exam study groups. To develop and maintain a relationship within the community through various volunteer and community outreach/service opportunities. This organization endeavors to provide career networking, advice, and leadership opportunities for the Rutgers community. To review and reevaluate the above purposes to ensure that they are being enforced in proper fashion.",
+    "contact_name": "Autumn Tarver",
+    "contact_position": "Treasurer",
+    "contact_email": "aet104@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    76
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Getting a decent-sized room with good sound equipment and enough space and projectors for the amount of people that come to our organization can cost between 50-100 for each general meeting we have."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 150.0,
+          "description": "Customized pens for CJO and paper usually costs about 150 total for the entire semester."
+        },
+        {
+          "category": "advertising",
+          "amount": 250.0,
+          "description": "Fliers to put meeting posters up around campus and money for color printing costs about 250 total for the entire semester."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "We want to get food for at least 5 of our general body meetings, usually pizza and beverages, and this would cost about 100 per meeting."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 76,
+        "submission_id": 88472239,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

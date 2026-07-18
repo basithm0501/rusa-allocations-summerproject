@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2156",
+    "name": "Student Supporting Israel at Rutgers",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our club is dedicated to serve as a clear and confident pro-Israel voice at Rutgers University. Our primary goal is to foster a welcoming environment for pro-Israel students through education and respectful discourse. We are dedicated to refuting falsehoods about Israel, steadfastly supporting its people and nation. Proudly standing as Zionists, we advocate for the Jewish people's right to self-determination in their ancestral homeland, Israel.What sets us apart is that we are the only non-religious affiliated clear pro-Israel undergraduate club on campus. Our club serves as an organized base for conducting various activities such as information sessions, open discussions forums, film screenings, guest speakers, and informational displays related to our group’s interest. We proudly align ourselves with the larger Student Supporting Israel (SSI) national community. Join us as we work towards building a supportive and informed Pro-Israel community here at Rutgers University. Statement of purpose: To provide students of all backgrounds with the opportunity to support the position of Israel in the Middle East, discuss fair media coverage of the area, and familiarize students with the current events and Israeli culture. To promote a better understanding of Israel as a member of the family of nations and Israel’s fundamental right to exist within secure and recognized borders, by openly discussing controversial topics related to Israel.",
+    "contact_name": "Ariel Ifrah",
+    "contact_position": "President",
+    "contact_email": "ayi3@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    35
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 10462.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "larger room space, stage, seats microphones, tv/ screen, cords, laptop, projector, podium for general meetings every other week and speaker events the other weeks. Tabling and smaller events on campus too."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 450.0,
+          "description": "pens, markers, pencils, notebooks, erasers, tape, printing costs, folders/fliers, HDMI cords, USB cords, Computer mouse"
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "fliers, printed banners"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 5687.0,
+          "description": "Many of our members follow strict and special dietary restrictions, Kosher. This incurs lots of extra costs , the SABO approved Kosher Meal options are very expensive. For our meetings if we get China Lee Kosher, an approved vender, for +50 people the bill is over $700 before tip."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "pens, shirts, hats, highlighters, water bottles, key chains, fidget spinners, notebooks, phone cases, stickers, magnets, straws, ChapSticks, tote bags, bottle openers"
+        },
+        {
+          "category": "software_website",
+          "amount": 400.0,
+          "description": "Canva, CapCut, apple music, Adobe accounts for social media and music at meetings"
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "October 7th pamphlets and booklets"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 25.0,
+          "description": "incase of international call for vendors, sponsors, agents, or affiliates within Israel or elsewhere"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 35,
+        "submission_id": 88288261,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Noa Tishby Speaker event",
+      "total_requested": 49100.0,
+      "details": {
+        "description": "Speaker event on campus, lecturer, and Q and A. Educational event to learn about current politics in Israel. Talia will speak about her personal journey and challenges. Providing students with perspective and insight on her experience and how it shaped her into the Israel advocate she is today. Earlier in the day, the speaker may also table on campus; this time would incur additional costs.",
+        "dates": "9/16/2026",
+        "attendance": "360",
+        "location": "College Avenue Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 350.0,
+          "description": "Large room, stage, podium, tv/screen, projector, chairs, tables, microphones, HDMI cords, USBc cords, computer,"
+        },
+        {
+          "category": "advertising",
+          "amount": 350.0,
+          "description": "ads on social media, printing fliers, banners, and tabling equipment to advertise"
+        },
+        {
+          "category": "food",
+          "amount": 3200.0,
+          "description": "China Lee Kosher for 360+ people, Kosher diets for most of our members are necessary and strict."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "decor for the walls, chairs, and lighting, streamers, flags, table numbers, place cards, and information handouts prior to the event."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 45000.0,
+          "description": "Noa Tishby: $45,000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 35,
+        "submission_id": 88288261,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "October 7th Memorial",
+      "total_requested": 36200.0,
+      "details": {
+        "description": "In honor of the vicitims and lives lost on 10/07/2023, we will be having a vigil all day at voorhees mall and a speaker event following in the evening. This event will be all day.",
+        "dates": "10/07/2026",
+        "attendance": "500",
+        "location": "Voorhees Mall College Ave and Room in CASC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Voorhees Mall all day and then Large event space for evening speaker. Voorhees will have tables and chairs for each organization involved and memorial stands each table will have its own tent. for the speaker a stage, microphones, tv /screen, projector, chairs, computer, cords, podium, and speakers will be needed"
+        },
+        {
+          "category": "advertising",
+          "amount": 250.0,
+          "description": "social media advertisements, fliers, tabling and information phamplets prior and during the event, memorial banners and stands leading up to the day."
+        },
+        {
+          "category": "food",
+          "amount": 4800.0,
+          "description": "Catering food for the day at Voorhees mall and then for the speaker event later."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 750.0,
+          "description": "missing person milk cartons (3ft) (x10), candels, flowers, banners, ribbons, memorial stands, photos of fallen soldiers, memeorial and art work from students. Room decor for evening event, lighting, wall curtians, memorial pamphlets, fliers, booklets, memorial prayer books"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 30000.0,
+          "description": "Bassim Eid: 30,000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 35,
+        "submission_id": 88288261,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "March Against Anti-Zionism Anti-semitism, and Terror",
+      "total_requested": 2200.0,
+      "details": {
+        "description": "March along College Avenue against Anti-Zionism, antisemitism, and Terror. Starting at Chabad and marching to the yard and back. In memory of the terror attack in Paris on Friday, November 13 in 2015.",
+        "dates": "11/13/2026",
+        "attendance": "500",
+        "past_attendance": "500",
+        "location": "College Ave",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "Yard screen advertising, social media, fliers, informational pamphlets"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Refreshments, light beverages, teas, cookies, biscuits"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 700.0,
+          "description": "Banners, large signs, large sticks for signs, pens, markers, paint, tape, glue, stapler, paper, gloves,"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 35,
+        "submission_id": 88288261,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Noa Tishby Speaker event",
+      "total_requested": 49100.0,
+      "details": {
+        "event description": "Speaker event",
+        "location": "CASC",
+        "admission fee": "0",
+        "attendance": "360"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 350.0,
+          "description": "Large room, stage, podium, tv/screen, projector, chairs, tables, microphones, HDMI cords, USBc cords, computer,"
+        },
+        {
+          "category": "Advertising",
+          "amount": 350.0,
+          "description": "ads on social media, printing fliers, banners, and tabling equipment to advertise"
+        },
+        {
+          "category": "Food",
+          "amount": 3200.0,
+          "description": "China Lee Kosher for 360+ people, Kosher diets for most of our members are necessary and strict."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 200.0,
+          "description": "decor for the walls, chairs, and lighting, streamers, flags, table numbers, place cards, and information handouts prior to the event."
+        },
+        {
+          "category": "Contract: Film Rights/Royalties",
+          "amount": 45000.0,
+          "description": "Noa Tishby Speaker, actovist and actor"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 35,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "series event",
+      "name": "SSI Fresh Facts",
+      "total_requested": 1825.0,
+      "details": {
+        "event description": "twice a month educational dinners",
+        "Number of installments": "7",
+        "location": "Chabad",
+        "admission fee": "0",
+        "attendance": "50",
+        "Dates": "9/2, 9/23, 10/7, 10/21, 11/4, 11/18, 12/2"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 350.0,
+          "description": "Chabad charges us $50 per room we use for security and room space"
+        },
+        {
+          "category": "Advertising",
+          "amount": 200.0,
+          "description": "Social media adversiting, tabling"
+        },
+        {
+          "category": "Food",
+          "amount": 875.0,
+          "description": "Kosher Pizza (must be kosher for nessesary dietary ristictions, Kosher is more expensive, 1 pie is over $25)"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 400.0,
+          "description": "pamphlets, information distribution, cutler, knives, forks, napkins, plates, cups, pens, paper, notebooks"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 35,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 6
+    }
+  ]
+}

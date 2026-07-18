@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "492",
+    "name": "Psychological Alliance",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our mission is to provide an open forum where members have the opportunity to learn about psychology. We want to build a community for those interested in pursuing a career related to the field. We plan to provide information about opportunities for research, seminars or courses, various tips for graduate school admission, and much more. Psychological Society shall also work to inform its members on changes or updates regarding the completion of the psychology major at Rutgers University.",
+    "contact_name": "Malak Patel",
+    "contact_position": "Treasurer",
+    "contact_email": "Mkp147@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    125
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "We will host meetings with our bigs and littles in order to facilitate a continued relationship and give them a space to connect."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Supplies may vary depending on the theme of the event."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Food and beverages will be made available at our meetings as funding allows."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 125,
+        "submission_id": 88801631,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Psychology Alliance Graduate Student Panel",
+      "total_requested": 600.0,
+      "details": {
+        "description": "The graduate panel invites graduate students from different subfields of psychology to discuss their work, their goals, and how they became graduate students in a Q&A style.",
+        "dates": "11/12/2026",
+        "attendance": "50",
+        "location": "Busch Student Center"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "We need a projector and a speaker to display information. We typically try to reserve center hall in the Busch Student Center."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Advertising will be done via our group-me, social media, and our psychology advising list."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Food and beverages will be made available at our event if funding allows."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Supplies may vary depending on the event theme."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 125,
+        "submission_id": 88801631,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Psychology Alliance Bigs and Littles Mentorship Program",
+      "total_requested": 1100.0,
+      "details": {
+        "description": "This program intends to match upperclassmen psychology undergraduates with incoming students and sophomore undergraduates. The mentorship program is a mutual learning experience for both Bigs and Littles. Littles will be able to learn about the ins and outs of pursuing a psychology degree at Rutgers, including which classes to take, how to study for college courses, how to stay on track with degree requirements, and how to get involved in research, internships, and other extracurricular activities.",
+        "installments": "3",
+        "dates": "10/8/2026-12/10/2026",
+        "attendance": "60",
+        "location": "Livingston Student Center"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "We will host meetings with our bigs and littles in order to facilitate a continued relationship and give them a space to connect."
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Food and beverages will be available at our meetings as funding allows."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Supplies may vary depending on the theme of the event"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 125,
+        "submission_id": 88801631,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

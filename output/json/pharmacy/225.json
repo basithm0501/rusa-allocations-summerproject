@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "225",
+    "name": "Phi Lambda Sigma",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "Recognizing that there is a need, within the profession of pharmacy, to recognize those people who have contributed much of their time and effort toward the advancement of pharmacy, and to form a society which will serve as the highest goal that a person in pharmacy can achieve in the areas of leadership, professionalism and service, we do hereby agree to establish this constitution for its government",
+    "contact_name": "Justin Vatanapradit",
+    "contact_position": "Treasurer",
+    "contact_email": "jav239@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    203
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Food provided at general interest meeting as well as during advocacy events."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 203,
+        "submission_id": 89241314,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

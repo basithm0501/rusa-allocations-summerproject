@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1741",
+    "name": "Her Campus Rutgers",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the Her Campus Rutgers organization is to provide an online hub for Rutgers women by providing content that is both a resource and a source of entertainment, highlighting campus news, events, interesting students, faculty, alumni, campus photography, fashion, and lifestyle content specifically tailored for women at Rutgers. Staff members will gain journalism, marketing, publicity, and digital media experience, and all students at Rutgers will gain a new and fun online resource through this online publication.",
+    "contact_name": "Keya Raval",
+    "contact_position": "President",
+    "contact_email": "khr33@scarletmail.rutgers.edu",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    164
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2300.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Student center meeting room with access to usage of TV for presentations."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Pre-packaged, individual snacks and drinks for general meetings."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 164,
+        "submission_id": 89045982,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Her Campus Thanksgiving Gratitude Night",
+      "total_requested": 1385.0,
+      "details": {
+        "description": "Her Campus Thanksgiving Gratitude Night is an event for college women to celebrate thankfulness during the fall semester. Attendees will craft or create gratitude jars to distribute amongst each other as well as the people in their own lives. Her Campus supplies the materials necessary for the project, as we want to empower accessibility to the event. Her Campus will also provide food for attendees, in the spirit of the holiday, to encourage bonding and energy. Gratitude Night is typically the largest fall semester event, as Her Campus emphasizes the importance of collaboration towards creative projects like our own.",
+        "dates": "November 17, 2026",
+        "attendance": "50",
+        "location": "Livingston Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 285.0,
+          "description": "Livingston Coffeehouse with use of TV"
+        },
+        {
+          "category": "food",
+          "amount": 900.0,
+          "description": "Catering food and drinks for 50 people from Twin Oaks Catering"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Supplies including tablecloths, banners, centerpieces/table decorations, equipment to store catering. Supplies for making gratitude jars include mason jars, twine, cardstock, and stationery."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 164,
+        "submission_id": 89045982,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Her Campus Halloween",
+      "total_requested": 835.0,
+      "details": {
+        "description": "Her Campus Halloween is an event to bring together the campus community and our team to celebrate creativity. Her Campus provides attendees with pumpkins and paint supplies alongside other crafts. Food is also provided to attendees to increase accessibility. The event is also a major brainstorming and showcase night for Her Campus as an online media publication, as it enables members to display their articles and social content from the first half of the semester and encourage continued content creation throughout the semester.",
+        "dates": "October 27, 2026",
+        "attendance": "50",
+        "location": "Livingston Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 285.0,
+          "description": "Livingston"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Catering pizza from Gerlanda's, and pre-packaged drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 250.0,
+          "description": "Supplies for pumpkin painting would include mini pumpkins, paint, tablecloths, paintbrushes, cups, napkins, coasters."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 164,
+        "submission_id": 89045982,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Her Campus Winter Send-Off",
+      "total_requested": 600.0,
+      "details": {
+        "description": "Her Campus hosts a semesterly send-off to celebrate the accomplishments of members over the course of each semester. It is a way to recognize member's contributions and publications at both our campus and the Her Campus National level. It is also a winter holiday celebration where members are encouraged to present their work and feel empowered before final exams begin.",
+        "dates": "December 1, 2026",
+        "attendance": "45",
+        "past_attendance": "25 (previously a member only event)",
+        "location": "Livingston Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 285.0,
+          "description": "Livingston coffeehouse and TV usage"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Pizza catering from Gerlanda's and pre-packaged individual drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 15.0,
+          "description": "Supplies including tablecloths"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 164,
+        "submission_id": 89045982,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Her Conference",
+      "total_requested": 250.0,
+      "details": {
+        "Description of Competition/Conference": "Her Conference is Her Campus’s annual mega event in NYC, empowering Gen Z and college women in every aspect of their lives. This signature event brings together hundreds of next-gen leaders who are creators, journalists, influencers, aspiring (and current) entrepreneurs, and future execs. Her Conference is a day of community and inspiration, giving Gen Z a space to form connections, engage with brands, and learn from icons across industries through honest and inspiring conversations and innovative brand experiences.",
+        "Number of installments": 1,
+        "Location": "Center 415, NYC",
+        "Date(s)": "June 27",
+        "Attendance": 5
+      },
+      "line_items": [
+        {
+          "category": "Transportation **Per Trip if Series",
+          "amount": 100.0,
+          "description": "Round-trip NJTransit tickets from New Brunswick to NYC are approximately $20. 5 people will be in attendance."
+        },
+        {
+          "category": "Registration Fees",
+          "amount": 150.0,
+          "description": "Tickets are $30 per person. Her Campus National expects to see 5 members from the Rutgers chapter at every Her Conference, as they enjoy our work and know that we are in close proximity to the NYC conference location."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 164,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 5
+    }
+  ]
+}

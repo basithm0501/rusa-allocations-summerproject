@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2102",
+    "name": "Survivor Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of RU Survivor is to allow members of the Rutgers community to connect with other fans of the iconic Survivor franchise, as well as to provide a fun and safe environment where students can interact with others and engage in friendly competition",
+    "contact_name": "Matt DeGennaro",
+    "contact_position": "President",
+    "contact_email": "mvd86@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    258
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 625.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "We use room rentals for watch parties of the edited episodes of our RU Survivor production, as well as eboard meetings, and interest meetings."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "A bulk of our budget is spent on supplies. These supplies range in props for our filmed Rutgers Survivor events that takes place over the course of the fall semester. Additionally, we also buy supplies for other game night events we hold throughout the course of the academic year."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "We use our advertising budget to put together a stand for the involvement fair."
+        },
+        {
+          "category": "uniforms",
+          "amount": 75.0,
+          "description": "Our uniform budget is spent on buffs for our filmed production of Season 4 of Rutgers Survivor."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 258,
+        "submission_id": 89539428,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Interest meeting",
+      "total_requested": 150.0,
+      "details": {
+        "description": "Our first event will be our interest meeting. Here not only will the goals of the club be shared, with a question-and-answer session for prospective members, but we will show off some of the puzzles, props, and even clips of past seasons so prospective members get a full-picture of the mission of our club and our filmed productions and other club events.",
+        "dates": "September 2026",
+        "attendance": "30",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "For room rental with technology provided to present powerpoint and clips of our past seasons."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "We will buy puzzles for this event as a means of new members and current member bonding. These puzzles will also be utilized in future events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 258,
+        "submission_id": 89539428,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1754",
+    "name": "Undocu",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "This organization was built on the premise that education is an undeniable right regardless of citizen status. This organization shall defend that right by providing undocumented students with necessary resources to assist with any hardships that come about because of a student’s legal status.",
+    "contact_name": "Rudy Lopez",
+    "contact_position": "Co - President",
+    "contact_email": "undocurutgerspresident@gmail.com",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    345
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Undocu Advocacy Summit",
+      "total_requested": 3446.0,
+      "details": {
+        "description": "The Undocu Advocacy Summit is a one-day educational event focused on empowering students through workshops, panel discussions, and guest speakers centered on immigration policy, legal rights, and community advocacy.The summit will bring together legal professionals, student leaders, and community advocates to provide insight on navigating challenges faced by undocumented and mixed-status communities.The goal of this program is to educate, empower, and equip students with the tools and knowledge needed to advocate for themselves and their communities, while also fostering connections with external organizations and resources.",
+        "dates": "10/17/2026",
+        "attendance": "120",
+        "location": "Livingston Student Center Multipurpose Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 546.0,
+          "description": "Room booking fee, speakers, projector, microphones, stage. Technology/special package fee"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Flyers, social media presences."
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Light refreshments will be provided for approximately 120 attendees to support engagement during the duration of the program.Food will be ordered from Gerlanda’s, a Rutgers University–approved catering vendor located in the Busch Student Center, which has extensive experience providing catering services for campus events.The order will include approximately 40 large pizzas (primarily cheese with some specialty and vegetarian options), with standard cheese pizzas priced at approximately $19.25 each based on the vendor’s menu. This ensures sufficient portions for all attendees.Beverages will include soda and bottled water options, estimated at approximately $2.00 per person based on vendor pricing.Providing food through a Rutgers-approved vendor ensures compliance with university guidelines while supporting attendance and sustained engagement throughout the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Printed Materials:120 copies of event programs: $60120 Know Your Rights guides: $80120 workshop handout packets: $70Resource sheets and informational flyers: $30Event Supplies:Name tags and sign-in materials: $20Workshop facilitation supplies (markers, poster paper, pens): $25Basic directional signage for sessions: $15Total: $300"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1800.0,
+          "description": "Immigration Attorney (Know Your Rights Workshop): $600 Immigration Policy Expert (Advocacy & Policy Session): $500 Community Organizer / Advocacy Leader (Student Organizing Workshop): $400 Legal Aid Organization Representative (Resource Navigation Session): $300"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 345,
+        "submission_id": 89736016,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Know Your Rights Workshops",
+      "total_requested": 880.0,
+      "details": {
+        "description": "The Know Your Rights Workshops are a series of educational events aimed at informing students, particularly undocumented and mixed status students, about their legal rights in various situations such as interactions with law enforcement, workplace protections, and access to educational resources.This series will provide accurate, up to date information through guest speakers, interactive presentations, and resource sharing. The goal is to empower students with knowledge, reduce fear and misinformation, and connect them with trusted legal and community resources.",
+        "installments": "5",
+        "dates": "09/24/2026 10/08/2026 10/22/2026 11/05/2026 11/19/2026",
+        "attendance": "125",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 580.0,
+          "description": "collaborative learning center, projector, microphone, speaker.One room cost 116 to book with equipment. We planned 5 events.116 * 5 = 580"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers and tabling"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "Light refreshments and snacks will be provided to encourage attendance and create a welcoming environment for students attending educational workshops."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Printing educational materials such as Know Your Rights guides, legal resource sheets, and workshop handouts for attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 345,
+        "submission_id": 89736016,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

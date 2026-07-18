@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1832",
+    "name": "Prescription Drug Abuse and Overprescription Awareness",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "PDAOA aims to promote awareness of the rising prevalence of prescription drug abuse and misuse to the Rutgers community with a specific focus on highly affected minority groups. The misuse of prescription medication in America has escalated in recent years to the point of being a public health crisis. Nearly 20,000 American die each year from opioid overdose each year with an estimated 2 million more having become addicted according to a national survey conducted by SAMHSA. Educating individuals and the community as a whole about the perils that the misuse of prescription drugs have is one of the most powerful tools that can contribute to the prevention of prescription drug abuse. PDAOA will conduct high school outreaches in order to educate the future generation about commonly abused prescription narcotics which can lead to addiction and overdose and the very real issue of overprescription and misprescription of prescription drugs. The term \"Primum non nocere\", meaning \"first, do no harm\" is the guiding bioethics principle that those in the healthcare field follow. Although doctors are well-intentioned and want to help their patients, the overprescription of medication is a serious problem with potentially fatal consequences that must be addressed. PDAOA aims to bring awareness for organizations that advocate for more stringent regulations for safer prescribing of medication and extra physician training as well as convince the public and Congress of the immediate attention needed to combat addiction and bring an end to the prescription drug epidemic.",
+    "contact_name": "Mariam Dasani",
+    "contact_position": "President",
+    "contact_email": "md1800@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    170
+  ],
+  "requests": []
+}

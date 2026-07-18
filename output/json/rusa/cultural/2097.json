@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2097",
+    "name": "Rutgers Marathi Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Marathi Student Association at Rutgers University aims to create an inclusive community where Maharashtrian culture is celebrated and shared with all. We focus on expanding knowledge of this lesser-known South Asian culture through events featuring authentic cuisine, educational activities, and collaborations with other student organizations. Our distinct emphasis on a minority culture within the South Asian community offers a unique and enriching perspective. We value open-mindedness, respect, and diversity, and believe in fostering a welcoming environment for all. While independent of a larger organization, our mission is to enhance cultural understanding and unity within the Rutgers community.",
+    "contact_name": "Dhruv Pawar",
+    "contact_position": "President",
+    "contact_email": "dap391@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    364
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "We would need rooms for members to have general meetings twice a month. We would need speakers for our cultural performances as well"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "pens, papers, staplers, pencils"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "Cultural food, water for our meetings. We would also have interest meetings so to bring pizza for students that attend the interest"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 900.0,
+          "description": "Rutgers Marathi Student Association shirts for members of the clubs. Each shirt printed would cost around $20-$30"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 364,
+        "submission_id": 89744478,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Ganesh Festival",
+      "total_requested": 1650.0,
+      "details": {
+        "description": "An event to honor the god, Ganesha. This is a religious event with the utmost importance",
+        "dates": "09/24/2026",
+        "attendance": "90",
+        "location": "Livingston Gym",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "renting out the gym for 2-3 hours plus money to rent the speakers and sound equipment"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Food for 90 people to be catered since it is a cultural event. Due to religious reasons, the food has to be specific and vegetarian."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Colors, stuff need for the visarjan such as agarbathis, match sticks, the murthi etc."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 364,
+        "submission_id": 89744478,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Diwali",
+      "total_requested": 1800.0,
+      "details": {
+        "description": "Diwali is a festival of lights and colors celebrated with fireworks. It is a big festival in hinduism.",
+        "dates": "11/06/2026",
+        "attendance": "90",
+        "location": "Outside at Rutgers",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "We will need the money for tents and sound equipment."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "We need food and beverage for 90 people."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "We would need decorating supplies for the tents , caution tape, sparklers etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 364,
+        "submission_id": 89744478,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Marathi Movie + Game night",
+      "total_requested": 500.0,
+      "details": {
+        "description": "This will be a relaxed cultural event where we would book out a room, play marathi movies and play games.",
+        "dates": "11/17/2026",
+        "attendance": "40",
+        "past_attendance": "0",
+        "location": "Scott Hall",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "food for the movie night to provide to the guests"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 364,
+        "submission_id": 89744478,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

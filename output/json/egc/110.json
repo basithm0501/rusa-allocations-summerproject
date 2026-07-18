@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "110",
+    "name": "Society of Women Engineers",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "Society of Women Engineers (SWE) is a national organization that strives toempower women to achieve their full potential in careers as engineers and leaders,expand the image of the engineering and technology professions as a positive forcein improving the quality of life, and demonstrate the value of diversity and inclusion.Since 1975, Rutgers Society of Women Engineers, a collegiate chapter ofSociety of Women Engineers, has been a community that strives to consistentlypromote diversity in an inclusive environment at Rutgers and in the neighboringcommunities, enabling its members to achieve their full potential in careers asengineers and leaders while upholding our core pillars of professional development,community, outreach, and mentorship to ensure the respect and support ofeveryone’s individual, personal, and career choices.Professional development is achieved through corporate sponsorships,conferences, career fairs, and weekly events. Every year, Rutgers SWE sponsors32-36 members to attend the SWE national conference, where members have theopportunity to listen to keynotes, participate in professional developmentworkshops, and have exclusive access to on-the-spot internship and jobopportunities. Rutgers SWE also co-hosts the largest student-led, annual flagshipcareer fair for engineering and technology, the student-led SHE-SWE-MEET careerfair, which attracted 51 companies and over 1100 undergraduate students this year.Rutgers SWE works with its corporate partners year-round to promote professionaldevelopment of our members through professional development workshops.Rutgers SWE also promotes the development of an inclusive community,extending from our university campus to the neighboring areas. We partner withorganizations such as the Rutgers Students for Environmental & EnergyDevelopment, Rutgers Period Equity Project, and Habitat for Humanity to providematerial resources and services to those in need. We believe that by strengtheningour community, we build the basis for advancement.Inspiring younger generations to achieve their potential in engineering andtechnology is achieved through Rutgers SWE outreach events. Rutgers SWE hoststhe annual Girl Scout Lab tours, where girls from 20-30 local Girl Scout troops areinvited to tour participating Rutgers labs and get experience in a hands-on activity,and the annual SWE Night, where 45 high school seniors are invited to experiencea day in the life as an engineering undergraduate, participate in hands-onengineering activities, and build their engineering and technology network.Rutgers SWE has a large and supportive undergraduate and alumnanetwork, which helps our members achieve the next step in their professionalcareers. Our Industry Mentorship Program connects undergraduate women withRutgers SWE industry alumna, and our SWE Leaders Learners Program connectsupperclassmen with underclassmen women. With over 50 participants in eachprogram, these programs provide our members with role models and mentors whocan guide them in achieving their professional and personal aspirations.In nearly 50 years of serving the Rutgers Community, Rutgers SWE hasbeen recognized for our commitment and achievement in empowering women inengineering and technology. We have been recognized by the Rutgers EngineeringGoverning Council (EGC) as the “Most Active Engineering Society 2013-14,2014-15” and the “Best Underrepresented Society 2016-17”. In addition, ourSHE-SWE-MEET Engineering and Computer Science Career Fair was awarded the2018 Governor’s Choice Award by the Society of Women Engineers Region ECouncil, best Collaboration Event in 2024 by the EGC, as well as the OutstandingProfessional Development Event Award and Joint/Professional Event/CollegiateEvent Award at WE Local 2019. Additionally, we were awarded the SWE MissionAward – Gold Collegiate Section at SWE Nationals 2018, 2019, 2020, 2021, and2023 as well as the SWE Mission Award- Silver Collegiate Section at SWENationals 2024, 2025. Guided by our mission and assisted by our corporate sponsors, RutgersSWE is a community that strives to consistently promote diversity in an inclusiveenvironment, enabling our members to achieve their full potential in careers asengineers and leaders.",
+    "contact_name": "Vidushi Jindal",
+    "contact_position": "Treasurer",
+    "contact_email": "ru.swe.treas@gmail.com"
+  },
+  "source_rows": [
+    22
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 6200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "We host events, such as Coffeehouse and the outreach events where we do engineering activities with kids where we need to reserve and pay for rooms and any AV equipment in the students center"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 1000.0,
+          "description": "Around Thanksgiving time, we make care packages to give to the homeless shelters in our community and we include items like personal care items, non-perishable foods, socks, and water"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 4000.0,
+          "description": "We provide pizza from Gerlanda's for all members during our weekly Tuesday general body meeting. We have about 100 members attending each meeting and we also have multiple off-Tuesday events throughout the semester."
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "We utilize Canva and email storage for our Social Media chair in order to create flyers and better advertise our upcoming events"
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 22,
+        "submission_id": 88271960,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Girl Scout Lab Tours",
+      "total_requested": 500.0,
+      "details": {
+        "event description": "SWE hosts lab tours every year for local girl scouts with different organizations (In the past we have cohosted with Material Advantage, PSR, and Theta Tau). Members guide group of girl scouts to 6 different engineering labs and participate in a Q&A session. In 2018, we had 60 girl scouts and 40 volunteers helping out and we got great feedback from the girl scouts that the event was very helpful to learn more about Engineering. We would like to host even more girl scouts this year if possible. There is lunch provided to the volunteers and the Girl Scouts after the lab tours and then a panel of SWE members who share their experiences and answer any questions.",
+        "attendance": "60"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 187.0
+        },
+        {
+          "category": "Food",
+          "amount": 215.0
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 60.0
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 22,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "WE National Conference",
+      "total_requested": 33000.0,
+      "details": {
+        "installments": "No",
+        "location": "Boston, MA",
+        "description": "Every year, Rutgers SWE sponsors around 30-40 members to attend national conferences. Throughout the preceding academic year, we discussed the benefits of going to conferences and encouraged our members to attend SWE events throughout the year to be eligible to receive sponsorship from our chapter to attend. In late June wewill hold an information session about the conference so that our members can learn more about it and get any questions answered. During the session, we reviewed how members can be eligible to attend funding, what events are offered during the conference, and how members can enroll in the SWE leadership institute and leadership development program to further their involvement in SWE. We also discuss ways members can apply for and utilize scholarships through Rutgers and SWE to increase access to the conference. At the end of the session, we also have time for Q&A so our members can get their questions answered. The week before the meeting, we also hold open office hours where upper-level students help revise our members' resumes and elevator pitches and give more insight about companies to apply to and how to make the most of the conference experience. With these two events, Rutgers SWE strives to increase our members' confidence and preparedness to begin their professional careers at the SWE National Conference.",
+        "attendance": "40",
+        "dates": "11/04-11/07/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 15000.0,
+          "description": "We will be traveling by plane and we estimate the round trip of one person to be around $300. Additionally, for the convenience of members, we provide a stipend for rideshare apps in order to make it easier for members to get to and from the convention center that the conference is taking place at."
+        },
+        {
+          "category": "food",
+          "amount": 10000.0,
+          "description": "We provide about $30 per day for the 4 days that we're there for so that members have the opportunity to focus on preparing for the career fair."
+        },
+        {
+          "category": "lodging",
+          "amount": 13000.0,
+          "description": "Since we are going to be out-of-state, we would need to provide housing for our members. We assigned 4 members per room and expect each person to cost about $300"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 4000.0,
+          "description": "The registration fee for conference is around $100 per person"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 22,
+        "submission_id": 88271960,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

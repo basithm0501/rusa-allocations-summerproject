@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "661",
+    "name": "Rutgers Mock Trial",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose and mission statement of the organization shall be “to engage students in inter-collegiate Mock Trial competition as well as to develop public speaking, presentational, and analytical skills.”",
+    "contact_name": "Wasi Ullah",
+    "contact_position": "President",
+    "contact_email": "wu16@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    361
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4742.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1300.0,
+          "description": "Renting tables and chairs for the Scarlet Knight Mock Trial Invite"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 900.0,
+          "description": "Legal Pads, Banker Boxes, materials to create exhibits to use in trials (whiteboards, stands, markers, bags) for all 26 competitors"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1400.0,
+          "description": "Food for Judges when they come in to judge our Mock Trials"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "Pen and notebooks that were handed out to judges and competitors"
+        },
+        {
+          "category": "software_website",
+          "amount": 192.0,
+          "description": "Sqaurespace annual subscription fee"
+        },
+        {
+          "category": "duplications",
+          "amount": 750.0,
+          "description": "Licensing costs to use the American Mock Trial Association's official case for our competitions in the fall semester."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 361,
+        "submission_id": 89742808,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Mock Trial Invitationals",
+      "total_requested": 20700.0,
+      "details": {
+        "installments": "6",
+        "location": "Tufts: Boston, Penn State: State College, Harvard: Cambridge, Seton Hall: South Orange, UVA: DC, Columbia: NYC",
+        "description": "These are the competitions we attend for mock trials. By going to these tournaments, we are able to accomplish our mission. Every team that competes in mock trials has to go to competitions. If we are unable to go and compete, we are to function no longer able to as a mock trial team, because we would no longer be doing mock trials. At these tourments we present cases that we have spent months preparing in front of attorneys competing against other colleges from acorss the United States and Canada",
+        "attendance": "Tufts: 9, Penn State: 10, Harvard 7, Seton Hall: 10, UVA: 7, Columbia 9",
+        "dates": "Tufts: 10/26, Penn State: 10/26, Harvard: 11/8, Seton Hall: 11/23, UVA: 12/7, Columbia 12/7"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1500.0,
+          "description": "Gas costs for the cars that we take. Each given tournament takes 2-4 cars depending on how many people need to go. This covers cost of gas for those cars that we use"
+        },
+        {
+          "category": "parking",
+          "amount": 700.0,
+          "description": "Costs to pay for parking for the tournaments where we have to compete in the urban parts of cities (DC + NYC). This covers the cost of parking garages that we will have to use. Hotels also charge extra for parking each night that we are there."
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "Covers $75 per person across three days. This is done for each competitor that goes to a tournament weekend, this follows all SABO guidelines for food reimbursements"
+        },
+        {
+          "category": "lodging",
+          "amount": 10000.0,
+          "description": "2-5 hotel rooms for 2 nights per tournament. Up to 4 people go into a room, and rooms are divided by gender. Because our tournaments span over two days and start early in the morning, so we have to stay in hotels because driving is not possible"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 4500.0,
+          "description": "Fees we have to pay tournament organizers in order to compete. If we do not pay, the American Mock Trial Assocation will not let us compete"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 361,
+        "submission_id": 89742808,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

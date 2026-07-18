@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1450",
+    "name": "Pharmacy Pediatric Pharmacy Advocacy Group (PPAG)",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "The mission of the national Pediatric Pharmacy Association is to promote safe and effective medication use in children through CARE: Collaboration, Advocacy, Research, and Education. The purpose of the Pediatric Pharmacy Association (PPA) at the Ernest Mario School of Pharmacy (EMSOP) at Rutgers University is to promote safe and effective medication use in children, as well as to share opportunities available within the field of pediatric pharmacy, through effective communication, education, and research.",
+    "contact_name": "Audrey Fang",
+    "contact_position": "President-Elect",
+    "contact_email": "af1060@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    120
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 910.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Tri-fold, markers, tape, candy, and other supplies needed to create a poster for involvement fairs and tabling events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 690.0,
+          "description": "Food for :General member meetings: 50 members attendingGerlandas Pizza (6 boxes): 120 per event (supplied 2 times)Total: 240Monthly Eboard Meetings: 20 members attendQdoba: 150 (supplied 3 times)Total: 450"
+        },
+        {
+          "category": "software_website",
+          "amount": 120.0,
+          "description": "Canva Pro subscription to make advertisements and flyers for events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 120,
+        "submission_id": 88772434,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Advocacy Case Night",
+      "total_requested": 250.0,
+      "details": {
+        "description": "Working through real-life scenarios to build your pediatric patient advocacy skills with patient cases and interactive challenges.",
+        "dates": "11/23/2026",
+        "attendance": "50",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 160.0,
+          "description": "Gerlanda's Pizza (7 pies): 140Lemonade: 5Chips: 10Water (gallon): 5"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "tableclothes, napkins, plates, cups, utensils, party horns, streamers, balloons, garlands, etc."
+        },
+        {
+          "category": "other",
+          "amount": 40.0,
+          "description": "Prizes for winners (stuffed animal, tote bag, etc.)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 120,
+        "submission_id": 88772434,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Blast from the Past: Alumni Panel Event",
+      "total_requested": 180.0,
+      "details": {
+        "description": "Previous presidents and alumni shared their experiences being involved in PPA and how it has translated in their post-graduate experience",
+        "dates": "11/4/2026",
+        "attendance": "50",
+        "past_attendance": "Not held this event before",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Gerlanda's Pizza (5 pies): 100"
+        },
+        {
+          "category": "other",
+          "amount": 80.0,
+          "description": "gifts for alumni panelists (flowers, face masks, mug, tea, socks, etc.)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 120,
+        "submission_id": 88772434,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Candy vs. Medicine",
+      "total_requested": 35.0,
+      "details": {
+        "event description": "Annual event where members go to Livingston Daycare Center to teach kids the difference between candy and medicine for Halloween",
+        "location": "Livingston Daycare",
+        "admission fee": "0",
+        "attendance": "20"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 20.0,
+          "description": "candy to give to the children"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 15.0,
+          "description": "stickers"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 120,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pediatric Med Safety Jeopardy",
+      "total_requested": 15.0,
+      "details": {
+        "event description": "Answer questions and test your knowledge about pediatric med safety and win special stickers",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission fee": "0",
+        "attendance": "50"
+      },
+      "line_items": [
+        {
+          "category": "Supplies/Duplications",
+          "amount": 15.0,
+          "description": "stickers"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 120,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Build Your Bouquet Destress Event",
+      "total_requested": 110.0,
+      "details": {
+        "event description": "Destress event where members build their own bouquets with various flower stems, all proceeds were donated to St. Peter's Hospital to support pediatric patients",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission fee": 5,
+        "attendance": "30"
+      },
+      "line_items": [
+        {
+          "category": "Supplies/Duplications",
+          "amount": 110.0,
+          "description": "flowers and flower wrapping paper"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 120,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "series event",
+      "name": "Pre-Professional Mentorship Program",
+      "total_requested": 800.0,
+      "details": {
+        "description": "Programs designed for pre-professional pharmacy students to get involved with the Pediatric Pharmacy Association. Consists of monthly workshops throughout the entire year to cultivate professional development and vital skills for organizational involvement.",
+        "installments": "7",
+        "dates": "10/12/2026, 10/14/2026, 11/10/2026, 12/9/2026, 2/9/2027, 3/23/2027, 4/9/2027",
+        "attendance": "20",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 740.0,
+          "description": "\"Gerlanda's Pizza (3 pies): 60 (4 times)Panera (catering): 200 (2 times)Qdoba: 100 (1 time)\""
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 60.0,
+          "description": "tri-fold, paper, markers, games, candy, glue, tape, tablecloth, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 120,
+        "submission_id": 88772434,
+        "request_slot": 1
+      },
+      "sequence": 7
+    }
+  ]
+}

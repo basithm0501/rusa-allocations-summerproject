@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "344",
+    "name": "Latino Student Council",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Latino Student Council follows four main objectives: To increase the recruitment of Latinos at Rutgers University.To retain and graduate all Latinos at Rutgers University.To secure, expand, and empower the Latino & Caribbean Studies Department, the Center for Latin American Studies, the Spanish & Portuguese Studies Department, and the Center for Latino Arts and Culture. To promote the well-being of the Latino community and other communities university-wide through unified action.",
+    "contact_name": "Jayden Cruz",
+    "contact_position": "Treasurer",
+    "contact_email": "jc3596@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    190
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Opening Ceremonies",
+      "total_requested": 1210.86,
+      "details": {
+        "description": "Opens up the month of Latino Heritage Month and is usually held at the CLAC for Rutgers students. This event is to uplift and celebrate Latino culture with food, music, and dancing. Also allows for student organizations affiliated with the CLAC and Latino Student Council to be showcased.",
+        "dates": "9/15/26",
+        "attendance": "150",
+        "location": "CLAC"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 900.86,
+          "description": "Don Manuel's Catering, Ethnic Soda"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Helium balloons and streamers"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 260.0,
+          "description": "Daniel Baez (DJ)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 190,
+        "submission_id": 89184708,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Spooky Service Night",
+      "total_requested": 225.0,
+      "details": {
+        "description": "Assemble fun Halloween kits for pediatric cancer patients at CNIJ.",
+        "dates": "10/27/25",
+        "attendance": "41",
+        "location": "Murray Hall Room: 211",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 75.0,
+          "description": "Pizza and soda"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Kits with stuff such as animals, toys, stickers, arts and craft supplies."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 190,
+        "submission_id": 89184708,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Regalos Pa'l Barrio",
+      "total_requested": 890.0,
+      "details": {
+        "description": "Wrapping Christmas presents for Drift Pre-School in New Brunswick",
+        "dates": "12/9/2025",
+        "attendance": "29",
+        "location": "Hardenbergh",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 90.0,
+          "description": "Pizza and Soda"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 800.0,
+          "description": "Kid's toys for ages 3-7 & wrapping paper"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 190,
+        "submission_id": 89184708,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2290",
+    "name": "Guitar Ensemble",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to bring together guitarists at Rutgers and develop their skills in group performance and musicianship in an ensemble format. An ensemble format can be compared to an orchestral or choral group, with functions like harmony, timing, and cohesion being emphasized across a large group setting of multiple musicians. Each musician will be performing a distinct part that encompasses a single part of the soundscape, such as bass, treble, lead, or rhythm.",
+    "contact_name": "Emma McGreal",
+    "contact_position": "Treasurer",
+    "contact_email": "enm64@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    295
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "RGE Final Concert",
+      "total_requested": 720.0,
+      "details": {
+        "description": "the RGE final concert allows our ensemble as well as solo performers to show off the hard work they did during the semester. it is a time for musicians to gather and share their love of the guitar",
+        "dates": "12/3/26",
+        "attendance": "100",
+        "location": "busch student center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "BSC MPR room rental, folding chairs, table, sound equipment"
+        },
+        {
+          "category": "advertising",
+          "amount": 20.0,
+          "description": "Instagram ads to increase outreach"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "refreshments for concert performers and guests, pizza from gerlandas for performances as well as snacks for guests"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "$0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 295,
+        "submission_id": 89609665,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "General interest meetings",
+      "total_requested": 600.0,
+      "details": {
+        "description": "gather the guitar community outside of ensemble rehearsals, offer a myriad of activities for musicians to connect and share their love of guitar and music",
+        "installments": 6,
+        "dates": "9/10, 9/24, 10/8, 10/22, 11/5, 11/19",
+        "attendance": "140",
+        "location": "Scott hall 102",
+        "admission_fee": "$0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "pizza and refreshments for general meetings"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "guitar repair related equipment, strings, tuners, picks, cables etc"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 295,
+        "submission_id": 89609665,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

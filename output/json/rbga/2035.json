@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2035",
+    "name": "Out in Business",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "This organization is geared towards helping LGBTQ+ business students interested in pursuing careers in the business world. We provide opportunities to network with business professionals along with mentorship from accomplished LGBTQ+ alumni and other business executives. We also provide a system of support for LGBTQ+ students seeking a safe community to learn how to be “out” in the workplace as well as learn about resources provided by different industries and firms. We plan to educate our members as well as empower them.Out in Business specifically focuses on the characteristics of being a part of the LGBTQ+ community pursuing careers in Finance, Marketing, Supply Chain, Management, Business Analytics, Information Technology, Entrepreneurship, Human Resources, Real Estate, or anything else Business related.",
+    "contact_name": "August Garner",
+    "contact_position": "President",
+    "contact_email": "emg279@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    301
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1250.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Projector Equipment - While room reservations are free for student orgs in the student centers, it does cost around $90 to rent the projector equipment. Since our organization is a professional org, we often use PowerPoints to educate our audience. For this reason, we require projector equipment for every general body meeting."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Art Supplies - As a new organization, we do not own much of our own supplies. Our organization typically hosts events that are creative as a way for people to explore their identity or network. For these general body meetings we need supplies, such as canvases, paint, paint brushes, beads, string, posters, markers, and more to have successful an engaging general body meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Snacks & Food - At each general body meeting we do like to offer our attendees snacks and a beverage for them to enjoy as we are providing educational background. Since we are presenting information having snacks and eating gives our members something to do as they listen. Once a semester we would like to order food from to serve a meal to our members, as we are trying to highlight different identities with our organization. We will primarily be ordering from Gerlanda's and Panera Bread. When ordering from one of the approved specialty caterers, food typically costs no less than $250."
+        },
+        {
+          "category": "duplications",
+          "amount": 50.0,
+          "description": "Informational Pamphlets - Since we do try and educate our members on how to be better professionals by spreading cultural awareness, we often hand out brochures that are guides for our members to follow and keep in mind. We do have to print these brochures out."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 301,
+        "submission_id": 89612297,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Out in Careers Panel",
+      "total_requested": 1550.0,
+      "details": {
+        "description": "This panel is designed to bring together various student organizations (\"Out in ____\") from diverse backgrounds to foster inclusivity and understanding on campus. At the panel, students from each participating organization will be able to ask panelists questions about their careers, their experiences and for any general advice. This event aims to create a space where students can make meaningful professional connections and will help to build a campus environment that values diversity and inclusion. Through these interactions, the Out in Careers Panel encourages meaningful exchanges that strengthen the campus community’s commitment to inclusivity and understanding.",
+        "dates": "November 2026",
+        "attendance": "100",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 550.0,
+          "description": "For larger events and room spaces, the charge for student groups is not waved. To include the space rental and the rental for microphones, presentation equipment, and podium, the reservation and rental equipment typically amounts to $550."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "We would like to serve food from one of Rutgers specialty caterers. Since this is a bigger event with an expected attendance of about 100 people, we would need to buy a large amount of food. This would amount to about $1,000."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 301,
+        "submission_id": 89612297,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

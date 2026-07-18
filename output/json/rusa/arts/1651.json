@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1651",
+    "name": "SHEM Productions",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization is to provide all students with an opportunity to participate in theater productions while accommodating any physical, mental, religious, etc., needs they may have.Shem Productions celebrates the diversity of all individuals and believes that the arts thrive in an environment of respect and understanding. As an inclusive theater group, we are committed to honoring the cultural and spiritual practices of our artists, audiences, and collaborators.We strive to create a space where everyone feels valued and respected, regardless of their faith, background, ethnicity, race, gender, sexuality, physical, or mental abilities.  For example, our productions and practices are designed to ensure inclusivity by scheduling rehearsals and performances around religious observances, not requiring opposite genders to touch, and allowing members to dress to their comfort level. Additionally, we ask that all members of the company make an active effort to contribute to creating an inclusive environment. Any violations of our community guidelines risk being asked to leave the company. Together, we build a community where art, faith, and inclusivity can coexist and inspire.",
+    "contact_name": "Nitzan Kanza-Levi",
+    "contact_position": "Treasurer",
+    "contact_email": "nitzan.kanzalevi@rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    77
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "SHEM Fall Mainstage Performance",
+      "total_requested": 1630.0,
+      "details": {
+        "description": "a full-length licensed play directed and performed by students.",
+        "installments": "3",
+        "dates": "12/05/2026, 12/06/2026",
+        "attendance": "150",
+        "location": "Rutgers Hillel (70 College Ave)",
+        "admission_fee": "10/15"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "during the final week of rehearsals and the days of the show, the building must stay open past normal operation hours, so we must pay for the security cost of keeping the building open"
+        },
+        {
+          "category": "advertising",
+          "amount": 30.0,
+          "description": "printing costs for playbills and flyers advertising the performance"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "catered dinner provided to the cast and crew of the performance during the last and most intense week of rehearsals which run 6 hours each day. Due to the club's mission statement of accommodating religious observances food must be kosher and/or halal depending on the needs of current members"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "props costumes and set pieces that need to be purchased for the performance"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 300.0,
+          "description": "License cost to perform a play. The specific play that will be put on will be decided by the 2026-2027 E-board in early summer. The amount of $300 requested is around what most plays typically cost to license."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 77,
+        "submission_id": 88472258,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

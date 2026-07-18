@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "26",
+    "name": "Amnesty International",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be the promotion of human rights by providing a forum for activism and for students to undertake research and action focused on preventing and ending grave abuses of the rights to physical and mental integrity, freedom of conscience and expression, and freedom from discrimination. Amnesty International is a non-governmental organization that includes 7 million members worldwide who are working to fight injustices and promote human rights. A major component of Amnesty International is that we work to free prisoners of conscience, individuals who have not used or advocated violence but are imprisoned because of who they are (sexual orientation, ethnic, national or social origin, language, birth, color, sex or economic status) or what they believe (religious, political or other conscientiously held beliefs). We engage in letter writing directed towards government officials to address human rights abuses occurring around the globe. We also take peaceful action in front of embassies, consulates, and corporate headquarters in support of human rights. Most of these cases focus on individuals who were imprisoned solely for being human rights defenders. During our meetings, we plan to work on the specific campaigns that Amnesty International has prioritized, such as refugee and migrant rights, the death penalty, police accountability, gun violence, and rights associated with gender and sexuality.",
+    "contact_name": "Joshua Adebola",
+    "contact_position": "Treasurer",
+    "contact_email": "jaa399@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    28
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1575.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Room fees and tech"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "Write4Rights, paper, pens, envelopes, stamps, involvement fair handouts, posters, markers, general craft supplies"
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Canva premium, printed fliers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "catering, snacks and beverages"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 75.0,
+          "description": "pens, and shirts"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 28,
+        "submission_id": 88277419,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

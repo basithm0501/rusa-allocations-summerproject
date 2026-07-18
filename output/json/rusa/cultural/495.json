@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "495",
+    "name": "Sikh Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to broaden the understanding and awareness of the Sikh religion and heritage in the Rutgers community and student body. This organization will host bi-weekly meetings to bring recognition to the religion through cultural, social, religious, and political activities",
+    "contact_name": "Satnam Benipal",
+    "contact_position": "Treasurer",
+    "contact_email": "ssb205@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    307
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1950.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 750.0,
+          "description": "Rental of rooms in busch student center including rooms with projectors, use of larger rooms."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 350.0,
+          "description": "Purchasing of disposable Utencils, chaadars (floor mat used for religious purposes), musical instruments for prayer use, other costs need for events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 850.0,
+          "description": "Food used per meeting is catered from an approved rutgers vendor and is used for each meeting to give a proper indian culture dish to our general members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 307,
+        "submission_id": 89616072,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Sikh Youth Assembly",
+      "total_requested": 2150.0,
+      "details": {
+        "description": "The Sikh Youth Assembly is a space for young Sikhs at Rutgers to build sangat, deepen their connection to Sikhi, and develop leadership rooted in seva and compassion. Through discussions, workshops, and community projects, members explore how Sikh values apply to campus life and the wider world. It serves as a supportive hub for growth, identity, and collective impact.",
+        "dates": "12/11/2026",
+        "attendance": "250",
+        "location": "Busch Multipurpose room, Busch student center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "rental cost for 4 hours of BSC MPR"
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Cost of food catering from guru palace for Sikh Youth Assembly event"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 950.0,
+          "description": "Contacting Prominant Sikh religious speakers and providing a contract to help cover transportation costs."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 307,
+        "submission_id": 89616072,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Kirtan Night",
+      "total_requested": 3800.0,
+      "details": {
+        "description": "Kirtan night is an event that the Sikh Student Assocation hosts monthly where students of Sikh faith and those looking to explore sikhism gather for multiple kinds of prayer. The goal of this program is to provide a space for Sikh Students to be able to preform prayers of the Sikh Faith alongside others and provide a sense of community. We also cater food towards our members from Indian owned businesses to allow students to eat food traditionally from Indian and Punjabi culture. This event is often held in a large, flat space so we can provide sitting space for our members and to allocate for the large amounts of students that attend this monthly event.",
+        "installments": "6",
+        "dates": "09/14/2026, 10/05/2026, 10/19/2026, 11/09/2026, 11/23/2026, 12/7/2026",
+        "attendance": "400",
+        "location": "Busch Center hall, Busch Student Center. Douglass Student Center rooms.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1800.0,
+          "description": "Rutgers Rental for room + projector is 300 for the room. $300 * 6 nights = $1800"
+        },
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "~$330 worth of food per kirtan night, based off of previous kirtan nights."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 307,
+        "submission_id": 89616072,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

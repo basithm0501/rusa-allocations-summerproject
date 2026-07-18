@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2103",
+    "name": "Karaoke Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Karaoke Club is inspired by the international success of karaoke and aims to bring this beloved form of entertainment to our own campus. The club is a community where students can share their passion for singing and music, in a fun and inclusive environment. We encourage confidence building, and getting students to step out of their shells and sing in front of an audience that will support and encourage them for who they are. The Rutgers Karaoke Club establishes itself as the hub for students to bond, make memories, and enjoy the joys of karaoke together.",
+    "contact_name": "Michael Leiderman",
+    "contact_position": "Treasurer",
+    "contact_email": "mgl92@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    156
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "Equipment such as speakers and microphones are needed to ensure quality sound control"
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Posters and flyers are needed for advertising and reaching out to new students"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "Refreshments remain a benefit every week and are consumed fully by students"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 156,
+        "submission_id": 88997855,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Karaoke Flea Market",
+      "total_requested": 800.0,
+      "details": {
+        "description": "This serves as a flea market sponsored by the Karaoke Club Where students can sell clothes and other accessories to students.",
+        "dates": "October 14th, 2026",
+        "attendance": "200",
+        "location": "College Avenue Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "This covers the initial $200 rental of the student center, plus funds to allow us to buy equipment such as custom speakers."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Printing out flyers and posters to let people know about the event."
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Snacks will be provided as incentive to visit"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "This will allow us to make sure everything looks good at the flea market."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 156,
+        "submission_id": 88997855,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Karaoke Competition",
+      "total_requested": 300.0,
+      "details": {
+        "description": "Competition where Karaoke members compete in a round-based series of events where prizes can include either food or toys",
+        "dates": "November 4th, 2026",
+        "attendance": "50",
+        "location": "Scott Hall Room 123",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 50.0,
+          "description": "Equipment for micorphones"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Posters across campus"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Snacks and refreshments to accommodate members"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 156,
+        "submission_id": 88997855,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

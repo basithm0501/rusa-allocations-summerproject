@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1646",
+    "name": "Rutgers Riot Squad",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of the Rutgers University Riot Squad is to be the driving force behind the electric student section environment at the athletic events of Rutgers, The State University of New Jersey. By creating an exhilarating fan atmosphere at Rutgers sporting events, students will work together to exemplify Rutgers pride. Rutgers students will get the opportunity to fully immerse themselves in every aspect of Rutgers sports by being the driving force in promotion, attendance and spirit at every event. In all areas of its operation, the Rutgers Riot Squad shall uphold the standards set forth by the State University of New Jersey and shall embody the core values of the organization: respect, integrity, fairness, diversity, and sportsmanship.",
+    "contact_name": "Valentina White",
+    "contact_position": "President",
+    "contact_email": "vdw18@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    291
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1900.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1100.0,
+          "description": "We need to purchase a new tent for our Tailgate Series Program in case of poor weather conditions."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "We need food for general body meetings in which we host newcomers to the club in order to better acclimate  them to the sports culture of Rutgers University and the student body of the campus."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 291,
+        "submission_id": 89605198,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Tailgate Series Program",
+      "total_requested": 4400.0,
+      "details": {
+        "description": "We host our inclusive tailgates to encourage students to attend sporting events in the hopes that we can draw a better student attendance for these sporting events.",
+        "installments": "7",
+        "dates": "09/03/26, 09/19/26, 9/26/26, 10/03/26, 10/31/26, 11/14/26, 11/28/26",
+        "attendance": "150",
+        "location": "Johnson Park, Piscataway",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1100.0,
+          "description": "we need a tent in case of poor weather conditions for our tailgate series program."
+        },
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "We need to purchase snacks, prepared food, and drinks for our tailgates."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 600.0,
+          "description": "we would like to be able to purchase decor materials for our tailgates and events."
+        },
+        {
+          "category": "other",
+          "amount": 700.0,
+          "description": "We need to be able to pay the parking fees for Johnson Park to be able to host our tailgates."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 291,
+        "submission_id": 89605198,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Maryland University Football Trip",
+      "total_requested": 7000.0,
+      "details": {
+        "installments": "No",
+        "location": "College Park, Maryland",
+        "description": "We want to be able to give students the experience of being able to travel to an away game for college football as we cheer for our Scarlet Knights to pull off a road win.",
+        "attendance": "60",
+        "dates": "10/17/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 7000.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 291,
+        "submission_id": 89605198,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

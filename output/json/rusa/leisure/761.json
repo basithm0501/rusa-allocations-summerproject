@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "761",
+    "name": "Livingston Theatre Company",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Livingston Theatre Company exists for the purpose of providing top quality theatrical productions for Rutgers University and surrounding communities.  It also enables students to get directly involved in all aspects of producing and promoting large-scale musicals while providing a learning environment for all. Our mission is to create a social atmosphere on the Livingston campus that combines the ideal of entertaining students as well as joining together the diverse cultures and people here at Rutgers.",
+    "contact_name": "Ria Mehra",
+    "contact_position": "Treasurer",
+    "contact_email": "rm1642@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    363
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "LTC Mainstage Musicals, Mini Musical, Musical Revue",
+      "total_requested": 19200.0,
+      "details": {
+        "description": "LTC puts on three mainstage musicals, usually musicals that have been on Broadway, but do not always have to be. Typically, the first show is done in November, the second show is done in February, and the third show is done in April. Additionally, LTC puts on a “mini-musical” that is for one night only and is typically a show that is shorter than an hour. Finally, we do a joint Musical Revue with Cabaret Theatre in September. The “mini-musical” and Revue do not get as much time and resources compared to the 3 mainstage musicals. All the charges below need to be multiplied by 3 since there are 3 different productions that happen throughout the school year.",
+        "installments": "3 Mainstage Musicals, 1 Mini Musical, 1 Musical Revue",
+        "dates": "TBD (Mainstage Musicals are in November, February, April / Mini Musical is in March / Musical Revue is in September)",
+        "attendance": "600 per mainstage, 250 for the musical revue",
+        "location": "Livingston Student Center, Livingston Hall for mainstages and Mini Musical, Cabaret Theatre for the Musical revue",
+        "admission_fee": "$10 for Rutgers students, $15 for General Admission"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 10500.0,
+          "description": "Livingston Student Center charges us for the week that we rent out the space and use their curtains, stage, lights, and some minor equipment. We use an outside vendor for our sound equipment (including body microphones, a mixer, and speakers) and light equipment (including multicolor LED lights and moving lights) since this student center equipment does not satisfy all our needs. We also have to buy materials (wood, screws, paint, etc) to build our set. $4000 room rental per production, $4000 sound rental per production, $1000 lighting rental per production, and $1500 for set design/construction per production. In total, $10500 per production."
+        },
+        {
+          "category": "advertising",
+          "amount": 1600.0,
+          "description": "Split between $250 social media digital marketing, $250 paper (flyer) marketing, $500 for t-shirts, and $600 for programs during the show. $1600 per production"
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Split between $500 for concessions sold during the show and $300 for pizza given to the cast and crew at the end of the process.$800 per production"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "Props and costumes budget per production. The specific details of what needs to be purchased depend on the specific needs of each show. $2000 per production."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3500.0,
+          "description": "We have to contract the rights (i.e. permission to perform a copyrighted musical) for each production. For example, this year, we had to pay $3500 each for the rights to Legally Blonde, Footloose, and Urinetown. This cost is unavoidable because, without the rights, we would not have permission to perform the show. We pay approximately $10500 for show rights a year."
+        },
+        {
+          "category": "other",
+          "amount": 800.0,
+          "description": "$400 for professional headshots and production photos per production, $400 for miscellaneous things per production"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 363,
+        "submission_id": 89744124,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

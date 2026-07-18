@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1123",
+    "name": "Japanese Conversation Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Japanese Conversation Club provides a supportive space for students learning Japanese to practice speaking and listening skills with the guidance of advanced and fluent members. The club helps students better understand Japanese culture, while offering encouragement and resources for their academic growth. It is a place for students to make new friends with shared passion and interests. We facilitate an engaging learning environment by separating into level based groups (beginners, intermediates and advanced) where e- board members moderate discussions and provide relevant topics. We also hold inter-level activities, such as language games and skit performances. In the past year, we have elevated our beginner-level activities by aligning our sessions with topics covered in Rutgers Japanese classes. We now provide in-depth complimentary support in mastering the Japanese alphabet, vocabulary and grammar in a casual setting. At the end of the semester we reward our most active members (top 15 attendees) with a trip to New York City to experience Japanese culture by going to Japanese book stores, enjoying authentic Japanese cuisine and shopping at Japanese stores. We also host an end of the semester pizza party to celebrate our member's progress and provide an opportunity for members to bond and converse freely while enjoying food. This year, we are launching a networking and professional developing event in collaboration with Japanese companies and experienced mentors. This workshop will focus on the job application process for Japanese companies, including resume building and interview language skills. In addition, we intend to hold an information session about the Japanese Language Proficiency Test (JLPT)to support members preparing for the exam. In the upcoming spring semester, we anticipate collaborating with other clubs at the university, such as participating in JSA's Sakura Fest. We plan on hosting a booth for students to learn about and experience traditional Japanese calligraphy. Each February, JCC plays an important role in welcoming Ritsumeikan exchange students to Rutgers. We arrange a variety of activities, such as trips to New York City, game nights, and collaboration events with JSA, as well as welcome and farewell parties to help the visiting students feel at home. As an academic club dedicated to supporting language learning and cultural exchange, JCC relies on university funding to continue offering these activities. The 2026-2027 eboard has planned these events in order to improve the club and ensure students have the best experience possible. We thank Rutgers for its continued support of student organizations, and we would greatly appreciate funds provided to the Japanese Conversation Club to ensure that our goals and missions are met this school year.",
+    "contact_name": "Zhixin Liu",
+    "contact_position": "Treasurer",
+    "contact_email": "zl776@rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    212
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 430.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 280.0,
+          "description": "We try to have snacks at every meeting (14 meetings, $20 each = $280)."
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "We hold mini competitions to encourage students to practice their Japanese language skills (1st, 2nd, 3rd prizes = $30 total). We plan on hosting 5 of these competitions."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 212,
+        "submission_id": 89259935,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "New York City Trip",
+      "total_requested": 1877.0,
+      "details": {
+        "installments": "no",
+        "location": "Manhattan",
+        "description": "At the end of the semester, we reward our most active members with a trip to New York City. Members will have the opportunity to explore Japanese bookstores, savor authentic Japanese cuisine, and shop at Japanese specialty stores. We will also go to several museums that showcase Japanese history and culture. The trip not only serves as a celebration of our members’ dedication and engagement throughout the semester but also as a meaningful cultural experience that deepens their appreciation and understanding of Japan beyond the classroom.",
+        "attendance": "20",
+        "dates": "11/22/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 662.0,
+          "description": "Roundtrip train ticket to New York: $33.10 per person Price for 20 people: 662"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 200.0,
+          "description": "Japan Society Museum entrance fee- $10 per person Price for 20 people: $200"
+        },
+        {
+          "category": "food",
+          "amount": 501.0,
+          "description": "Lunch: $20 per person Price for 20 people: $400 Tax (8.875%): 35.5 Tips (15%): $65.33 Total: 500.83"
+        },
+        {
+          "category": "other",
+          "amount": 514.0,
+          "description": "Karaoke Room for 20 people: $145 per hour Karaoke for 3 hours: $435 Gratuity (18%): $78.3 Total: $513.3"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 212,
+        "submission_id": 89259935,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "New York Trip",
+      "total_requested": 1877.0,
+      "details": {
+        "Description of Trip": "At the end of the semester, we reward our most active members with a trip to New York City. Members will have the opportunity to explore Japanese bookstores, savor authentic Japanese cuisine, and shop at Japanese specialty stores. We will also go to several museums that showcase Japanese history and culture. The trip not only serves as a celebration of our membersʼ dedication and engagement throughout the semester but also as a meaningful cultural experience that deepens their appreciation and understanding of Japan beyond the classroom.",
+        "Number of installments (1 if it is not a series)": "1",
+        "Location": "Manhattan",
+        "Date(s)": "11/22/2026",
+        "Attendance": "20"
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 662.0,
+          "description": "Roundtrip train ticket to New York: $33.10 per person Price for 20 people: 662"
+        },
+        {
+          "category": "Admission/Registration Fees",
+          "amount": 200.0,
+          "description": "Japan Society Museum entrance fee- $10 per person Price for 20 people: $200"
+        },
+        {
+          "category": "Food",
+          "amount": 501.0,
+          "description": "Lunch: $20 per person Price for 20 people: $400 Tax (8.875%): 35.5 Tips (15%): $65.33 Total: 500.83"
+        },
+        {
+          "category": "Other",
+          "amount": 514.0,
+          "description": "Karaoke Room for 20 people: $145 per hour Karaoke for 3 hours: $435 Gratuity (18%): $78.3 Total: $513.3"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 212,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 3
+    }
+  ]
+}

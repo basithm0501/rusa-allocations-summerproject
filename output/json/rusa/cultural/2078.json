@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2078",
+    "name": "South East Asians of Rutgers University",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Southeast Asians of Rutgers University (SEARU) was established to unite and act as an active resource for people who are interested in Southeast Asia as well as Southeast Asian  culture and affairs at Rutgers University - New Brunswick. As a student organization, SEARU is composed of students from various backgrounds all striving towards one mission: to embrace and foster greater understanding of Southeast Asian culture. SEARU is focused on the cultures and people of Brunei, Cambodia, Timor-Leste, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, and Vietnam.",
+    "contact_name": "Pearl Rowland",
+    "contact_position": "President",
+    "contact_email": "ppr29@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    211
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 6000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Rental and Equipment needed inside Livi MPR which includes, stage, lights, projector, sound systems, and security."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "Notebooks, pens, pencils, markers, tape, scissors etc. used by General Members and Eboard."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Fliers, posters, and graphics used for general advertisement of meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 3000.0,
+          "description": "Snacks and Drinks for general meetings."
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "Fees for website, and storage costs."
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "na"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "na"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "na"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Warehouse, and google drive space"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 211,
+        "submission_id": 89256173,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Avatar: the Last Asian Bender",
+      "total_requested": 3800.0,
+      "details": {
+        "description": "An event based on the popular Tv Show, Avatar the Last Airbender. Featuring games inspired by both SEA culture and the Tv show. Other organizations will send in two representatives in a competition-style event, including catered food & drinks.",
+        "dates": "Sunday, October 18th",
+        "attendance": "200",
+        "location": "Livingston MPR"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "Room rental, Stage, Lights, Projectors, Security, Microphone,Sound System."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Posters and Flyers to be posted around school for advertisment."
+        },
+        {
+          "category": "food",
+          "amount": 1600.0,
+          "description": "Catering for food, and drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1400.0,
+          "description": "Supplies for the games, and decorations of all tables."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 211,
+        "submission_id": 89256173,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Intern Event",
+      "total_requested": 5400.0,
+      "details": {
+        "description": "Big Event Led by the new cohort of interns. This event will be heavily inspired by SEA culture, and educate our general members about other SEA countries.",
+        "dates": "Tuesday, December 1st",
+        "attendance": "100",
+        "location": "Livi MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "Room Rental, Speakers, Lights, Microphone, and stage."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Fliers + Posters for advertising"
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "Food and Drinks for the event"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "Game/Event supplies and decoration for te event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 211,
+        "submission_id": 89256173,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mothering Mothers: Highlighting the Stories of Southeast Asian Mothers",
+      "total_requested": 1400.0,
+      "details": {
+        "description": "In collaboration with the Institute of Women's Leadership, this is a social action project fueled with passion for sharing the stories of Southeast Asian mothers. By honoring their stories, we can provide tangible support for mothers across the Rutgers University community and surrounding areas.",
+        "dates": "November 13",
+        "attendance": "250",
+        "past_attendance": "na",
+        "location": "Trayes Hall (Douglass Student Center)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Stage, tables, chairs, sound system, lights, microphone"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers and posters"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Southeast asian cuisine"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Table and room decor"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 211,
+        "submission_id": 89256173,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

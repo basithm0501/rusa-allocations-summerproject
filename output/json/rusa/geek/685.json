@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "685",
+    "name": "Magic: the Gathering Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to provide an environment for current and new Magic players that allow them to play competitively and casually. In addition, the club will provide a forum where players can exchange ideas.",
+    "contact_name": "Lucas Alexander Lopera",
+    "contact_position": "Treasurer",
+    "contact_email": "lal300@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    398
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "Magic: the Gathering Draft Series",
+      "total_requested": 875.0,
+      "details": {
+        "description": "Drafting is the premier way to play Magic: the Gathering. Instead of coming to compete with pre-built decks, participants sit down and open up packs, picking the best cards as they are seen. This method of play is uniquely challenging and fun, but proves to be difficult to access for college students - while playing with a pre-built deck costs about $50 once, Drafting costs about $15 every time you want to do it; further, pre-built decks can be used to play against just one opponent, while Drafting requires a group of 8 people. Thus, our goal at Magic: the Gathering Club is to make this mode of play more accessible to those at the college level by eliminating the difficulties in finding players and liquidity. We do not charge our constituents for participation in this event, and slots fill up quick. Draft interest is gauged via getINVOLVED forms. We give priority to those students who often come to general meetings.  Although only 8 students are chosen, we regularly receive ~15 signups for the draft, and they attend anyway in hopes of scoring a spot in the case of a no-show. Thus, they are counted in the Expected Attendance.",
+        "installments": "7",
+        "dates": "09/18/2026 09/25/2026 10/02/2026 10/09/2026 10/16/2026 10/23/2026 11/06/2026",
+        "attendance": "105",
+        "location": "SERC 206",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 875.0
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 398,
+        "submission_id": 89841003,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

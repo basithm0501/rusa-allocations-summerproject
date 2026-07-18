@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "69",
+    "name": "College Avenue Players",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The College Avenue Players is an active performing arts organization based on the College Avenue campus of Rutgers University – New Brunswick and affiliated with theSchool of Arts and Sciences. CAP provides a casual, welcoming atmosphere in which its members can showcase and develop their talents, learn from one another, andprovide entertainment to the public. Entirely student-run and student-directed, CAP strives to develop a multi-faceted performing arts community. CAP is open to all interestedpeople regardless of their majors or career aspirations. CAP is also dedicated to providing an outlet for students to showcase their own, original written material.",
+    "contact_name": "Grace Mombo",
+    "contact_position": "Director of Communication",
+    "contact_email": "collegeavenueplayers@gmail.com",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    23
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2746.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Tape, paper, batteries, cleaning supplies, etc."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Posters, flyers, printing headshots"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Pizza, water, plates, napkins etc. + gluten free and other dietary restriction options (provide food at a cost of $200 for 3 general meetings)."
+        },
+        {
+          "category": "software_website",
+          "amount": 426.0,
+          "description": "Squarespace subscription (business subscription $23/month), Google Drive (subscription $30/ year), Canva pro subscription ($120/year)"
+        },
+        {
+          "category": "duplications",
+          "amount": 420.0,
+          "description": "100-150 programs for each production, printing costs about $100 per production. Printed headshots of actors, printing costs for this cost $40 a production. We have 3productions this semester."
+        },
+        {
+          "category": "other",
+          "amount": 1000.0,
+          "description": "Costs for set maintenance and production, curtain cleaning, stage cleaning, stage furniture, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 23,
+        "submission_id": 88272965,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Mainstage",
+      "total_requested": 3757.01,
+      "details": {
+        "description": "College Avenue Players' first mainstage production of the fall semester, a full length play put on for 1 weekend",
+        "dates": "December 4th, 5th, and 6th",
+        "attendance": "200",
+        "location": "Scott Hall 135",
+        "admission_fee": "$10 / $12"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Posters, fliers, ads on social media, etc."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1707.01,
+          "description": "Sets, props, and costumes. Previous event spent $230.37 on props, $938.43 on set, and $538.21 on costumes."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1200.0,
+          "description": "Rights for mainstage play (Will be from play publishing company), as well as permission to post on youtube (typically rights cost $900, permissions $300)."
+        },
+        {
+          "category": "other",
+          "amount": 700.0,
+          "description": "$500: Scripts for cast and production staff$200: Tech maintenance"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 23,
+        "submission_id": 88272965,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Comic Relief",
+      "total_requested": 850.0,
+      "details": {
+        "description": "Comic Relief is CAP's annual sketch comedy show. This show brings in 30-40 cast members in groups of 5-6 who each perform a series of sketches from well-known comedy shows such as SNL, Key & Peele, etc. All funds raised from ticket sales are donated to the Rutgers chapter for Elijah's Promise.",
+        "dates": "September 25th and 26th",
+        "attendance": "150",
+        "location": "Scott Hall 135",
+        "admission_fee": "$10 / $12"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Fliers, posters, promoting ads on social media, etc."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Sets, props, and costumes."
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Tech repairs/maintenance (light box diffuser maintenance, wire and cables, extension cords, etc)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 23,
+        "submission_id": 88272965,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Halloween Show (Fall Sketch Show)",
+      "total_requested": 490.0,
+      "details": {
+        "description": "In order to provide another opportunity to showcase student written and directed work, CAP hopes to produce a sketch comedy show at the end of the semester to encourageparticipation in our sketch writing workshops.",
+        "dates": "October 30 and October 31st",
+        "attendance": "100",
+        "past_attendance": "78",
+        "location": "Scott Hall 135",
+        "admission_fee": "$8 / $10"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Posters, fliers, programs, ads for social media"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 340.0,
+          "description": "Previously spent:  $ 329.59 on set pieces, tech, costumes, and props."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 23,
+        "submission_id": 88272965,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

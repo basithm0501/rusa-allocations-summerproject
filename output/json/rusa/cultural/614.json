@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "614",
+    "name": "Japanese Visual Culutral Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The goal of the Japanese Visual Culture Association is to educate our members in Japanese traditional and modern culture through the use of modern visual media. In addition, we seek to help members broaden their appreciation of this aspect of Japanese culture and to understand its impacts outside of Japan. Through various projects, we hope to help the Rutgers community better understand and appreciate Japanese visual culture.",
+    "contact_name": "Jarius Lee",
+    "contact_position": "Treasurer",
+    "contact_email": "jl3181@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    70
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 650.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "For various events that may require equipment such as white boards and markers as well asdecorations for specific events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 350.0,
+          "description": "Food and snacks for events such as movie nights"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "Allocated towards giveaway items to members of the club"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 70,
+        "submission_id": 88442477,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Cultural Festival",
+      "total_requested": 500.0,
+      "details": {
+        "description": "Immersive Japanese-style festival event in which members will visit different booths/tables and engage with different activities such as various traditional Japanese craft activities and activities hosted by other cultural organization.",
+        "dates": "10/15/26",
+        "attendance": "20",
+        "location": "hardenburgh hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Projector and microphones"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Snacks and beverages"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Supplies and decorations for cultural games and decorations"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 70,
+        "submission_id": 88442477,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Wellness Crafts Event`",
+      "total_requested": 500.0,
+      "details": {
+        "description": "A positive mental health focused event where students will engage in various cultural craft activities to engage in cultural awareness and overwall mental well being.",
+        "dates": "09/24/26",
+        "attendance": "20",
+        "location": "student center (TBD)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Potential room rental and craft supplies"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Snacks and drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Craft supplies and room decor"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 70,
+        "submission_id": 88442477,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Derpy Con",
+      "total_requested": 720.0,
+      "details": {
+        "installments": "1",
+        "location": "Hyatt Regency, New Brunswick, NJ",
+        "description": "The goal of the trip is for members to experience japanese visual culture for themselves at Derpy Con which will provide various events and attractions that discuss various types and pieces of japanese visual culture. Members attending will be able to participate as an audience to these panels and even have the chance to interact with those behind the scenes of the visual entertainment that we discuss.",
+        "attendance": "15",
+        "dates": "11/01/2026"
+      },
+      "line_items": [
+        {
+          "category": "admission_registration_fees",
+          "amount": 720.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 70,
+        "submission_id": 88442477,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

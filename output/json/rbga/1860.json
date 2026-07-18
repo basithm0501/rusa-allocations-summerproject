@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1860",
+    "name": "Blockchain",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Rutgers Blockchain aims to educate students about blockchain technology, crypto, and decentralized systems through events, workshops, and industry engagement.",
+    "contact_name": "Snehanshn Chowdhury",
+    "contact_position": "Co-President",
+    "contact_email": "sc2925@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    385
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Equipment needs such as microphones for marketing and AV support for larger general meetings or overflow attendance."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Flyers and digital promotion for recruiting and general meetings across campus, and Cameos."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Food for weekly/general body meetings to encourage attendance and engagement (~8–10 meetings)."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "Branded crypto X items (stickers, shirts) distributed freely to promote the organization and increase visibility."
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "Domain hosting and website maintenance for Rutgers Blockchain online presence, Crypto Airdrops, gas fees on chain, and algo team test funds."
+        },
+        {
+          "category": "uniforms",
+          "amount": 300.0,
+          "description": "Branded Rutgers Blockchain  merchandise distributed to members and used to represent the organization at hackathons, conferences, events, and outreach activities."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 385,
+        "submission_id": 89824419,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Midwest Blockchain Conference",
+      "total_requested": 5700.0,
+      "details": {
+        "installments": "No",
+        "location": "Austin, TX",
+        "description": "Members of Rutgers Blockchain will attend the Midwest Blockchain Conference in Austin, TX, which includes both industry talks and a competitive hackathon. Students will engage with professionals, learn about current developments in blockchain, and participate in the hackathon to build projects and compete for awards. This provides both educational and hands-on experience, allowing members to bring back insights and technical knowledge to share with the Rutgers community through workshops and events.",
+        "attendance": "8",
+        "dates": "10/20/2026 – 10/23/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 2000.0,
+          "description": "Round-trip flights for attending members traveling from EWR newark to Austin, TX."
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Meals + Drinks for attending members during the multi-day conference."
+        },
+        {
+          "category": "lodging",
+          "amount": 1500.0,
+          "description": "AirBnb for 8 people, cheaper than hotel"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1000.0,
+          "description": "Conference and hackathon registration fees for participating members."
+        },
+        {
+          "category": "other",
+          "amount": 400.0,
+          "description": "Local transportation (Ubers) and incidental costs during the conference."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 385,
+        "submission_id": 89824419,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "ETHGlobal Hackathon",
+      "total_requested": 3900.0,
+      "details": {
+        "installments": "No",
+        "location": "Denver, CO",
+        "description": "Members of Rutgers Blockchain will attend ETHGlobal in Denver, a major blockchain hackathon and conference, to build projects, collaborate with developers, and compete for awards. Participants will gain hands-on experience and bring back technical knowledge to share with the Rutgers community through workshops and events.",
+        "attendance": 6,
+        "dates": "11/10/2026 – 11/12/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1500.0,
+          "description": "Round-trip flights for attending members traveling from New Jersey to Denver, CO."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Meals for attending members during the hackathon."
+        },
+        {
+          "category": "lodging",
+          "amount": 1200.0,
+          "description": "Shared accommodations for attending members during the event."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 500.0,
+          "description": "Hackathon registration fees for participating members."
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Local transportation and incidental costs during the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 385,
+        "submission_id": 89824419,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

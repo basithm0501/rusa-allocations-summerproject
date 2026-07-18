@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "52",
+    "name": "Rutgers NAACP",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our mission is to achieve equity, political rights, and social inclusion by advancing policies and practices that expand human and civil rights, eliminate discrimination, and accelerate the well-being, education, and economic security of Black people and all persons of color.",
+    "contact_name": "Kennedi Avent",
+    "contact_position": "President",
+    "contact_email": "kda53@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    299
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 970.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Paper, Pens, folders, cards, bookmarks, pamphlets, pencils"
+        },
+        {
+          "category": "advertising",
+          "amount": 20.0,
+          "description": "Canva pro for advanced flyers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "pizza, chips, soda, water, desserts"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "NAACP offical gear giveaway"
+        },
+        {
+          "category": "duplications",
+          "amount": 50.0,
+          "description": "Agendas to be given out"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 299,
+        "submission_id": 89611798,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "NAACP Christmas Party",
+      "total_requested": 2200.0,
+      "details": {
+        "description": "The NAACP Christmas Party is a festive holiday gathering where members, students, and guests come together to celebrate the season in a fun and welcoming environment. The event typically includes food, music, games, and opportunities to connect with others while enjoying the holiday spirit. It serves as a time to relax, reflect on the year, and build a sense of community, bringing people together to share joy, laughter, and positive energy.",
+        "dates": "12/9/2026",
+        "attendance": "75",
+        "location": "Paul Robenson Cultural Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "Pizza, Sandwiches, chips, water, desserts,soda,catering"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 700.0,
+          "description": "Christmas decorations, table cloths, center pieces, utensils, photo shoot backdrop, balloons, activity materials, art and crafts supplies"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 299,
+        "submission_id": 89611798,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "NAACP Democracy Week",
+      "total_requested": 3500.0,
+      "details": {
+        "description": "NAACP Democracy Week is a week-long initiative dedicated to educating and empowering students on all aspects of democracy. Throughout the week, we focus on the importance of civic engagement, including voting, understanding how government works, and knowing your rights as an active participant in society. Through interactive events, discussions, and workshops, students will gain the knowledge and tools needed to make informed decisions, advocate for their communities, and become engaged citizens. Democracy Week is about building awareness, encouraging participation, and inspiring the next generation to use their voices for change.",
+        "installments": "4",
+        "dates": "11/9/2026,  11/10/2026,  11/11/2026,  11/12/2026,",
+        "attendance": "50",
+        "location": "Paul Robenson Cultural Center/ Tillett Hall/ Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Room Rental for an event hosted with government officials"
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "Pizza, sandwiches, water, soda, juice, desserts, chips, catering"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Flyers, room decorations, table cloths, center pieces for luncheons, balloons, streamers, backdrops"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 200.0,
+          "description": "For Guest speaker"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 299,
+        "submission_id": 89611798,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

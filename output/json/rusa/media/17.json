@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "17",
+    "name": "The Anthologist",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Anthologist’s goal is to publish a literary journal of the same name, comprising literature, poetry, nonfiction pieces, artwork and photography selected by the editorial staff from submissions by the students, faculty and alumni of Rutgers University. The journal will review and provide feedback on all submissions, but print only a select amount. The Anthologist will be freely distributed and will promote literary and creative expression in the university by sponsoring or co-sponsoring public events that do so.",
+    "contact_name": "Laina Yiu",
+    "contact_position": "Treasurer",
+    "contact_email": "ly321@scarletmail.rutgers.edu",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    74
+  ],
+  "requests": [
+    {
+      "request_type": "publication",
+      "name": "The Anthologist",
+      "total_requested": 1031.8,
+      "details": {
+        "description": "This publication is the heart of our club; it is how we promote the spirit of literature and creativity on campus. The main reason that we meet up to collect and critique literary and visual pieces is to ultimately publish some of them in our semesterly magazine.",
+        "publication_type": "Magazine",
+        "magazine_journal_number_of_issues": 1,
+        "magazine_journal_copies_per_issue": 55,
+        "magazine_journal_pages_per_issue": 28,
+        "magazine_journal_cost_per_page": 0.67,
+        "magazine_journal_cost_per_issue": 18.76
+      },
+      "line_items": [
+        {
+          "category": "magazine_journal_printing",
+          "amount": 1031.8
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 74,
+        "submission_id": 88453105,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

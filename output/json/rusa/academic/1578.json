@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1578",
+    "name": "Women in Information Technology and Informatics",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be open to any student at Rutgers who is interested in the field of information technology and is supportive of women in this field, who further strives to empower women in the professional sector of technology and to educate members on the subject of gender and information technology. WITI supports women to reach their highest potential and informs women about opportunities. WITI further encourages women to take advantage of countless opportunities in the technical sector.WITI's Goals are to:1) Provide connections, resources, and opportunities to students in the field of technology2) Educate students on the topic of women in technology through events and discussions3) Identify and eliminate the misconceptions of women in the technology sector4) Enforce the contributions of women in the technical field5) Provide professional growth through networking, programs and professional speakers",
+    "contact_name": "Makayla Ojentis",
+    "contact_position": "Co-President",
+    "contact_email": "mao186@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    117
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1400.0,
+          "description": "To pay for projectors that are needed for our weekly meetings. All meetings teach professional skills, and projectors are mandatory to demonstrate information to our 35-50 members at each weekly meeting. Projectors are more costly depending on specific room features. To pay for equipment (microphones, speakers) as necessary for employers if requested for presentations, as well as to cover any additional charges involved with room arrangement (banquet style set-up, round-table set-up, etc.)."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "To purchase scissors, Sharpies, chalkboard, chalk, whiteboard, whiteboard markers, folders, paper, cardstock, tape, poster display easel, name tag labels, and use for event/event sign-ins, bake sales, tabling, mentorship meetings, and recruitment sessions with companies."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "To purchase branded tablecloth with Women in ITI logo, standing banner, large poster infographic, and apparel with Women in ITI logo for Women in ITI members to promote the organization and create unity. To purchase online creativity spaces/subscriptions to promote the club through social media and online offerings. To utilize Google Analytics and Advertising to track our marketing progress."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 700.0,
+          "description": "To purchase food for returning and new members for our weekly general interest meetings, which generally bring 35-50 students per event."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 300.0,
+          "description": "To cover costs related to Women in ITI merchandise such as promotional pens, promotional highlighters, promotional phone backs, promotional stickers, promotional key chains, promotional lanyards, promotional clothing, etc."
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "To cover costs of editing and formatting software for social media, such as Canva Pro, Photopea, Adobe Photoshop, Adobe Lightroom, PicsArt Pro, Sprout Social, and Constant Contact, to keep track of Women in ITI's outreach to prospective members and facilitate the effective marketing of the club."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 117,
+        "submission_id": 88716710,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Women in ITI Alumni Networking Event",
+      "total_requested": 2785.0,
+      "details": {
+        "description": "The Women in ITI Alumni Networking Mixer is a large scale, annual networking dinner event for ITI students and students of related majors that share an interest in technology and are looking for internship, externship, and full-time opportunities with top companies to mingle with alumni from Women in ITI & Rutgers Univerisity currently working in the field of technology. We will feature 15 -20 companies from various fi elds within the technology industry. These representatives are invited to the Networking Mixer after speaking at one of our 10 Women in ITI Talk Series Spotlight events so students can continue their professional connections. As per our mission statement, this event will: 1) Provide connections and opportunities to students who are pursuing a career in the technology fi eld and are looking for necessary experience 2) Promote a supportive environment of inclusiveness for women and underrepresented groups in technology 3) Create strong alliances with internal women's organizations at these companies 4) Reinforce the strength of women in technology both on campus and off while promoting the success of the ITI program 5) Provide professional development through speed networking rounds, diverse speakers and a LinkedIn photoshoot.",
+        "dates": "12/10/26",
+        "attendance": "100",
+        "location": "Rutgers University, Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "To pay for projectors, screens, and TV's and any other room necessities for the employers attending the mixer"
+        },
+        {
+          "category": "advertising",
+          "amount": 160.0,
+          "description": "Physical: For large posters and glossy card fl yers to attract students all around campus Online: For Facebook Advertising in order to attract students from various demographics"
+        },
+        {
+          "category": "food",
+          "amount": 1250.0,
+          "description": "Food and beverages catered for 100 attendees (70 students, 30 professionals and WITI team)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 625.0,
+          "description": "Supplies, decorations, tablecovers for food tables = $250 Branded personalized thank you cards (50 count) for recruiters/speakers = $75 Branded Material for speakers/recruiters 50 mugs = $300"
+        },
+        {
+          "category": "other",
+          "amount": 50.0,
+          "description": "Parking passes for alumni for event Parking Pass= $10 5 alums= 5 $10*5= $50"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 117,
+        "submission_id": 88716710,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Career Development Workshops",
+      "total_requested": 3300.0,
+      "details": {
+        "description": "The Women in ITI Career Development Workshops offer a 10-part series designed to guide Rutgers technology students in exploring diverse and emerging career paths within Information Technology. Each workshop in the series features experts from renowned companies such as Google, Deloitte, Capital One, GEICO, and other leading industry sponsors, who bring insights from real-world experience to help students navigate various IT fields. Sessions will delve into the intersections of IT with specialized areas, including digital health, user experience design, game design, big data, data analytics, consulting, programming, and engineering. These workshops are structured to provide both inspiration and practical advice, enabling students to understand the skills, certifications, and experiences needed to succeed in these areas. By incorporating panel discussions, Q&A sessions, and interactive activities led by professionals and alumni, participants will gain valuable perspectives on career development and transitions from college to the workforce. Women in ITI alumni, now thriving in their careers, will also contribute by sharing firsthand experiences and guidance on finding success in the field. Through these dynamic workshops, students will not only learn from industry leaders and alumni but also build connections with representatives from corporate sponsors, who offer insights into internship programs, full-time roles, and the overall application process. This career development series is dedicated to equipping Women in ITI members with the resources, networks, and knowledge they need to make informed decisions about their future in ITI.",
+        "dates": "9/17/26, 9/24/26, 10/8/26, 10/13/26, 10/22/26, 11/5/26, 11/17/26, 11/19/26, 12/3/26, 12/10/26",
+        "attendance": "(65 attendees for events hosted at Rutgers * 8 events) + (25 attendees for events hosted at firms HQs * 2 events) = 570 attendees",
+        "past_attendance": "500",
+        "location": "Livingston Campus and College Avenue Campus (alternating), 2 will be held at the Head Quarters of the firms sponsoring the Workshops",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1750.0,
+          "description": "Equipment (screen, projector, tv’s, microphones) = $50 * 7 = $350 Set up arrangement (round-table, banquet style, etc.) = $200 * 7 = $1,400 Total = $1750"
+        },
+        {
+          "category": "food",
+          "amount": 1400.0,
+          "description": "$200 per event * 7 in person events = $1400 Food: pizza, subway, donuts, burritos, etc. (alternating) Drink: Water (occasionally for 2- 3 events)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "To cover costs related to any activities that firms may want to do during their tech talk (LED packs, Raspberry Pis, cardboard, duct tape, etc.) For office supplies, pens, Sharpies, labels, table covers, decorations (some for each event, others over the course of the semester)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 117,
+        "submission_id": 88716710,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Professional and Personal Mentorship Series",
+      "total_requested": 4000.0,
+      "details": {
+        "description": "Women in ITI Professional and Personal Mentorship Series is a semester long (16 weeks) series event that connects underclassmen Women in ITI members majoring in IT , BAIT , Economics, Computer Science, and numerous other majors with an upperclassmen pursuing a similar major and career path. After assessing the compatibility of our mentors and mentees, we host Mentorship events where the mentorship pairings participate in both personal and professional development events, as a pair. This includes resume reviews, mock interviews, elevator pitch workshops, coffee chat preparation, etc. These events allow mentees to bond with their mentors who can share advice, and insight into the ITI program and the transition from college to career. These workshops will lead to a close relationship between current and incoming ITI students. This will give attendees an opportunity to 1) Gain a broader understanding of career paths, 2) Network with upperclassmen to gain meaningful connections that surpass the Rutgers campus, and 3) learn how to manage college lifestyle with the guidance of someone experienced.",
+        "installments": "7",
+        "dates": "9/18/26, 10/16/26, 10/30/26, 11/6/26, 11/20/26, 12/4/26, 12/18/26",
+        "attendance": "45 mentorship pairings x 2 (1 mentor, 1 mentee) = 90 attendees",
+        "location": "All events will be on Livingston Campus and Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Equipment (screen, projector, tv’s, microphones) and Set up arrangement (round-table, banquet style, etc.) = $87 * 7 = $609 + $200 * 7 = TOTAL: 2000"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Physical: Large posters and glossy card fl yers to attract students around campus = $5 * 10 = $50 Online: Facebook Advertising = $15 * 10 = $150 Total = $200"
+        },
+        {
+          "category": "food",
+          "amount": 1400.0,
+          "description": "$200 per event * 7 in person events = $1400 Food: pizza, subway, donuts, burritos, etc. (alternating) Drink: Water (occasionally for 2- 3 events)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "To cover costs related to any activities that pairings may want to do during bonding (LED packs, raspberry pis, cardboard, duct tape, etc.) For office supplies, pens, sharpies, labels, table covers, decorations (some for each event, others to be used over the course of the semester)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 117,
+        "submission_id": 88716710,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

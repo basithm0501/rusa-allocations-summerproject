@@ -1,0 +1,527 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "104",
+    "name": "Rutgers Institute of Electrical and Electronics Engineers",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "IEEE, pronounced eye-triple-e, stands for Institute of Electrical and Electronics Engineers. IEEE is the world's largest technical professional organization, and it is dedicated to advancing technology for the benefit of humanity. Rutgers IEEE is dedicated to fostering technical innovation and professional development in any field that derives from STEM. With an application-based approach, we enable students to test groundbreaking ideas and develop useful technical and professional skills for a variety of engineering fields. Rutgers IEEE utilizes the small things to make big things possible. Our goal on campus is to provide the out of classroom support necessary to make these dreams a reality. Additionally, Rutgers IEEE works to advance learning opportunities by linking the Electrical and Computer Engineering faculty and students.",
+    "contact_name": "Amrik Krishnakumar",
+    "contact_position": "President",
+    "contact_email": "aak301@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    37
+  ],
+  "requests": [
+    {
+      "request_type": "capital",
+      "name": "Micromouse",
+      "total_requested": 18494.8,
+      "details": {
+        "project description": "This request covers the mandatory annual technical servicing and component calibration for the club. Micromouse needs its mandatory maze for testing and do applications. Also needs materials that are used to create mutiple robots and the tools needed to create said robots. It also needs moeny for competitions on registration",
+        "active member count": "45",
+        "stage (new build, iteration, maintenance, etc.)": "new build",
+        "expected outcome (competition, prototype, research, etc)": "Competition",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 8704.8,
+          "description": "• **$4,999.95 RS- Maze (16x16) • **$1,389.95 RS-Walls and Post (16x16) • **$299 Bambu Lab A1 • **$100 3D printing filament • **$506.5 Faulhaber 1717t012sr ($101.30 x 5) • **$261.90 Seed studio xiao esp32s3 ($26.19 x 10)  •  **$1147.5 VL53L1x TOF Sensor (22.95 x 50)"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 120.0,
+          "description": "• **$90 Static pads ($30 x 3) • **$30 Eye Protection ( $3 x 10)"
+        },
+        {
+          "category": "maintenance & repairs",
+          "amount": 450.0,
+          "description": "• **900 N20 Motors ($30 x 10)"
+        },
+        {
+          "category": "external services",
+          "amount": 680.0,
+          "description": "• **$680 JLCPCB ($68 x 10)"
+        },
+        {
+          "category": "other",
+          "amount": 2400.0,
+          "description": "• **$1000 Hotels ($250 x 4) • **$1400 Flights ( $350 x 4)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "capital",
+      "name": "RUCRT",
+      "total_requested": 4729.55,
+      "details": {
+        "project description": "Requests for RUCRT Division",
+        "active member count": 35,
+        "stage (new build, iteration, maintenance, etc.)": "New Build",
+        "expected outcome (competition, prototype, research, etc)": "Competition"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 770.16,
+          "description": "**$119.94 brushless weapon motor ESC ($19.99 x 6) • **$168.00 malenki nano bot controller ($28.00 x 6) • **$138.00 Fingertech N20 gearmotor ($11.50 x 12) • **$89.94 2400kv BLDC weapon motor ($14.99 x 6) • **$59.34 Tattu 930 mAh 2S HV LiPo 7.4V 90C ($9.89 x 6) • **$59.94 main power safety switch ($9.99 x 6) • **$75.00 DJI Mobile Gimbal ($75.00 x 1) • $60.00 DJI Wireless Microphone ($60.00 x 1)"
+        },
+        {
+          "category": "maintenance & repairs",
+          "amount": 1294.39,
+          "description": "**$250.00 Lexan ($50.00 x 5) • **$56.98 MDF ($56.98 x 1) • **$29.99 Plywood ($29.99 x 1) • **$43.99 Leveling castors (4 pack) ($43.99 x 1) • **$68.20 80/20 1515 profiles ($17.05 x 4) • **$61.38 80/20 1515 profiles ($30.69 x 2) • **$65.10 80/20 1515 profiles ($32.55 x 2) • **$265.05 80/20 1530 profiles (double) ($53.01 x 5) • **$64.54 SCS 6 hole Rect plates Cold Roll ($4.61 x 14) • **$34.56 SCS 4 hole L plates Cold Roll ($4.32 x 8) • **$35.97 1/4-20 x 0.5\" BHCS Screws (50 pcs) ($11.99 x 3) • **$12.50 80/20 1/4-20 economy T nuts ($0.10 x 125) • **$50.00 80/20 1/4-20 drop in T nuts ($1.00 x 50) • **$90.00 1/8\" x 3\" Steel Flat Bar ($22.50 x 4) • **$6.99 Door Hinges ($6.99 x 1) • **$5.78 Gate Latch System ($5.78 x 1) • **$16.99 Electrical Wire ($16.99 x 1) • **$28.99 LED Truck Lights ($28.99 x 1) • **$33.00 150W DC 12V LED Power Supply ($33.00 x 1) • **$25.00 Metal Trashcan ($25.00 x 1) • **$5.00 Sand ($5.00 x 1) • **$20.00 Misc. Bolts and Screws ($20.00 x 1) • **$10.00 Paint ($10.00 x 1) • **$6.38 Tripod Screws (5 pack) ($6.38 x 1) • $8.00 Unthreaded-Hole Pull Handle ($2.00 x 4)"
+        },
+        {
+          "category": "external services",
+          "amount": 200.0,
+          "description": "PCBway Order — 1 — $200.00 — $200.00"
+        },
+        {
+          "category": "other",
+          "amount": 2465.0,
+          "description": "**$115.00 VCAT Competition Registration ($115.00 x 1) • **$50.00 CSM Competition Registration ($50.00 x 1) • **$1,800.00 Worlds Competition Registration ($1,800.00 x 1) • **$450.00 T-Shirts/Hoodies ($450.00 x 1) • $50.00 Stickers ($50.00 x 1)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "CAPITAL 2"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "capital",
+      "name": "IGVC",
+      "total_requested": 13643.83,
+      "details": {
+        "project description": "Request For IGVC Division",
+        "active member count": 20,
+        "stage (new build, iteration, maintenance, etc.)": "New Build",
+        "expected outcome (competition, prototype, research, etc)": "Competition"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 7316.22,
+          "description": "**$1,385.65 ODrive V3.6 Motor Controller ($259 x 5) • **$35.10 ESP32-WROVER-IE-N16R8 ($3.28 x 10) • **$19.24 Assorted SMD Capacitors ($8.99 x 2) • **$21.38 Assorted SMD Resistors ($9.99 x 2) • **$10.68 Assorted SMD LEDs ($4.99 x 2) • **$3.78 CP2102N USB to UART Chip ($1.77 x 2) • **$96.19 Solder Paste ($8.99 x 10) • **$9.64 SRV05-4 Diode Array ($0.18 x 50) • **$2.88 USB-C Connectors ($0.05 x 50) • **$1,399.50 Kraken x60 Motors ($217.99 x 6) • **$12.83 80A Fuses ($11.99 x 1) • **$16.04 Screw Terminals ($14.99 x 1) • **$80.14 Assorted SMD Diodes ($7.49 x 10) • **$181.79 CANbus Transceiver ($16.99 x 10) • **$915.39 Raspberry Pi 5 8GB ($85.55 x 10) • **$53.50 RYLR689 LORA Module ($5.00 x 10) • **$191.53 Dipole Antenna ($8.95 x 20) • **$37.66 NTC Thermistors ($1.76 x 20) • **$17.55 STM32 ($0.82 x 20) • **$428.00 ATMEGA328P ($20 x 20) • **$71.26 LM5148 Buck Boost ($3.33 x 20) • **$284.62 Transistor Kit ($26.60 x 10) • **$212.93 Analog Circuit Kit ($19.90 x 10) • **$266.43 Voltage Regulator Kit ($24.90 x 10) • **$181.79 Inductor Kit ($16.99 x 10) • **$203.19 MOSFET Kit ($18.99 x 10) • **$896.66 Lidar ($419 x 2) • **$51.29 STM32 Microcontroller ($1.92 x 25) • **$1.00 JST XH 2-pin header ($0.04 x 25) • **$0.33 JST XH crimp terminal ($0.01 x 25) • **$0.55 JST XH 2-pin housing ($0.02 x 25) • **$0.16 N-channel MOSFET ($0.01 x 25) • **$1.04 PNP BJT transistor ($0.04 x 25) • **$0.03 10k resistor ($0.00 x 25) • **$1.29 3.3V linear regulator ($0.05 x 25) • **$0.03 1k resistor ($0.00 x 25) • **$0.04 5.1k resistor ($0.00 x 25) • **$1.74 USB-C receptacle ($0.06 x 25) • **$7.22 XT60 male connector ($0.27 x 25) • **$0.03 4.7k resistor ($0.00 x 25) • **$0.06 10nF capacitor ($0.00 x 25) • **$0.07 2.2nF capacitor ($0.00 x 25) • **$1.08 SPDT slide switch ($0.04 x 25) • **$0.04 330Ω resistor ($0.00 x 25) • **$0.07 100nF capacitor ($0.00 x 25) • **$0.12 22pF capacitor ($0.00 x 25) • **$1.91 16MHz crystal ($0.07 x 25) • $1.15 tactile pushbutton ($0.04 x 25)"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 581.93,
+          "description": "**$32.09 Electronic Microscope ($29.99 x 1) • **$64.19 Soldering Helping Hands ($59.99 x 1) • **$147.65 Signal Generator ($137.99 x 1) • **$85.58 Master Tap and Die Set ($39.99 x 2) • **$104.84 CNC Toolhead Kit ($48.99 x 2) • **$64.18 Aluminum Cutting Blade ($29.99 x 2) • $83.40 Drill Bits ($12.99 x 6)"
+        },
+        {
+          "category": "maintenance & repairs",
+          "amount": 4910.68,
+          "description": "• **$32.09 Electronic Microscope ($29.99 x 1) • **$64.19 Soldering Helping Hands ($59.99 x 1) • **$147.65 Signal Generator ($137.99 x 1) • **$85.58 Master Tap and Die Set ($39.99 x 2) • **$104.84 CNC Toolhead Kit ($48.99 x 2) • **$64.18 Aluminum Cutting Blade ($29.99 x 2) • $83.40 Drill Bits ($12.99 x 6)"
+        },
+        {
+          "category": "external services",
+          "amount": 300.0,
+          "description": "$300 PCBWay Machining ($300 x 1)"
+        },
+        {
+          "category": "other",
+          "amount": 535.0,
+          "description": "** Oakland Registration ($500.00 x 1)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "CAPITAL 3"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "capital",
+      "name": "Electronics",
+      "total_requested": 925.0,
+      "details": {
+        "project description": "Request for Micromouse Division",
+        "active member count": 15,
+        "stage (new build, iteration, maintenance, etc.)": "New Build",
+        "expected outcome (competition, prototype, research, etc)": "Competition"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 925.0,
+          "description": "• **$600.00 Zybo Z7-10 FPGA Board ($300.00 x 2) • **$180.00 Elegoo UNO Starter KIT ($45.00 x 4) • $195.00 Soldering Kit ($65.00 x 3)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "CAPITAL 4"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "capital",
+      "name": "ML/AI",
+      "total_requested": 550.0,
+      "details": {
+        "project description": "This request is to fund our Fall 2026 Demo Day. Piloted in spring 2026, this event serves as a way for ML/AI club members to showcase their projects and also as a way to provide Rutgers students with industry connections. To formalize the event, we collaborate with sponsors, host demos, and invite guests to observe each group's work.",
+        "active member count": 45,
+        "stage (new build, iteration, maintenance, etc.)": "New Build",
+        "expected outcome (competition, prototype, research, etc)": "Competition"
+      },
+      "line_items": [
+        {
+          "category": "other",
+          "amount": 550.0,
+          "description": "**$350 Food **$200 Stickers, posters, shirts for ML/AI branding with sponsor names"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "CAPITAL 5"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "capital",
+      "name": "ESS",
+      "total_requested": 250.0,
+      "details": {
+        "project description": "Request For ESS Division",
+        "active member count": 20,
+        "stage (new build, iteration, maintenance, etc.)": "New Build",
+        "expected outcome (competition, prototype, research, etc)": "Competition"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 250.0,
+          "description": "**$100 ESP32 boards (2 x $50) **$120 MSPM0L2228 LaunchPad™ development kit"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "CAPITAL 6"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "capital",
+      "name": "VEXU",
+      "total_requested": 8194.1,
+      "details": {
+        "project description": "Request for the VEXU Division",
+        "active member count": 20,
+        "stage (new build, iteration, maintenance, etc.)": "New Build",
+        "expected outcome (competition, prototype, research, etc)": "Competition"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 2979.16,
+          "description": "• **$44.97 627-2RS Deep Groove Ball Bearings ($14.99 x 3) • **$69.90 2Pcs EWC1008 Stainless One Way Bearing ($6.99 x 10) • **$43.44 #170 Air Line Retainer Nuts ($10.86 x 4) • **$21.72 #169B 10 ft. Black Air Line Tubing ($10.86 x 2) • **$177.60 #172 Small Pressure Tank ($17.76 x 10) • **$141.06 #192 Large Air Tank ($23.51 x 6) • **$26.07 PATIKIL 4mm to 3mm Reducing Push to Connect Air Line Fitting ($8.69 x 3) • **$128.97 1x1x35 Aluminum Angle (6-pack) ($42.99 x 3) • **$107.95 Chain Add-on Pack ($21.59 x 5) • **$89.97 Tank Tread Upgrade Kit ($29.99 x 3) • **$107.37 Tank Tread Kit ($35.79 x 3) • **$20.97 Gear Base Pack ($6.99 x 3) • **$214.95 1x2x1x35 Aluminum C-Channel (6-pack) ($42.99 x 5) • **$113.28 SMC NCJ2D10-200 Cylinder ($18.88 x 6) • **$105.20 SMC SY113-SMO-PM3-F Solenoid Valve ($26.30 x 4) • **$171.20 SMC SYJ3120-SMO-M3-F Solenoid Valve ($42.80 x 4) • **$45.54 SMC TU0425R-33 Polyurethane Tubing ($22.77 x 2) • **$220.20 Pololu ToF Distance Sensor ($18.35 x 12) • **$135.00 Raspberry Pi 5 ($45.00 x 3) • **$56.00 12x24in Pom-C Sheets 1/16in ($7.00 x 8) • **$63.96 12x24in Pom-C Sheets 1/8in ($15.99 x 4) • **$27.96 12x24in Polycarbonate Sheets 1/16in ($6.99 x 4) • **$63.96 12x24in Polycarbonate Sheets 1/8in ($15.99 x 4) • **$29.36 Smooth-On VytaFlex 30 - Liquid Urethane Rubber ($29.36 x 1) • **$57.98 2 Pack 6061 Aluminum Sheet Metal 11 x 15 x 1/8 ($28.99 x 2) • **$343.92 PolyMax™ PC ($42.99 x 8) • **$249.90 PolyLite™ ABS ($24.99 x 10) •"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 2549.94,
+          "description": "• **$1,899.99 OMTech 55W Polar Lite, Desktop CO2 Laser Engraver and Cutter, 20\"x12\" ($1,899.99 x 1) • **$99.99 Genmitsu 710W Compact Router ($99.99 x 1) • **$449.00 Genmitsu 4040 Reno CNC Router Milling Machine ($449.00 x 1) • **$48.99 Genmitsu 65mm & 69mm CNC Dust Shoe ($48.99 x 1) • **$29.99 Genmitsu 65mm Diameter Aluminum CNC Spindle Holder Spindle Mount ($29.99 x 1) • $21.99 10Pcs Nano Blue Coat Flat Nose End Mill CNC Router Bits ($21.99 x 1)"
+        },
+        {
+          "category": "external services",
+          "amount": 200.0,
+          "description": "PCBway Order — 1 — $200.00 — $200.00"
+        },
+        {
+          "category": "other",
+          "amount": 2465.0,
+          "description": "**$115.00 VCAT Competition Registration ($115.00 x 1) • **$50.00 CSM Competition Registration ($50.00 x 1) • **$1,800.00 Worlds Competition Registration ($1,800.00 x 1) • **$450.00 T-Shirts/Hoodies ($450.00 x 1) • $50.00 Stickers ($50.00 x 1)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "CAPITAL 7"
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Division Breakdown",
+      "total_requested": 540.0,
+      "details": {
+        "event description": "Introduction event for students to learn more about the organization",
+        "location": "BSC 120",
+        "attendance": "100-150"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 100.0,
+          "description": "**100 Room Reservation (BSC)"
+        },
+        {
+          "category": "Food",
+          "amount": 440.0,
+          "description": "**440 Gerlandas Pizza (22 x $20)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 8
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Alumni Panel",
+      "total_requested": 314.0,
+      "details": {
+        "event description": "An event for current memebrs to hear from alumni of the club about job and overall college experience",
+        "location": "BSC 120 ABC",
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 214.0,
+          "description": "** Gerlandas Pizza (10 x $20)"
+        },
+        {
+          "category": "Advertising",
+          "amount": 100.0,
+          "description": "**100 Room Reservation (BSC)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 9
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Resume Workshop",
+      "total_requested": 314.0,
+      "details": {
+        "event description": "An event for members to get their resume reviewed and advice on application process for jobs/internships.",
+        "location": "BSC 117",
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 214.0,
+          "description": "** Gerlandas Pizza (10 x $20)"
+        },
+        {
+          "category": "Advertising",
+          "amount": 100.0,
+          "description": "**100 Room Reservation (BSC)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 10
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mentor-Mentee Social",
+      "total_requested": 360.0,
+      "details": {
+        "event description": "Social event for professional and networking support from assigned mentors to mentees. Mentees are paired throughout the school year, this event is meatn to act as a social hour",
+        "location": "BSC 120 ABC",
+        "attendance": "60"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 100.0,
+          "description": "**100 Room Reservation (BSC)"
+        },
+        {
+          "category": "Food",
+          "amount": 260.0,
+          "description": "260 Boba Drink (40 x 6.50)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "STANDALONE 4"
+      },
+      "sequence": 11
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "National Havoc Robot League",
+      "total_requested": 850.0,
+      "details": {
+        "installments": "No",
+        "location": "Norwalk, CT",
+        "description": "International competition of 3-30lb combat robots. --> NHRL (National Havoc Robot League) is the largest and most accessible robot combat league in the world, home of the 3lb, 12lb and 30lb world championships through a series of seven combat robotics tournaments hosted in the House of Havoc, located in Norwalk, CT, and streamed digitally to thousands of fans worldwide. Builders combine groundbreaking technology and off-the-wall ideas to amaze audiences, compete for thousands of dollars in cash prizes, and attempt to claim the coveted Golden Dumpster.",
+        "attendance": "15",
+        "dates": "10/3/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 200.0,
+          "description": "$200 for 4-5 cars in tolls and gas"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "$26 per student (15 students); 2 meals"
+        },
+        {
+          "category": "lodging",
+          "amount": 250.0,
+          "description": "1 Hotel room for 1 night within driving distance of the venue."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 37,
+        "submission_id": 88291066,
+        "request_slot": 1
+      },
+      "sequence": 12
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Garden State Combat Robotics League",
+      "total_requested": 410.0,
+      "details": {
+        "installments": "2",
+        "location": "TBD - New Jersey",
+        "description": "The organizing body for fighting robots for fun and education in New Jersey! Hosts various competitions, 2 of us which we will be attending/competing.",
+        "attendance": 10,
+        "dates": "9/06/26 and 12/13/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 120.0,
+          "description": "gas + tolls"
+        },
+        {
+          "category": "food",
+          "amount": 260.0,
+          "description": "$26 per student (10 students); 2 meals"
+        },
+        {
+          "category": "lodging",
+          "amount": 0.0,
+          "description": "No lodging needed"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 30.0,
+          "description": "30 dollars to register each robot!"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 37,
+        "submission_id": 88291066,
+        "request_slot": 2
+      },
+      "sequence": 13
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "MIT Micromouse Competition - Fall 2026",
+      "total_requested": 6420.0,
+      "details": {
+        "installments": "No",
+        "location": "MIT (Strata Center)",
+        "description": "This is an annual competition held at MIT in October. Teams from around the East Coast, college and high school, perform in a competition to build the fastest solving robot. It's a full day event of competing and presenting in front of respective judges.",
+        "attendance": 45,
+        "dates": "10/10/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1080.0,
+          "description": "Round Trip for 9 Cars (MIT and back)"
+        },
+        {
+          "category": "parking",
+          "amount": 100.0,
+          "description": "Full Day Parking for 9 Cars"
+        },
+        {
+          "category": "food",
+          "amount": 1350.0,
+          "description": "$30/person for lunch and dinner"
+        },
+        {
+          "category": "lodging",
+          "amount": 2000.0,
+          "description": "1 night at hotel (total)"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1890.0,
+          "description": "$50 per team, $32 per student"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 37,
+        "submission_id": 88291066,
+        "request_slot": 3
+      },
+      "sequence": 14
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "C2C VEXU Qualifier",
+      "total_requested": 620.0,
+      "details": {
+        "Description of Competition/Conference": "The C2C Qualifier is our chance to begin qualifying for our Worlds Championship. This qualifier is the first competition of the season where we get to take our team of student engineers, and take our builds and push them to their limit. This competition allows us to face off against the other elite universities in the region, and begin planning our next steps depending on how we perform.",
+        "Location": "Brookside School\n1260 Meadowbrook Road\nMerrick, New York 11566\nUnited States",
+        "Date(s)": "2026-11-21 00:00:00",
+        "Attendance": 16
+      },
+      "line_items": [
+        {
+          "category": "Transportation **Per Trip if Series",
+          "amount": 100.0
+        },
+        {
+          "category": "Parking **Per Trip if Series",
+          "amount": 80.0
+        },
+        {
+          "category": "Food **Per Trip if Series",
+          "amount": 240.0
+        },
+        {
+          "category": "Registration Fees",
+          "amount": 200.0
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 37,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 15
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1012",
+    "name": "Designer Genes",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The mission of this organization is to assist biotechnology students in navigating pathways such as industry, research, or higher education. Through hosting speaker series or career development workshops, we prepare students to find experiential learning opportunities, while also helping them stay educated on relevant biotech advancements. Further, we host science workshops for schools in the New Brunswick Community to promote STEM education.",
+    "contact_name": "Tvisha Kotadia",
+    "contact_position": "Treasurer",
+    "contact_email": "tk798@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    367,
+    431
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4467.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2800.0,
+          "description": "$200 food budget for 16 meetings in the Fall 2026 semester for around 30 people a meeting. Amount accounts for delivery fees. Usually we order five pizzas and some drinks from Gerlandas."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1667.0,
+          "description": "(First time ordering promotional giveaways all from Consolidus)- 500 syringe highlighters ($1.32 a piece for a total of $660)- 250 Sprout World Pencils ($1.42 each for a total of $355)- 100 DG t-shirts for everyone ($6.52 each for a total of $652)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 367,
+        "submission_id": 89747049,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3910.02,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 195.92,
+          "description": "'- Need four office chairs for the new office space (cheapest one is $38.98 so for four it comes out to $155.92- label maker to organize stuff in the office and for the events ($30)- Trash can for office ($10)"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 47.0,
+          "description": "'- 40 assorted color marker pack ($25)- post its - 24 pack ($22)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2240.0,
+          "description": "'- $140 for pizza, water, and delivery for 30 people for 16 meetings the whole year ($2,240)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1307.1,
+          "description": "'- Recycled Cotton Bound Notebooks: 160 ($3.96 x 160 = $633.60)- Sprout World FSC Pencils that are made of recycled materials and then you can plant and grow flowers and herbs from: 300 ($1.42 x 300 = $426)- SGC Magnets: 150 ($1.65 x 150) = $247.5)"
+        },
+        {
+          "category": "software_website",
+          "amount": 120.0,
+          "description": "'- Canva Pro subscription ($120)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 431,
+        "submission_id": 89856836,
+        "request_slot": "OM"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "SEBS Leadership Dinner",
+      "total_requested": 5583.55,
+      "details": {
+        "description": "This event brings together student club officers, SEBS deans, and other faculty to celebrate the accomplishments of SEBS clubs in service, spirit, leadership, and education. The faculty give speeches on what it means to be a student leader and there are various activities where students learn to network and build opportunities for cosponsorship events with other clubs, the alumni community, the Deans office.",
+        "dates": "4/23/27  (Tentative)",
+        "attendance": "100",
+        "location": "Cook Student Center Multipurpose room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 812.75,
+          "description": "'- Half Day room booking ($350)- Chairs for 100 ($213.75)- Speaker and Presentation Package that includes the stage, the mics, the speakers, the projectors, laptops, and any sound equipment ($249)"
+        },
+        {
+          "category": "food",
+          "amount": 4420.8,
+          "description": "'- Dinner Buffet ($3,800) - Drinks ($350)- Table rentals from the caterer ($185.80)- Set up fees ($85)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 350.0,
+          "description": "'- Usually we make centerpieces for the tables from fake flowers off of amazon and we put some string lights on them ($250)- Balloon arch for the stage and speaker podium ($50)- SEBS SGC Ballons ($50)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 431,
+        "submission_id": 89856836,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "SEBS Alumni Panel",
+      "total_requested": 2000.0,
+      "details": {
+        "description": "This event is in partnership with the Deans Office where we plan a networking event night where over 40 alumni come out to speak to students about their majors and career opportunities . It's for a students to learn about summer internships as well because many of the alumni that come are also  recruiting.",
+        "dates": "4/8/2027 (tentative)",
+        "attendance": "150",
+        "past_attendance": "140",
+        "location": "Harvest at INFH",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "We cater desserts, coffee, tea, and sodas for all attendees, which for 150 people plus set up and delivery comes out to about $2000"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 431,
+        "submission_id": 89856836,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall and Spring Finals Destress Events",
+      "total_requested": 1218.15,
+      "details": {
+        "event description": "Annual event we host every round of finals where students gather to learn study stratgeies from upperclassman who have taken the class. There is stress ball making, coloring, and food along with a presentation on stress management.",
+        "location": "Martin Hall",
+        "admission fee": "0",
+        "attendance": "60"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 990.0,
+          "description": "Great Start Breakfast from Gerlandas $495 (times 2 for each semester)"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 228.15,
+          "description": "Coloring Books ($50), colored pencils and markers ($40), ballons ($5), 3 gallons of glue ($110.16), contact solution ($16.99), food coloring ($6)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 367,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Gingerbread Making Contest",
+      "total_requested": 744.8,
+      "details": {
+        "event description": "Hoping to revive an old SEBS tradition where students across the whole campus get together for a gingerbread making contest that is judged by SEBS alumni and faculty. Brings everyone together before the end of the holidays and is a good boost of morale in a stressful time.",
+        "location": "Douglass Student Center",
+        "admission fee": "0",
+        "attendance": "50"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 120.0,
+          "description": "Booking the communal area by the Commuter lounge"
+        },
+        {
+          "category": "Food",
+          "amount": 265.0,
+          "description": "8 Pizzas + water + delivery"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 359.8,
+          "description": "Each gingerbread making kit is $17.99 and for 20 kits that's $359.8"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 367,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Getting into Grad School 101",
+      "total_requested": 400.0,
+      "details": {
+        "event description": "Event where SEBS advising faculty come together to guide students through the process of applying to grad school including applications resumes, interviews, and picking the right schools.",
+        "location": "Douglass Student Center",
+        "admission fee": 0,
+        "attendance": "35"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 120.0,
+          "description": "Basic room booking with mic and projector"
+        },
+        {
+          "category": "Food",
+          "amount": 280.0,
+          "description": "Gerlandas Coffee Service and Dessert ($8 a person)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 367,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Earth Day Tree Planting Event",
+      "total_requested": 720.0,
+      "details": {
+        "event description": "Part of our mission at SEBS is make a positive impact on the environment that shapes us. To follow this, we host a tree planting event where we work to restore nature in areas that were torn down for infastructure.",
+        "location": "TBD we usually scout some areas and have to gain permission to be able to plant the trees there. It is typically a New Brunswick Street or Park.",
+        "admission fee": 0,
+        "attendance": "60"
+      },
+      "line_items": [
+        {
+          "category": "Supplies/Duplications",
+          "amount": 720.0,
+          "description": "$9 a tree times 60 is $540; Shovels $12 each for 15 is $180;"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 367,
+        "request_slot": "STANDALONE 4"
+      },
+      "sequence": 8
+    },
+    {
+      "request_type": "series event",
+      "name": "Biotechnology Industry Speaker Series",
+      "total_requested": 1200.0,
+      "details": {
+        "description": "We intend to have four speakers during our speaker series initiative next semester. Each speaker comes from a different background in the biological sciences, which offers us multiple perspectives on different careers. One of our speakers works at Bristol Myers Squibb in Research and Development and directly participates in clinical trials. Another speaker works at Johnson and Johnson in Quality Control. Another speaker works at In Vitro Diagnostic Solutions as a laboratory technician. The final speaker is a local ophthalmologist, who intends to offer insight into medical school. This diverse array of speakers allows students to explore many options under the broad umbrella of biotechnology. The speaker series is one of our most successful events, and every speaker who comes to visit us generally experiences a large turnout. Students enjoy speaker events and can network with industry professionals, and some have even secured internships through our speakers.",
+        "installments": 4,
+        "dates": "10/7/2026 ; 10/14/2026 ; 10/21/2026 ; 10/28/2026",
+        "attendance": "30",
+        "location": "Douglass Student Center Meeting Room C",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Room and equipment rental is $100 per meeting for 100 times 4 is 400"
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "$200 per meeting catering budget for 30 people. Usually 5 pizzas and some drinks."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "Robert Harper: $0Ryan Kholer: $0Sagar Chhangawala: $0Dr. Barry Schanzer: $0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 367,
+        "submission_id": 89747049,
+        "request_slot": 2
+      },
+      "sequence": 9
+    },
+    {
+      "request_type": "series event",
+      "name": "Find My Major Series",
+      "total_requested": 480.0,
+      "details": {
+        "description": "This program is in partnership with the deans office to help freshman and transfer students explore the various major options at SEBS in time for declaring their major. We bring together faculty from several disciplines who give tours of labs or research sites along with the a student Q and A panel.",
+        "installments": 4,
+        "dates": "9/16/2026 ; 9/23/2026 ; 10/7/2026 ; 10/14/2026 (tentative)",
+        "attendance": "250",
+        "location": "The Q and A is held at the cook student center and then they are followed by site visits to places like the farm, research buildings, or the greenhouses.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 480.0,
+          "description": "Pizzas and some water for $120 a meeting for a total of $480"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 431,
+        "submission_id": 89856836,
+        "request_slot": 2
+      },
+      "sequence": 10
+    },
+    {
+      "request_type": "trip",
+      "name": "American Museum of Natural History",
+      "total_requested": 1276.5,
+      "details": {
+        "installments": "No",
+        "location": "200 Central Park West, New York, NY 10024",
+        "description": "The American Museum of Natural History is an excellent opportunity for our club members to learn more about different applications of biotechnology. The museum actively uses biotechnology, such as genomic sequencing and bioinformatic analysis, to examine biodiversity, evolutionary relationships, and conservation. Designer Genes’s mission is to be a resource for those interested in biotechnology, and this museum offers a great opportunity to expose oneself to the world of biotechnology. This museum features a Genomics laboratory that is implementing the very scientific techniques we study in our courses such as Next Generation Sequencing, PCR, and single molecule sequencing. Furthermore, the museum has an Institute for Comparative Genomics, which has three laboratories utilizing biotechnology practices. Having an opportunity to tour the facilities and interact with the staff will educate members on how our skills are practiced in the real world, showing us how best to prepare for the growing biotechnology industry.",
+        "attendance": "15",
+        "dates": "10/10/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 496.5,
+          "description": "NJ Transit roundtrip train tickets from New Brunswick to New York Penn are $33.10 and for 15 people that would come out to $496.50"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 555.0,
+          "description": "Admission into museum of natural history is $37 per person so for 15 people that comes out to $555"
+        },
+        {
+          "category": "food",
+          "amount": 225.0,
+          "description": "$15 per person for lunch comes out to"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 367,
+        "submission_id": 89747049,
+        "request_slot": 1
+      },
+      "sequence": 11
+    }
+  ]
+}

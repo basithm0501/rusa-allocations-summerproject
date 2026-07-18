@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1185",
+    "name": "Sky Campus @ RU",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Sky Campus @ RU’s purpose is to create a stress-free campus! We want to spread our knowledge of powerful breathing techniques, yoga, and meditation to other students. Our club aims to preserve the mental and physical health of students so that they can be more productive, more elective, and simply happier students and people. Through yoga and meditation, students can seek inward peace and become rejuvenated and refreshed. College, life, work, and relationship stress is becoming all too common with this competitive and demanding world. If you and your mind need a break or you think our club sounds pretty interesting, you are more than welcome to attend a session! Also, Sky Campus @ Rutgers holds a longer three-day stress reducing workshop for Rutgers students. This workshop is certainly a once in a lifetime opportunity.",
+    "contact_name": "Astha Shah",
+    "contact_position": "Treasurer",
+    "contact_email": "as3936@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    137
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "We require room setup to be empty for a few of our events and we have to pay a fee as a result"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 800.0,
+          "description": "we need money for AV equipment such as projectors. This is because we have guest speakers who need the equipment to give presentations ."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "We have weekly meetings in which we need money for catering."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 137,
+        "submission_id": 88908261,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Sky Campus Retreat",
+      "total_requested": 2925.0,
+      "details": {
+        "description": "The Sky Campus Retreat is a 3-day retreat that teaches students techniques such as meditation, breathwork, and yoga. The goal of this retreat is to help students with their mental health and overall wellbeing. We will be having certified teachers that will come and teach these techniques.",
+        "dates": "10/9/26-10/11/26",
+        "attendance": "15",
+        "location": "Cook Student Center",
+        "admission_fee": "175"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "We need to rent rooms and require them to be empty during the retreat"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "we will need food catered for each day of the retreat"
+        },
+        {
+          "category": "other",
+          "amount": 2475.0,
+          "description": "We need the extra money to cover the cost of each student's retreat fee since each rutgers student can only pay a maximum of $10 so the 2475 is required to cover the rest of the fee for each student since each ticket is $175"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 137,
+        "submission_id": 88908261,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1543",
+    "name": "Scarlet Smash",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Scarlet Smash aims to bring all enjoyers of Super Smash Bros. games together to compete in tournaments and build a community over a similar interest.",
+    "contact_name": "John Tran",
+    "contact_position": "Treasurer",
+    "contact_email": "jt1123@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    141
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Renting out the Busch Multipurpose Room for 2 days(around $200 for each day)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Catering from partnered restaurants for our big events, Scarlet Classic($300 each day)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 141,
+        "submission_id": 88940275,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Scarlet Classic XII",
+      "total_requested": 3200.0,
+      "details": {
+        "description": "Scarlet Classic XII is a 2 day competitive esports tournament for the games Super Smash Bros. Ultimate and Melee. We plan to invite internationally ranked players and colleges to participate to raise awareness of Scarlet Smash and what we are doing with the club here at Rutgers. Many vendors will be present to sell their wares, students can spectate for free, and we welcome competitors of all skill levels to this amazing event!",
+        "dates": "April 25th-26th",
+        "attendance": "200",
+        "location": "Busch Multipurpose Room",
+        "admission_fee": "$10/$20"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Renting out the Busch Multipurpose Room for 2 days"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Catering from partnered restaurants so that our competitors/spectators/staff can eat"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Balloons, streamers, table covers depending on the theme of the tournament"
+        },
+        {
+          "category": "other",
+          "amount": 2000.0,
+          "description": "Paying commentators and staff who will be helping us live stream the events, along with flights and hotels for invited international players"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 141,
+        "submission_id": 88940275,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Scarlet Showdown",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "Scarlet Showdown is our biweekly tournament run in the Busch Esports Center. Catering towards Rutgers students, it is a free-to-enter tournament that allows everyone to hone their skills in Super Smash Bros., meet new people, and have fun with friends",
+        "installments": 6,
+        "dates": "09/18/2026, 10/02/2026, 10/16/2026, 10/30/2026, 11/13/2026, 11/27/1016",
+        "attendance": "130",
+        "location": "Busch Esports Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Buying new equipment for live streams or software for players to play on"
+        },
+        {
+          "category": "other",
+          "amount": 1000.0,
+          "description": "Ordering jerseys for our competitive players, prizing for tournaments, and renting out equipment for bigger events"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 141,
+        "submission_id": 88940275,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "The Roundtable",
+      "total_requested": 1600.0,
+      "details": {
+        "description": "The Roundtable is Scarlet Smash's monthly paid Super Smash Bros. Ultimate bracket that brings top players in the tristate area to Rutgers to compete in the biggest monthly tournament series on the continent.",
+        "installments": 3,
+        "dates": "09/26/2026, 10/31/2026, 11/28/2026",
+        "attendance": "150",
+        "past_attendance": "Averaged around 80 attendees every month",
+        "location": "Busch Esports Center",
+        "admission_fee": "10/20"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Renting out equipment for our live stream"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Waters for attendees"
+        },
+        {
+          "category": "other",
+          "amount": 1000.0,
+          "description": "Bonus prize pots for tournaments to entice more attendees to come and potentially pay staff who are running the live stream/organizing the tournament"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 141,
+        "submission_id": 88940275,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

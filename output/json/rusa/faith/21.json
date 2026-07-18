@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "21",
+    "name": "Joshua Cantonese Christian Fellowship",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our organization aims to explore the Christian faith with students and promote cultural appreciation. We hold Bible study to help students to learn more about Christianity and sharing meetings to give students a chance to share their faith in God. Also, there are cultural events that will create an opportunity for students to experience Cantonese culture.",
+    "contact_name": "Chi Yuen Chan",
+    "contact_position": "Treasurer",
+    "contact_email": "cc2062@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    225
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Renting projectors and other assorted packages for general meetings"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Notebooks for meetings, Markers, writing utensils, Duplications for general meeting agenda"
+        },
+        {
+          "category": "advertising",
+          "amount": 1800.0,
+          "description": "50 Imprinted T-shirt $1300, 150 Imprinted pen $300, Flyers for programs $200"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "food will be catered from Rutgers Student Center Approved restaurants."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 225,
+        "submission_id": 89346434,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "KickOff Night",
+      "total_requested": 700.0,
+      "details": {
+        "description": "Start of the semester kickoff event to introduce interested students to our organization and in addition share our faith and stories of experiencing God to those students, in order to introduce the gospel to them",
+        "dates": "A TBD Friday Night on September",
+        "attendance": "40",
+        "location": "Busch",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Set up fees for tables and projectors"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Catering from Rutgers-approved restaurants"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 225,
+        "submission_id": 89346434,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Bible Study Quiz and Trivia Night",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "Praise and worship God, and also lead a night of fun quizzes and trivia about knowledge of the bible.",
+        "dates": "A TBD Friday night on November",
+        "attendance": "30",
+        "location": "Busch",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Rental fees of screen and projector"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Flyers and posters to promote the program"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Refreshment will be provided after the quiz from Rutgers Catering"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 225,
+        "submission_id": 89346434,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Gospel Sharing Night",
+      "total_requested": 800.0,
+      "details": {
+        "description": "Current and former members of the organization share their faith and stories of experiencing God to students, in order to introduce the gospel to them.",
+        "dates": "A TBD Friday Night on October",
+        "attendance": "25",
+        "past_attendance": "Student",
+        "location": "Busch",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Set up fees for tables and projectors"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Catering from Rutgers-approved restaurants"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 225,
+        "submission_id": 89346434,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

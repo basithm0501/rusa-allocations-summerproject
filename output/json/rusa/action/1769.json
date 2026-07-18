@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1769",
+    "name": "RU Progressive",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The primary purpose of this organization is to elect people with progressive beliefs to political office in order to make positive changes for America, particularly working people and marginalized communities.  To do this, we will work directly with progressive candidates and their campaigns. We will focus especially on carrying out these campaigns’ get out the vote plans both off campus and with students as well.",
+    "contact_name": "Lawrence Minevich",
+    "contact_position": "Treasurer",
+    "contact_email": "lmm518@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    354
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Projector, microphones"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Printing out posters, posterboards"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Printing our fliers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Catering for meetings"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "Button making machine and supplies to make buttons for members"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 354,
+        "submission_id": 89738735,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "New York (People's Forum/Tenement Museum)",
+      "total_requested": 1534.0,
+      "details": {
+        "installments": "No",
+        "location": "New York City",
+        "description": "We are going on this trip to provide an education experience on immigrant life in New York City for our club members at the Tenement Museum. We also would like to showcase industrial life in the cities, as they led to the progressive movement in the 1890s - 1910s. This museum is known to showcase all aspects of immigrant life in a tumultuous period of U.S. History. Afterward, we are looking to visit the People's Forum which serves as a political education and cultural hub that operates as a gathering space for local non-profit and grassroot  groups.",
+        "attendance": "20",
+        "dates": "10/15/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 254.0,
+          "description": "4 cars * 30 miles * 2 (there and back) * 0.725 mileage rate = $174 (From New Brunswick to Newark Penn Station)$20 parking at Newark Penn Station * 4 cars = $80Then we will take the Path Train into Manhattan."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 780.0,
+          "description": "Price of tickets for taking a group of 16-30 people to the New York City Tenement Museum guided walking tour for college students."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Budget for 20 people to have one meal = $25 per person"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 354,
+        "submission_id": 89738735,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "New York Botanical Garden",
+      "total_requested": 1354.0,
+      "details": {
+        "installments": "No",
+        "location": "New York Botanical Gardens",
+        "description": "We would like to view the conservation efforts of the NYBG, as they are the pioneers of this in the North East. They house multiple rare and native plants which would give our club members a foundational knowledge of which NJ flora to keep safe.",
+        "attendance": "20",
+        "dates": "11/01/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 254.0,
+          "description": "4 cars * 30 miles * 2 (there and back) * 0.725 mileage rate = $174 (From New Brunswick to Newark Penn Station)$20 parking at Newark Penn Station * 4 cars = $80Then we will take the Path Train into Manhattan."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 600.0,
+          "description": "Group fee for Botanical Gardens entrance"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "One meal for group."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 354,
+        "submission_id": 89738735,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1439",
+    "name": "Nehriyan Bhangra",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "As an all-girls competitive dance team, we represent Rutgers University's inclusivity in a male-dominated dance circuit. We aim to empower women through the art of Bhangra, inspire confidence, and uplift each other through our passion for dance. Together we strive to create a supportive community that embraces diversity, fosters teamwork, and champions the strength of sisterhood on and off the stage, all characteristics that align with the the values of Rutgers.",
+    "contact_name": "Gurneet Singh",
+    "contact_position": "Treasurer",
+    "contact_email": "gks47@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    157
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 1500.0,
+          "description": "Hype video to promote the team and introduce this semester's new members- $500 Photoshoot to promote the team and introduce this semester's new members- $500 T-shirts and hoodies for advertising the team around campus - $500"
+        },
+        {
+          "category": "uniforms",
+          "amount": 2300.0,
+          "description": "New costumes for new team members joining - $1500 Costume repairs (during performances costumes tear, which require professional stitching, and jewelry breaks which need replacing) - $800"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 157,
+        "submission_id": 89019807,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Boston Bhangra Competition 2026",
+      "total_requested": 5477.0,
+      "details": {
+        "installments": "No",
+        "location": "Strand Theatre 543 Columbia Rd, Dorchester, MA 02125",
+        "description": "Attending this competition is essential in furthering our team's mission of promoting female representation in a traditionally male-dominated dance form, which stands as one of our core values. It also serves as a valuable opportunity to increase awareness of our team's name and showcase Rutgers University, helping to promote both our institution and the strength of our community.",
+        "attendance": "15",
+        "dates": "11/13/2026-11/15/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 2985.0,
+          "description": "$187 plane ticket * 15 dancers = $2805Car: 8 seater SUV $100 & 7 seater SUV $802805 + 100 + 80 = 2985"
+        },
+        {
+          "category": "parking",
+          "amount": 50.0,
+          "description": "$25 * 2 cars"
+        },
+        {
+          "category": "food",
+          "amount": 900.0,
+          "description": "Day 1: Breakfast, Lunch, Dinner $450 Day 2: Breakfast, Lunch, Dinner $450"
+        },
+        {
+          "category": "lodging",
+          "amount": 1392.0,
+          "description": "Hampton Inn and Suites Boston Crosstown Center: $174 per room for 4 people $174 * 4 rooms = $696 per night696 * 2 nights = $1392"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 150.0,
+          "description": "Registration and application fee"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 157,
+        "submission_id": 89019807,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Big D Bhangra Competition",
+      "total_requested": 5300.0,
+      "details": {
+        "installments": "No",
+        "location": "Irving Arts Center 3333 N MacArthur Blvd, Irving, TX 75062",
+        "description": "Attending this collegiate Bhangra competition is essential in furthering our team's mission of promoting female representation in a traditionally male-dominated dance form, which stands as one of our core values. It also serves as a valuable opportunity to increase awareness of our team's name and showcase Rutgers University, helping to promote both our institution and the strength of our community.",
+        "attendance": 15,
+        "dates": "11/06/2026-11/08/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 3240.0,
+          "description": "$204 * 15 performers = $3060Rental Car: 8 seater SUV $100 & 7 seater SUV $803060 + 100 + 80 = 3240"
+        },
+        {
+          "category": "parking",
+          "amount": 50.0,
+          "description": "Parking for 2 cars $25 each"
+        },
+        {
+          "category": "food",
+          "amount": 900.0,
+          "description": "Day 1: Breakfast, Lunch, Dinner $450 Day 2: Breakfast, Lunch, Dinner $450"
+        },
+        {
+          "category": "lodging",
+          "amount": 960.0,
+          "description": "Hampton Inn and Suites Irving Hwy 183 - $120 for 4 people$120 * 4 rooms = $480$480 * 2 nights = $960"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 150.0,
+          "description": "Registration and application fees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 157,
+        "submission_id": 89019807,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

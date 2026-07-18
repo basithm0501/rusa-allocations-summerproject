@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "103",
+    "name": "Institute of industrial and Systems Engineers (IISE)",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The purpose of Institute of Industrial and Systems Engineers (IISE) is to provide Industrial and Systems Engineering (ISE) students with a professional organization that allows them to network with other ISE students,; participate in professional development opportunities; participate in community service events; enrich their own understanding and learning of Industrial and Systems Engineering concepts through webinars, certifications, and meetings; attend IISE (the national organization) conferences to network with other students, professors, professionals, and alumni; and/or to be further involved with the ISE department at Rutgers.",
+    "contact_name": "Yusuf Lee",
+    "contact_position": "President",
+    "contact_email": "yfl5@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    396
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "Fireside Chats",
+      "total_requested": 510.0,
+      "details": {
+        "description": "Fireside Chats are a speaker series organized by IISE where former Rutgers ISE alumni come back and participate in a speaker session where a member of our board interviews them to get further information about their experience as professionals with an ISE background. Past speakers have included Silpita Neti (Senior Cybersecurity at AT&T), Nabil Nasr (CEO at Remade Institute), and Michael Ilcyn (VP at JP Morgan Chase).",
+        "installments": "3",
+        "dates": "09/15/2026, 10/13/2026, 11/17/2026",
+        "attendance": "90",
+        "location": "Richard Weeks Rm. 211",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 510.0,
+          "description": "Pizza from Gerlanda's for attending members. ($170 x 3)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 396,
+        "submission_id": 89840695,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Community Events",
+      "total_requested": 180.0,
+      "details": {
+        "description": "The goal of community outreach events is to, in addition to providing professional support to ISE students, to help foster a sense of community by doing community events that are less formal than the fireside chat series. Examples include care package creation, resume reviews, and other professional development workshops and activities that are more on the \"fun\" side and more around community building than professional assistance.",
+        "installments": 3,
+        "dates": "09/08/2026, 11/24/2026, 12/01/2026",
+        "attendance": "50",
+        "location": "RWH 211",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 80.0,
+          "description": "Pizza for attendees (typically less than fireside chats)"
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Supplies for service events, such as goods to package from Costco."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 396,
+        "submission_id": 89840695,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

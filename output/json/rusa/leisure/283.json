@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "283",
+    "name": "Rec/Sports Rugby (M) Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The primary purpose of this Sport Club is to promote the sport amongst the studentbody in a recreational atmosphere while representing the club in national and regionalcompetitions. Additional goals include:B.1. Providing students with the opportunity to explore the intricacies of the sport ingreater depth than is possible in either the instructional class program or the intramuralleagues sponsored by the various recreational departments at the University.B.2. Providing leadership development opportunities for club members who wish toassume administrative duties within the structure of the club.B.3. Providing students with the opportunity to compete at the collegiate level withoutmaking the same sacrifices of time and energy that are required to participate in a varsitysport.B.4. Assisting students to become part of a social community that has similar interestsand goals.",
+    "contact_name": "Jeffrey Petz",
+    "contact_position": "Treasurer",
+    "contact_email": "jjp361@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    60
+  ],
+  "requests": [
+    {
+      "request_type": "competition/conference",
+      "name": "Mid Atlantic Rugby Conference 15s",
+      "total_requested": 4800.0,
+      "details": {
+        "installments": "Yes, about 5-6 games",
+        "location": "Unsure",
+        "description": "The goal of these competitions is to allow the Rutgers Rugby team to compete in regular-season matches as part of the MARC conference and work toward qualifying for playoffs. These games are essential for player development, team chemistry, and maintaining a competitive program.Competing against other collegiate teams supports our mission by promoting fitness, discipline, and teamwork while representing Rutgers. These matches allow players to apply what they practice in a real, competitive setting and help strengthen the overall success of the team.",
+        "attendance": "46 (both first and second teams)",
+        "dates": "Unsure of dates yet"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 2000.0,
+          "description": "To travel to each game in Fall 2025 was about $500 dollars in gas or bus charges, so should be about the same for Fall 2026"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1500.0,
+          "description": "MARC membership fees"
+        },
+        {
+          "category": "other",
+          "amount": 1300.0,
+          "description": "Equipment that is used at games and practices, such as VEO and pads/balls, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 60,
+        "submission_id": 88400310,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

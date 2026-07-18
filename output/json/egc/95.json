@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "95",
+    "name": "Chi Epsilon Civil Engineering Honor Society",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The mission of Chi Epsilon is to achieve its vision through its four pillars. The four pillars are Scholarship, Character, Practicality, and Sociability. Scholarship recognizes excellence and achievement in academic and professional endeavors. Character upholds the integrity and responsibility of the civil engineering profession through service. Practicality educates and encourages members to improve the world through innovative and impactful solutions. Sociability connects members and engages the broader engineering community.",
+    "contact_name": "Zeinab Abs",
+    "contact_position": "Treasurer",
+    "contact_email": "za231@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    97
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Chi Epsilon Induction Ceremony",
+      "total_requested": 1440.0,
+      "details": {
+        "description": "The Chi Epsilon induction ceremony is held once each semester, in the Fall and Spring, to induct new members. Eligible students are selected each semester based on the top one-third of the junior and senior civil and environmental engineering classes. This ceremony is required for students to become official members of Chi Epsilon.",
+        "dates": "Fall and Spring semesters. Induction is made once per semester to induct new inductees into Chi Epsilon.",
+        "attendance": "Approximately 15 or more attendees, depending on the number of eligible students selected for induction each semester.",
+        "location": "Rutgers University New Brunswick, Richard Weeks Hall of Engineering room 313",
+        "admission_fee": "$0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 80.0,
+          "description": "Pizza and beverages for the Chi Epsilon induction ceremony."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1360.0,
+          "description": "Certificates and official 24k gold Chi Epsilon pins for newly inducted members. These items are ordered each semester for members participating in the induction ceremony. The unit cost is $90 per certificate and pin, with an additional $10 for shipping and handling for the entire order."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 97,
+        "submission_id": 88574107,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Career Expo",
+      "total_requested": 1588.0,
+      "details": {
+        "description": "The Career Expo is organized by the American Society of Civil Engineers (ASCE) and Chi Epsilon each Fall semester to provide civil engineering students with opportunities to connect and engage with industry professionals and companies. This event is also open to all students.",
+        "dates": "Fall semester in October, it's a 3 days event",
+        "attendance": "297",
+        "location": "Rutgers University New Brunswick, Busch student center",
+        "admission_fee": "$ 0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1443.75,
+          "description": "Business breakfast, total quantity is 165 (55 per day over 3 days), and the price is $8.75 each."
+        },
+        {
+          "category": "other",
+          "amount": 144.0,
+          "description": "service charge which is 10% of invoice"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 97,
+        "submission_id": 88574107,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Winter Social event",
+      "total_requested": 935.0,
+      "details": {
+        "description": "The Winter Social Event is organized to give students an opportunity to relax and socialize. The event also includes games and activities designed to help reduce stress, particularly around finals time.",
+        "dates": "Fall semsester in December",
+        "attendance": "30",
+        "past_attendance": "30",
+        "location": "Engineering Lawn Busch Campus",
+        "admission_fee": "$ 0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 140.0,
+          "description": "2 tables for the event"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Food and beverages such as hot chocolate, bruschetta, fruit platters, cookies, mini cupcakes, etc...."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 195.0,
+          "description": "Winter decorations and supplies, such as Christmas surfing Santa, Santa costumes, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 97,
+        "submission_id": 88574107,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1688",
+    "name": "Counterstrike Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the Rutgers Counter-Strike Club is to foster a community for watching, discussing, and playing the competitive tactical shooter game Counter-Strike: Global Offensive and to support the growth of the Counter-Strike and greater eSports community at Rutgers University.",
+    "contact_name": "Vincent Shen",
+    "contact_position": "President",
+    "contact_email": "Vincentps1994@gmail.com",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    418
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "IJAG",
+      "total_requested": 90.0,
+      "details": {
+        "description": "Every year we participate in the rutgers esports charity stream to help raise money with the tradition of casters eating lemons while casting some type of show match",
+        "dates": "10/22/2026",
+        "attendance": "10",
+        "location": "Rutgers Esports Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 90.0,
+          "description": "Lemons & Catering"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 418,
+        "submission_id": 89852642,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "FragJersey",
+      "total_requested": 430.0,
+      "details": {
+        "installments": "1",
+        "location": "Rowan Localhost",
+        "description": "Counter-strike is a competitive 5v5 shooter where a lot of the fan base strives to play at a high level. We've noticed our most active members in the club tend to fall into the more competitive category and have shown strong interest in attending in person tournaments such as FragJersey. Attending local tournaments like these are extremely important for fostering a long-lasting community and attracting new members.",
+        "attendance": 5,
+        "dates": "10/18/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 40.0,
+          "description": "Gas and vehicle depreciation cost for attendees"
+        },
+        {
+          "category": "food",
+          "amount": 90.0,
+          "description": "Lunch for team"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 300.0,
+          "description": "Typical Early bird fees listed on the FragJersey Website are 275+fees for early bird pricing. https://fragadelphia.com/fragjersey/"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 418,
+        "submission_id": 89852642,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

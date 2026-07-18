@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1611",
+    "name": "DECA",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Rutgers Collegiate DECA prepares future leaders and entrepreneurs of tomorrow through various clusters and projects that focuses on one's career path. Collegiate DECA allows students to apply skills acquired in the classroom to everyday practical business situations in a competitive environment. Students will also experience networking and fundraising opportunities with participation in this organization.",
+    "contact_name": "Chloe Tirino",
+    "contact_position": "President",
+    "contact_email": "rutgersdecanb@gmail.com"
+  },
+  "source_rows": [
+    324
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2060.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1600.0,
+          "description": "$200 per general meeting for Room/Equipment/Custodial Fees. We have 8 general meetings a semester."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "$125 of food per meeting for 2 select general meetings"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "Supplies for Involvement Fair Giveaways"
+        },
+        {
+          "category": "software_website",
+          "amount": 60.0,
+          "description": "Canva Pro, 4 months, $15 per month"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 324,
+        "submission_id": 89694099,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "DECA Engage Fall 2026",
+      "total_requested": 20095.0,
+      "details": {
+        "installments": "No",
+        "location": "Not announced",
+        "description": "Description (BE SPECIFIC): Purpose of the event is to have club members attend Collegiate DECA's signature national level competition. Hosted by Collegiate DECA. Location and timing is not yet announced. 4 day event. 20 people in attendance. This national conference brings together chapters from DECA organizations across the U.S. to network & compete in competitive events.The breakdown of costs is as follows. It is worth noting that specific conference information has not been released yet, so the following figures are estimates based on previous conference experiences. $500 for average round-trip flights from EWR to domestic selected location per person for 20 travellers is $10000. For lodging, $277 is the mandatory cost per room for DECA which accomomdates 4 people. We are required to stay for 3 nights to attend the conference, which brings us to $4155 ($277 x 3 nights x 5 rooms). The registration fee to attend the conference will be a total of $3540 ($177 each; 150 listed, and 27 fee per person as noted in prior conferences). For 4 days, each person will require $120 ($30 per day) for the trip to cover food costs, totalling $2400 across 20 members.",
+        "attendance": "20 (Historic amount taken for DECA conferences in Rutgers DECA history)",
+        "dates": "10/23/2026-10/26/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 100000.0,
+          "description": "$500 for average round-trip flights from EWR to domestic selected location per person for 20 travellers is $10000."
+        },
+        {
+          "category": "food",
+          "amount": 2400.0,
+          "description": "For 4 days, each person will require $120 ($30 per day) for the trip to cover food costs, totalling $2400 across 20 members."
+        },
+        {
+          "category": "lodging",
+          "amount": 4155.0,
+          "description": "We are required to stay for 3 nights to attend the conference, which brings us to $4155 ($277 x 3 nights x 5 rooms)."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 3540.0,
+          "description": "The registration fee to attend the conference will be a total of $3540 ($177 each; 150 listed, and 27 fee per person as noted in prior conferences)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 324,
+        "submission_id": 89694099,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

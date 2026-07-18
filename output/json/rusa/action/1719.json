@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1719",
+    "name": "Ultra Violet",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Ultra Violet is a student organization for LGBTQA women and other genders. Weekly meetings focus on community support for the LGBTs, intersectional identities, as well as social justice advocacy and education.",
+    "contact_name": "Camila Vilela",
+    "contact_position": "President",
+    "contact_email": "ecv36@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    437
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Open Mic",
+      "total_requested": 400.0,
+      "details": {
+        "description": "Designed to create a safe, affirming space for LGBTQA+ women and marginalized genders to share their lived experiences and build meaningful connections through storytelling and dialogue. The goal of the program is to foster community support while highlighting the complexity of intersectional identities, encouraging participants to reflect on how factors such as gender, sexuality, race, and culture shape their lives.",
+        "dates": "Sep 22,2026",
+        "attendance": "20",
+        "location": "SJE",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Pizza/drinks/snacks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Decor/plastic ware"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 437,
+        "submission_id": 89858285,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Open Mic",
+      "total_requested": 400.0,
+      "details": {
+        "event description": "Designed to create a safe, affirming space for LGBTQA+ women and marginalized genders to share their lived experiences and build meaningful connections through storytelling and dialogue. The goal of the program is to foster community support while highlighting the complexity of intersectional identities, encouraging participants to reflect on how factors such as gender, sexuality, race, and culture shape their lives.",
+        "location": "SJE",
+        "admission fee": "0",
+        "attendance": "20"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 300.0,
+          "description": "Pizza/drinks/snacks"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "Plastic ware/napkins/decor"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 437,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 2
+    }
+  ]
+}

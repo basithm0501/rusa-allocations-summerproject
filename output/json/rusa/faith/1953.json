@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1953",
+    "name": "Queer and Christian",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students with a strong interest in Christian faith, LGBT+ identity and how to navigate those identities while being in an open and safe space. The organization will also provide a place for straight-identifying allies to learn how to best support their queer friends.",
+    "contact_name": "Angelina Douris",
+    "contact_position": "Treasurer",
+    "contact_email": "and170@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    444
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 150.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "Food that is ordered for our weekly Food & Faith Events"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 50.0,
+          "description": "stickers/pens/other small items to be given away at the involvement fair"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 444,
+        "submission_id": 89861248,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

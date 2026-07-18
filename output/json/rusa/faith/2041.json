@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2041",
+    "name": "Al-Ghazali Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this club is to provide opportunities for the Rutgers Muslim community to learn classical Islamic theological frameworks, jurisprudential rulings, and traditional spirituality through classically trained Muslim scholars. These scholars teach using lectures that are based on widely accepted books/compendia for various Islamic sciences.",
+    "contact_name": "Sk Shadman (Alif) Abdullah",
+    "contact_position": "Treasurer",
+    "contact_email": "sa2403@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    417
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "The Al-Ghazali Club requires 1500 dollars for ongoing room reservations and equipment support to sustain weekly classes, small group discussions, and periodic guest lectures throughout the academic year, including consistent booking of appropriately sized classrooms or meeting spaces (1000) to ensure uninterrupted access to structured religious instruction on Qur’an, hadith, Islamic law, theology, and spiritual purification, basic audio equipment such as portable microphones or speakers when needed (250) to maintain clarity in sessions with moderate attendance, and supplementary setup needs including whiteboards, adapters, and seating arrangements (250) to support an organized and distraction-free learning environment, as reliable access to functional space is foundational to the club’s ability to deliver educational programming and maintain student engagement over time consistently."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "The club is requesting 400 dollars in office supplies to support the continuous operation of weekly classes and organizational activities, including printed study materials, handouts, and lesson outlines (150) that allow students to follow structured curricula and retain key concepts, attendance tracking sheets and administrative materials (75) to maintain accountability and monitor participation, notebooks, pens, and folders for student and instructor use (100) to facilitate active learning and note-taking during sessions, and general supplies such as markers, tape, and organizational tools (75) necessary for maintaining order and efficiency in recurring meetings, as these materials directly enhance the quality, structure, and consistency of the club’s educational efforts."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "We are requesting 500 dollars for ongoing advertising to maintain steady attendance and expand outreach for weekly programming, including printed flyers and posters (150) to consistently promote meetings across campus, digital design and content creation for social media (150) to maintain a visible and credible online presence that reflects the seriousness of the club’s mission, targeted online promotion and boosted posts (150) to reach students who are not already connected to the organization, and periodic announcement materials and reminder signage (50) to reinforce awareness and attendance, as sustained outreach is necessary to ensure that students seeking religious education are aware of and able to access the club’s resources throughout the year."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1200.0,
+          "description": "The club is requesting 1200 dollars for food to support weekly classes and recurring gatherings, recognizing that consistent attendance and engagement are significantly strengthened when basic hospitality needs are met, including light meals or refreshments for weekly sessions (900) to encourage students to attend regularly despite academic and work obligations, water and beverages (150) to support focus and comfort during longer lessons, and occasional support for volunteer and instructor hospitality (150) to sustain those facilitating the program, as providing food removes practical barriers to participation, increases retention, and fosters a welcoming environment conducive to sustained learning and community building."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 417,
+        "submission_id": 89852114,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Legacy of Light Conference: Exploring the Sacred Sciences",
+      "total_requested": 7600.0,
+      "details": {
+        "description": "The Legacy of Light Conference is a large-scale academic and educational event designed to provide Rutgers students with structured, high-level exposure to the core disciplines of the Islamic intellectual tradition, including Qur’an studies, hadith studies, Islamic law, legal theory, theology, logic, creed, and spiritual purification, through a series of intensive lectures, panel discussions, and guided presentations delivered by qualified scholars; the program aims to bridge a critical gap in accessible, formal religious education on campus by offering rigorous, well-organized instruction that emphasizes both intellectual depth and practical application, enabling students to develop clarity in belief, precision in religious practice, and a deeper understanding of ethical and spiritual development, while also fostering critical thinking, disciplined inquiry, and meaningful engagement with complex ideas in a university setting, ultimately contributing to a more informed, reflective, and academically enriched student body.",
+        "dates": "9/24/2026",
+        "attendance": "1000",
+        "location": "Busch or College Avenue MPR (or similarly sized expansive venue)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2800.0,
+          "description": "The Legacy of Light Conference is a large, high-attendance academic and religious event centered on intensive lectures, panel discussions, and structured presentations on Qur’an, hadith, Islamic law, legal theory, theology, creed, and spiritual purification, and therefore requires a properly sized venue and full technical setup to preserve the integrity of the learning experience; we are requesting 2800 dollars to cover a large-capacity room rental (1600) to safely and effectively accommodate a significant audience beyond the club’s regular attendees, audio equipment including microphones and speakers (500) to ensure every word of nuanced scholarly instruction is clearly heard across a large space, projection and screen support (350) to display structured content, references, and schedules critical to comprehension, stage and seating setup including podium and panel arrangements (250) to maintain professionalism and organization during multi-speaker sessions, and a contingency for technical logistics such as adapters, cables, and setup support (100), all of which are essential because inadequate space or poor sound and visibility would directly compromise the educational value, accessibility, and seriousness of the conference."
+        },
+        {
+          "category": "advertising",
+          "amount": 750.0,
+          "description": "We are requesting 750 dollars for advertising because the success and reach of the Legacy of Light Conference depends on strong, intentional outreach beyond the club’s existing audience, including printed flyers and posters (250) to promote the event across high-traffic campus locations and reach students who may not be connected to the organization, professionally designed digital graphics and branded promotional materials (150) to communicate the seriousness and academic value of the conference, targeted online and social media promotion (250) to reach commuting students and broader campus populations who primarily rely on digital channels for information, and day-of-event signage and reminders (100) to increase visibility and convert interest into attendance, as without adequate advertising the event’s impact would be significantly limited and far fewer students would benefit from access to structured religious education and scholarly discourse."
+        },
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "We are requesting 1200 dollars for food because the Legacy of Light Conference is an extended, high-engagement event requiring sustained attendance, and providing meals and refreshments is essential to maintaining participation, accessibility, and focus throughout the program, including attendee meals or substantial refreshments (900) to ensure students can remain for the full duration without leaving due to time or financial constraints, water and beverages (150) to support attentiveness and comfort during long lecture sessions, and hospitality for speakers and volunteers (150) to sustain those facilitating the event and maintain professionalism, as food support directly increases attendance retention, inclusivity, and the overall educational impact by allowing participants to fully engage with the conference without interruption."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 450.0,
+          "description": "The conference requires 450 dollars in office supplies to ensure organized execution, accountability, and a professional academic environment, including printed programs and schedules (150) so attendees can follow structured sessions and maximize engagement with the content, registration materials such as name tags and sign-in sheets (80) to manage attendance and maintain order at scale, directional signage and room labeling (70) to guide attendees efficiently and prevent confusion in a large venue, speaker packets and materials including folders, note cards, and pens (75) to support presenters and ensure timely, organized delivery of content, and general supplies such as markers, tape, clipboards, and sanitation materials (75) that are necessary for event-day logistics, as these items directly impact the clarity, flow, and professionalism of the conference and ensure that a high-level educational program is delivered in a structured and effective manner."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2400.0,
+          "description": "Dr. Mateen Khan – Lead Scholar/Lecturer: $1,000 Primary instructor for the Aqeeda Tahawiyyah course series, guiding multiple sessions and ensuring theological depth and structured curriculum delivery. His lectures provide advanced insight and contextual understanding of creed within modern Muslim intellectual discourse. Dr. Shadee Elmasry – Guest Instructor: $600 Presents on classical theological concepts and reasoning, focusing on the integration of creed and rational argumentation. Supports Q&A sessions and discussion components for student engagement. Shaykh Ismail Bowers – Guest Instructor: $450 Covers sessions on belief application, consistency, and creed in practice. Offers pastoral guidance and contributes to student dialogue and reflection activities. Mufti Tofael Nuruddin – Guest Lecturer: $350 Provides commentary and scholarly verification for selected chapters of Aqeeda Tahawiyyah, emphasizing orthodoxy and textual clarity. Participates in panel-style student discussions."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 417,
+        "submission_id": 89852114,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Learning the Intricacies of Islamic Jurisprudence",
+      "total_requested": 4150.0,
+      "details": {
+        "description": "This weekly educational series is a structured, in-depth academic program dedicated to teaching students the foundations and advanced principles of Islamic jurisprudence (fiqh) and legal theory (usul al-fiqh), with an emphasis on developing precise understanding of how legal rulings are derived, interpreted, and applied; the program will cover core topics such as sources of law including Qur’an and hadith, methodologies of legal reasoning, principles of consensus and analogy, categories of rulings, and the relationship between outward legal practice and inward spiritual refinement, while also introducing elements of theology (aqeedah), logic (mantiq), and ethical discipline (tasawwuf) to contextualize legal reasoning within the broader Sacred Sciences; the goal is to provide Rutgers students with sustained, rigorous access to structured religious education that fosters critical thinking, intellectual discipline, and clarity in religious practice, addressing a significant gap in accessible, formal instruction on Islamic law in a university setting, while building a consistent academic environment that encourages long-term engagement, retention of knowledge, and meaningful application of learned principles.",
+        "installments": "7",
+        "dates": "09/02/2026, 09/09/2026, 09/16/2026, 09/23/2026, 09/30/2026, 10/07/2026, 10/14/2026, 10/21/2026, 10/28/2026, 11/04/2026, 11/11/2026, 11/18/2026, 11/25/2026, 12/02/2026, 12/09/2026, 12/16/2026, 12/23/2026, 12/30/2026",
+        "attendance": "500",
+        "location": "Livingston Student Center, Room 202AB",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1400.0,
+          "description": "The weekly program Learning the Intricacies of Islamic Jurisprudence requires 1400 dollars to ensure consistent, uninterrupted access to appropriate instructional space and basic equipment across all scheduled sessions, including recurring classroom reservations for every Wednesday in the semester (1000) to provide a stable, distraction-free environment conducive to structured learning and discussion, portable audio support such as microphones or speakers when attendance increases (200) to maintain clarity during detailed explanations of complex legal principles, and supplementary setup materials including whiteboards, markers, and adapters (200) to facilitate interactive teaching, diagramming of legal frameworks, and organized presentation of content, as reliable access to functional space and instructional tools is essential for maintaining continuity, academic rigor, and sustained student engagement over the course of a multi-week educational series."
+        },
+        {
+          "category": "advertising",
+          "amount": 400.0,
+          "description": "The program requires 400 dollars in advertising to maintain steady awareness and attendance across the full semester, including printed flyers and posters (120) placed strategically across campus to consistently remind students of the ongoing series, digital content creation and graphic design (120) to produce clear, professional promotional materials that communicate the academic seriousness of the class, targeted social media promotion (120) to reach a broader audience beyond existing club members and ensure accessibility for new students, and periodic reminder signage and announcements (40) to reinforce attendance and reduce drop-off over time, as sustained outreach is necessary for a recurring program to maintain participation and maximize its educational impact."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "We are requesting 1000 dollars for food to support weekly attendance and sustained engagement throughout the semester, including light refreshments or meals for each session (750) to encourage students to attend consistently despite academic and work obligations and to remain present for the full duration of each class, water and beverages (150) to maintain comfort and focus during detailed instructional sessions, and modest support for instructor and volunteer hospitality (100) to sustain those facilitating the program, as providing food significantly improves attendance retention, reduces barriers to participation, and fosters an environment where students can fully engage with complex material over an extended period of time."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 350.0,
+          "description": "We are requesting 350 dollars in office supplies to support the weekly delivery of structured instructional content and maintain organization throughout the semester, including printed handouts, lesson summaries, and guided notes (150) to help students follow and retain complex material in fiqh and usul al-fiqh, attendance sheets and administrative tracking materials (50) to ensure accountability and monitor consistent participation, notebooks, pens, and folders (100) to support active note-taking and engagement during sessions, and general supplies such as markers, tape, and organizational tools (50) necessary for maintaining an orderly and efficient classroom environment, as these materials directly enhance comprehension, retention, and the overall academic quality of the program."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "This is purely a form of payment for Dr. Mateen Khan, the weekly instructor, who is taking time out of his schedule working as a local Islamic scholar at the Central Jersey Institute of Islamic Sciences, and his job as an Emergency Physician, to teach our class/event every Wednesday for Fall 2026. He is not profiting in terms of supporting any business(es)."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 417,
+        "submission_id": 89852114,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

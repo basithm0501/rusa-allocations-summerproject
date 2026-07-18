@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "90",
+    "name": "Film Productions",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers University Film Productions is a student operated film organization intent on allowing all students of Rutgers University the opportunity to utilize and enhance their creative talents through the multi-faceted and exciting world of video production. Rutgers University Film Productions aims to create a diverse body of work that will entertain, inform, and reflect the diverse community that Rutgers is known for.",
+    "contact_name": "Maxwell Potochney",
+    "contact_position": "Treasurer",
+    "contact_email": "mwp59@scarletmail.rutgers.edu",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    300
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "For maintaining up-to-date sound and lighting equipment, a necessary part of setting up rooms when creating film sets and hosting meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Pizza for certain event meetings."
+        },
+        {
+          "category": "other",
+          "amount": 1000.0,
+          "description": "Filming equipment used in movie production, including cameras, lenses, lights, sound equipment, and bags for transporting such items."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 300,
+        "submission_id": 89612079,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Semester Short Film",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "A short film production, student written and directing and starring the members of the organization.",
+        "dates": "December 10, 2026",
+        "attendance": "70",
+        "location": "College Avenue Campus",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Props, set pieces, and costumes for the set designers to work with during the shooting of the short film."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 300,
+        "submission_id": 89612079,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Second Fall Short Film",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "The second short film shot throughout the semester, written and directed by students and starring the members of the organization.",
+        "dates": "December 10, 2026",
+        "attendance": "50",
+        "location": "College Avenue Campus",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Props, set pieces, and costumes for the set designers to work with during the shooting of the short film."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 300,
+        "submission_id": 89612079,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

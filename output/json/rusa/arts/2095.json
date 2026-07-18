@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2095",
+    "name": "The Voice Acting Network and Collective of Entertainers (V.A.N.C.E.)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The goal of V.A.N.C.E. is the development of skill and honing talent in voice acting, sound  engineering, video editing, or a combination of all three while also engaging in projects that play on the interests and passions of the organization’s members. This is accomplished through the process of making comic/webcomic dubs, abridged dubs, fandubbing, dubbing for video games and other properties, or a combination of many media. Additionally, the organization is also a means of building connections with each other and the voice acting industry as a whole.",
+    "contact_name": "Denis Parfilko",
+    "contact_position": "Treasurer",
+    "contact_email": "Dparfilko@gmail.com",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    131
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 28591.46,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 715.0,
+          "description": "A single room at Busch Student Center will be rented once per week for general meetings. Projector rental is unnecessary as we have our own projector. With 1 general meeting per week and at least 1 recording session per week with events scattered throughout V.A.N.C.E. has to book a lot of rooms. In most cases, we never have to rent a room, as the room booking capacity provided by Rutgers is more than sufficient.However, Rutgers DOES charge money for equipment like HDMI extension cords which we have to regularly use. The cost listed is the cost of the equipment (55.00) multiplied by the number of general meetings per semester (13) since we always need an HDMI cord to present the weekly slides. The costs of general recording sessions are irrelevant as we have our own equipment."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 9923.12,
+          "description": "A voice acting club of >300 members requires a lot of audio equipment and office supplies. Here is a run down of relevant cost ranges as well as the rounded down average (used for calculation). For exact items, specific prices are listed, for general items, ranges are listed. Tax and shipping is included in the prices.Please note that 1) these are standard prices, 2) Voice Acting is an expensive hobby to do at scale, and 3) High Fidelity Audio Storage requires either the purchase of either external hardware or expensive subscriptions. Hardware is simply more reliable and does not risk “loss” as much as something like paying more for Google Drive. Focusrite Scarlett 18i16 4th Gen USB Audio Interface (x1) - 547.23Audio-Technica AT2035 Cardioid Condenser Microphone Bundle (x4) - (184.56/ea) 738.256ft XLR Cables, High Fidelity (x4) - (9.00/ea) 45.87Focusrite Mixer (pairs with audio interface(s)) (x1) - 3,741.50 Aokeo AK-55 Boom Arm (adjustable) (x4) - (53.43/ea) 213.72Pyle Acoustic Isolation Absorber (x6, 2 “boxes”) - (x136.59/ea) 819.54(Future Proof) Synology DS1522+ 5-Bay NAS with 32GB RAM and 30TB (5 x 6TB) of Synology Plus Drives and a 10GbE Adapter and 800GB (2 x 400GB) Synology Cache Fully Assembled - 3,319.07Data Transfer Cables for Mixers (High Fidelity) (x4) -(28.08/ea) 119.31 3M Utility Duct Tape (bulk) (x6 rolls, x2 bulk boxes) - (23.28/ea) 46.55 Various Clamps for Microphones (x8) - (9 - 21/ea) 136.59 (average)Acoustic Foam Panels  (x2 24-packs) - (24 - 75/ea) 113.91 (average)Staple Gun (for posters) (x1) - (20-70/ea) 55.59 (average)Staples (5000x - 20,000x) - (8-30) 25.99 (average)Total - 9,923.12"
+        },
+        {
+          "category": "advertising",
+          "amount": 1055.0,
+          "description": "V.A.N.C.E. uses both digital and physical advertising. Physical advertising for V.A.N.C.E. is done mainly through fliers in the form of color prints taped/stapled to bus stops and billboards. Rutgers printers charge $0.25 per color page. Each flier/Ad is 1 page (Color). Flyers get torn down, destroyed, or otherwise weathered, thus many of them are needed. From past experience 1000-2000 flyers is a good amount of ads to cover all of Rutgers throughout the Semester. We can average that out to 1500 - that makes for $375 in printing costs. Rutgers Students are only allotted $30 in terms of student funds to use for printing. Clearly this is not sufficient and the use of these funds cannot be considered. Tape and staples can be borrowed from our office supplies budget, so their costs are not listed here. Digital Advertising on Instagram and TikTok (our two main platforms) costs on average $3.5/1000 impressions. It takes around 5 impressions to generate a click, thus to effectively cover all 68,000 Rutgers students we will need around 340,000 impressions, which equates to $340. This needs to be done on both platforms as they are owned by separate companies, thus we need 680 for paid digital advertising.In principle, popular posts should get promoted and digital marketing costs should be irrelevant, however in a world where 99% of posts are either Artificially generated or paid for directly getting seen at all is difficult. Much like the university, we do not endorse the use of AI, so paid marketing is a must for any promotion at all. We consistently use SC Signage within Rutgers, but that is free of charge. Thus, the net cost is, at minimum, 1055.00."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2003.0,
+          "description": "V.A.N.C.E. uses catering for large end of Semester events. It usually has 2-3 such events per year (usually workshops or Voice Actor conferences). Thus this cost is meant to be spread across 3 events. Moreover these events are usually done with multiple other organizations, but this calculator assumes V.A.N.C.E. is in charge of catering, which it has been so far. These estimations are based on the catering costs of Gerlanda’s pizza, the most commonly used (and likely cheapest) catering option on campus. Most large pizzas cost between $18.25 for a cheese pizza, and $29 for some specialty pizzas, thus $23/pizza/event seems to be a reasonable average. For drinks, large sodas cost $3/ 20oz bottle. End of year V.A.N.C.E. events like workshops and VA conferences are pretty popular and can have >240 members present, assuming only 120-150 of them eat Pizza (reasonable by most metrics), at 1.5 slices per member and 2 servings of a drink that makes for 28 pizzas and 4 bottles of cola - $656 / event on average. Multiply this by 3 events and this becomes $1968. Disposable paper plates and utensils cost around $35 in total, adding up to ~$2003."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 4457.54,
+          "description": "In order to maintain its community, V.A.N.C.E. has merch drops regularly to encourage members to keep checking up on the club even after Rutgers, which is a practice employed by many other clubs, particularly creatively minded clubs (this also has the potential of generating donations for the university). Most V.A.N.C.E. merchandise will come from Consolidus and will use Consolidus pricing. V.A.N.C.E. has 250+ Listed members, so assume, at a minimum, 300ish units of each merchandise item (this only presumes a ~80% purchase rate among members and about half of all graduating members to return back, which we have found to be reasonable given past data from other organizations). 300 Branded Pens (smallest amount available) is $288 (0.96 x 300). 1000 Round pins (1.25'') (as many as during the event fair) $300 (0.30 x 1000). 288 (closest amount) of the cheapest shirt with basic stylization $1,108.80 (3.83 x 288). In terms of merchandise, this is bare bones, since it's just pins, buttons, and shirts (all at the cheapest price). Together it's $1,698.80. Allow for a 15% - 20% cushion for customization, equates to slightly more than $2,000 (2,038.56).Custom Plushies of Mikey/Forte (the two V.A.N.C.E. mascots representing a Mixer and a Microphone, respectively) are highly requested by the club internally but have not yet been produced due to budgeting issues. A bulk order is thus preferred, meaning at least 50 of each plushie. Since Consolidus does not make plushies this will need to be contracted externally, the cheapest manufacturer that we could find had a price of $359.99 for initial designs followed by $10+ 6.47 shipping/plushie, which for 2 designs and 100 plushies, total to 2418.98. The Plushies are distributed freely as part of the technical education that V.A.N.C.E. plans to provide to aspiring Audio engineers. Hence why there are less of them then there are members. This plus the previous requirements yields 4457.54"
+        },
+        {
+          "category": "software_website",
+          "amount": 10108.8,
+          "description": "A Reaper Digital Audio Workstation Standard License costs $225, Izotope RX 10 Standard Costs $399.00. These two pieces of software are irreplaceable in Audio Editing and considered an industry standard. Both have an 8% sales tax applied to them, as is the standard in NJ, bringing the bundle price up to 673.92 per student per annum. Project rights are non-transferable for users, so each editor needs their own copy. V.A.N.C.E. has 15 editors in need of the software currently - that makes for $10,108.80 minimum."
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "V.A.N.C.E. does not distribute copies at its events or in general."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "V.A.N.C.E. does not distribute copies at its events or in general."
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "V.A.N.C.E. Voice Actors and Audio Editors do not have uniforms."
+        },
+        {
+          "category": "other",
+          "amount": 329.0,
+          "description": "We need storage space for all of our audio equipment and microphones to be stored on College Ave over the summer. Because these pieces are large and expensive, we cannot store them in the LSH Storage as the closets are too small and the storage is too unsafe (we have had our closet be broken into and reported this to Rutgers but nothing has been done about it, so we would rather not risk putting thousands of dollars of equipment in there). We have around 3 large suitcases/bags of equipment, which is volumetrically equivalent to around 7 large boxes worth of equipment.  The standard Storage Squad rate for boxes of our size is $47.00 per semester/ summer term. Thus a total of 329.00 is expected in storage costs per semester. The CLAC, as per our agreement, does not charge rent for the use of their space. No additional costs are anticipated."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 131,
+        "submission_id": 88859186,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Voice Acting Masterclass",
+      "total_requested": 5350.0,
+      "details": {
+        "description": "Voice Acting is a skill that needs to be trained and refined. This Voice Acting Masterclass event is just that, a Voice Acting Masterclass taught by the best and the most prolific voice actors in the industry. At this event attendees will be taught the basics of voice projection, voice control, improvisation, and other related skills in an interactive panel run by 2-3 industry professionals. The event will last around 3 hours and will include live dubbing, technique practice, panelist questions, and other fun activities such as small skit groups. Every year V.A.N.C.E. holds at least one such workshop in order to introduce new people to the field in a fun and interactive way. The event is open to everyone.   A couple years ago, we were unable to conduct Voice Acting Masterclass, however, we were able to reformat the event in such a way as to have it be the main attraction at Scarlet Showcase 2025. This is why the provided csv is from Showcase. If we have more funding, we would be conducting Voice Acting Masterclass as an independent event.",
+        "dates": "Usually around the middle or end of April (around April 20th)",
+        "attendance": "50-150",
+        "location": "Livingston Student Center Main Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "This is the standard rate listed on the Student Center Website for booking the main hall and likely related to the lights, projecting equipment and sound systems. V.A.N.C.E. will use both its own and student center equipment."
+        },
+        {
+          "category": "advertising",
+          "amount": 450.0,
+          "description": "A combination of physical color posters (printed using library resources) and paid digital advertisements (mostly through Instagram and TikTok). This advertising will begin three weeks prior to the start of the event and operate using the same means as general advertising for V.A.N.C.E."
+        },
+        {
+          "category": "food",
+          "amount": 0.0,
+          "description": "This will use the Gerlanda’s catering for pizza and cola that was described in the Overhead speeding, thus there is no need for it here."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "Decorations are not included as part of this event, and all necessary equipment (other than basics) will be provided by V.A.N.C.E. These events are not Themed and as such decor is unnecessary."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 4500.0,
+          "description": "The standard hourly rate for professional voice actors ranges between $200-$800. As such, a 3 hour event, with 3 panelists would, on average cost around 4500. While each contract is individual and prices may vary, the cost is almost always in this ballpark."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "Depends on specifics of speaker accommodations."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 131,
+        "submission_id": 88859186,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Voice of Choice",
+      "total_requested": 5550.0,
+      "details": {
+        "description": "Voice of Choice is an event where Voice Actors get to meet their favorite voice actors in person. Unlike the Voice Acting Masterclass this panel is non-education and strictly meant for artist-fan interaction. It provides a comfortable environment for voice actors to meet their mentors, ask questions, and gain experience from industry insiders. There are usually three VA panelists presenting side by side. This program will feature a 15 minute presentational section (where the VA of choice and these are in order) where each chance will have the chance to speak about their voice acting experiences as well as what their working on (45 mins -1hr total), a Questions section where the audience will be able to ask any of the panelists questions about their work, life, or career, (about 30 mins) and an autograph signing session (1hr 30mins ) where the VAs and Students are encouraged to speak with one another as well as sign autographs and socialize. This section is less structured but still part of the general event.  We were unable to do Voice of choice this year because of a lack of funding and because one of the VAs bailed last minute mid contract. Thankfully, Sakurafest invited us to participate in their event and host our VAs as part of their activity. This was highly popular and attracted many guests. We helped cosponsor the event so we are listing it here. If we had more funding and slightly better VAs, we could conduct Voice of Choice as a standalone event.",
+        "dates": "Usually around the end of April (some day around 25th of April)",
+        "attendance": "50-250 (depending on the VAs)",
+        "location": "Busch Student Center Main Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "This is the standard rate listed on the Student Center Website for booking the main hall and likely related to the lights, projecting equipment and sound systems. V.A.N.C.E. will use both its own and student center equipment. There might be a greater need for chairs due to the scale of this event."
+        },
+        {
+          "category": "advertising",
+          "amount": 650.0,
+          "description": "A commendation of physical color posters (printed using library resources) and paid digital advertisements (mostly through Instagram and TikTok). This advertising will begin three weeks prior to the start of the event and operate using the same means as general advertising for V.A.N.C.E. Since this event is larger, it will require more advertising."
+        },
+        {
+          "category": "food",
+          "amount": 0.0,
+          "description": "This will use the Gerlanda’s catering for pizza and cola that was described in the Overhead speeding, thus there is no need for it here."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "Decorations are not included as part of this event, and all necessary equipment (other than basics) will be provided by V.A.N.C.E. These events are not Themed and as such decor is unnecessary."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 4500.0,
+          "description": "The standard hourly rate for professional voice actors ranges between $200-$800. As such, a 3 hour event, with 3 panelists would, on average cost around 4500. While each contract is individual and prices may vary, the cost is almost always in this ballpark."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "Depends on specifics of speaker accommodations."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 131,
+        "submission_id": 88859186,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

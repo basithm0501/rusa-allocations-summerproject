@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "549",
+    "name": "Photography Club (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of The Rutgers University Photography Club is to create a community for fellow photographers to share their knowledge, techniques, ideas, and friendship with one another. As photographers, our goal is to continuously grow and expand our knowledge and skills in the field. We want to create a space where we can engage in discussions about photography, and learn from one another. In this community, we will delve into various aspects of photography, from the technical aspects of taking a picture to the creative side of capturing a moment.",
+    "contact_name": "Giacomo Silvestri",
+    "contact_position": "President",
+    "contact_email": "gs1025@scarletmail.rutgers.edu",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    135
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3020.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Room Rental: Estimated room rental costs for larger meeting spaces as needed across the semesterEquipment: Photography gear and equipment to support meetings and club activities"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Marketing and promotional materials for meetings and club outreach"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 520.0,
+          "description": "Approximately 40 each in snacks per meeting for 13 general meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 135,
+        "submission_id": 88871074,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "RU Photography End of Year Networking Event",
+      "total_requested": 2300.0,
+      "details": {
+        "description": "The goal of this event is to network with other photographers and build up our creative network. We want to foster communication and collaboration with this event.",
+        "dates": "12/4/2026",
+        "attendance": "40",
+        "location": "SAC or a Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "This money would go toward room rental and renting equipment such as projector and sound packages."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We want to be able to promote this event to a wide range of creatives."
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "This will be used to cater a full-course meal for our upscale networking event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "To decorate the room and the tables to the theme we have planned."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 135,
+        "submission_id": 88871074,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Princeton Photography Trip",
+      "total_requested": 1175.0,
+      "details": {
+        "installments": "No",
+        "location": "Princeton",
+        "description": "Photography Club trip to Princeton where members will explore campus and town, practice photography skills, and build community. This is a non-competition educational and social trip.",
+        "attendance": "25",
+        "dates": "10/17/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 800.0,
+          "description": "This is to pay for train tickets for all our attendees including eboard"
+        },
+        {
+          "category": "food",
+          "amount": 375.0,
+          "description": "Estimated 15 per person for food for approximately 25 attendees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 135,
+        "submission_id": 88871074,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

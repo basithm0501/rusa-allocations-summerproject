@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1540",
+    "name": "American Association of Psychiatric Pharmacists",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "Our mission is to advance the reach and practice of psychiatric pharmacy and serve as the voice of the specialty.",
+    "contact_name": "Amrita Tejwani",
+    "contact_position": "President",
+    "contact_email": "art127@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    200
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "General Interest Meeting",
+      "total_requested": 202.59,
+      "details": {
+        "description": "To involve members of the pharmacy community and Rutgers in AAPP's various initiatives and committees.",
+        "dates": "9/15/2025",
+        "attendance": "100",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 202.59
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 200,
+        "submission_id": 89219347,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Craft Night",
+      "total_requested": 94.04,
+      "details": {
+        "description": "Destress and unwind from exams with AAPP.",
+        "dates": "11/24/25",
+        "attendance": "25",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 94.04
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 200,
+        "submission_id": 89219347,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Shades of Support Mental Health Kit Assembly Service Event",
+      "total_requested": 63.1,
+      "details": {
+        "description": "Assemble DIY coloring books for RWJ Children's Specialized Hospital.",
+        "dates": "9/23/25",
+        "attendance": "20",
+        "past_attendance": "20",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 63.1
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 200,
+        "submission_id": 89219347,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

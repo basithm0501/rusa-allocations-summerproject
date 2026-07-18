@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "768",
+    "name": "Pilot Me",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Pilot Me Mentoring is a community service-oriented organization that actively enriches the youth of the surrounding community of Rutgers University in New Brunswick. What makes Pilot Me unique is that it allows for personal one on one interaction between a college student and a child for an hour each week. Pilot Me Mentoring/Tutoring Program (Pilot Me) utilizes undergraduate students as volunteers and trains each undergraduate to mentor children throughout duration of the program each semester. Pilot Me is an established organization as a collaborative community service project between Rutgers University-New Brunswick and the New Brunswick Free Public Library. Pilot Me’s goals include: (1) creating a safe and educational environment for the children of New Brunswick, (2) creating and implementing programming that will benefit children and aide in their educational, social, and verbal development, (3) train Rutgers University undergraduates in Pilot Me to be effective mentors/tutors and to enhance undergraduate education by giving students meaningful life experiences, (4) to further integrate Rutgers University with the surrounding New Brunswick and Highland Park areas by community service projects. Pilot Me is an organization that actively integrates Rutgers University to its town of residence, New Brunswick. One of the University Mission statements states that the university must perform “public service in support of the needs of the citizens of the state” and Pilot Me serves as a tool of the university that allows it to be visible among its constituents, both within and outside the campus boundaries.",
+    "contact_name": "Chloe Uy",
+    "contact_position": "Co-President",
+    "contact_email": "cju16@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    273
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 515.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 175.0,
+          "description": "Advertising the program to students in the general New Brunswick area requires the creation of fliers, which are posted around the New Brunswick Public Library and handed out to prospective families. Members of the organization have also begun to advertise in the community adorned with shirts containing the club's logo. Hence, prospective parents have some insight into the club's name and function. Additional funds are needed to supply these shirts to new, oncoming members, which could be supplemented with generated revenue."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 220.0,
+          "description": "Meetings are held weekly. Every meeting provides participants with packaged snacks and beverages such as goldfish, fruit, and water."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 120.0,
+          "description": "Pilot Me emblemed graduation tassels/charms are given to graduating students––both from Rutgers University and children in the club as they age out. Before COVID, this has totaled $70 when purchased out of pocket, but given inflation, we are expecting it to near $120."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 273,
+        "submission_id": 89570813,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "RU Garden Trip",
+      "total_requested": 450.0,
+      "details": {
+        "description": "The students will travel to Rutgers Gardens to engage in hands-on learning and experiences with the environment. The students will learn to use their senses to wonder and pose questions, while their mentors- each equipped with appropriate guides and resources will lead their mentees through a trip of exploration and discovery. The students will also have a picnic in the gardens in approved areas. We aim for the children to develop a curiosity about the environment and understand the most basic of life systems-understanding where their food comes from, understanding the ecosystem, and generating general curiosity about the world's natural processes. Each student will have a handbook where they draw/write their findings and work to locate certain plants/animals.",
+        "dates": "10/09/2026",
+        "attendance": "45",
+        "location": "Rutgers Gardens",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 275.0,
+          "description": "Special lunches will be made for their children so they can connect their viewing of the garden and Cook Farmer's market to their everyday lunches. This will consist of a main dish, snack, and beverage."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 175.0,
+          "description": "For this trip, the mentors will be supplied with guides to instruct their mentees through the trip. Special guides will also be ordered so that children can document what they observe throughout the trip which will be followed up at the next meeting."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 273,
+        "submission_id": 89570813,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "RU Pilot Me Mentoring Meetings",
+      "total_requested": 805.0,
+      "details": {
+        "description": "Every RUPilot Me Mentoring session has a variety of activities that the children perform independently or in groups. This includes journaling, making crafts, engaging in physical activity, and making creations with the help of a mentor. The children begin the session by enjoying a snack before progressing to several stations that have activities that correspond with the theme of the week. The children are always notified prior to a session what the theme will be and what activities will take place by emails sent to their parents. Mentors arrive, set up the room for the children, and immediately jump into activities. The children are encouraged to be active and interact with their mentors and peers. Throughout the semester, the child forms a bond with their mentor and becomes more open to new activities. This program aims to engage children in various activities, provide an exciting end to their school week, and create a setting in which they feel safe and able to comfortable to engage with others. As stated in our mission statement, Pilot Me Mentoring is a community service-oriented organization that actively enriches the youth of the surrounding community of Rutgers University in New Brunswick. What makes Pilot Me unique is that it allows for personal one on one interaction between a college student and a child for an hour each week. Pilot Me Mentoring/Tutoring Program (Pilot Me) utilizes undergraduate students as volunteers and trains each undergraduate to mentor children throughout duration of the program each semester. Pilot Me is an established organization as a collaborative community service project between Rutgers University-New Brunswick and the New Brunswick Free Public Library. Pilot Me’s goals include: (1) creating a safe and educational environment for the children of New Brunswick, (2) creating and implementing programming that will benefit children and aide in their educational, social, and verbal development, (3) train Rutgers University undergraduates in Pilot Me to be effective mentors/tutors and to enhance undergraduate education by giving students meaningful life experiences, (4) to further integrate Rutgers University with the surrounding New Brunswick and Highland Park areas by community service projects. Pilot Me is an organization that actively integrates Rutgers University to its town of residence, New Brunswick. One of the University Mission statements states that the university must perform “public service in support of the needs of the citizens of the state” and Pilot Me serves as a tool of the university that allows it to be visible among its constituents, both within and outside the campus boundaries.",
+        "installments": "7",
+        "dates": "10/02/2026, 10/09/2026, 10/23/2026, 10/30/2026, 11/13/2026, 11/20/2026, 12/4/2026",
+        "attendance": "50",
+        "location": "New Brunswick Public Library",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "The children begin each session with a snack and beverage. Snacks provided are usually fruit, goldfish or pretzels, and fruit snacks. The children generally have water as a beverage. Mentors eat with and have conversations to catch up with their mentees as they journal before activities begin. Snacks are provided at every session, as the kids are coming directly from school and most have last eaten around lunch time or an early snack. Holiday themed events may have additional snacks for the children, including juice boxes, cookies, and pizza. Alternatives are provided for those will allergies."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 505.0,
+          "description": "Many supplies are needed to create crafts and perform activities during PilotMe sessions. Supplies such as jewelry beads and string for an event such as Friendship day, or bingo chips for a superhero-themed bingo activity for Superhero day. Supplies such as construction paper, crayons, pencils and markers (that are used each semester), decorations for Holidays, writing paper, string for craft making, paint, and paintbrushes are all examples of supplies needed for sessions. There are occasionally themed days that require specific crafts that must be ordered, such as eyemask templates that the children would paint on a themed Superhero day or clay pots for a gardening activity for a science day. Other supplies for everyday expenses include disposable face masks that correspond with a mask mandate in the Public library, cups, paper plates, cups, napkins. Fliers are made to recruit individuals for open mentorship positions."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 273,
+        "submission_id": 89570813,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

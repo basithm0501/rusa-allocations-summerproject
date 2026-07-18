@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1410",
+    "name": "Association of Punjabis",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization is to unite the Punjabi students at Rutgers University and spread the rich heritage of the Punjabi culture. The Association of Punjabis At Rutgers University will host events such as APRU Formal’s, APRU Cultural Event, and APRU General Meetings, APRU Formal’s: are grand events that consist of an array of dances, performers, and musical organizations from the Rutgers community to showcase how inclusive Punjabi culture is, APRU Cultural Events: are events in which students get a chance to learn about different aspects of Punjabi culture such as food, music, and traditions, APRU General Meetings: are monthly meetings held open to all members in which they can have current event discussions, take part in game nights and contribute to community service efforts.",
+    "contact_name": "Minaal Kauser",
+    "contact_position": "Treasurer",
+    "contact_email": "mk2203@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    415,
+    440
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4065.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "For our general member meetings, we aim to foster an engaging and interactive environment that encourages participation and connection among attendees. To achieve this, we plan to vary the room setup depending on the nature of each meeting—ranging from open discussion circles and workshop-style layouts to presentation or panel-style seating for guest speakers. We will also request audio-visual equipment, including projectors, projector screens, microphones, and speakers, to support our planned presentations, games, and cultural showcases.For meetings that are expected to have higher attendance, such as collaboration events or guest speaker sessions, we may request a larger space to comfortably accommodate members and ensure accessibility. Additionally, once per semester, we host philanthropic events such as blood drives, clothing donations, or food drives, which require a specific room configuration to allow for check-in tables, collection stations, and volunteer areas. These events not only promote community service but also align with our organization’s mission of giving back while celebrating the Punjabi spirit of unity and compassion."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 0.0,
+          "description": "N/A."
+        },
+        {
+          "category": "advertising",
+          "amount": 1080.0,
+          "description": "Poster Printing: $40–$100 per semester - For printing event flyers and informational posters displayed around campus, residence halls, and student centers.Foam Boards / Easel Signs: $25–$60 each - Used to highlight upcoming events or feature information tables at general meetings and formals.Tabletop Sign Holders / Acrylic Stands: $15–$30 - For smaller sign displays at bake sales, tabling events, and check-in tables.Custom Flags / Backdrops: $100–$250 - Branded fabric or vinyl backdrops used for photo booths or event entrances to increase brand visibility and engagement.Stickers / Buttons / Keychains: $50–$100 - Featuring the APRU logo for giveaways during fairs and meetings to increase brand recognition.Tote Bags / Wristbands / Lanyards: $100–$200 - Given out at events, fostering visibility when students carry or wear them around campus.Informational Brochures / Handouts: $40–$80 - Professionally printed materials outlining APRU’s mission, membership benefits, and upcoming events.Social Media Promotion / Paid Ads: $50–$100 - Boosting posts on Instagram or Facebook to reach a wider Rutgers student audience.Graphic Design Tools or Subscriptions: $10–$20 per month - Canva Pro or Adobe Express subscriptions for designing event flyers and posts.Lighting / Spotlights for Displays: $50–$100 - Used during tabling or formals to make displays more eye-catching.Custom Table Signage (QR code stands): $25–$40 - For scanning event sign-ups or social media links at tables."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 605.0,
+          "description": "Chips: $84 (6 50ct variety packs at $14 each; used for all 3 general meetings)Pizza: $187.50 (9 pies total from Gerlanda’s Catering at approximately $20.83 each; 3 pies per meeting)Samosas: $90 ($1.50 per samosa; 60 total samosas from Guru Palace across 3 meetings to highlight Punjabi cuisine) Indian Snack: $23.97 (3 boxes of Parle-G 36ct packs at $7.99 each; used for all 3 meetings) Water: $43.08 (6 cases of Dasani 20 oz/24 packs at $7.18 each; used for all 3 meetings) Soda: $82.92 (6 35ct packs of canned soda at $13.82 each; used for all 3 meetings) Napkins, Plates, Cups, Utensils: $45 (disposable sets purchased in bulk for all meetings) Tablecloths / Serving Supplies: $30 (3 reusable or disposable cloths for clean presentation at each meeting) Ice / Coolers: $20 (bags of ice to keep beverages cold during meetings)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1302.0,
+          "description": "Magnets: $60 (for 150 custom magnets with our social media and contact information to be distributed at general meetings, involvement fair, and Rutgers Day)Pens: $110 (500 promotional custom pens with the APRU logo and contact info, used for tabling and giveaways)Lanyards: $225 (125 custom APRU lanyards at $1.80 each to be given to potential new members and volunteers at tabling events)Shirts: $447 (60 shirts @ $7.45 each purchased from the Rutgers Swag web store for distribution during the Involvement Fair, fundraisers, and cultural showcases)Stickers: $75 (500 vinyl logo stickers to hand out at tabling events and general meetings to increase visibility across campus)Buttons: $65 (100 custom buttons featuring the APRU logo and Punjabi cultural designs for giveaways and volunteer identification)Tote Bags: $210 (50 branded tote bags at $4.20 each for use in fundraisers, cultural events, and as prizes during general meetings)Banner Printing & Replacement Costs: $120 (includes future reprints or design updates for table banners and signage as logos or branding evolve)"
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "N/A."
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "N/A."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "N/A."
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "N/A."
+        },
+        {
+          "category": "other",
+          "amount": 275.0,
+          "description": "Serving Tongs: $8.99 (for a 3 pack) - To serve food at general meetings (ex. Samosas, rolls,etc)Utensils: $12.99 (300 ct of utensils) - For food at general meetingsNapkins: $6.99 (for 200 dinner napkins) - For food at general meetingsPlates: $7.99 (125 pack of plates) - To serve food in at general meetings (pizza, samosas)Tablecloths: $15.99 (for a 3 pack) - Used for clean food presentation and decoration during general meetings and fundraisersServing Gloves: $10.49 (for a 200 ct box) - For sanitary food handling during meetings and bake salesExtension Cord / Power Strip: $16.99 - For powering projectors, speakers, or lighting at general meetings, community service events, fundraisers, etc.Storage Bins: $39.98 (2 large bins @ $19.99 each) - For organizing club materials and decorations in the storage lockerCleaning Supplies: $18.00 (disinfecting wipes, trash bags, paper towels) - For cleanup after general meetings and eventsCultural Décor Items: $65.00 (Punjabi flags, posters, cultural props) - Used to decorate outdoor fundraising tables and represent Punjabi heritage (ex. Dunk Tank fundraiser from last year outside of CASC)Storage locker (CubeSmart): $72.05"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 415,
+        "submission_id": 89851860,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3096.93,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "For our general member meetings, we aim to foster an engaging and interactive environment that encourages participation and connection among attendees. To achieve this, we plan to vary the room setup depending on the nature of each meeting—ranging from open discussion circles and workshop-style layouts to presentation or panel-style seating for guest speakers. We will also request audio-visual equipment, including projectors, projector screens, microphones, and speakers, to support our planned presentations, games, and cultural showcases.For meetings that are expected to have higher attendance, such as collaboration events or guest speaker sessions, we may request a larger space to comfortably accommodate members and ensure accessibility. Additionally, once per semester, we host philanthropic events such as blood drives, clothing donations, or food drives, which require a specific room configuration to allow for check-in tables, collection stations, and volunteer areas. These events not only promote community service but also align with our organization’s mission of giving back while celebrating the Punjabi spirit of unity and compassion."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Poster Printing: $40–$100 per semester - For printing event flyers and informational posters displayed around campus, residence halls, and student centers.Foam Boards / Easel Signs: $25–$60 each - Used to highlight upcoming events or feature information tables at general meetings and formals.Tabletop Sign Holders / Acrylic Stands: $15–$30 - For smaller sign displays at bake sales, tabling events, and check-in tables.Custom Flags / Backdrops: $100–$250 - Branded fabric or vinyl backdrops used for photo booths or event entrances to increase brand visibility and engagement.Stickers / Buttons / Keychains: $50–$100 - Featuring the APRU logo for giveaways during fairs and meetings to increase brand recognition.Tote Bags / Wristbands / Lanyards: $100–$200 - Given out at events, fostering visibility when students carry or wear them around campus."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 606.47,
+          "description": "Chips: $84 (6 50ct variety packs at $14 each; used for all 3 general meetings)Pizza: $187.50 (9 pies total from Gerlanda’s Catering at approximately $20.83 each; 3 pies per meeting)Samosas: $90 ($1.50 per samosa; 60 total samosas from Guru Palace across 3 meetings to highlight Punjabi cuisine) Indian Snack: $23.97 (3 boxes of Parle-G 36ct packs at $7.99 each; used for all 3 meetings) Water: $43.08 (6 cases of Dasani 20 oz/24 packs at $7.18 each; used for all 3 meetings) Soda: $82.92 (6 35ct packs of canned soda at $13.82 each; used for all 3 meetings) Napkins, Plates, Cups, Utensils: $45 (disposable sets purchased in bulk for all meetings) Tablecloths / Serving Supplies: $30 (3 reusable or disposable cloths for clean presentation at each meeting) Ice / Coolers: $20 (bags of ice to keep beverages cold during meetings)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 215.0,
+          "description": "Magnets: $60 (for 150 custom magnets with our social media and contact information to be distributed at general meetings, involvement fair, and Rutgers Day)Pens: $45 (500 promotional custom pens with the APRU logo and contact info, used for tabling and giveawaysStickers: $45 (500 vinyl logo stickers to hand out at tabling events and general meetings to increase visibility across campus)Buttons: $65 (250 custom buttons featuring the APRU logo and Punjabi cultural designs for giveaways and volunteer identification"
+        },
+        {
+          "category": "other",
+          "amount": 275.46,
+          "description": "Serving Tongs: $8.99 (for a 3 pack) - To serve food at general meetings (ex. Samosas, rolls,etc)Utensils: $12.99 (300 ct of utensils) - For food at general meetingsNapkins: $6.99 (for 200 dinner napkins) - For food at general meetingsPlates: $7.99 (125 pack of plates) - To serve food in at general meetings (pizza, samosas)Tablecloths: $15.99 (for a 3 pack) - Used for clean food presentation and decoration during general meetings and fundraisersServing Gloves: $10.49 (for a 200 ct box) - For sanitary food handling during meetings and bake salesExtension Cord / Power Strip: $16.99 - For powering projectors, speakers, or lighting at general meetings, community service events, fundraisers, etc.Storage Bins: $39.98 (2 large bins @ $19.99 each) - For organizing club materials and decorations in the storage lockerCleaning Supplies: $18.00 (disinfecting wipes, trash bags, paper towels) - For cleanup after general meetings and eventsCultural Décor Items: $65.00 (Punjabi flags, posters, cultural props) - Used to decorate outdoor fundraising tables and represent Punjabi heritage (ex. Dunk Tank fundraiser from last year outside of CASC)Storage locker (CubeSmart): $72.05"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 440,
+        "submission_id": 89859718,
+        "request_slot": "OM"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Formal",
+      "total_requested": 24260.0,
+      "details": {
+        "description": "The Punjabi Cultural Formal is a celebration designed to showcase the vibrancy, diversity, and inclusivity of Punjabi culture within the Rutgers community. Our goal is to bring together students from all South Asian backgrounds through a dynamic evening filled with traditional music, dance, food, and cultural expression.This event provides students with the opportunity to experience Punjabi culture in an interactive and engaging environment that fosters community building and cross-cultural appreciation. The highlight of the evening will feature a well-known cultural headliner performing live Punjabi music, complemented by a professional DJ experienced in Punjabi, Hindi, and American genres to ensure a welcoming and inclusive atmosphere for all attendees.Food will be catered by Guru Palace, a Rutgers-approved North Indian restaurant known for authentic, high-quality cuisine. The full-course meal including appetizers, entrees, and desserts will be curated to accommodate both vegetarian and non-vegetarian preferences, providing attendees with home-style dining experience.To fully capture the essence of Punjabi culture, a professional decorator will transform the venue into an immersive space using colorful draping, cultural props, and a vibrant photo booth area. All decor will adhere to Rutgers Student Center policies, ensuring a visually stunning yet compliant setup.The formal will also showcase performances from various Rutgers dance and musical organizations, encouraging collaboration among cultural groups and promoting artistic expression. This event serves not only as a celebration but also as an educational experience to help students feel connected to their heritage while introducing non-South Asian students to the richness of Punjabi traditions.In previous years, this event has drawn a diverse audience and inspired many attendees to become active members of our organization after being introduced to Punjabi culture through the formal. Overall, this event strengthens community ties, promotes inclusivity, and provides students with a memorable opportunity to celebrate culture, identity, and unity at Rutgers University.",
+        "dates": "12/2/26",
+        "attendance": "225",
+        "location": "College Ave Student Center",
+        "admission_fee": "10, I thought it was $15 now?"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "Stage, extra rooms to put board members personal items in."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "N/A."
+        },
+        {
+          "category": "food",
+          "amount": 2250.0,
+          "description": "2 Extra large chili chicken: $3102 Extra large gobi manchurian gravy: $2602 Extra large chicken tikka masala: $3102 Extra large dal makhni: $2602 Extra large paneer pasanda: $2203 Extra large Naan: $2603 Extra large Rice:$2452 Extra large gulab jamun: $22012 packs of 24 Water: (10 Dasani 16.9 oz/24 pack at $7.18 each): $86.16 (We wish to ensure enough water for everyone since we ran out of it last year)6 packs of Soda (Sprite and Coca Cola- 3 each of 35 ct packs of canned soda at $12.82 each)- $76.92"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2300.0,
+          "description": "20 Punjabi-Style Table Centerpieces (bright floral arrangements with gold accents and LED candles), Stage & Backdrop Decorations (colorful drapes, phulkari fabric, LED fairy lights, balloon garlands)  – $1700Photo Booth Setup, working with Gary (dhol props, truck art backdrop, dupattas, mustache signs, etc.) – $300Printed Itineraries and Table Cards with Punjabi motifs, Table Covers and Traditional Runners (bright pink, maroon, and gold patterns), Lighting Setup (LED spotlights, warm string lights, colorful uplighting for dance floor), Miscellaneous Supplies (tape, safety pins, clips, extension cords, etc.) – $300"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 20175.0,
+          "description": "Photo Booth: $525 - Will cover the costs of labor, setting up, and taking down the photo booth during the eventPlatinum Roadshow: $2000 (DJ Raj provides us with Punjabi Music, and sound and visuals)Dholi: $500 - Dhol is a traditional Punjabi instrument often played by an expert at celebratory events. It is crucial to Punjabi culture and our performers.Performer/Headliner: $20,000 - Each year we bring a performer, (dancer/singer) who speaks to the youth, and acts as a catalyst to bring in the crowd to the formal. This year we are aiming for the Punjabi artists known as PropheC. The Performer is the key component to the success of each formal. We aim to bring someone who has worked on social issues and strives to bring a positive change in the Punjabi and South Asian community through the means of Art like music and dance. The performer acts as a bridge to connect different cultures and allows us to maximize our cultural emphasis through our decor and food options. The $20,000 is being requested from hearing quotes from BK, Raf Sapphera, Prem Dhillon, etc artists.Photographer/videographer: $650 - Each year we bring a photographer and videographer to capture pictures throughout the event. We want people to enjoy the event and have memories and pictures that they can keep to remember the night. We use the footage from our events to promote future events and to boost attendance even more."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "N/A."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 415,
+        "submission_id": 89851860,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "APRU's Fall Formal",
+      "total_requested": 34199.33,
+      "details": {
+        "description": "The Punjabi Cultural Formal is a celebration designed to showcase the vibrancy, diversity, and inclusivity of Punjabi culture within the Rutgers community. Our goal is to bring together students from all South Asian backgrounds through a dynamic evening filled with traditional music, dance, food, and cultural expression.This event provides students with the opportunity to experience Punjabi culture in an interactive and engaging environment that fosters community building and cross-cultural appreciation. The highlight of the evening will feature a well-known cultural headliner performing live Punjabi music, complemented by a professional DJ experienced in Punjabi, Hindi, and American genres to ensure a welcoming and inclusive atmosphere for all attendees.Food will be catered by Guru Palace, a Rutgers-approved North Indian restaurant known for authentic, high-quality cuisine. The full-course meal including appetizers, entrees, and desserts will be curated to accommodate both vegetarian and non-vegetarian preferences, providing attendees with home-style dining experience.To fully capture the essence of Punjabi culture, a professional decorator will transform the venue into an immersive space using colorful draping, cultural props, and a vibrant photo booth area. All decor will adhere to Rutgers Student Center policies, ensuring a visually stunning yet compliant setup.The formal will also showcase performances from various Rutgers dance and musical organizations, encouraging collaboration among cultural groups and promoting artistic expression. This event serves not only as a celebration but also as an educational experience to help students feel connected to their heritage while introducing non-South Asian students to the richness of Punjabi traditions.In previous years, this event has drawn a diverse audience and inspired many attendees to become active members of our organization after being introduced to Punjabi culture through the formal. Overall, this event strengthens community ties, promotes inclusivity, and provides students with a memorable opportunity to celebrate culture, identity, and unity at Rutgers University.",
+        "dates": "12/09/2026",
+        "attendance": "275",
+        "location": "College Ave Multipurpose Room, College Ave Student Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 976.25,
+          "description": "Equipment (stage): $101.25Miscellaneous Charges(setup): $50.00Room Charge: $525.002 additional meeting room bookings - $300"
+        },
+        {
+          "category": "food",
+          "amount": 2248.08,
+          "description": "2 Extra large chili chicken: $3102 Extra large gobi manchurian gravy: $2602 Extra large chicken tikka masala: $3102 Extra large dal makhni: $2602 Extra large paneer pasanda: $2203 Extra large Naan: $2603 Extra large Rice:$2452 Extra large gulab jamun: $22012 packs of 24 Water: (10 Dasani 16.9 oz/24 pack at $7.18 each): $86.16 (We wish to ensure enough water for everyone since we ran out of it last year)6 packs of Soda (Sprite and Coca Cola- 3 each of 35 ct packs of canned soda at $12.82 each)- $76.92"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2300.0,
+          "description": "20 Punjabi-Style Table Centerpieces (bright floral arrangements with gold accents and LED candles), Stage & Backdrop Decorations (colorful drapes, phulkari fabric, LED fairy lights, balloon garlands)  – $1700Photo Booth Setup, working with Gary (dhol props, truck art backdrop, dupattas, mustache signs, etc.) – $300Printed Itineraries and Table Cards with Punjabi motifs, Table Covers and Traditional Runners (bright pink, maroon, and gold patterns), Lighting Setup (LED spotlights, warm string lights, colorful uplighting for dance floor), Miscellaneous Supplies (tape, safety pins, clips, extension cords, etc.) – $300"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 28675.0,
+          "description": "Photo Booth: $525 - Will cover the costs of labor, setting up, and taking down the photo booth during the eventPlatinum Roadshow: $2000 (DJ Raj provides us with Punjabi Music, and sound and visuals)Dholi: $500 - Dhol is a traditional Punjabi instrument often played by an expert at celebratory events. It is crucial to Punjabi culture and our performers.Performer/Headliner: $25,000 - Each year we bring a performer, (dancer/singer) who speaks to the youth, and acts as a catalyst to bring in the crowd to the formal. We have received quotes from Punjabi artists such as BK, Sukha, Raf Sapphera and Prem Dhillon to perform at our formal. The Performer is the key component to the success of each formal. We aim to bring someone who has worked on social issues and strives to bring a positive change in the Punjabi and South Asian community through the means of Art like music and dance. The performer acts as a bridge to connect different cultures and allows us to maximize our cultural emphasis through our decor and food options. Photographer/videographer: $650 - Each year we bring a photographer and videographer to capture pictures throughout the event. We want people to enjoy the event and have memories and pictures that they can keep to remember the night. We use the footage from our events to promote future events and to boost attendance even more."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 440,
+        "submission_id": 89859718,
+        "request_slot": 1
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "APRU's Food Festival",
+      "total_requested": 10925.0,
+      "details": {
+        "description": "APRU’s Food Festival is a large-scale cultural event hosted by the Association of Punjabis at Rutgers University that celebrates diversity, community, and cultural appreciation through food. The event provides a platform for both Punjabi and non-Punjabi attendees to explore a wide variety of cuisines, with offerings from different caterers, restaurants, and food vendors representing the richness of Punjabi culture.The evening will feature a DJ, dinner service, and an interactive dining experience, creating an energetic and welcoming environment that highlights both traditional Punjabi cuisine and the broader culinary diversity within the Rutgers community. From classic home-style dishes to modern interpretations, APRU’s Food Festival brings students together through a shared appreciation for food and culture.In addition to the dining experience, the event will place a strong emphasis on supporting and promoting Punjabi-owned businesses and companies. Sponsors and vendors will be featured throughout the event, giving attendees the opportunity to connect with local caterers, restaurants, and entrepreneurs within the Punjabi community. Through dedicated shoutouts, promotional materials, and interactive engagement, these businesses will gain visibility while students become more aware of the impact and presence of Punjabi professionals across different industries.The event will also serve as a platform to raise awareness about the importance of supporting small businesses and fostering community-driven economic growth. By highlighting these companies, APRU aims to bridge the gap between students and the professional world, encouraging networking, collaboration, and future opportunities.Additionally, APRU’s Food Festival will showcase the organization’s ongoing community service and philanthropic initiatives, including fundraisers, donation drives, and volunteer efforts. Attendees will have opportunities to contribute, get involved, and learn more about how APRU gives back to both local and global communities. Through the integration of cultural celebration, business promotion, and meaningful outreach, APRU’s Food Festival reflects APRU’s commitment to inclusivity, awareness, and making a lasting impact beyond campus.",
+        "dates": "10/15/26",
+        "attendance": "400",
+        "location": "Livingston Lawn",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "The event will require a stage setup, professional sound system, and lighting equipment to accommodate live performances such as singing, dancing, and musical acts. These elements are essential to ensure high-quality sound and visibility for both performers and attendees. The setup may also include microphones, speakers, spotlights, and stage platforms, as well as technical assistance for proper installation and operation."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "N/A."
+        },
+        {
+          "category": "food",
+          "amount": 6500.0,
+          "description": "Samosa Trays: $780 (520 samosas @ $1.50 each; vegetarian appetizer served before performances)Chicken Entrée: $1,600 (20 large trays @ $80 each; mix of chicken tikka masala and butter chicken for variety)Paneer Entrée: $1,100 (20 large trays @ $55 each; vegetarian options such as shahi paneer or paneer makhani)Biryani: $1,000 (20 large trays @ $50 each; a mix of chicken and vegetable biryani)Naan: $400 (400 pieces @ $1 each; a mix of plain and garlic naan served with entrées)Rice: $400 (20 large trays @ $20 each; basmati rice to accompany entrées)Salad & Chutneys: $220 (includes green salad, raita, and assorted chutneys for sides in bulk quantities)Desserts: $600 (multiple trays of assorted Indian sweets such as gulab jamun and jalebi for large-scale service)Drinks: $300 (bulk order of water bottles and assorted sodas for all attendees)Plates, Napkins, Utensils, Cups: $100 (disposable supplies for large event service)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Table Decorations to display Punjabi culture, balloons, streamers, and other decorative pieces to create a Punjabi theme that blends all the different companies and businesses."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 650.0,
+          "description": "DJ quoted at $650 to play music in the background."
+        },
+        {
+          "category": "other",
+          "amount": 1475.0,
+          "description": "Side note: Expenses for our second event in Fall 2025 for APRU Mela were as follows: $1475. We hope to have the same vendors.$325.00 for Punjabi theme food truck$536.30 for Inflatable obstacle course$613.70 for additional activities"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 415,
+        "submission_id": 89851860,
+        "request_slot": 2
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "APRU’S FOOD FESTIVAL",
+      "total_requested": 10925.0,
+      "details": {
+        "description": "APRU’s Food Festival is a large-scale cultural event hosted by the Association of Punjabis at Rutgers University that celebrates diversity, community, and cultural appreciation through food. The event provides a platform for both Punjabi and non-Punjabi attendees to explore a wide variety of cuisines, with offerings from different caterers, restaurants, and food vendors representing the richness of Punjabi culture.The evening will feature a DJ, dinner service, and an interactive dining experience, creating an energetic and welcoming environment that highlights both traditional Punjabi cuisine and the broader culinary diversity within the Rutgers community. From classic home-style dishes to modern interpretations, APRU’s Food Festival brings students together through a shared appreciation for food and culture.In addition to the dining experience, the event will place a strong emphasis on supporting and promoting Punjabi-owned businesses and companies. Sponsors and vendors will be featured throughout the event, giving attendees the opportunity to connect with local caterers, restaurants, and entrepreneurs within the Punjabi community. Through dedicated shoutouts, promotional materials, and interactive engagement, these businesses will gain visibility while students become more aware of the impact and presence of Punjabi professionals across different industries.The event will also serve as a platform to raise awareness about the importance of supporting small businesses and fostering community-driven economic growth. By highlighting these companies, APRU aims to bridge the gap between students and the professional world, encouraging networking, collaboration, and future opportunities.Additionally, APRU’s Food Festival will showcase the organization’s ongoing community service and philanthropic initiatives, including fundraisers, donation drives, and volunteer efforts. Attendees will have opportunities to contribute, get involved, and learn more about how APRU gives back to both local and global communities. Through the integration of cultural celebration, business promotion, and meaningful outreach, APRU’s Food Festival reflects APRU’s commitment to inclusivity, awareness, and making a lasting impact beyond campus.",
+        "dates": "10/15/26",
+        "attendance": "400",
+        "location": "Livingston Yard",
+        "admission_fee": "$5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "The event will require a stage setup, professional sound system, and lighting equipment to accommodate live performances such as singing, dancing, and musical acts. These elements are essential to ensure high-quality sound and visibility for both performers and attendees. The setup may also include microphones, speakers, spotlights, and stage platforms, as well as technical assistance for proper installation and operation."
+        },
+        {
+          "category": "food",
+          "amount": 6500.0,
+          "description": "Samosa Trays: $780 (520 samosas @ $1.50 each; vegetarian appetizer served before performances)Chicken Entrée: $1,600 (20 large trays @ $80 each; mix of chicken tikka masala and butter chicken for variety)Paneer Entrée: $1,100 (20 large trays @ $55 each; vegetarian options such as shahi paneer or paneer makhani)Biryani: $1,000 (20 large trays @ $50 each; a mix of chicken and vegetable biryani)Naan: $400 (400 pieces @ $1 each; a mix of plain and garlic naan served with entrées)Rice: $400 (20 large trays @ $20 each; basmati rice to accompany entrées)Salad & Chutneys: $220 (includes green salad, raita, and assorted chutneys for sides in bulk quantities)Desserts: $600 (multiple trays of assorted Indian sweets such as gulab jamun and jalebi for large-scale service)Drinks: $300 (bulk order of water bottles and assorted sodas for all attendees)Plates, Napkins, Utensils, Cups: $100 (disposable supplies for large event service)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Table Decorations to display Punjabi culture, balloons, streamers, and other decorative pieces to create a Punjabi theme that blends all the different companies and businesses."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 650.0,
+          "description": "We will be hiring a DJ who has quoted us at 650 dollars for 3.5 hours of the event."
+        },
+        {
+          "category": "other",
+          "amount": 1475.0,
+          "description": "$325.00 for Punjabi theme food truck$536.30 for Inflatable obstacle course$613.70 for additional activities"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 440,
+        "submission_id": 89859718,
+        "request_slot": 2
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "standalone event",
+      "name": "APRU's Comedy Night",
+      "total_requested": 17600.0,
+      "details": {
+        "description": "APRU Comedy Night is an engaging and entertaining event designed to bring students together through humor while highlighting diverse voices within the Rutgers community. The event will feature a mix of student performers and a headlining comedian, creating an inclusive space for laughter, storytelling, and cultural expression.The goal of this event is to provide a relaxed and enjoyable environment where students can unwind, connect with peers, and experience different comedic styles, including stand-up, improv, and cultural humor. The event will also highlight South Asian and Punjabi comedians, promoting representation and awareness through entertainment.",
+        "dates": "11/13/26",
+        "attendance": "300",
+        "past_attendance": "N/A.",
+        "location": "Nicolas Music Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 7500.0,
+          "description": "Includes stage setup, microphones, speakers, and basic lighting to ensure high-quality sound and visibility for performances at Nicolas Music Center."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "N/A."
+        },
+        {
+          "category": "food",
+          "amount": 2250.0,
+          "description": "2 Extra large chili chicken: $3102 Extra large gobi manchurian gravy: $2602 Extra large chicken tikka masala: $3102 Extra large dal makhni: $2602 Extra large paneer pasanda: $2203 Extra large Naan: $2603 Extra large Rice:$2452 Extra large gulab jamun: $22012 packs of 24 Water: (10 Dasani 16.9 oz/24 pack at $7.18 each): $86.16 (We wish to ensure enough water for everyone since we ran out of it last year)6 packs of Soda (Sprite and Coca Cola- 3 each of 35 ct packs of canned soda at $12.82 each)- $76.92"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Minimal décor including stage backdrop, signage, and basic themed elements."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 7650.0,
+          "description": "Headlining comedian - : $7000 Student DJ/MC: $650 for 3 hours"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "N/A."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 415,
+        "submission_id": 89851860,
+        "request_slot": 3
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "standalone event",
+      "name": "APRU Comedy Night",
+      "total_requested": 15850.0,
+      "details": {
+        "description": "APRU Comedy Night is an engaging and entertaining event designed to bring students together through humor while highlighting diverse voices within the Rutgers community. The event will feature a mix of student performers and a headlining comedian, creating an inclusive space for laughter, storytelling, and cultural expression. By combining emerging student talent with an experienced professional act, the program ensures a dynamic and well-rounded lineup that appeals to a wide audience and encourages participation from across campus. The event will also incorporate interactive elements, allowing attendees to feel more connected to the performers and overall experience, further strengthening the sense of community and shared enjoyment.The goal of this event is to provide a relaxed and enjoyable environment where students can unwind, connect with peers, and experience different comedic styles, including stand-up, improv, and cultural humor. In addition to serving as a stress-relieving break from academic pressures, APRU Comedy Night aims to create meaningful opportunities for students to engage with one another in a positive and welcoming setting. The event will also highlight South Asian and Punjabi comedians, promoting representation and awareness through entertainment, while exposing a broader audience to culturally rooted humor and perspectives that may be new to them. Through this combination of entertainment, cultural expression, and community building, the event fosters inclusivity and leaves a lasting impact on attendees.",
+        "dates": "11/20/2026",
+        "attendance": "450",
+        "past_attendance": "New Event",
+        "location": "Nicholas Music Hall",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 7500.0,
+          "description": "Includes the booking fee for Nicholas Music Hall, stage setup, microphones, speakers, and basic lighting to ensure high-quality sound and visibility for performances"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Budget for small snacks and drinks, including water for members to have during an allocated halftime of the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Minimal décor including stage backdrop, signage, and basic themed elements."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 7650.0,
+          "description": "Headlining Comedian – Nimesh Patel: $7,000We plan to feature Nimesh Patel as our headlining comedian to bring a high-quality and widely appealing performance to our event. As a nationally recognized comedian, his presence will significantly boost attendance and engagement while resonating with diverse audiences, including South Asian students. This investment ensures a memorable centerpiece that aligns with our goal of creating impactful and inclusive programming.Hired DJ and MC: $650 (3 Hours)A professional DJ and MC will be hired to maintain a lively and organized flow throughout the event. The DJ will provide music to enhance the atmosphere, while the MC will guide transitions, introduce performers, and engage the audience. Together, they ensure a smooth, energetic, and professional experience for all attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 440,
+        "submission_id": 89859718,
+        "request_slot": 3
+      },
+      "sequence": 8
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "620",
+    "name": "Epic Movement",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "1) Build a fellowship of students who witness to the Lord Jesus Christ in speech, in life, in love, in faith, and in purity.2) Provide a welcoming environment in which all students of Rutgers University, specifically but not exclusively those of Asian descent, can hear the message of Jesus Christ.3) Cultivate and understand the Asian culture.",
+    "contact_name": "Enoch Lue",
+    "contact_position": "Treasurer",
+    "contact_email": "el845@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    294
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "Rutgers Student Center sound equipment, stage, and projector set-up costs about $100 each time. They're used: $1200 = $100 x 12 meetings"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "Scripture Journals (100) for Bible Study: $350, Welcome cards: $50, Name-Tags (10 packs): $50, pens/pencils/markers: $20, Computer Paper (4 packs): $30"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Banner (3'x 6'): $150 Tablecloth: $50"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Snacks and drinks ($20) x 10 meetings = $200"
+        },
+        {
+          "category": "software_website",
+          "amount": 300.0,
+          "description": "Propresenter needed for presentations during music sets and normal programming = $289 subscription/year"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 294,
+        "submission_id": 89609239,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Christmas Dinner",
+      "total_requested": 1700.0,
+      "details": {
+        "description": "Epic Movement will host a Christmas dinner to kick off winter break and end the fall semester. We will bewatching homemade videos from each class corresponding to the theme verse that we will choose.We will be having our praise team lead in worship as well as music throughout the night. Theequipment will be provided by Epic. Food and drinks will be provided by an approved campus caterer.",
+        "dates": "12/05/2026",
+        "attendance": "60",
+        "location": "Rutgers Community Christian Church",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Presentation package and setup fee"
+        },
+        {
+          "category": "food",
+          "amount": 1100.0,
+          "description": "White Rice ($50), Kimchi Fried Rice ($90), Japchae ($80), Spicy Pork ($180), Bulgogi ($190), Assorted Veggies ($160), Serving Utensils/Utensils: $50, Dessert & Drinks ($300) *Numbers are from KBG but similar to Noodle Gourmet"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Tablecloths (cotton 4'x7')x 8: $50, String Lights (100-count X 4): $100, Centerpieces (glass vases X 8): $50, Assorted backdrops and handmade props for a photo booth ($100)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 294,
+        "submission_id": 89609239,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Bubble Tea & God",
+      "total_requested": 450.0,
+      "details": {
+        "description": "A collaboration with Rutgers Cru. Aims to bring spiritual conversations to Rutgers by inviting strangers to partake in discussion over deeper topics, all while drinking bubble tea. Involves a team of welcome team, runners, and conversation facilitators that invite people in and discuss topics about religion and faith with them. Provides bubble tea to anyone who is willing to participate.",
+        "dates": "11/19/2026",
+        "attendance": "200",
+        "past_attendance": "200 people",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 450.0,
+          "description": "Bubble tea for the titular Bubble Tea and God, from Noodle Gourmet (approved Rutgers vendor)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 294,
+        "submission_id": 89609239,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Epic Movement Large Group",
+      "total_requested": 1425.0,
+      "details": {
+        "description": "Guest speakers come in weekly to large group events to speak on the theme for the year and how it relates to the problems of our generation and nation. Message highlights will include the Christian response to contemporary issues in our country (racial discrimination, political polarization, poverty) and also diversity and inclusion within the Christian community. Speakers will engage in these issues with an Asian-American lens. Speaker series will include praise led by students.",
+        "installments": 7,
+        "dates": "09/02/2026, 09/09/2026, 09/16/2026, 09/23/2026, 09/30/2026, 10/07/2026, 10/14/2026",
+        "attendance": "400",
+        "location": "Tillet Hal 254",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 545.0,
+          "description": "Mics (2): $120, Stand Bags (1): $25, XLR Cables (8): $60, Keyboard (1) $300, Keyboard Bag (1): $40"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Fliers (300): $50"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "An assortment of snacks from Costco for Welcome Bags: $150"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 155.0,
+          "description": "Name Tags (1200): $25, Markers: $15, Decorations: $50, Lights: $50, Colored Pencils: $15"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 525.0,
+          "description": "Nathan Liu, Joe Yu, Pastor Dan, Pastor Joe, Pastor Edward"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 294,
+        "submission_id": 89609239,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

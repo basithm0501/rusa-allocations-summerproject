@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "726",
+    "name": "Douglass Governing Council",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Douglass Governing Council is meant to serve Douglass Resident College (DRC) students in any and every way possible. Our mission is to play a role in the representation of students and the empowerment of women, the development of individuals to maximize their potential, the strengthening of the College community through emphasis on personal integrity, and the coordination of Douglass Residential College activities in conjunction with College administration.",
+    "contact_name": "Anastasia Formelio",
+    "contact_position": "Treasurer",
+    "contact_email": "amf394@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    162
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 850.0,
+          "description": "We must rent out the room for the Douglass Student Center every week, for 13 weeks, which costs us about $50 per week, so it is about $850 for the spring semester."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "We would like to print physical fliers that can be posted around Douglass."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 850.0,
+          "description": "We would like to provide food for all of our meetings, either tea and co!ee snacks, so a budget of $50 per week for our 20 people per meeting, for 13 weeks."
+        },
+        {
+          "category": "software_website",
+          "amount": 500.0,
+          "description": "We want to create a Canva Pro account, costing $120 per year, and a adobe pro account, costing $276 per year, and other miscellaneous programs."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 162,
+        "submission_id": 89041321,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "DGC Gala",
+      "total_requested": 10000.0,
+      "details": {
+        "description": "It is a gala meant to highlight Douglass students and Douglass student organizations.",
+        "dates": "04/27/27",
+        "attendance": "300",
+        "location": "Trayes Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "Trayes Hall and all other supplies cost a lot, and DGC does not have the funding on our own to supply that."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "We want to use computer programs and physical fliers to promote the event."
+        },
+        {
+          "category": "food",
+          "amount": 5000.0,
+          "description": "We want to provide dinner-style food with good food as we are hoping to have alumuni and speakers present at the event, and with 300 people it will be a lot of money."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "To decorate Trayes Hall, a huge space, is going to take a lot of money and we want to have an old-hollywood theme."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2000.0,
+          "description": "We want to have a live band and be able to provide a competitive pricing so they are able to stay the whole of the event"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 162,
+        "submission_id": 89041321,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Intersectional Feminism Conversation Series",
+      "total_requested": 3200.0,
+      "details": {
+        "description": "These events are meant to host safe spaces where people can discuss feminism and have interactive activities that teach people and leave a valuable lesson.",
+        "installments": "2",
+        "dates": "10/6/26, 11/24/26",
+        "attendance": "100",
+        "location": "Kathleen Ludwig Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "We must rent out the room which is $50 per hour, so both events are usually 2 hours long."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "For the programs we want to implement, we are hoping to use this money to have better program fliers."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "In all of our events, we try to have food and beverages, and we are planning to have at least 50 people eat very event with good dinner food, which costs about $500 each event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "We want to supply decorations for our events as we want to create nice spaces for people to feel safe enough to converse in."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1000.0,
+          "description": "We do not have a specific speaker or movie in mind yet, but we are planning to have a speaker panel, and we had this one speaker in mind who charges $500 for speaking and for a movie we want to do a movie that focuses on intersectional feminist rights in the global world."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 162,
+        "submission_id": 89041321,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

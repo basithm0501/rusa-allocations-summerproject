@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2297",
+    "name": "RU HART",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RU HART, the Rutgers University student chapter of the Human Factors and Ergonomics Society (HFES), is dedicated to advancing human-centered design and usability. We offer students opportunities to explore the principles of human factors and ergonomics through workshops, guest lectures, research, and networking events. By connecting members with HFES resources and industry professionals, RU HART bridges the gap between academic learning and practical application, preparing students for impactful careers in user experience, ergonomics, and human factors engineering.",
+    "contact_name": "Mokshil Lad",
+    "contact_position": "Treasurer",
+    "contact_email": "ml2282@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    27
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1825.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Costs associated with reserving rooms for general body meetings, including AV equipment such as projectors, microphones, and speakers for presentations and prototype demonstrations."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 150.0,
+          "description": "General supplies required for weekly meetings, including whiteboard supplies, tape, small tools used for demonstration purposes during meetings."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Printing flyers and posters to promote general meetings, recruitment events, and interest sessions."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Food for weekly/general body meetings to encourage attendance, engagement, and member retention. Includes items such as pizza, snacks, and beverages."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "Branded RU HART merchandise such as stickers, pens, and t-shirts distributed to students during general meetings and involvement fairs to increase visibility and recruitment"
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "Costs associated with maintaining the organization’s website and online presence, including domain registration and potential software tools used for collaboration, design, or communication."
+        },
+        {
+          "category": "duplications",
+          "amount": 75.0,
+          "description": "Printed materials such as meeting agendas, informational handouts, and onboarding guides distributed to members during general meetings."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "Not applicable"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "Not applicable"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "Not applicable"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 27,
+        "submission_id": 88275228,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "RU HART Autonomous Robotics Showcase & Hands-On Workshop",
+      "total_requested": 1450.0,
+      "details": {
+        "description": "A campus-wide interactive event where students are introduced to the fundamentals of autonomous robotics through live demonstrations and hands-on activities. Attendees will observe a working prototype of RU HART’s autonomous delivery robot and participate in guided mini-activities that demonstrate sensors, motion control, and real-world engineering applications.The goal of this program is to promote STEM engagement, provide exposure to robotics concepts, and encourage interdisciplinary collaboration among Rutgers students.",
+        "dates": "October 2026",
+        "attendance": "30-40 students",
+        "location": "Busch Student Center",
+        "admission_fee": "$0/$5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Reservation of event space and AV equipment including microphones, speakers, and projectors for presentations and live demonstrations."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Flyers, posters, and digital promotion to advertise the event across campus and maximize student attendance."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Food and refreshments (pizza, snacks, beverages) for attendees to encourage participation and sustained engagement throughout the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 800.0,
+          "description": "Materials used for interactive demonstrations and hands-on learning activities, including prototyping components, display materials, signage, printed guides, and small-scale educational kits that allow participants to engage directly with robotics concepts such as sensing and motion."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "Not applicable"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 27,
+        "submission_id": 88275228,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1587",
+    "name": "Fashion Organization of Retail and Marketing",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "The Fashion Organization of Retail and Marketing strives to unite Rutgers students with a passion for fashion, encourage interest, provide learning and networking opportunities, and enable students to explore prospective careers in the business of fashion. Between lectures and workshops with industry professionals, students can collaborate ideas and foster a fashion-oriented community through interactive activities.",
+    "contact_name": "Nicole Zhang",
+    "contact_position": "Treasurer",
+    "contact_email": "nz238@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    147
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1316.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "During the Fall 2026 semester, we will host four general meetings focused on fashion professional development, each designed to equip our 40–50 expected attendees with the industry knowledge, skills, and networking exposure necessary to pursue careers in fashion. The series begins with an organization overview, followed by sessions on career entry strategies, a hands-on portfolio and resume review, and a final panel featuring students who have secured internships in the field. To facilitate these meetings, we have budgeted a total of $150.00 for equipment rentals through the Livingston Student Center, which includes a $147.00 expenditure (reflecting a 25% student organization discount) for a projector package ($87.00), a microphone ($37.50), and a one-channel sound system ($22.50), leaving a $3.00 buffer for contingencies. Since we will have four, the total expense will be $150 * 4 = $600."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "To support our operational needs and the hands-on nature of our workshops, we have allocated $100.00 for essential office and craft supplies. This budget covers items such as tape, scissors, paper, markers, and folders, which are vital for creating physical materials, organizing event logistics, and facilitating interactive activities during our portfolio and resume review sessions."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "We will need supplies for Fall 2025 Involvement Fair such as FORM flyers & informational/business cards ($100) & candy ($50)."
+        },
+        {
+          "category": "software_website",
+          "amount": 516.0,
+          "description": "Wix website maintenance - $30/month for 12 months = $360  & Canva Premium Subscription website maintenance - $13/month for 12 months = $156. In total this is $516 = $360 + $156."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 147,
+        "submission_id": 88951386,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "FORM Flea Market",
+      "total_requested": 434.32,
+      "details": {
+        "description": "FORM will host a community flea market by the College Avenue Student Center under Morrell Street, featuring student vendors selling their own merchandise. The event will provide a space for students to showcase and sell products such as clothing, accessories, and other creative goods, while fostering a sense of community and entrepreneurship on campus.",
+        "dates": "10/2/2026",
+        "attendance": "250",
+        "location": "College Avenue Morrell Street",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 50.0,
+          "description": "The space (Morrell Street right by the student center) costs $50 to book (to get tables)."
+        },
+        {
+          "category": "advertising",
+          "amount": 189.32,
+          "description": "We are requesting a total of $189.32 for advertising. This includes $50 for space booking at Morrell Street by the College Avenue Student Center (for table setup), $49 for 28 promotional posters printed on 36-inch glossy paper at the Livi Makerspace ($7 per foot), and $90.32 for additional promotional materials. This includes two double-sided posters for the sandwich board ($28), one large check-in poster (Size E, 34x44 inches) printed at Busch for $15.58, and six Size D (22x34 inches) posters printed at Busch for $46.74."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 195.0,
+          "description": "We are requesting a total of $195 for decoration, which includes $170 for a reusable sandwich board (costing $138 plus $32 for tax and shipping) and $25 for 200 two-inch promotional stickers to enhance branding and visibility throughout the event space."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 147,
+        "submission_id": 88951386,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "FORM Creative Marketing Case Competition",
+      "total_requested": 850.0,
+      "details": {
+        "description": "The Fashion Organization and Retail Marketing (FORM) will host a three-part creative series designed to engage members in hands-on experiences while fostering collaboration and preparing participants for a semester-long marketing case competition. This series, titled FORM Creative Marketing Case Competition, will guide members through the process of developing and executing a fashion marketing pitch. The first event will be a Vision Board & Marketing Case Competition Introduction night, where members will be introduced to the marketing case competition, including its structure, requirements, and objectives, while also creating vision boards to brainstorm ideas for how to approach different brand identity, target audiences, and aesthetic directions. The second event will be a Tote bag Design and Networking Event, where members can customize tote bags while connecting with peers and forming potential teams. The final event will be a Marketing Case Competition focused on developing a marketing strategy for a small business, where participants will present their ideas to a panel of judges and receive professional feedback.",
+        "installments": "3",
+        "dates": "10/07/2026, 11/04/2026, 12/02/2026",
+        "attendance": "40/50 People",
+        "location": "Livingston Student Center (Gathering Lounge, 201 A/B/C, etc).",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "We will get the screen & projector package from the student center for the event (around $100) for all three events. In total this is $300 = $100 *3."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 550.0,
+          "description": "For the Vision Board Night, we are requesting $200 to cover essential supplies, including poster boards, magazines, scissors, glue, and markers (100-pack of 22x28 white poster paper: $63.99; 48-pack of scissors: $39.99; 12-pack of liquid glue: $14.99; 60-count glue sticks: $19.94; and $34 allocated for magazines, 80- count markers $15.99, and stickers $10.99). For the tote bag painting and networking event, we are requesting $200 for supplies, including two 48-packs of blank canvas tote bags ($56.99 each, totaling $114), a bulk acrylic paint set ($43.69), a 100-piece paintbrush set ($26), and an 16-pack of disposable tablecloths ($16). Lastly, for the marketing case competition, we are requesting $150 to support event execution, including presentation materials, printing costs for participant materials and judging rubrics, poster boards or foam boards for visual displays."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 147,
+        "submission_id": 88951386,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

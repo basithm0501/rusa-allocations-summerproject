@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "89",
+    "name": "American Institute of Aeronautics and Astronautics",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "Rutgers AIAA creates a welcoming and cooperative atmosphere that enables all students, regardless of background or experience, to participate in the aerospace industry. Our emphasis is not only on the mechanical and electrical components of the aerospace industry but also on the interdisciplinary nature of the industry. However, our focus is more on practical experience rather than theory learned from books in the classroom. The objectives of Rutgers AIAA include offering relevant hands-on experiences that promote skill development, bridging the gap between students and the aerospace industry, and being active members of the larger community.",
+    "contact_name": "Yash Agrawal",
+    "contact_position": "President",
+    "contact_email": "yaa53@rutgers.edu"
+  },
+  "source_rows": [
+    19
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1910.02,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 50.0,
+          "description": "12 pack water cases for meetings throughout the semester and for when teams go out for testing"
+        },
+        {
+          "category": "other",
+          "amount": 1860.02,
+          "description": "'- Paper Towels (12-pack)- Squeeze Bottles (Angled Nozzle)- Isopropyl Alcohol (1 Gallon)- Acetone (1 Gallon)- Masking Tape (Bulk 10-Pack)- Duct Tape (Heavy Duty Bulk)- Grip Clean Heavy Duty Wipes- Nitrile Gloves (Box of 100)- Loctite 242 Threadlocker (50ml)- Velcro Cable Straps (100 pack)- Assorted Heat Shrink Tubing Kit- Microfiber Cloths (24-pack)- Clear Plastic Storage Bins (Interlocking)- Electrical Tape (6-pack Variety)- Fireproof LiPo Safe Bags (Large)- Simple Green Industrial Degreaser (1 Gallon)- CA Glue (Super Glue) + Accelerator Set- Industrial Sharpie Markers (Bulk 12-pack)- Electronic Contact Cleaner (Spray)- Braided Cable Sleeving (Bulk 50ft Rolls)- Zip Tie Adhesive Mounts (100 pack)- Sandpaper Variety Pack (80-600 Grit)- Disposable Shop Rags (Box)- 3M Command Strips / Adhesive Variety- Duracell Batteries AA/AAA Assortment"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 19,
+        "submission_id": 88270778,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "capital",
+      "name": "2 High Altitude Rockets",
+      "total_requested": 19259.28,
+      "details": {
+        "project description": "We design, manufacture, and test two high-altitude, multi-stage rockets over the course of the academic year, with fabrication beginning as early as October. One vehicle is developed for external competition, while the second is dedicated to advancing the boundaries of collegiate rocketry through ambitious design goals and record-setting performance. These projects aim to push toward increasingly higher altitudes while positioning our team among the top collegiate rocketry programs. Through this process, students gain hands-on experience in engineering design, manufacturing, testing, and full-system integration.",
+        "active member count": "50",
+        "stage (new build, iteration, maintenance, etc.)": "Iteration",
+        "expected outcome (competition, prototype, research, etc)": "Launch at Friends of Amateur Rocketry (FAR) Field in California",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 15427.28,
+          "description": "Structures - $5217: \n• $390: 2x 60in x 3.0 in diameter G12 Fiberglass Tube \n• $682: 2x 60in x 4.0 in diameter G12 Fiberglass Tube \n• $142: 3.0 in diameter fiberglass nosecone $80 4x 3\" G12 Coupler\n• $480 Carbon Fiber Pre Cut Fins \n• $215 Aeropoxy Laminating Epoxy PR2032/PH3665 Gallon Kit \n• $168 2x Araldite 2019 380ml Cartridge Structural Epoxy Adhesive \n• $445 0.75 oz Ripstop Nylon Parachute Fabric \n• $79 1000ft Paracord Planet Coreless Rated 650lb 3x 12 in Multipurpose 6061 Aluminum Round Tube \n• $292 5 yards 3k twill weave carbon fiber \n• $68 12 yards 4oz Fibreglast breather fabric \n• $57 12 yards 30\" wide Fibreglast peel ply \n• $265 12x 13.5fl oz. Loctite E120HP epoxy adhesive \n• $30 SST Vacuum Bagging Connector for Carbon Fiber - Fiberglass - Pre-Preg - Composite Materials \n• $133 2x 3ft 80-Pack MJG Firewire Initiator\n• $355 6061 Aluminum Round Tube 1/2\" Wall Thickness, 4\" OD\n• $48 McMaster 75 Feet Long, 1\" Wide, One Each 60, 80, 100-Grit Sandpaper Rolls\n• $58 McMaster 75 Feet Long, 1\" Wide, One Each 120, 180, 240-Grit Sandpaper Rolls\n\nAvionics - $3445.28:\n• STM32F411RET6TR Microcontroller $51.49\n• XRCGB24M000F3M00R0 Crystal Oscillator $2.64\n• TS20-42-25-WT-160-SMT-TR\n• Push Buttons $2.66\n• NCP161ASN330T1G LDO Regulator $6.78\n• TPS2116DRLR Multiplexer $5.70\n• USB4105-GF-A-060 USB-C $6.59\n• OSTVN04A150 Screw Terminal 4 $11.79\n• CMT-8504-100-SMT-TR Buzzer $13.01\n• BSS138 MOSFET N-CH $1.61\n• CJ2302 (SI2302-TP alternative) MOSFET N-CH $2.07\n• Si2393DS MOSFET P-CH $3.85\n• MMC5983MA Magnetometer $23.78\n• BMP581 Barometer $25.38\n• MS561101BA03-50 Barometer $80.79\n• ICM-45686 IMU 6 axis $50.52\n• BMI088 IMU 6 axis $45.02\n• CPH3225A Brownout Cap $14.93\n• JLCPCB Credit $500.00\n• STM32H743VIT6tr Microcontroller $254.50\n• B0DMW598PP 80Pcs Jst 2.0 Ph 5 Pin Connector Plug $15.99\n• B0DMW21LWS 100Pcs Jst 2.0 Ph 2 Pin Connector Plug $12.99\n• GD5F1GQ5UEYIHR GigaDevice NAND Flash $50.00\n• AIM XTRA GPS flight computer + Tracker $420.00\n• SAM-M8Q-0 GPS $287.00\n• Featherweight Altimeters Swift Groundstation $185.00\n• Featherweight Altimeters Swift GPS Tracker $170.00\n• MS561101BA03-50 Barometer $100.00\n• 20 Pairs XT30 Connectors $10.00\n• AIRIC UL Listed Wire Ferrule Connectors 24 Gauge $8.00\n• STM32WB1MMCH6TR Microcontroller $103.52\n• STM32L4Q5CGU6 Microcontroller $78.87\n• AQY221R2V1Y Photomos $59.30\n• XTP9B-DPS-001 RF Transciever $552.00\n• Heat Gun $100.00\n• NC191LT10 Solder Paste $39.75\n• NC191 Flux $49.75\n• ST-Link $100.00\n• Micro USB Cables $10.00\n\nPropulsion - $2013: \n• $89 2x Casting Tubes 98mm \n• $460 23 lbs AP 400 \n• $150 100g Tepanol \n• $110 3 lbs AP90 \n• $12 1 lb Copper Oxide \n• $29 Moisture Absorber Silica Gel Packets \n• $17 40 Grit wide sandpaper \n• $16 400 Grit wide sandpaper \n• $600 98mm motor casing tube stock\n• $200 Forward + Aft Closure Stock\n• $286 2x Phenolic Liner 98mm \n• $25 339-Orings\n• $9 151- Orings\n• $10 135- Orings\n\n\nMotors - $4752:\n• $4000 AeroTech O5500X DMS Motor \n• $578 AeroTech M685W RMS Motor \n• $174 Aerotech K750 RMS Motor"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 972.0,
+          "description": "• $10 2x SCHMETZ Universal Needles, 90/14 \n• $16 2x SCHMETZ 5-Pack Microtex Needles, 90/14 \n• $16 2x Schmetz Jeans/Denim Needles 100/16 \n• $350 Sewing Machine \n• $30 Stethoscope \n• $550 2190E Oscilloscope"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 485.0,
+          "description": "• $100 2x 1000pk Nitrile Disposable Gloves\n• $200 10x Respirators\n• $125 5x 3 Pair Particulate Filters for Respirator\n• $60 10x Protective Coveralls"
+        },
+        {
+          "category": "maintenance & repairs",
+          "amount": 450.0,
+          "description": "• $450 Sewing Machine Repairs"
+        },
+        {
+          "category": "external services",
+          "amount": 300.0,
+          "description": "• $150 Graphite Nozzle\n• $150 Phenolic Casing"
+        },
+        {
+          "category": "other",
+          "amount": 1625.0,
+          "description": "• $425: URRG Membership \n• $200 Tabling/Marketing (Tablecloth, Business Cards, Pens)\n• $1000 Branding (Keychains, Team Apparel, Stickers)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 19,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "capital",
+      "name": "Large Scale Autonomous UAV Development (Hexacopter and Quadcopter) and Autonomous Systems (UGV)",
+      "total_requested": 26117.79,
+      "details": {
+        "project description": "This project focuses on the development of a multi-domain autonomous fleet, including heavy-lift hexacopters, quadcopters, and unmanned ground vehicles (UGVs). We are engineering a systems-of-systems architecture to execute complex land-air missions, where aerial assets provide reconnaissance and relay for ground-based payload delivery. Our technical scope includes edge-compute optimization, multi-agent swarm coordination, and closed-loop feedback control. This initiative serves as a high-impact research and competition platform, positioning Rutgers at the forefront of national-level autonomous systems engineering.",
+        "active member count": 50,
+        "stage (new build, iteration, maintenance, etc.)": "Iteration",
+        "expected outcome (competition, prototype, research, etc)": "Competition",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 14126.18,
+          "description": "Propulsion, 5273.50:\nKDE Direct 108 KV Motors (KDE6213XF-108), 4, 1280.00\nAPD 120F3x ESCs (High-Voltage 12S), 8, 731.52\nAPD PDB500 Power Distribution Board (500A), 3, 161.97\nMAD Components USA FOC 120A ESC, 4, 500.00\nXoar PJP-T-L 36x12 Carbon Fiber Propeller Pairs, 4, 1220.00\nTattu R-Line 6S 1550mAh 130C LiPo, 12, 467.88\nCNHL Pizza Series 6S 1200mAh (3-Pack Bundle), 3, 233.97\nMolicel P45B 18650 Li-ion Cells (Bulk 40-pack), 1, 240.00\nRadioMaster 2S 5000mAh Li-ion Pack, 4, 87.96\nAMASS Genuine Connector Bulk Packs (XT60/XT90/QS8/QS10)\nUBEC (High Voltage), 2, 100.20\n\nML/AI, 2642.99:\nJetson Nano Super Developer Kit (16GB), 4, 1100.00\nLuxonis OAK-D Pro Depth Camera, 2, 698.00\nSanDisk Extreme microSD (Bulk: 5x 128GB/64GB/32GB), 1, 145.00\nSamsung T7 Shield 4TB Rugged External SSD, 1, 299.99\nTarot 3-Axis Brushless Gimbal, 1, 400.00\n\nAutopilot, 3379.69:\nPixhawk 6X + Jetson Carrier Combo, 1, 650.00\nPixhawk 6X Flight Controller (Standalone), 2, 700.00\nHolybro M10 GPS + Compass Module, 4, 120.00\nHolybro RTK GPS Base Station (High Precision), 1, 550.00\nRadioMaster TX16S Mark II ELRS Radio, 1, 199.99\nRadioMaster Pocket ELRS Radio (Training), 1, 87.99\nDarwinFPV CineApe 35 RTF (Reconnaissance), 1, 164.99\nSpeedyBee Mario 5 Frame Kit (Reconnaissance), 1, 50.99\nSkystars F405 HD2 + 50A ESC Stack (30x30), 3, 254.97\nTBS Unify Pro 5G8 V3 Video Transmitter, 4, 179.96\nRunCam Phoenix 2 Micro FPV Camera, 4, 125.96\nEmax ECO II 2004 Brushless Motors (4-Pack), 3, 150.00\nAvionics Misc (PWM Boards/Fans/Heat Sinks), 1, 144.84\n\nStructures, 2400.00:\nQuasi-Isotropic Carbon Fiber Plate Master Stock (3mm), 2\n6061-T6 Aluminum Stock (Sheet/Flat Bar Mix), 1\nBraided Carbon Fiber Round Tube Assortment, 1, 250.00\nMetric Fastener Kit (M2-M4 Stainless + Rods/Inserts), 1\nElectronics Shielding (Capacitors/Ferrite/EMI), 1\n\nAirdrop, 430.00:\nHigh-Torque Coreless Servos (35kg 180°/360°), 10, 250.00\nLogistics Expendables (Velcro/Zip Ties/Rubber Bands), 1"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 8483.96,
+          "description": "Propulsion, 529.99:\nRigol DS1202Z-E 200MHz Digital Oscilloscope, 1, 300.00\nDC Bench Power Supply 30V/20A, 1, 229.99\n\nML/AI, 800.00:\nClaude AI API Credits (Model Training), 1, 500.00\n7\" High-Brightness Field Monitors (HDMI/SDI), 2, 300.00\n\nAutopilot, 169.99:\nYIHUA 939D+ 75W Digital Soldering Station, 1, 59.99\nPrecision Pliers & Needle Nose Set, 1, 110.00\n\nStructures, 5604.98:\nCarvera Air Ultimate CNC Maker Bundle, 1, 4214.00\nBambu Lab P1S Combo + Additional AMS, 1, 898.00\nBambu Accessories (Gears/Nozzles/TPU Plate), 1, 125.00\nBudget Cordless Drill & Impact Driver Set, 1, 129.00\nMetric HSS-M2 Counterbore End Mill Set (M3-M8), 1, 33.98\nPrecision Metric Hex Driver Set, 1, 85.00\nRotary Tool Kit (Dremel alternative), 1, 120.00\n\nAirdrop, 150.00:\n50kg Digital Load Cell Test Stand, 1, 150.00\n\nBusiness, 1229.00:\nHandheld Industrial Labeler (Brother/Dymo), 1, 79.00, \nRolling Toolbox & Storage Cabinet, 1, 400.00\nLarge Pelican 1650 Transport Case with Foam, 1, 750.00"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 416.88,
+          "description": "Business, Total Cost: $346.88\nRemote ID Module (FAA Compliance Module), 1, $59.98 \nPPE (12x Vests, 12x Cut-3 Gloves, Safety Goggles), 1, $286.90 \nFireproof LiPo Safe Bags. 5, $70.00"
+        },
+        {
+          "category": "maintenance & repairs",
+          "amount": 946.77,
+          "description": "Propulsion, Total Cost: $418.99\nJunsi iCharger 4512 Duo DC Dual Port Charger, 1, $418.99 \n\nAutopilot, Total Cost: $527.78\nDJI Goggles 2 (Pilot Situational Awareness), 1, $527.78"
+        },
+        {
+          "category": "other",
+          "amount": 2144.0,
+          "description": "Business, Total Cost: $2,144.00\nTabling/Marketing (Tablecloth, Business Cards, Pens), 1, $195.00\nBranding (Baseball Caps, Keychains, Team Apparel), 1, $1,000.00\nEcoFlow Delta 2 Portable Power Station (Field Use), 1, $650.00\nPortable Bluetooth Speaker (Field Comms), 1, $299.00"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 19,
+        "request_slot": "CAPITAL 2"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "capital",
+      "name": "Design, Build, and Fly Aircraft",
+      "total_requested": 11921.27,
+      "details": {
+        "project description": "Request covers the cost to build multiple prototypes of competition aircraft, including electronics, propulsion, manufacturing, and equipment",
+        "active member count": 50,
+        "stage (new build, iteration, maintenance, etc.)": "Iteration",
+        "expected outcome (competition, prototype, research, etc)": "Competition",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 10515.62,
+          "description": "Manufacturing\n$102 Balsa Wood Stringers (https://balsausa.com/products/1-8-x-1-8-x-24-balsa-strip?variant=49842406588706) -\n$20 Birch Plywood (20x) (https://balsausa.com/collections/24-plywood/products/1-8-x-12-x-24-5-ply-model-aircraft-grade-birch-plywood) - \n$7 Balsa Sheets (40x) (https://balsausa.com/collections/2-balsa-sheet/products/1-8-x-4-x-30-balsa-sheet?variant=44299802476834) - \n$4 Basswood Sheets (50x) (https://balsausa.com/collections/24-basswood-sheets/products/1-8-x-4-x-24-basswood-sheet) - \n$79.96 Black Ultracote (4x) (https://www.horizonhobby.com/product/ultracote-black/HANU874.html) - \n$79.96 Red Ultracote (4x) (https://www.horizonhobby.com/product/ultracote-flame-red/HANU883.html) - \n$39.98 Transparent Red Ultracote (2x) (https://www.horizonhobby.com/product/ultracote-lite-transparent-red/HANU966.html) - \n$59.98 Red and White Squares Ultracote (https://www.horizonhobby.com/product/ultracote-1-white-and-red-squares/HANU932.html) - \n$185 Carbon Fiber Square Spars (10x) (https://dragonplate.com/carbon-fiber-roll-wrapped-twill-square-tube-075-id-x-075-id-x-48)\n$35 Eflite Carbon Fiber Landing Gear (3x)\n$49 Epoxy (2x) (https://starbond.com/products/new-improved-5-minute-epoxy-kit-easy-1-1-ratio-enhanced-uv-resistance-flexibility-8-oz) - \n$75 CA Glue (https://starbond.com/products/medium-ca-glue-em-150)\n$55 CA Glue Accelerator (https://starbond.com/products/medium-ca-glue-em-150) - \n$24 CA Glue Remover (https://starbond.com/products/ca-glue-debonder-remover) \n$7 Assorted M2 Bolts, Nuts Washers (2x)\n$7 Assorted M2 Bolts, Nuts Washers (3x)\n$25 Assorted M4, M5, M6 Bolts, Nuts, Washers (2x)\n$35 Servo arms, control horns, control rods (3x)\n$40 1.5'' Aluminum Extrusions Various Lengths (20x)\n$20 PLA Filament (5x)\n$25 PETG Filament (5x)\n\nPropulsion\n$250 Spektrum Brushless ESC 120A (2x)\n$500 MaxAmps Lithium Polymer Battery 10s (3x)\n$150 Spektrum Lithium Polymer Battery 6s (3x)\n$20 Spektrum Lithium Polymer Battery 2s (6x)\n$140 HiTec Battery Charger\n$100 Spektrum 16A Power Supply\n$10 XT90/XT60/XT30/IC3 connector adaptors (20x)\n$200 Spektrum Brushless Motor Low kV (2x)\n$150 Leopard Brushless Motor High kV (2x)\n$80 APC Propeller 18-21 diameter (5x)\n$50 Horizon Hobbies Prop Balancer\n$45 HV High Torque Servos (20x)\n$13 Servo Tester (2x)\n$17 NiMh Battery pack (2x)\n\nElectronics\n$90 Tension/Compression Loadcell with Digital Display\n$50 Arduino Mega Microcontroller\n$100 Assorted Arduino modules/sensors\n$42 Digital Kitchen Scale"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 1229.45,
+          "description": "$99 Dremel Toolset (https://www.dremel.com/us/en/p/8240-5bp-f0138240ad) - \n$22 Dremel Wood Cutting Bit (https://www.digikey.com/en/products/detail/dremel/EZ544/9666593?gclsrc=aw.ds) - \n$30 Dremel Bit Set (2x) (https://www.lowes.com/pd/Dremel-11-Piece-Set-Cutting-Accessory-Kit/5003444467?store=3256) - \n$250 Milwalkee Drill Set (https://www.homedepot.com/p/Milwaukee-M18-18V-Lithium-Ion-Brushless-Cordless-Compact-Drill-Impact-Combo-Kit-2-Tool-w-2-2-0-Ah-Batteries-Charger-Bag-3692-22CT/325403100) - \n$50 Miwalkee Drill Set (https://www.homedepot.com/p/Milwaukee-SHOCKWAVE-IMPACT-DUTY-Titanium-Twist-Drill-Bit-Set-23-Piece-48-89-4631/205879024) - \n$69.99 Digital Sealing Iron (4x) (https://www.horizonhobby.com/product/digital-sealing-iron/HAN1017.html)\n$20 Heat Gun (4x)\n$100 Uline Assorted Wrench set\n$28.49 Amazon Precision Electric Screwdriver with Assorted Tips\n$40 Comprehensive Soldering Station\n$50 Uline assorted pliers kit\n$40 Portable Tool box\n$130 Spectrum RC Transmitter Case"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 176.2,
+          "description": "$19.98 Work Gloves (2x)\n$19.98 Vinyl Gloves (2x)\n$6.28 Dust Mask (1)\n$20 LiPo Battery Storange Ammo Box (3x)\n$15 LiPo Fire Retardant Storage Bag (2x)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 19,
+        "request_slot": "CAPITAL 3"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "capital",
+      "name": "New PC Acquisition",
+      "total_requested": 3510.0,
+      "details": {
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 3510.0,
+          "description": "$125.99 - Amazon Basics Electric Standing Desk, Height Adjustable Home Office Desk, Black/Walnut Effect\n$2800 - PowerSpec G484 Gaming PC (https://www.microcenter.com/product/700438/powerspec-g484-gaming-pc)\n$360 - MSI Gaming Monitor (https://www.bhphotovideo.com/c/product/1917379-REG/msi_mag_321cupdf_31_5_ultra_hd_rapid.html/?ap=y&smp=y&store=420&smpm=ba_f2_lar&lsft=BI%3A514&gad_source=1&gad_campaignid=219688322&gbraid=0AAAAAD7yMh1qI91eKLJ1_qcxXNpCEo2jW&gclid=Cj0KCQjwqPLOBhCiARIsAKRMPZrbSTVvcsu3tw6dF4cf2DvTIIVDgwzkKzPXQ7CKp1OtCUD7EwpRFqsaAmcREALw_wcB)\n$130 - Microsoft Flight Simulator 2024 Premium Deluxe\n$96 - Navigraph Unlimited Subscription"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 19,
+        "request_slot": "CAPITAL 4"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "trip",
+      "name": "Airport Visit",
+      "total_requested": 650.0,
+      "details": {
+        "Description of Trip": "RU Pilots members will get to experience the operations and intricacies of an airport first-hand with our visits to local airports. Members will primarily learn the ground and air operations of smaller, general aviation airports, such as Lakewood, New Jersey.",
+        "Number of installments (1 if it is not a series)": "2026-01-02 00:00:00",
+        "Location": "TBD, Lakewood, Princeton, etc.",
+        "Date(s)": "TBD",
+        "Attendance": "2026-10-20 00:00:00"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 10.0
+        },
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 40.0
+        },
+        {
+          "category": "Food",
+          "amount": 600.0
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 19,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "AIAA Design Buikd Fly",
+      "total_requested": 500.0,
+      "details": {
+        "Description of Competition/Conference": "Aircraft design and building competion",
+        "Location": "Tuscon, Arizona",
+        "Date(s)": "Around April 2027",
+        "Attendance": 20
+      },
+      "line_items": [
+        {
+          "category": "Registration Fees",
+          "amount": 500.0,
+          "description": "Fly-off Fee"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 19,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 7
+    }
+  ]
+}

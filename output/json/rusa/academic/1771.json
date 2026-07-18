@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1771",
+    "name": "Economics Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "This organization’s primary purpose is to empower Rutgers (NB) students by providinga forum to learn, discuss, formulate, and write about the different aspects ofEconomics and its application in the real world. Through our on-campus presence wehope to bring issues of international and national concern into student discourse, withthe guidance of our esteemed faculty and distinguished speakers. It will be ourmission to educate Rutgers students on topics normally superficially discussedthrough roundtables, competitions and research; which will be available on ourwebsite and during our general meetings. Our secondary goal will be to create analumni network of individuals in Economics based professions and to request their aidand guidance in presenting issues of concern. We will also serve to help Rutgersstudents plan for careers in economics related fields through information session ongraduate school options, interview skills workshops and technical tools learningprograms for Rutgers (NB) undergraduates.",
+    "contact_name": "Julia Rhodes",
+    "contact_position": "Treasurer",
+    "contact_email": "economicsrutgers@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    80
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1734.25,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 525.0,
+          "description": "Usually, it costs us $75 per meeting for equipment rentals, thus I have budgeted $525 for equipment rentals for each meeting."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Using this past year's materials as a reference, I have budgeted $50 for us to use for office materials. This includes materials used during events and during the involvement fair."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1104.25,
+          "description": "For previous meetings, we have been invoiced $157.75 for food for one meeting, and we plan to have 7 meetings during the fall semester. Thus, in total that is $1104.25."
+        },
+        {
+          "category": "software_website",
+          "amount": 45.0,
+          "description": "The website hosting cost for our website, https://rutgersrecons.weebly.com/, is $8 per month, and thus accounting for August-December, that will cost us $45."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 80,
+        "submission_id": 88488478,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

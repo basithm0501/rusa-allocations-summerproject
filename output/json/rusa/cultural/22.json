@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "22",
+    "name": "Association of Indians at Rutgers(AIR)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "1) Promote cultural and social awareness of the Indian tradition to all students at Rutgers University.2) Provide opportunities for our members to display appreciation for Indian culture through our various events, which include shows, meetings, and other cultural get-togethers.3) Help our society by organizing relief efforts and funding to those less fortunate by way of the many charitable organizations we support.4) Interact with other cultural organizations to bring unity to the student community at Rutgers. Over fifty-five years ago, the Association of Indians at Rutgers was created to celebrate and promote various parts of the Indian culture to its community, and now, the organization has flourished and fulfilled that credo beyond anyone’s imagination. Today, we are the largest cultural organization at Rutgers, a university that encompasses the largest population of South Asian students in the nation. Our university’s rich and diverse population, allows us to not only celebrate our own way of life, through shows and events but to show people of all cultures the depth of Indian culture and tradition. We continually strive to preserve our own nationality while integrating it into our daily lives in America. Through community serviceprojects and fundraisers, we support the community and less fortunate, and through shows and various traditional events, we also celebrate the culture we love. Although known for our annual Air Show, the Association of Indians at Rutgers has events including, but not limited to AIR Garba, AIR Social, Chit and Chaat, AIR Mela, as well as cosponsored events with various other South Asian organizations here at Rutgers University! We welcome all students at Rutgers to attend to have food, mingle, and enjoy watching different acts. For our events, a majority of our proceeds go towards a charity of our choosing. We have worked with another charity org Hope4Spandana in the past but If there is one in particular you think we should look into, please do not hesitate to email us!",
+    "contact_name": "Arpeet Barvalia",
+    "contact_position": "President",
+    "contact_email": "aab353@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    108
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2458.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 298.0,
+          "description": "$198 - We get custom printed name-tags for our 33 board members every year, which we wear wherever we are . These are laser printed on thick laminated card stock and includes the lanyard. Each piece comes to $6 each.$100 - Supplies like posterboards, paint, and fliers that we utilize to make media to educate guests on Indian culture at our events"
+        },
+        {
+          "category": "advertising",
+          "amount": 70.0,
+          "description": "$70 - We plan to run social media advertisements for 2 weeks leading up to our event at 5$ per day"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 512.0,
+          "description": "(large pizza) $16 x 4 x (# of meetings)8= $512"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 566.0,
+          "description": "$137 - Custom show charms to give out during our events/tabling $62(setup) + $1 * 75(min quantity)$99 - Custom printed pens we use to advertise AIR and give out during tabling, meetings, fairs, and events. Minimum quantity for bulk order is 300 x $0.33 = $100.$130 - Custom printed trifold on AIR that we will display during tabling and at our events$200 - Printed color flyers that display our organization's mission statement, itinerary of events, social media handles, etc. We will be giving these out at tabling, events, meetings, and fairs."
+        },
+        {
+          "category": "software_website",
+          "amount": 220.0,
+          "description": "$120 - Canva Pro subsciption which we will use to create graphics to advertise our events, $100 - SmugMug account for the semester. We plan on having a high-resolution photo-sharing account so that our guests at events can see all the pictures centrally."
+        },
+        {
+          "category": "other",
+          "amount": 792.0,
+          "description": "$792 - (club branded sweatpants to be worn at events) = 33(members) * $24(cost per unit)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 108,
+        "submission_id": 88659001,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "AIR Social",
+      "total_requested": 17127.0,
+      "details": {
+        "description": "AIR Social is a free, open event at the College Avenue Student Center that welcomes new and returning Rutgers students and helps them find community early in the semester. As the umbrella organization for all South Asian organizations on campus, we find it our duty to unify all these individual organizations and connect them to new and prospective members. As the year kicks off, we aim to make aware and educate new and continuing students of the opportunities they have on campus to immerse themselves in Indian culture. Each organization is able to announce their credo and goals for the year through tabling or performances, and we hope that organizations in attendance encourage one another to achieve these goals throughout the year. New and prospective members, especially freshman, can meet leading organizations on campus and see what Rutgers has to offer!  This year we are adding a set by Curtis Waters and a small marketplace of Indian-owned clothing, accessory, and food vendors to broaden what students can experience while also supporting local entrepreneurship.",
+        "dates": "TBD planning to host late September",
+        "attendance": "300",
+        "location": "College Avenue Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 877.0,
+          "description": "(CASC MPR) $350 + (Stage Package Medium) 12 x $15 + (Presentation Package MPR A) $272 + (Miscellaneous Charges) 6× $12.50 = 877"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers + staples + Social media posting"
+        },
+        {
+          "category": "food",
+          "amount": 4800.0,
+          "description": "Catering from a Rutgers-approved Indian restaurant(Guru Palace)300 people x $16 per person = $4,800"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 650.0,
+          "description": "(Tape) 2 x $20 + (Ribbons) 3 x $8 + (Flowers) $150 + (Balloons) 2 x $13 + (Banner) $60 + (Backdrop) $80 + (Table Covers) $43 + (Lights) 10 x $14 + (Contingency/Shipping) $87 = 650"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 17000.0,
+          "description": "Curtis Waters-Live Music: $9000Srijon Bhanja Choudhury-DJ: $1700"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 108,
+        "submission_id": 88659001,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "AIR Garba",
+      "total_requested": 21298.0,
+      "details": {
+        "description": "The AIR Garba is held every year to celebrate one of the most culturally prominent festivals, Navratri. We aim to provide a night full of dancing, music, and food to the Rutgers community.  Our organization was unable to host this event in the past few years so we hope once again to provide the opportunity to participate in this festive celebration and learn about the traditions of India.",
+        "dates": "October 16th 2026",
+        "attendance": "500",
+        "location": "Livingston Recreational Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1848.0,
+          "description": "$308(hourly rate for 2 gyms) * 6 hours"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers + staples + Social Media Ads"
+        },
+        {
+          "category": "food",
+          "amount": 8000.0,
+          "description": "Catering from a Rutgers-approved Indian restaurant(Guru Palace)500 people x $16 per person = $8,000"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 650.0,
+          "description": "(Tape) 2 x $20 + (Ribbons) 3 x $8 + (Flowers) $150 + (Balloons) 2 x $13 + (Banner) $60 + (Backdrop) $80 + (Table Covers) $43 + (Lights) 10 x $14 + (Contingency/Shipping) $87 = 650"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 10700.0,
+          "description": "Live classical indian Band: $9000, DJ: $1700"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 108,
+        "submission_id": 88659001,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

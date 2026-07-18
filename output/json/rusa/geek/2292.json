@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2292",
+    "name": "Marvel Rivals",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "This organization aims to provide a community for those interested in the NetEase game Marvel Rivals at Rutgers University. It is open to all campuses of Rutgers as well as those affiliated with Rutgers students.",
+    "contact_name": "Joseph Leonard",
+    "contact_position": "President",
+    "contact_email": "jwl128@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    356
+  ],
+  "requests": [
+    {
+      "request_type": "competition/conference",
+      "name": "Collegiate Rivals Series (CRS)",
+      "total_requested": 180.0,
+      "details": {
+        "installments": "Not a series trip",
+        "location": "Remote/Online",
+        "description": "The Collegiate Rivals Series is a North American collegiate 6v6 hero shooter league for Marvel Rivals, designed to provide structured, competitive opportunities for university students. The league hosts institutions of varying sizes and competitive experience, fostering an inclusive but integrity-driven environment. Participation is open to students currently enrolled at nationally accredited colleges or universities within the United States and Canada.",
+        "attendance": "8-12",
+        "dates": "na"
+      },
+      "line_items": [
+        {
+          "category": "registration_fees",
+          "amount": 180.0,
+          "description": "Participation fee per team"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 356,
+        "submission_id": 89739510,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

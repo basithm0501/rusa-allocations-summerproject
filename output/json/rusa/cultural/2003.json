@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2003",
+    "name": "The Malayali Association at Rutgers",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our mission is educate people about the deep cultural heritage of Kerala and create a safe community for people to connect and share their experiences.",
+    "contact_name": "Aleena Abraham",
+    "contact_position": "Treasurer",
+    "contact_email": "aa3489@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    279
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "Most general meetings are held in Rutgers classrooms with no rental or equipment costs."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "General supplies including markers, poster boards, tape, and materials for meeting organization."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Printing flyers and promotional materials to advertise weekly meetings and recruit members."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 700.0,
+          "description": "Food and refreshments for weekly general body meetings to encourage attendance and engagement."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 250.0,
+          "description": "Promotional items such as stickers and small branded items distributed to members during meetings and involvement events."
+        },
+        {
+          "category": "duplications",
+          "amount": 150.0,
+          "description": "Printed materials distributed during meetings, including agendas and informational sheets."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 279,
+        "submission_id": 89584831,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Onam",
+      "total_requested": 11000.0,
+      "details": {
+        "description": "This event is our organization’s annual celebration of Onam, a traditional harvest festival from Kerala, and has been a long-standing cornerstone of our programming. It aims to bring a sense of home to Malayalee students while also introducing the broader Rutgers community to this important cultural tradition.",
+        "dates": "10/18/2026",
+        "attendance": "230",
+        "location": "Livingston Hall",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "Livingston Hall. Data projector, screen, laptop & sound, large stage, microphones, banquet table set-up."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food",
+          "amount": 6500.0,
+          "description": "The primary cost for this event is catering a traditional Onam Sadhya, a multi-course vegetarian feast served on banana leaves. We anticipate over 200 attendees, with an estimated per-person cost being very high. The meal includes traditional Kerala dishes such as rice, sambar, avial, thoran, olan, pachadi, pickles, papadam, and payasam. This budget also covers catering logistics including food preparation, delivery, setup, and serving materials."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 3500.0,
+          "description": "This includes cultural decorations and setup materials to create an authentic Onam atmosphere, such as pookalam supplies, traditional Onam decoration, fresh flowers, banana leaves, lamps, and fabrics."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 279,
+        "submission_id": 89584831,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "South Asian Student Org Fair",
+      "total_requested": 7500.0,
+      "details": {
+        "description": "A collaborative networking and cultural engagement fair where South Asian student organizations come together to showcase their missions, connect with students, and highlight the diversity of South Asian identities. The event will combine tabling, cultural displays, and interactive elements to help students learn about different regions, traditions, and communities within South Asia in an accessible and engaging format.",
+        "dates": "11/10/2026",
+        "attendance": "150",
+        "location": "Livingston Hall",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Fair table set-up, screen, and sound system."
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "The food and refreshments costs are intended to cover the costs of culturally inspired snacks and beverages representing different South Asian regions, intended to encourage sustained engagement throughout the fair. Each South Asian region will have their own type of snack and drink that they will give to attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 3000.0,
+          "description": "Includes materials for a structured and visually engaging fair setup such as tables, signage, banners, and printed materials for participating organizations. Also includes culturally themed educational and interactive elements such as regional maps, informational displays, and engagement boards to help students learn about South Asian cultures in a more interactive way. Additional funds support decorations around the room that help transform the space into South Asia."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 279,
+        "submission_id": 89584831,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

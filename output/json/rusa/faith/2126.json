@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2126",
+    "name": "Reformed University Fellowship",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Section I The mission of RUF shall be to foster a community on the University campus that enables students to explore the claims of Christianity in a thoughtful and respectful atmosphere and to mature in their understanding and embodiment of the Christian faith as expressed in the spirit and theological tradition of the Protestant Reformation. Though Presbyterian in affiliation, RUF welcomes students of all backgrounds and beliefs, including those with no religious commitments. Section II RUF shall pursue its purpose by providing opportunities for worship, prayer, biblical instruction, small group discussion, community social events, annual retreats, pastoral care, intentional engagement with the local church, and service to Rutgers and the wider community. RUF will hold events such as Large Group and Family Groups. These listed events are not exclusive, but represent the core of the weekly activities on campus • Large Group: a weekly gathering for worship, biblical instruction, and fellowship that is edifying to Christians and accessible to non-Christians. • Family Groups: student led small groups for bible discussion, prayer, and friendship.",
+    "contact_name": "King-Yan Simeon Wong",
+    "contact_position": "Treasurer",
+    "contact_email": "ksw96@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    192
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 300.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Bottled water and pre-packaged snacks for weekly meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 192,
+        "submission_id": 89185403,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Northeast Fall conference",
+      "total_requested": 6177.0,
+      "details": {
+        "installments": "no",
+        "location": "Camp Schodack, Nassau, New York",
+        "description": "This weekend conference is an opportunity for our students to sit in seminars and main sessions for biblical instruction relevant to the life of a college student. This weekend conference align with our constitution's stated mean for fulfilling our mission: providing opportunities for worship, prayer, biblical instruction, small group discussion, community social events and annual retreats.",
+        "attendance": 35,
+        "dates": "9/25/2026 -  9/27/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 577.0,
+          "description": "15 passenger rental van for transportation to and from conference"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 5600.0,
+          "description": "Registration fee $160 per person, fee includes lodging and food"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 192,
+        "submission_id": 89185403,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

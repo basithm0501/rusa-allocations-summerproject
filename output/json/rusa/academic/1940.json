@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1940",
+    "name": "Korean Language Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Korean Language Club (KLC) is a student organization dedicated tolearning and celebrating the Korean language and culture.With events including the celebrations of traditional holidays, engaging withpopular Korean activities, giving the members the opportunity to learn moreabout the language and culture. KLC’s goal is to create a welcoming space for anyone who is interested in theKorean language and culture!",
+    "contact_name": "Emma Perez",
+    "contact_position": "President",
+    "contact_email": "erp97@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    183
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1580.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "To rent student center spaces and cover the charges for their A/V equipment."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Papers, pens, markers, etc. for general meeting purposes"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1120.0,
+          "description": "To cover pre-packaged snacks/drinks (~$70 x5 meeting), bubble tea catering ($285 x2 bigger events), and food catering ($200 1 big event)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 210.0,
+          "description": "To cover giveaway prizes ($70 x3 bigger events)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 183,
+        "submission_id": 89146349,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Discover KLC",
+      "total_requested": 505.0,
+      "details": {
+        "description": "A welcome event for the Fall semester where members will participate in a scavenger hunt to learn more about the Korean Language Club and the Korean language while enjoying snacks and drinks, and meeting new friends.",
+        "dates": "09/09/2026",
+        "attendance": "50",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 50.0,
+          "description": "To cover student center A/V costs"
+        },
+        {
+          "category": "food",
+          "amount": 355.0,
+          "description": "To cover bubble tea (285) and snacks (70)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "To cover decor/scavenger hunt props/station activity materials"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 183,
+        "submission_id": 89146349,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Korean Horror Variety Night",
+      "total_requested": 455.0,
+      "details": {
+        "description": "A Halloween event inspired by the Korean variety show ‘Running Man.’ Members will participate in fun mini games while enjoying snacks and drinks. They will have an opportunity to win a prize after completing the game stations.",
+        "dates": "10/21/2026",
+        "attendance": "70",
+        "location": "Student Activities Center (SAC)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 355.0,
+          "description": "285 for bubble tea, 70 for snacks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "To cover station activity materials/room decor/photo booth decor/"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 183,
+        "submission_id": 89146349,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Friendship Festival Returns!",
+      "total_requested": 635.0,
+      "details": {
+        "description": "Inspired by the Seoul Friendship Festival, the KLC Friendship Festival will return and be a large collaborative event between clubs to showcase various cultures. KLC will focus on showcasing Korean crafts, calligraphy, and traditional foods.",
+        "dates": "12/09/2026",
+        "attendance": "80 people",
+        "past_attendance": "70 people",
+        "location": "College Avenue Student Center (CASC)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "To cover student center room charges/equipment rental"
+        },
+        {
+          "category": "food",
+          "amount": 485.0,
+          "description": "285 for bubble tea, 200 for Korean food catering"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "To cover room decor/station materials/craft materials/office supplies"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 183,
+        "submission_id": 89146349,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

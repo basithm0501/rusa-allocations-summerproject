@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1306",
+    "name": "Student Organized Rutgers Against Hunger",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the Student-Organized Rutgers Against Hunger organization is to branch out from the administrative aspects of RAH and become a student extension of the program which aims to address the complex and pressing issues of hunger through education, outreach and activism among the Rutgers community. Through raising awareness of hunger in New Brunswick, New Jersey, SO RAH will focus on coordinating food drives and hosting fundraising events.",
+    "contact_name": "Jason Layvand",
+    "contact_position": "President",
+    "contact_email": "jason.layvand@rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    85
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "Brown Bag Lunch Packing for Elijah's Promise",
+      "total_requested": 900.0,
+      "details": {
+        "description": "Members of SORAH will gather and make brown bag lunches for the Elijah's Promise food kitchen for local people of the community who do not have access to meals. Members will socialize with refreshments while packing and decorating lunch bags to be donated. During this time board members will talk about and educate members about the extent to which the community is facing hunger including statistics and action steps we as students can take",
+        "installments": "7",
+        "dates": "9/9/26, 9/23/26, 10/7/26, 10/21/26, 11/4/26, 11/18/26, 12/2/26",
+        "attendance": "120",
+        "location": "College Ave Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 750.0,
+          "description": "fruit cups, granola bars, candy, trail mix, drink, chips, goldfish, applesauce"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "napkins, brown bags, Ziploc bags, plastic utensils, markers, hand sanitizer, cups, plates"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "none"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 85,
+        "submission_id": 88505965,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

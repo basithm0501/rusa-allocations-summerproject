@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "92",
+    "name": "American Society of Civil Engineers",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "We are the Rutgers chapter of the American Society of Civil Engineers which aims to provide professional development opportunities to our students to facilitate career growth and CEE engagement. Here at Rutgers, we provide students with a Civil & Environmental Engineering Career Expo, Field Trips, professional engineers from industry that come in and review student resumes, as well as shadow days at top engineering firms. In addition to this, we have two teams, a concrete canoe team and a steel bridge team where students themselves design and then compete with other universities in the northeast area every year.",
+    "contact_name": "Aleksandra Mondrzik",
+    "contact_position": "President",
+    "contact_email": "am3605@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    148
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 279.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "software_website",
+          "amount": 279.0,
+          "description": "We have a yearly Wix subscription where we host our Rutgers ASCE website so students can be more informed about Rutgers ASCE. We also have a canva subscription to make slide shows. It is $204 per year for the Wix subscription and $15 per month for 5 months for the canva subscription."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 148,
+        "submission_id": 88952029,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "capital",
+      "name": "Steel Bridge Competition Team",
+      "total_requested": 1446.0,
+      "details": {
+        "project description": "The AISC/ASCE Steel Bridge Competition Team at Rutgers aims to design, build, and fabricate a steel bridge based on competition specifications to compete in categories of deflection, cost, speed, design, and poster presentation at the annual Metropolitan symposium. Teams that do well at the regional symposium advance to national competition. Students learn how to drill, weld, design from scratch. No experience necessary - all are welcome and safely trained.",
+        "expected outcome (competition, prototype, research, etc)": "Competition"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 1048.0,
+          "description": "$1000 Structural Steel from Metal Supermarkets, $20 Husky Multi-Purpose File Set (10-Piece), $28 Noga Hand Deburring Tool Set: High Speed Steel"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 325.0,
+          "description": "$75: 3x Milwaukee SHOCKWAVE 1/2 in. Titanium Twist Drill Bit ($25/ea), $100 Evolution 14\" Chop Saw Blade for Steel, $100 Delta Diamond High Speed 10\" Miter Saw blade, $50 4x Lincoln Electric 0.030\" Flux Core Arc Welding Wire"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 73.0,
+          "description": "$20: 5x Clear Over-the-Glass Eyewear Anti-Scratch, Clear Lens $4/ea,  $30 6x Large Utility Work Gloves $5/ea, $23: Red Disposable Earplugs (100-Pack) with 32 dB Noise Reduction Rating"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 148,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "capital",
+      "name": "Concrete Canoe Competition Team",
+      "total_requested": 862.0,
+      "details": {
+        "project description": "The ASCE Concrete Canoe Team at Rutgers is tasked with designing, constructing, and racing a reinforced concrete canoe for the annual Metropolitan Symposium. Team members gain hands-on experience while working collaboratively to bring the canoe from concept to competition. The team is evaluated on categories including design, performance, presentation, and aesthetics, with top teams advancing to national competition. No prior experience is necessary - all members are welcome and receive training in materials, tools, and construction methods.",
+        "active member count": 15,
+        "expected outcome (competition, prototype, research, etc)": "Competition",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "Yes"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 549.0,
+          "description": "$40: White Portland cement, 92.6lb bag, $104: Poraver (concrete aggregate), 2 x 25 lb bags, $73: Silica fume, 50 lb bag, $212: 3M glass bubbles, 4 x 5 lb bags, $58/ea, $120: Decorative concrete stain, 3 x $40 tint base"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 211.0,
+          "description": "$179: RIDGID Single-Paddle Mixer, $32: Concrete mixing paddle x2, $16/ea"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 102.0,
+          "description": "$52: 40x N95 respirator masks, $20: 100-count nitrile gloves, $40: 10x Clear Over-the-Glass Eyewear Anti-Scratch, Clear Lens, $4/ea"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 148,
+        "request_slot": "CAPITAL 2"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "ASCE/Chi Epsilon Civil Engineering Career Expo",
+      "total_requested": 1873.0,
+      "details": {
+        "description": "ASCE and Chi Epsilon hosts a 3 day career expo. The expo has Civil Engineering Companies and Environmental Engineering Companies and it is open to students of all majors.",
+        "dates": "Last year it was hosted on October 6th, 7th, and 9th.",
+        "attendance": "300",
+        "location": "Busch Student Center International Lounge",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 205.0,
+          "description": "We rented the Busch Student Center International Lounge, tables, chairs, and table clothes for 3 days."
+        },
+        {
+          "category": "food",
+          "amount": 1588.0,
+          "description": "3 days of breakfast for 55 people per day."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 80.0,
+          "description": "Name tags for all attendees, which includes industry professionals. We also designed and bought business cards for industry professionals to network with them."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "Na"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 148,
+        "submission_id": 88952029,
+        "request_slot": 1
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "TopGolf Social with ASCE Central Jersey Branch YMG",
+      "total_requested": 480.0,
+      "details": {
+        "event description": "Networking social where student members of ASCE can learn about civil engineering and opportunities as young engineers in firms.  Students gain insight onto topics like obtaining licensure, societies to get involved with, how to interview for positions, etc. in an interactive, social setting.",
+        "location": "Topgolf Edison - 013 US-1, Edison, NJ 08817",
+        "admission fee": "30",
+        "attendance": "16"
+      },
+      "line_items": [],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 148,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Student Organization Reception & Employer Networking Dinner",
+      "total_requested": 50.0,
+      "details": {
+        "event description": "This exciting evening features a seated dinner, information sharing, and special scholarship and award announcements. It’s a unique opportunity for student organizations and employers to connect, explore potential partnerships in programming, sponsorship, and mentoring, and network in a relaxed setting. Students organizations need to make a poster to present what their clubs do to the attendees.",
+        "location": "Livingston Student Center",
+        "admission fee": "0",
+        "attendance": "3"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 0.0,
+          "description": "DESCRIPTION"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "Poster board and art and craft supplies from Target."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 148,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "series event",
+      "name": "Company Info Sessions",
+      "total_requested": 750.0,
+      "details": {
+        "description": "We host info sessions with companies for students to network with Civil Engineering professionals and for students to find internships. In fall 2025, we had Turner Construction, Dewberry, Tylin, Dynamic Engineering, Bohler, and Kevin Corbett from NJ Transit.",
+        "installments": 6,
+        "dates": "Last years: 9/16/2025,  9/18/2025, 9/23/2025, 10/14/2025, 11/13 /2025, 11/17/2025",
+        "attendance": "120",
+        "location": "RWH-206,CCB-1303,FBO-108",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 750.0,
+          "description": "Gerlanda's Pizza, 5 pies per event, 2 slices per person."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 148,
+        "submission_id": 88952029,
+        "request_slot": 2
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "ASCE Region One Workshop for Student Chapter Leaders (WSCL)",
+      "total_requested": 3304.0,
+      "details": {
+        "installments": "Conference",
+        "location": "Varies, but last year was Jacksonville, Florida.",
+        "description": "This is a required conference for 4 student leaders from every ASCE Student Chapter for professional development. This annual training session allows student leaders to network, share ideas, meet society leaders, and learn how to help their chapter succeed. Attendance at this conference boosts our chapter's standing in our annual report, as we earn points for attending this event to go towards our overall score; we must meet a minimum number of points to exist as a chapter at the ASCE level.",
+        "attendance": 4,
+        "dates": "Varies but takes place in January. Last year was 01/08/2026-01/11/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1523.0,
+          "description": "4 flight tickets from EWR to JAX and back."
+        },
+        {
+          "category": "food",
+          "amount": 360.0,
+          "description": "$30 per person per day for 4 people and 3 days."
+        },
+        {
+          "category": "lodging",
+          "amount": 821.0,
+          "description": "Last year they stayed at Hyatt Regency Jacksonville Riverfront."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 600.0,
+          "description": "It is $150 per person."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 148,
+        "submission_id": 88952029,
+        "request_slot": 3
+      },
+      "sequence": 8
+    }
+  ]
+}

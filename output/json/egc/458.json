@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "458",
+    "name": "Biomedical Engineering Society (Rutgers)",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The Rutgers Biomedical Engineering Society provides academic, professional, career development, and social events for BME students while promoting the field of Biomedical Engineering to the general public. The society also works closely with the BME Department to effectively and efficiently solve issues facing the BME community. Membership is open to current Rutgers BME undergraduates.",
+    "contact_name": "Manish Nyayapati",
+    "contact_position": "Treasurer",
+    "contact_email": "mrn93@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    172
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2250.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "Gerlandas Pizza for all events and meetings"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "BME bucket hats, stickers and pens for tabling and clicker for presentations."
+        },
+        {
+          "category": "software_website",
+          "amount": 250.0,
+          "description": "Canva Pro Subscription for meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 172,
+        "submission_id": 89055789,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Smores’ Night",
+      "total_requested": 500.0,
+      "details": {
+        "description": "This event is designed to foster community-building within the biomedical engineering student body by providing an opportunity for students to connect in a relaxed and welcoming environment. Attendees will have the chance to engage with upperclassmen, gain insights into academic and professional experiences, and build meaningful peer connections. The program aims to strengthen student engagement, encourage mentorship, and promote a supportive network within the BME community.",
+        "dates": "10/8/2026",
+        "attendance": "70",
+        "location": "BME Lawn",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "Funding will cover the cost of supplies including graham crackers, marshmallows, chocolate."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Roasting sticks, firewood, fire starters. napkins, plates, and other necessary event materials."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 172,
+        "submission_id": 89055789,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Gingerbread House Competition",
+      "total_requested": 500.0,
+      "details": {
+        "description": "The Gingerbread House Competition is designed to promote student engagement, creativity, and community-building within the biomedical engineering student body. Through a friendly, team-based competition, participants will collaborate to design and construct gingerbread houses, encouraging teamwork, problem-solving, and peer interaction. The event also provides an opportunity for students to connect with peers across different academic years, fostering mentorship and strengthening relationships within the BME community. By creating an inclusive and interactive environment, this program aims to enhance student involvement, support a sense of belonging, and build a more connected and collaborative organization.",
+        "dates": "12/6/2026",
+        "attendance": "60",
+        "past_attendance": "0",
+        "location": "BME 116",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "10 Hot Chocolates from Dunkin ($30 per unit)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Requested funding will support gingerbread house kits, decorating supplies (icing, candy, sprinkles), plates, napkins, utensils, prizes for participants, and other materials necessary for the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 172,
+        "submission_id": 89055789,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "BMES Professional Development & Pre-Med Series",
+      "total_requested": 2300.0,
+      "details": {
+        "description": "The BMES Professional Development & Pre-Med Series is a multi-event initiative designed to equip biomedical engineering students with the professional, technical, and clinical exposure necessary for success in both industry and pre-medical pathways. This series integrates career preparation, networking, technical skill-building, and healthcare education into a cohesive set of programs that support students at various stages of their academic journey.Through events such as resume and interview workshops in collaboration with career organizations, networking sessions with industry professionals and faculty, and a startup-focused information session, students will gain critical insights into career pathways within biomedical engineering. This series includes collaborations with other organizations to increase awareness and preparedness, aligning with pre-health and professional interests.Additionally, the  Mentor-Mentee Program will connect underclassmen with experienced peers to provide guidance on course selection, academic planning, and career exploration, fostering long-term support and community-building within BMES. Peer mentorship scheduling sessions will further facilitate these connections and ensure accessibility to resources. CAD workshops will also provide hands-on technical experience and exposure to assistive device design.Together, these programs aim to develop well-rounded students by enhancing professional readiness, expanding networks, and strengthening both technical and clinical competencies within the biomedical engineering community.",
+        "installments": "7",
+        "dates": "09/14/2026 09/24/2026 10/11/2026 10/15/2026 10/22/2026 11/05/2026 11/17/2026",
+        "attendance": "200",
+        "location": "BME 116, BSC MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "BSC MPR"
+        },
+        {
+          "category": "food",
+          "amount": 1800.0,
+          "description": "Pizza will be provided for general events, while the networking fair will include catered food (e.g., Panera), assorted snacks (variety packs, cookies, muffins), and beverages (soft drinks, coffee, tea, and water)."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Napkins/Plates/Utensils for events"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 172,
+        "submission_id": 89055789,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

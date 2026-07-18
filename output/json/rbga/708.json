@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "708",
+    "name": "Future Business Leaders of America",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Future Business Leaders of America provides all students of every background opportunities to be part of our community and take part in our activities, events, and meetings with other career-driven people. We are a nonprofit 501(c)(3) education organization with a quarter million students nationally preparing for careers in business and business-related fields. We are an organization focused on developing leadership and communication skills, gaining exposure to high-ranking industry leaders, and placing students in an optimal position in the early career searching process.",
+    "contact_name": "Sophia Jiang",
+    "contact_position": "Treasurer",
+    "contact_email": "sj1108@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    215
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 638.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 343.0,
+          "description": "Description (GENERAL MEETING ONLY): FBLA will host a general welcome back meeting at the beginning of the semester. We plan to have Gerlanda's pizza for one of the first general meetings, estimated attendance is 30 members. 6 pizza pies at $21.25 per pie = $127.5, RBS custodial fee is $122, for a total of $264.5FBLA will host a general welcome back meeting at the beginning of the semester. We plan to have Gerlanda's pizza for one of the first general meetings, estimated attendance is 50 members. 10 pizza pies at $19.25 per pie = $192.5 plus $15 dollar delivery fee so grand total is $207.5. We also plan on having food for one speaker event (TBD) where we are estimating around 30 attendees and order 7 pies for $149.75 ((7 x 19.25 )+ 15). This brings our total to $342.25"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 75.0,
+          "description": "Involvement fair costs: we get promotional pens and other pins for both school-wide involvement fairs and the RBS involvement fair."
+        },
+        {
+          "category": "software_website",
+          "amount": 220.0,
+          "description": "Website - $144 + 29.95 for domain fees Mailing list - $15/ month for 4 months total: $219.95"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 215,
+        "submission_id": 89313751,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Dining with the Distinguished",
+      "total_requested": 13050.0,
+      "details": {
+        "description": "Dining with the Distinguished is historically the largest networking professional event at RBS. We’ll be hosting a plethora of students, alumni, faculty, and industry professionals at the CASC MPR. We anticipate that there will be around 200 attendees, which means that between 31 and 35 tables will be required at an occupancy of 8 people per table.",
+        "dates": "November 20, 2026",
+        "attendance": "200",
+        "location": "College Ave Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1250.0,
+          "description": "College Ave equipment: table, table cloth, chairs, set up and clean up charges.  The invoice for last year came out to around 1250."
+        },
+        {
+          "category": "food",
+          "amount": 11500.0,
+          "description": "We will be budgeting $11500 for food, assuming that 200 individuals will be present. RU Dining caterers will be handling all food services for the event. From this total estimate, roughly $8500 will be required for food and $2400 roughly will be required for mocktails. Pertaining to the mocktails, there will be a quantity of 300 with a $8 selling price for each.  Last year's invoice was around 10500 and we are adjusting for inflation."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Pertaining to supplies/decorations, the cost of a box of 20 red balloons and 20 black balloons from Walmart will be $25 (red balloons) and $27 (black balloons), which includes the cost of inflation, as well as $10 for balloon weights, totaling roughly $70 for the purchase and inflation of balloons. Furthermore, for the table arrangements, we are planning on having fake flowers in vases FBLA already has."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 215,
+        "submission_id": 89313751,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1220",
+    "name": "Real Estate Club",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "The purpose of the organization shall be to educate the student body on the Real Estate industry. The Rutgers Real Estate Club is a place for people interested in Real Estate, Internships and Business in general to come together and learn from experienced speakers in the industry and from each other.",
+    "contact_name": "Sweemit Goswami",
+    "contact_position": "Future President",
+    "contact_email": "smg470@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    332
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4578.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1078.0,
+          "description": "To account for custodial costs, our event duration usually lasts approx 1 hour and a half. 51 x 1.5 = 76.5 ~ $77. For 14 meetings, that is $1078."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 3500.0,
+          "description": "For one meeting: Expecting 30+ people, but it might reach 40. 1.5 hour long meeting.  All students welcome to get acquainted with the club. Food from Gerlanda's. We usually have 30-40 people at our events. (8 slices * 8 pies )/35  people = 1.8 slices per person, 8 pies ($18.5 + tax ~ $20 per pie ) + drinks at $2/PP * 35. Total = ~$230, maybe more tax / delivery so $250 for safety.Multiply that by 14 meetings and it is $3500."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 332,
+        "submission_id": 89713759,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

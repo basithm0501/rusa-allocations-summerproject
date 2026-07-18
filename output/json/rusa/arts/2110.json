@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2110",
+    "name": "RU Naach",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of our organization is to promote cultural awareness and celebrate the diversity of South Asian culture through our flagship annual dance competition. This event is philanthropic in nature, with proceeds supporting charitable causes, and serves as a platform to foster inclusivity and community engagement. We are also committed to deepening our involvement within the Rutgers community by collaborating with student organizations and hosting fundraisers to create a more culturally enriched campus experience.",
+    "contact_name": "Ashna Karthik",
+    "contact_position": "Treasurer",
+    "contact_email": "ak2672@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    180
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "South Asian Dance Involvement Fair",
+      "total_requested": 6000.0,
+      "details": {
+        "description": "RU Naach’s South Asian Dance Involvement Fair is your chance to meet teams, learn about different dance styles, and get involved in the community. Whether you’re experienced or just curious, this event is open to all levels and is a great way to find your place on campus.",
+        "dates": "9/15/2026",
+        "attendance": "300",
+        "location": "Rutgers University",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "This amount would cover the rental of the room, booths for our participating teams, and any sound equipment we might require."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1500.0,
+          "description": "This cost would cover the general supplies, costumes, and decorations for the event."
+        },
+        {
+          "category": "other",
+          "amount": 1500.0,
+          "description": "This cost would cover our DJ, performers, and our Emcee."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 180,
+        "submission_id": 89133174,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Board Meetings",
+      "total_requested": 1250.0,
+      "details": {
+        "description": "We are requesting funding to support our board meetings, which are essential to the success and growth of RU Naach. These meetings provide the foundation for our organization's strategic planning, event coordination, and community-building efforts. Funding will cover necessary expenses such as meeting materials, room bookings, and any associated costs for external resources that may be needed to enhance these discussions. Board meetings are a crucial space for collaboration and decision-making, enabling us to stay aligned with our mission, effectively manage our events, and continue fostering a vibrant and inclusive dance community at Rutgers. The support will ensure that our leadership team can operate efficiently and continue making meaningful contributions to the cultural and artistic life of the university.",
+        "dates": "Bi-weekly",
+        "attendance": "40",
+        "location": "Rutgers University",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "This cost would cover our meeting spaces and classrooms."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "This cost would cover our cultural food for our board members."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 600.0,
+          "description": "This money will go towards purchasing merchandise for RU Naach, such as t-shirts, sweatshirts, and other items. This merchandise will help promote our organization, create a sense of unity among our members, and raise funds for future events and activities. By having branded items, we can increase visibility, engage the community, and strengthen our presence at Rutgers."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 180,
+        "submission_id": 89133174,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2265",
+    "name": "FriendsofMSF",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "In partnership with Médecins Sans Frontières (MSF), Friends of MSF aims to raise awareness about MSF’s medical humanitarian efforts around the world, engage students in international health initiatives, and encourage them to advocate for health equity at both local and global levels. We serve as an educational resource for students interested in pursuing careers in disaster health, NGOs, and humanitarian aid, as well as supporting MSF’s international aid programs through fundraising and advocacy campaigns.",
+    "contact_name": "Imaan Ansari",
+    "contact_position": "President",
+    "contact_email": "ifa11@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    372
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 320.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 70.0,
+          "description": "Equipment for speaker events. (speakers typically virtual)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "Snacks are provided at every meeting. Pizza/additional \"heavier\" food is provided at larger events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 372,
+        "submission_id": 89787740,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Documentary Viewing",
+      "total_requested": 210.0,
+      "details": {
+        "description": "This event will be for students to view an MSF documentary to raise awareness about their humanitarian efforts and educate students about possible careers in humanitarian aid.",
+        "dates": "11/4",
+        "attendance": "20",
+        "past_attendance": "7",
+        "location": "College Ave",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 60.0,
+          "description": "Documentaries will be screened on TV screen in College Ave Student Center."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "This event will include: pizza, drinks, and cookies."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 372,
+        "submission_id": 89787740,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Volunteer Events",
+      "total_requested": 800.0,
+      "details": {
+        "description": "Our goal is to have various volunteering events which promote the organization's mission. This includes student encouragement of health equity at the local level. We will work with local food banks and pack necessary items such as utensils and snack bags. We will also partner with larger community organizations such as the New Brunswick Farmer's Market to provide resources and information about international health to the community.",
+        "installments": 4,
+        "dates": "9/9, 9/23, 10/7, 10/21",
+        "attendance": "70",
+        "location": "College Ave",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "We will provide pizza at every volunteering event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "For our events, we will need supplies because they are volunteer based. Events include donating snack packs to local food pantry, packing utensils, meal packing. Snack bags supplies alone cost $300."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 372,
+        "submission_id": 89787740,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

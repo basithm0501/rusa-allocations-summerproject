@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "660",
+    "name": "Institute for Domestic and International Affairs",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Founded in 1992, IDIA is a 501(c)(3) non-profit organization that runs civic engagement programs for students of all ages. Our flagship programs include Rutgers Model United Nations, Philadelphia Model United Nations, and Rutgers Model Congress. We also coordinate several annual service trips that provide college students a chance to do real,hands on volunteer work overseas. All in all, more than 3,000 students from all over the country – and the globe – participate in IDIA programs each year. IDIA has its roots at Rutgers University, founded in the late 1990s by college students who wanted to provide an issue-focused alternative to the rhetoric-based debate scene. All IDIA conferencesare hallmarked by their focus on teaching students the skills of compromise and cooperative leadership. We award students who can implement the most substantive solutions to real, pressing geopolitical issues – never who can speak the most or the loudest.",
+    "contact_name": "Aarsh Shiliwala",
+    "contact_position": "Treasurer",
+    "contact_email": "as4608@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    73
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "IDIA Social Networking Night",
+      "total_requested": 505.0,
+      "details": {
+        "description": "The IDIA Social Networking Series seeks to create an inclusive and welcoming environment where both current and prospective members can connect on both personal and professional levels. By offering engaging events, the series seeks to encourage learning, collaboration, and social interaction, ultimately enhancing the overall experience of being a part of the IDIA community.",
+        "dates": "10/23/2026",
+        "attendance": "45",
+        "location": "Douglass Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 130.0,
+          "description": "$130 for the Douglass Student Center Presentation Package"
+        },
+        {
+          "category": "food",
+          "amount": 375.0,
+          "description": "For snacks and beverages for about 60 people for each event ($2.50 per person - $375)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 73,
+        "submission_id": 88444877,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "IDIA Trip to the United Nations Headquarters",
+      "total_requested": 2054.8,
+      "details": {
+        "installments": "No",
+        "location": "United Nations Headquarters, 405 E 45th St, New York, NY 10017",
+        "description": "A chance for IDIA members to understand and explore the headquarters of the United Nations, sponsored by the club. This gives them a chance to  members to receive a guided tour of the various galleries and exhibits of the UN as well as the General Assembly and its various facilities. The trip aims to help members understand the importance and impact of civic engagement that the clubs prides itself on and also gives them a chance to build on the comradery that we pride ourselves on.",
+        "attendance": "28",
+        "dates": "12/4/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1094.8,
+          "description": "$33.10 per person NJ Transit Tickets from New Brunswick Station to New York Penn Station ($926.80 total). For transportation in the city, we will take the Subway which will cost $3 per person (2 tickets per person - $168 total)."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 588.0,
+          "description": "For UN Standard Guided Tour Student Tickets, $21 per person for 28 people ($588 total)."
+        },
+        {
+          "category": "food",
+          "amount": 560.0,
+          "description": "$20 per person for one day for 28 people ($560 total)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 73,
+        "submission_id": 88444877,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Tour of the American Immigrant Experience",
+      "total_requested": 1280.0,
+      "details": {
+        "installments": "No",
+        "location": "1 Audrey Zapp Dr., Jersey City, NJ 07305",
+        "description": "Our members help simulate the American Governance process alongside our United Nations Simulations. This makes the American Immigrant experience an important concept we would want our members to understand and contextualize. A trip to Ellis Island and the Tenement Museum would help our members learn about historic immigration policies which will help inform future simulations. This trip would also be an opportunity to inspire our members to volunteer with local immigrant communities in New Brunswick.",
+        "attendance": 20,
+        "dates": "11/13/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 470.0,
+          "description": "Cost of round trip bus tickets to NYC and subway fares."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 510.0,
+          "description": "Cost of tickets for both the Tenement Museum and the Ellis Island Museum for 20 people, with tickets costing $25.50 per = $510"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "$15 food voucher per person for 20 people = $300"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 73,
+        "submission_id": 88444877,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1231",
+    "name": "Rutgers Thaakat",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We believe in restoring hope to those who have been outcast from society. We work to progress global communities through sustainable education and healthcare development projects. Today, Thaakat has adopted three global villages in which we are helping to make strides for the communities every day. Our projects include the Dreams for Kachra Kundi School in Pakistan, The Basic Konadu School in Ghana, and the Fatmata Maternity Center in Sierra Leone. 100% of donations go directly to people and projects in need.",
+    "contact_name": "Krish Sathwara",
+    "contact_position": "Treasurer",
+    "contact_email": "kas790@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    186
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1650.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Cost for projector usage and sound equipment for certain meetings throughout the semester."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 150.0,
+          "description": "Cost of markers, tape, posters, trifolds, and related craft supplies to advertise our organization during tabling sessions and recruitment."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Cost for promotional flyers, stickers, pens, and other items."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "Occasional costs of catered halal food or other Rutgers caterers for special meetings throughout the semester, such as general interest meetings to entice new members."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 250.0,
+          "description": "T-shirts, pens, rubber bracelets, and stickers for promotional events such as the Involvement Fair, Rutgers Day and social media giveaways."
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "Costs of custom Thaakat quarter-zips for approximately 12-15 new members that are being welcomed into our organization."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 186,
+        "submission_id": 89151037,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Thaakat's Multicultural Gala",
+      "total_requested": 8950.0,
+      "details": {
+        "description": "A charity gala with food, dancing and performances. All proceeds from the event go towards funding our three charity projects in developing countries.",
+        "dates": "10/16/26",
+        "attendance": "300",
+        "location": "College Ave Student Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 350.0,
+          "description": "Rental of Student Center Multi Purpose Room and usage of sound equipment, projector, and stage set up packages. The sound equipment and projector is used for our interactive games and for the presentation given by the guest speaker from Thaakat's National Chapter."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Cost of several days of tabling, flyer and sticker promotions to increase attendance at our event."
+        },
+        {
+          "category": "food",
+          "amount": 2800.0,
+          "description": "Buffet style catering of various entrees from a halal Rutgers vendor to suit approximately 250 banquet guests as well as dessert catering from a Rutgers vendor."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1500.0,
+          "description": "Table cloths for 22 tables, Centerpiece decorations for 22 tables (vase, fake flowers, petals, postcard size information card) balloons, helium tanks, lights, supplies for interactive games, and a background where photos can be taken."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 4200.0,
+          "description": "DJ: $2500 360-Photo Booth: $1000 Photographer: $200 Guest Speaker from Thaakat Foundation Nationals: $500"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 186,
+        "submission_id": 89151037,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Thaakat Foundation's Rutgers Got Thaakat",
+      "total_requested": 3450.0,
+      "details": {
+        "description": "This is a community service centered event. We have 6-8 community service organizations come to our event and set up tables to engage people in community service activities. If someone completes three community service activities and completes the Hunger Van activity, they will receive free food.",
+        "dates": "12/4/26",
+        "attendance": "150",
+        "location": "The Yard Commons",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Cost of projector/tv screen and sound equipment package."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Cost of 3 days of contact table reservation, and promotional items such as flyers and candy."
+        },
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "Cost of halal food to be served through a Rutgers approved vendor suitable for 100 guests and club members. Bulk packages of Coca Cola products."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "Cost of approximately 250 hygiene kit packages to be donated to a local shelter. Cost of community service activity supplies (ribbon, scissors, pens, construction paper, etc.)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 186,
+        "submission_id": 89151037,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "666",
+    "name": "Black Men's Collective",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To aid in the development of male leaders of color, strive for academic excellence, and provide membership opportunities",
+    "contact_name": "Nasir Wimberly",
+    "contact_position": "President",
+    "contact_email": "nsw46@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    409
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Annual Basketball Tournament",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "To give men a space to let off academic stress by allowing them to participate in a basketball tournament",
+        "dates": "October 2026",
+        "attendance": "60-70",
+        "location": "College Ave Annex",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0
+        },
+        {
+          "category": "food",
+          "amount": 100.0
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 100.0
+        },
+        {
+          "category": "other",
+          "amount": 50.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 409,
+        "submission_id": 89849704,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

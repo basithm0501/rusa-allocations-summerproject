@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1784",
+    "name": "Chem-E Car",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "To compete in AIChE's annual Chem-E-Car Competition® and engage members in designing and constructing a car powered by a chemical energy source, that will safely run a specific given distance and stop.",
+    "contact_name": "Raadha Garg",
+    "contact_position": "Treasurer",
+    "contact_email": "rg1287@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    158
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1314.09,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1049.68,
+          "description": "The room rental is provided by the CBE department. We need chemicals to experiment with different reactions every week. We need 40 g indigo carmine which is $94.36. We need 4000g glucose which is $239.8. We need 14,400 square feet of polyethylene which is $135.8.  We need 4 liters of sulfuric acid which is $108.36. We need 1200 pieces of spongy lead which is $159.80. We need 800g lead dioxide which is $239.6. We need 8 pounds of sodium hydroxide which is $71.96."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 264.41,
+          "description": "Since our office is a lab we need 108 beakers for $79.92, 100 vials for $24.99 and 1250 weigh boats for $159.5."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 158,
+        "submission_id": 89021113,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "capital",
+      "name": "Car Build",
+      "total_requested": 7253.59,
+      "details": {
+        "project description": "This request covers all of the expenses needed to cover building our car and purchasing equipment to test the car.",
+        "active member count": "30",
+        "stage (new build, iteration, maintenance, etc.)": "New build",
+        "expected outcome (competition, prototype, research, etc)": "Competition",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 1388.49,
+          "description": "Combustion engine - 79.95, Pressure valve - 24.99, Pressure tank - 39.99, Pressure gauge - 9.99, Pressure cooker - 349.99, Piston - 34, Pneumatic tape 7.39, Pressure sensor - 21.99, Solenoid valve - 30.29, Dump valve - 13.99, Regulator valve - 79.99, Stir plate with temperature probe - 50.99, 30 rolls PLA - 420, Waygo connectors - 20.95, Raspberry pi kit - 203.99,"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 4225.14,
+          "description": "Water distillation machine - 134.99, Fridge - 197.99, Workshop table - 191.99, Soldering iron - 9.99, Bandsaw - 222.77, Jigsaw - 69.98, CNC - 529.98, Laser cutter - 749.99, Belt sander - 129.48, Serological Pipette gun - 135, Autoclave - 652.99, Freezer - 1199.99,"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 1184.65,
+          "description": "25 lab goggles - 250, 5 lab apron - 100, Vacuum - 51.65, Gas collection chamber - 34.75, fume hood - 783,"
+        },
+        {
+          "category": "maintenance & repairs",
+          "amount": 375.34,
+          "description": "washer and dryer 169.99, 3 extension cords - 18, lab dish rack 62.75, Serological pipettes - 79.95, rechargable batteries - 14.66, Bunsen burner - 29.99"
+        },
+        {
+          "category": "other",
+          "amount": 79.97,
+          "description": "monitor - 79.97"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 158,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Car Theme Design Contest",
+      "total_requested": 450.0,
+      "details": {
+        "description": "The goal of this event is to inspire members to design and select a theme for the competition car. It will also include a movie night with food",
+        "dates": "12/11/2026 (if this rule has been changed, which I have been told it has) if not 12/04/2026",
+        "attendance": "30",
+        "location": "C-233",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 450.0,
+          "description": "Food will be ordered per person with an assumed cost of $15/person."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 158,
+        "submission_id": 89021113,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

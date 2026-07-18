@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1946",
+    "name": "Baby Friendly Space Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Create a space for mothers to breastfeed and relax with their babies",
+    "contact_name": "Bhavi Maisuria",
+    "contact_position": "Treasurer",
+    "contact_email": "brm108@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    57
+  ],
+  "requests": []
+}

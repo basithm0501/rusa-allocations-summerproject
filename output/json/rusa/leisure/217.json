@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "217",
+    "name": "Outdoors Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The objective of this organization shall be to give members an opportunity to learn, grow, enjoy, and to be educated and challenged in a natural setting.  This purpose shall be accomplished through the promotion and sponsorship of various activities, and endorsement of a responsible attitude towards conservation.",
+    "contact_name": "Emily Izzo",
+    "contact_position": "Treasurer",
+    "contact_email": "eci9@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    268
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "The room rental and equipment fund would go towards maintaining our meeting space andequipment as well as making updates to gear. We are currently operating using old gear such astents that need repairs to their waterproofing and have broken poles, headlamps and lights that do not functionconsistently, and backpacking stoves that are old and difficult to use, and sleeping bags that havelost their insulation due to old age. This can lead to members using bags that are not sufficient foroutdoor activities, especially during the early spring semester when outdoor temperatures canreach single digits or below. A thousand dollar equipment budget would allow us to repair some ofour old tents, purchase new insulated sleeping bags, and replace all of our broken lightingequipment."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Office supplies funds would go towards the purchase of paper, pens, organization containers, glue,paint, brushes, hanging hooks, and tape. These materials are used to update our archivist'smaterials so that we will have well-kept records for future generations to look back on and use forinspiration. We can also use them to decorate the interior of our building to have a more welcomingand functional environment for club members. We could also use the money for a filing cabinet toreplace the deteriorating filing cabinet that we've had since the 1960s."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Outdoors club serves food at certain meetings as a fun way of motivating people to attend. We haveice pops at the second meeting to encourage the retention of members in the club, which hasworked very well in the past. We have outdoors-themed cooking at meetings, such as smores nightand camp stove recipes. This allows us to teach club members how to use the camping stoves, how to packlightweight food for backpacking, and how to properly clean dishes in an environmentally friendlymanner when camping. We purchase popcorn and snacks for spooky movie night for our Halloweenthemed meetings. Additionally, we would like to start purchasing water for general meetings. Ourroom is more than a ten-minute walk to the nearest water fountain, and our meetings are often morethan two hours long."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "We would like to purchase pins and stickers to distribute at tabling events around campus. This will help attract new members to our club and spread awareness for our dedication to outdoor conservation and enjoyment."
+        },
+        {
+          "category": "software_website",
+          "amount": 400.0,
+          "description": "We would like to purchase a new laptop, such as a Chromebook, that can stay in our facility and beused for meetings, club announcements, trip signups, and events. Having a public laptop formembers to use for outdoors club would allow us to reduce our paper consumption significantly forthings such as trip signups, which would be consistent with both the club and the university'senvironmental goals."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 268,
+        "submission_id": 89557324,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Wilderness First Aid Training",
+      "total_requested": 4785.0,
+      "details": {
+        "description": "The Outdoors Club keeps safety as a top priority on trips and ensures everyone's safety in the wilderness. Access to medical treatment is delayed if not available in some situations. By ensuring that trip leaders are up to date with the latest industry-standard certifications, we are lowering the risk and ensuring that trips run as smoothly and safely as possible. Trip leaders of the outdoors club who are not already certified in wilderness first aid will receive training from REI and NOLS in case of medical emergencies on trips. We would like to prioritize this training for members of the E-board and trip leaders. Some remote trips in the Catskills and Adirondacks, for example, are a very long drive (over an hour) to the nearest hospital.  Furthermore, many areas in these regions do not have any cell service. Last year we used the wilderness first aid budget to train the E-board, all of which are now graduating this year. We would like to train next year's E-board and underclassman trip leaders to ensure the further safety of our club.",
+        "dates": "9/25/2026",
+        "attendance": "8-15 (8 for Eboard, 15 for some of the trip leaders)",
+        "location": "AMC Mohican Outdoor Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "other",
+          "amount": 4785.0,
+          "description": "Training costs $329 per person. $10 will be charged from the maximum allowable by the universityso the remaining 319 is requested to provide wilderness first aid training for the safety of ourmembers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 268,
+        "submission_id": 89557324,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Overnight Camping Trips",
+      "total_requested": 12900.0,
+      "details": {
+        "installments": "6",
+        "location": "Cherry Springs State Park, PA, Adirondack Mountains, NY, Catskill Mountains, NY, Harriman State Park, NY, White Mountains, NH, High Point State Park, NJ",
+        "description": "Rutgers Outdoors club provides opportunities for outdoor trips every weekend. Some common tripsinclude local day hikes, backpacking, camping, caving, skiing, canoeing, and kayaking. These tripsdirectly correspond to the club's mission of providing members with worthwhile recreationalopportunities in the outdoors while practicing conversation and leave no trace principles.",
+        "attendance": "25-35 people per trip",
+        "dates": "09/25/2026, 10/02/2026, 10/09/2026, 10/16/2026, 11/6/2026, 11/20/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1000.0,
+          "description": "The Outdoors Club relies on members who volunteer to drive for trips. Our club members currentlypay out of pocket for transportation costs such as gas and tolls. This part of the budget would gotowards the reimbursement of transportation costs to those who volunteer to drive in order to makethe outdoors accessible to students in any financial situation."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 5000.0,
+          "description": "Campsite reservations cost typically between $70-$100 per night. Most of our club's weekend tripsare two nights, with 20-25 people. When we bring more people we have additional costs fortent/campsite reservations, and extra parking spots. For backpacking trips: park entrance ($200) andparking fees (about $20 per day). For snowshoeing trips: campsite reservation fees ($200 for 2nights) plus firewood ($20). For whitewater rafting trips: cost for tour guides ($500) and equipmentrental ($200). For climbing trips: Campsite reservation fee ($200 for 2 nights), firewood ($20),climbing guide fee ($300), park entrance fee ($200). For cross country skiing: campsite reservationfee ($200 for 2 nights), ski tuning materials (ski wax, tuning files)($100), park entrance fee ($200),firewood ($20). For Kayaking/Canoeing: kayak/canoe rental fee (including paddles, life jackets, etc)($500). For camping trips: campsite reservation fees ($200 for 2 nights), firewood ($20)"
+        },
+        {
+          "category": "food",
+          "amount": 4900.0,
+          "description": "The Outdoors Club runs at least one-weekend trip per week, which is 14 weekend trips in a semester.It costs about $350 to buy enough food and beverages to feed a group of 20 or more for a3 day long trip."
+        },
+        {
+          "category": "lodging",
+          "amount": 2000.0,
+          "description": "Campsite reservation fees average around $100 per night while cabin rental fees average around$200-300 per night. These costs are needed in order to bring students to the outdoors for overnighttrips."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 268,
+        "submission_id": 89557324,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

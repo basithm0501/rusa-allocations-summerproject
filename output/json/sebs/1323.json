@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1323",
+    "name": "Companion Animal Club",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "To educate members about companion animals including; their importance to people, current events, and related careers. The Rutgers Companion Animal Club is currently partnered with Putnam Service Dogs, an organization that rescues dogs from shelters and trains them to become service animals for children, adults, and veterans alike in need, regardless of disability. Our members learn how to interact, handle, and provide training to their Service Dogs in Training (SDITs).",
+    "contact_name": "Mackenzie Leung",
+    "contact_position": "Treasurer",
+    "contact_email": "companionanimalclub.treasurer@gmail.com"
+  },
+  "source_rows": [
+    51
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2396.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1410.0,
+          "description": "Banquet table set up (141*10 weeks) for general meetings"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 220.0,
+          "description": "5 cheese pizzas from Gerlandas for two general meetings. For each meeting the total cost of pizza is $110 with delivery fee."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 300.0,
+          "description": "Shirts featuring companion animal club dogs and the Rutgers Companion Animal Club. Each shirt cost $20 to make, we would like to giveaway 15 shirts, in a variety of sizes."
+        },
+        {
+          "category": "other",
+          "amount": 466.0,
+          "description": "We would like to provide the following to each dog and foster in the club in order to comply with our partner’s program policies. Travel water bottle ($13), Waterproof feeding/water bowl mat ($8), 2 balls ($5*2), Rope toy ($5), Kong ($15), 120 ct poopbags ($8), Raincoat or sweater ($22), High value treats ($22.5), chew ($13)Currently we have 3 dogs and anticipate having 4 dogs during the Fall 2026 semester. Total per dog $116.50. Total is 466."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 51,
+        "submission_id": 88349165,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Finals Destress and graduating dog send off",
+      "total_requested": 328.0,
+      "details": {
+        "description": "A relaxed celebration to honor our graduating service dogs in training, featuring time to unwind with the pups, enjoy food, and take part in fun crafts.",
+        "dates": "12/10/2026",
+        "attendance": "20",
+        "past_attendance": "15",
+        "location": "Cook Student Center"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 141.0,
+          "description": "Banquet table set up, large recs. and AV equipment"
+        },
+        {
+          "category": "food",
+          "amount": 125.0,
+          "description": "Soda ($5), box of snacks ($10), and 5 cheese pizzas from Gerlandas (110)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 62.0,
+          "description": "Crafts: Bandana with fabric markers. 2 Packs of fabric markers ($8/each), 40 bandana ($46)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 51,
+        "submission_id": 88349165,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Movie Night",
+      "total_requested": 323.2,
+      "details": {
+        "installments": "No",
+        "location": "AMC, 17 US-1, New Brunswick, NJ 08901",
+        "description": "This trip will provide good public exposure for our service dogs in training and give members a chance to handle the dogs and practice task training in public, and will help bring awareness to our club and our purpose. It will allow our dogs to experience being around unfamiliar objects and sounds such as loud noises, flashing lights, and ignoring food.",
+        "attendance": "20",
+        "dates": "10/10/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 23.2,
+          "description": "3.2 miles one way following IRS mileage 2026 reimbursement rate of 72.5 cents per mile. A round trip reimbursement would be 4.64 per driver. We plan to have 5 drivers."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 300.0,
+          "description": "$15 per ticket for 20 people"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 51,
+        "submission_id": 88349165,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Giamerese Farm and Orchards",
+      "total_requested": 121.63,
+      "details": {
+        "installments": "No",
+        "location": "155 Fresh Ponds Rd, East Brunswick, NJ 08816",
+        "description": "To expose companion animal club's service dogs in training to a variety of new sights, sounds, surfaces, and environments at Giamarese Farm and Orchard, helping build their confidence, adaptability, and focus while reinforcing positive behavior in a real-world.",
+        "attendance": "20",
+        "dates": "11/15/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 61.63,
+          "description": "Mileage reimbursement for Companion Animal Club drivers. Following the IRS mileage reimbursement rate for 2026 of 72.5 cents a one way trip to the farm is $6.12 per driver. Around trip would be $12.33 per driver. We anticipate having 5 drivers."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 60.0,
+          "description": "Admission fee is $3 per person we anticipate having 20 people"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 51,
+        "submission_id": 88349165,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

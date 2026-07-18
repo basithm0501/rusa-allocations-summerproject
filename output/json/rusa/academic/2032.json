@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2032",
+    "name": "Women's Pre-Law Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We are a society to empower and support women looking to get into the legal field.",
+    "contact_name": "Sydney Nugent",
+    "contact_position": "Treasurer",
+    "contact_email": "san169@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    387
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 250.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 50.0,
+          "description": "Room rentals for meetings and events. Tabling/fundrasing events"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 30.0,
+          "description": "pens, crayons, pencils, papers, for some of the events we have"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "Snacks and drinks that we provide for presenters and members. Food for fundraising/tabling events"
+        },
+        {
+          "category": "software_website",
+          "amount": 20.0,
+          "description": "Technology fees in some rooms"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "Money for Rutgers Law School trip- explained on next screen"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 387,
+        "submission_id": 89826330,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Rutgers Law School Trip",
+      "total_requested": 150.0,
+      "details": {
+        "installments": "NO",
+        "location": "Rutgers Law School Newark, New Jersey",
+        "description": "This trip is educational and beneficial to our members who are looking to pursue law. I personally gained impactful insight last time our society went on this trip as we learned what law school is like, what to expect, careers in law, and more. This is our",
+        "attendance": "50",
+        "dates": "11/15/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 100.0
+        },
+        {
+          "category": "food",
+          "amount": 50.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 387,
+        "submission_id": 89826330,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

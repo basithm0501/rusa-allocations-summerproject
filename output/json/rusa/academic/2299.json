@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2299",
+    "name": "Radiology Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the Rutgers Radiology Society (RRS) is to provide undergraduate students with early exposure to the extensive field of radiology and its role in modern medical diagnostics. RRS aims to educate its members through guest lectures, interactive demonstrations, and real-world case studies. The organization also seeks to create meaningful mentorship and networking opportunities by connecting students with radiologists, medical students, and faculty from institutions such as Rutgers Robert Wood Johnson Medical School and Hackensack Meridian School of Medicine. Through these experiences, RRS hopes to bridge the gap between pre-medical/dental education and the medical field.",
+    "contact_name": "THOMAS WYSKOWSKI",
+    "contact_position": "President",
+    "contact_email": "tlw155@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    34
+  ],
+  "requests": [
+    {
+      "request_type": "competition/conference",
+      "name": "Radiological Society of North America’s 112th Scientific Assembly and Annual Meeting.",
+      "total_requested": 6580.0,
+      "details": {
+        "installments": "No (single trip)",
+        "location": "Chicago, Illinois.",
+        "description": "The goal of this conference is to provide students with exposure to advancements in radiology, including emerging imaging technologies, diagnostic techniques, and the evolving role of radiologists in patient care. Attendees will have the opportunity to learn from practicing physicians, residents, and researchers through lectures, case discussions, and networking sessions.This directly aligns with the mission of the Rutgers Radiology Society (RRS), which aims to introduce undergraduate students to the field of radiology through educational experiences, real-world case studies, and mentorship opportunities. By attending this conference, RRS leadership will be able to bring back valuable insights, strengthen connections with medical professionals, and enhance the quality of programming offered to members. These experiences will help bridge the gap between undergraduate education and the medical field, while fostering a deeper understanding of radiology as a career path.",
+        "attendance": "8",
+        "dates": "11/29/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 2000.0,
+          "description": "Funding will support round-trip airfare for 8 Rutgers Radiology Society members traveling from New Jersey to Chicago, Illinois. Air travel is necessary due to the distance, as alternative transportation methods would significantly increase travel time and limit student participation in conference programming. Estimated cost is approximately $250 per student."
+        },
+        {
+          "category": "parking",
+          "amount": 100.0,
+          "description": "Estimated parking costs for transportation to and from the departure airport, as well as any necessary parking at the conference venue."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Partial meal support for attending members during travel and conference participation. This helps reduce financial barriers and ensures students can fully engage in conference sessions without interruption."
+        },
+        {
+          "category": "lodging",
+          "amount": 1100.0,
+          "description": "Funding will support one-night hotel accommodations for 8 Rutgers Radiology Society members attending the RSNA conference in Chicago. To minimize costs, students will be housed in shared rooms at a budget-friendly hotel within walking distance of McCormick Place (e.g., Hilton Garden Inn or similar). Overnight lodging is necessary due to travel distance and ensures that students can fully participate in conference programming without travel-related fatigue."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 3080.0,
+          "description": "Funding will cover conference registration fees for 8 Rutgers Radiology Society members attending the RSNA conference (approximately $385 per student based on non-member trainee/student pricing). Registration provides access to educational sessions, case presentations, and networking opportunities with physicians, residents, and researchers in radiology."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "No additional costs requested at this time."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 34,
+        "submission_id": 88287997,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "415",
+    "name": "Pre-Dental Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to allow those students interested in the profession of dentistry open avenues to exposure and information regarding dental schools, the application process and the dental profession.",
+    "contact_name": "Lauren Cha",
+    "contact_position": "Treasurer",
+    "contact_email": "lc1275@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    293
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 712.0,
+          "description": "Each semester we have a total of 8 meetings, we need to rent rooms with a projector which costs 89 (89x8)."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "Each semester we either hold a hand dexterity, impression, and suturing event for the members. Materials for each event costs around $120."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "We provide pizza for general members each meeting for around 50 people. We also cater Panera for the bigger events like Impressions Day."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 293,
+        "submission_id": 89606862,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Impressions Day",
+      "total_requested": 939.0,
+      "details": {
+        "description": "The Rutgers Pre-Dental Society Suturing or Impressions Day is a one time event that we do each semester, where we invite a dentist. During this event, we also cater food for the general members. The goal of our Impressions Day is to give the members a fun hands-on experience.",
+        "dates": "around 12/5",
+        "attendance": "30",
+        "location": "Livingston",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 89.0,
+          "description": "We will need to rent a projector for the guest speaker's presentation, which costs $89."
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "We will be catering from Panera, which costs at most from $500 to $600."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 250.0,
+          "description": "We will need to buy gloves, alginate, and other materials needed for making impressions for around 20-30 students."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 293,
+        "submission_id": 89606862,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

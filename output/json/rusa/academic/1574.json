@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1574",
+    "name": "Korean-American Scientists and Engineers Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization is to serve as a university-based chapter for a nationally-established organization called Korean Scientists and Engineers Association (KSEA), which can provide solid networking opportunities with local as well as international professionals in the field of general science and engineering, especially in the field of engineering and pharmaceutical industry. The organization will take priority in serving the community in order to facilitate the growth of science fields.",
+    "contact_name": "Jade Lee",
+    "contact_position": "President",
+    "contact_email": "jl3332@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    46
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 900.0,
+          "description": "Room booking for 8 events with projector and banquet style table layout"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Markers, name cards, pens, papers, etc. to be used during events"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Cost for printing services for fliers and posters for informational sessions"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Hmart snacks: Choco Pie, Hi-Chews, hard candies, Pocky sticks (100) Hmart drinks: water, Yakult (100) Gerlandas (400)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "KSEA merch to be distributed during involvement fair."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 46,
+        "submission_id": 88324404,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "KSEA Professional Series",
+      "total_requested": 4000.0,
+      "details": {
+        "description": "Industry Panel, Membership Drive, Social Event. The general interest meetings are to invite Rutgers' general student body to learn more about KSEA, what we are, what opportunities there are, learn about conferences, and get to know the E-board and each other! There will be team-building activities, events, and during presentations about KSEA, and members will be strongly encouraged to register to be KSEA members at the end. We plan to also invite industry professionals to help build professional networking skills for our general members.",
+        "installments": "7",
+        "dates": "09/17/2026, 10/01/2026, 10/15/2026, 10/29/2026, 11/05/2026, 11/19/2026, 12/10/2026",
+        "attendance": "350",
+        "location": "LSC Coffeehouse, BSC International Lounge",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 900.0,
+          "description": "Projector Package and Banquet Style Set Up Charges"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Hmart snacks, Garlandas, drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2500.0,
+          "description": "For social events to increase attendance and membership retention."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 46,
+        "submission_id": 88324404,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "KSEA Conference",
+      "total_requested": 3250.0,
+      "details": {
+        "installments": "3",
+        "description": "Designed for Korean-American undergraduate students in STEM, these conferences provides a platform for mentorship, leadership development, career planning, and networking. KSEA conferences also nurtures future Korean-American leaders in STEM, preparing them for their next steps after undergraduate education, whether it be in academia or industry. Participants will not only benefit from the immersive experience but also will be joining a community of cohorts where they can continue to learn from and network with each other. Participants are selected based on their past achievements, leadership potential, and future aspirations.",
+        "attendance": 15
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1000.0,
+          "description": "Plane tickets, train tickets, gas, tolls"
+        },
+        {
+          "category": "parking",
+          "amount": 300.0,
+          "description": "Parking deck cost if traveling to a location with no free parking available."
+        },
+        {
+          "category": "food",
+          "amount": 450.0,
+          "description": "$30 budget for everyone for each trip"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1500.0,
+          "description": "Fees are usually at least $100 per participant (15 members)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 46,
+        "submission_id": 88324404,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2099",
+    "name": "JTech(Rutgers NB)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall afford students the opportunity to see the intersection between Judaism and their career, learn more about Jewish values as relevant to the workplace and network with successful Jewish professionals in many fields of interest.",
+    "contact_name": "Michael Wolf",
+    "contact_position": "President",
+    "contact_email": "mikey@the-wolfs.com",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    56
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1900.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "I want to make sure I can use projectors and smart boards in rooms"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1400.0,
+          "description": "Kosher Food is about $200 per meeting and we will have 7 meetings making it 1400"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 250.0,
+          "description": "Would like to give a gift bag at the end of the semester"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "We have Plans to do a Claude code workshop and it would cost 20 per member to do for 10 members"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 56,
+        "submission_id": 88355545,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Workshop Program",
+      "total_requested": 200.0,
+      "details": {
+        "description": "We would teach members and attendees through workshops how to do specific things for example: setting up a LinkedIn Profile, how to structure your Resume, how to use Claude code, Networking through invited speakers",
+        "installments": "7",
+        "dates": "9/28,10/12,10/19,10/26,11/9,11/16,11/30",
+        "attendance": "70",
+        "location": "Hillel Building or Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Kosher Food is 200 per meeting"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 56,
+        "submission_id": 88355545,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

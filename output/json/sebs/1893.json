@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1893",
+    "name": "Entomology Club (Rutgers)",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The purpose of this organization is to encourage and facilitate the education of Entomology for any student interested; to further develop our members both academically and professionally and to provide a platform for discussion as well as entertainment. Students interested in the field will be provided a forum to discuss relevant entomological issues and will be assisted with career-related opportunities such as job networking, higher education, guest speakers, and exam study groups. In addition, this club endeavors to provide students with leadership opportunities as well as the opportunity to organize and participate in outreach/community service events related to insects and other terrestrial arthropods.",
+    "contact_name": "Jillian Tencza",
+    "contact_position": "Treasurer",
+    "contact_email": "jet219@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    362
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 396.5,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 83.0,
+          "description": "Paper, clay, colored pencils/markers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 289.5,
+          "description": "Gerlanda's Pizza x3"
+        },
+        {
+          "category": "other",
+          "amount": 24.0,
+          "description": "Collection jars, insect nets"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 362,
+        "submission_id": 89743228,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "NJ Insect Collection Trip",
+      "total_requested": 194.76,
+      "details": {
+        "installments": "No",
+        "location": "Great Swamp National Wildlife Refuge",
+        "description": "Members will be educated on local arthropod populations, as well as proper interactions with their environment and safety protocol. Members enrolled in classes requiring a curated collection will also be given the chance to collect insects as needed.",
+        "attendance": "8",
+        "dates": "10/03/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 74.76,
+          "description": "53.4 miles round trip, 2 drivers, $0.70 per mile reimbursement rate"
+        },
+        {
+          "category": "food",
+          "amount": 120.0,
+          "description": "$15 per 8 members"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 362,
+        "submission_id": 89743228,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2268",
+    "name": "Electric Boat",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The mission of the Promoting Electric Propulsion Organization of Rutgers is to provide students with a strong interest in Naval Architecture, Marine Engineering, or watercraft design the opportunity to design a fully electrically powered marine craft. This craft is built specifically to compete in the American Society of Naval Engineer's annual Promoting Electric Propulsion competition.",
+    "contact_name": "Kevin Arruda",
+    "contact_position": "Treasurer",
+    "contact_email": "kma237@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    342
+  ],
+  "requests": [
+    {
+      "request_type": "competition/conference",
+      "name": "PEP Workforce Development Competition",
+      "total_requested": 20920.0,
+      "details": {
+        "installments": "No",
+        "location": "Virginia, usually Virginia beach or Chesapeake bay",
+        "description": "The Promoting Electric Propulsion (PEP) competition is the cornerstone of our club, providing a high stakes, real world platform to apply classroom theory to the complex design and manufacturing of a fully functional electric boat. Sponsored by the American Society of Naval Engineers (ASNE), this event allows our members to develop critical expertise in naval architecture, high power electronics, and sustainable propulsion while working under professional industry constraints. Beyond the technical challenges, the competition serves as a vital bridge to the maritime industry, offering networking opportunities with professionals and preparing students for careers in naval engineering through hands on innovation and multidisciplinary teamwork.",
+        "attendance": "6",
+        "dates": "04/13/2027-04/16/2027"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 3000.0,
+          "description": "4 cars driving to competition site hauling various parts and components for us to rent a truck and trailer at the competition, assemble the boat, and then drive back hauling the same components in the 4 cars. ~700 miles round trip *$.70 =$1951.60 plus $130 for tolls, $400 for renting, and $500 in gas & miscellanies expenses during travel."
+        },
+        {
+          "category": "food",
+          "amount": 720.0,
+          "description": "$30 multiplied by 4 days of the competition and traveling and 6 people = $720"
+        },
+        {
+          "category": "lodging",
+          "amount": 2200.0,
+          "description": "3 rooms for 3 nights comes out to $2200"
+        },
+        {
+          "category": "other",
+          "amount": 15000.0,
+          "description": "The Rutgers Electric Boat team is requesting $15,000 in fall funding to support our transition to custom hull fabrication and comprehensive system optimization for the April competition. Approximately $5,500 will be invested in essential fabrication equipment including professional-grade woodworking tools (cabinet table saw, compound miter saw, belt and orbital sanders, cordless drill sets), advanced composite work equipment (vacuum bagging system, resin dispensing and heating tools, composite cutting equipment), and critical safety infrastructure (ventilation fans with filtration, comprehensive PPE for all team members, fire safety equipment). Another $4,200 will cover hull materials including marine grade plywood in various thicknesses, fiberglass cloth, high-performance epoxy resin systems, carbon fiber reinforcement for structural integrity, marine varnish, aluminum framing, stainless steel hardware, and waterproofing sealants with additional budget for prototyping iterations. These funds enable us to build our own hydrodynamically optimized hull rather than purchasing a pre fabricated one, giving us the competitive edge needed to advance from mid tier to top performing status while creating multi year infrastructure for future teams.The remaining funds address critical electrical system upgrades, thermal management, and competition logistics essential to our success. We're allocating $3,200 for high performance lithium battery packs that are significantly lighter and more efficient than our current setup, along with advanced battery management systems for safety and optimization, upgraded motor controllers, waterproof connectors, and charging infrastructure. An additional $900 will fund a custom cooling system including heat exchangers, circulation pumps, thermal monitoring sensors, and cooling ducting to prevent motor and battery overheating during extended competition runs, a critical performance factor we've identified from this years competition. The final $1,200 covers any last minute competition expenses, team merchandise/uniforms, and any other tools/supplies that was not accounted for that is crucial to our design in the future. Early fall funding is critical because custom hull development requires a 12-15 week fabrication timeline including design, construction, curing, testing, and iteration waiting until spring would eliminate our testing window and force us back to purchasing commercial hulls, undermining our competitive strategy and the thermal optimization work that depends on custom hull integration."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 342,
+        "submission_id": 89734125,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

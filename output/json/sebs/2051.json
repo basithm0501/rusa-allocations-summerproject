@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2051",
+    "name": "Undergraduate Students for the Plant Sciences",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The purpose of the organization is to provide a network for students with a strong interestin the plant sciences, including but not limited to horticulture, botany, biotechnology, viticulture,floriculture, and environmental science. It is for students to discuss, explore, and socialize over theirshared passion for the plant sciences.",
+    "contact_name": "Isabella Ruiz",
+    "contact_position": "President",
+    "contact_email": "ir264@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    355
+  ],
+  "requests": []
+}

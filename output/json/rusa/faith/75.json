@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "75",
+    "name": "Hindu Students Council",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of HSC is to develop a bond of extended Hindu family relationship and awareness, enlighterned with the Universal ideals of the Hindu Dharma.",
+    "contact_name": "Dhiya Naresh",
+    "contact_position": "Treasurer",
+    "contact_email": "dn493@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    102
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5225.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 175.0,
+          "description": "Projecting equipment in room: we require booking equipment to project our presentations via our room's built in projector. (Cost based on information online for projection package: screen, projector, and laptop.)"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 1500.0,
+          "description": "Our events always have activities, decoration, and supplies for our food. The activities would be those that the attendees work with and then take home. For example, clay canvases, painting, charms, origami, etc. This needs to be for atleast 75 people per meeting. Then we need supplies and materials to keep our area clean and provide food, like tablecloths, napkins, utensil, plates, cup, etc. For festive meetings, we like to decorate according to our culture and provide the meeting with Hindu authenticity like fake flower decoration, table pieces, etc."
+        },
+        {
+          "category": "advertising",
+          "amount": 450.0,
+          "description": "Tabling, flyers, custom banner, and pamphlets to spread knowledge of our club across campus. This will be around 100 each and 1 banner."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2100.0,
+          "description": "We usually spend around $10 per person as we cater full meal type foods for our general meetings. So for a meeting of 70 people, we spend $700. For  meetings that would be $2100."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "We give out T-Shirts, Gift Cards, and other raffle prizes during the involvement fair, mock sangeet, and our Holi event."
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "Canva - $15/month X 6 = $90-$100"
+        },
+        {
+          "category": "duplications",
+          "amount": 200.0,
+          "description": "To spread knowledge of all 6 of our meetings"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "We would like to get a storage unit in the future because we have so many events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 102,
+        "submission_id": 88583352,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "HSC Mock Sangeet",
+      "total_requested": 13200.0,
+      "details": {
+        "description": "The HSC Mock Sangeet is a large-scale cultural program designed to educate and engage the Rutgers community in South Asian traditions, specifically pre-wedding Sangeet celebrations. The event will feature choreographed dance performances, music, and interactive segments that highlight the cultural, historical, and social significance of Sangeet ceremonies across different regions of South Asia.The goal of this program is to promote cultural awareness, provide an inclusive space for student expression, and foster cross-cultural understanding through performance-based learning. Attendees will gain insight into traditional and modern South Asian dance styles, music, and storytelling elements while experiencing a structured showcase environment.",
+        "dates": "September 25, 2026",
+        "attendance": "300",
+        "location": "Livingston Hall",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "Includes reservation of a large-capacity campus venue and essential event setup such as stage risers, professional sound system, microphones, lighting equipment, and technical support staff. These elements are necessary to support a structured cultural performance and ensure accessibility for a large audience."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Covers digital and physical promotional efforts to ensure broad outreach across the Rutgers community. Includes flyers, posters, social media promotions, and printed materials to increase awareness and maximize attendance for this educational cultural event."
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "Provides culturally relevant refreshments to enhance the educational experience and expose attendees to South Asian cuisine as part of the cultural immersion. Food will be distributed in a controlled manner to support engagement and attendance."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "Includes culturally relevant decorations, stage décor, and event materials that reflect traditional Sangeet aesthetics. Also includes props/photobooth used in performances and printed programs that provide educational context about each performance."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2000.0,
+          "description": "DJ and Music: 2000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 102,
+        "submission_id": 88583352,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "HSC Diwali Puja",
+      "total_requested": 5300.0,
+      "details": {
+        "description": "The HSC Diwali Puja is a cultural and religious program designed to educate the Rutgers community about the significance of Diwali, one of the most widely celebrated Hindu festivals. The event will include a guided puja (prayer ceremony), explanations of rituals and traditions, and cultural components such as music and performances that reflect the meaning of the festival.The goal of this program is to promote cultural awareness, provide religious education, and create an inclusive environment where students of all backgrounds can learn about the historical, spiritual, and cultural importance of Diwali. Attendees will gain a deeper understanding of traditions such as Lakshmi Puja, the symbolism of light over darkness, and the role of community in South Asian celebrations.",
+        "dates": "November 11, 2026",
+        "attendance": "80",
+        "past_attendance": "77",
+        "location": "BSC 116 ABC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "This event requires significant setup to transform the space into a functional and respectful religious environment. Costs include sound system, microphones, additional lighting, floor seating arrangements, and staging for the puja setup. These elements are necessary to ensure visibility, accessibility, and proper execution of the ceremony."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Includes digital and printed promotional materials to reach a wide audience across Rutgers. Advertising ensures strong attendance and promotes awareness of this educational cultural program."
+        },
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "Provides traditional vegetarian Diwali meals and sweets that are culturally significant to the celebration. Food enhances the educational experience by exposing attendees to traditional festival customs and practices."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "Includes essential puja materials such as diyas, oil, incense, flowers, offerings, and rangoli supplies. Also includes culturally accurate decorations to transform the meeting space into a traditional Diwali setting, as well as printed programs explaining the rituals. These materials are critical for both the religious and educational components of the event."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 200.0,
+          "description": "Priest-200"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 102,
+        "submission_id": 88583352,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "HSC General Meeting",
+      "total_requested": 4225.0,
+      "details": {
+        "description": "To help educate our audience about different aspects of Hinduism. The themes of our meetings depend on any relevant holidays happening specifically around the time of that meeting, or any relevant diaspora in the Hindu community during the meeting. Thus, our meeting themes are not fully decided until we approach the time of the meeting. Our meetings always involve an engaging presentation, discussion, food, and a hands-on creative activity. This also includes our committee meetings which are larger scale (bhakti, seva, and advocacy) 3 of these meetings entail these committee meetings.",
+        "installments": "6",
+        "dates": "09/16/2026, 09/30/2026, 10/14/2026, 10/28/2026, 11/11/2026, 12/02/2026",
+        "attendance": "600",
+        "location": "BSC 116 ABC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 175.0,
+          "description": "Projecting equipment in room: we require booking equipment to project our presentations via our room's built in projector. (Cost based on information online for projection package: screen, projector, and laptop)"
+        },
+        {
+          "category": "advertising",
+          "amount": 450.0,
+          "description": "Tabling, flyers, custom banner, and pamphlets to spread knowledge of our club across campus. This will be around 100 each and 1 banner."
+        },
+        {
+          "category": "food",
+          "amount": 2100.0,
+          "description": "We usually spend around $10 per person as we cater full meal type foods for our general meetings. So for a meeting of 70 people, we spend $700. For 6 meetings that would be 2100."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1500.0,
+          "description": "Our events always have activities, decoration, and supplies for our food. The activities would be those that the attendees work with and then take home. For example clay, canvases, painting, charms, origami, etc. This needs to be for atleast 75 people per meeting. Then we need supplies and materials to keep our area clean and provide food, like tablecloths, napkins, utensils, plates, cups, etc. For festive meetings, we like to decorate according to our culture and provide the meeting with Hindu authenticity like fake flower decoration, table pieces, etc."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 102,
+        "submission_id": 88583352,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

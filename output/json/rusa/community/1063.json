@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1063",
+    "name": "Project Sunshine",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of Project Sunshine Rutgers Chapter is to provide fun activities for children facing medical challenges. This organization encourages the Rutgers University community to raise money, donate time, and bring about awareness for children facing medical challenges. We host in-person \"Here to Play\" visits with local Children's Hospitals to bring joy to the lives of pediatric patients. We also volunteer with the Ronald McDonald House in New Brunswick.",
+    "contact_name": "Akshita Alagudhinesh",
+    "contact_position": "Treasurer",
+    "contact_email": "aa3229@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    290
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "We need money to rent rooms for our monthly meetings as well as equipment such as a projector. We have 5 meetings a semester (one each month September-December)."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 250.0,
+          "description": "We are requesting $250 for office supplies, including markers, scissors, construction paper, colored pencils for the crafts that we make to bring to our children's hospital visits."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 450.0,
+          "description": "To incentivize our members, we provide food at all of our meetings. We host 5 meetings per semester, and our invoices for pizza and sandwiches ordered for these events typically range from $85–$90 per meeting."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 290,
+        "submission_id": 89605097,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Ronald McDonald House Visit",
+      "total_requested": 500.0,
+      "details": {
+        "description": "The Ronald McDonald House is an organization that provides housing and support for families with children who are receiving medical treatment at nearby hospitals. We visit the Ronald McDonald House once a month for a total of 5 visits per semester, where we prepare and cook meals for children and families staying at the house. We need to purchase the ingredients for about 10-15 meals per visit.",
+        "installments": "5",
+        "dates": "9/25, 10/9, 11/18, 12/6",
+        "attendance": "15-20",
+        "location": "Ronald McDonald House, New Brunswick",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "We need to purchase groceries for the meals, which come out to about $100 per trip to the Ronald McDonald House (10-15 meals, 5 trips)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 290,
+        "submission_id": 89605097,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

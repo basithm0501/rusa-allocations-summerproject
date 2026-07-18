@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1373",
+    "name": "Health Occupations Students of America",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purposes of this organization are:To unite in a common bond without regard to race, creed, or national origin students enrolled in Health Science Education class or classes.To develop leadership that is competent and self-reliant.To strengthen the respect for education in health-related careers in order to contribute to occupational competence.To establish an understanding of current healthcare issues and an awareness of environmental concerns.To encourage mental and physical health through participation in beneficial social activities.To improve scholarship and develop skills that will enable young men and women to participate effectively in health science education.To promote the exposure and discovery of the multitude of career paths in the healthcare field.To create school loyalty and help preserve the principles of democracy.",
+    "contact_name": "Hassan Syed",
+    "contact_position": "Treasurer",
+    "contact_email": "hs1233@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    311
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Booking rooms with projector and speakers at Rutgers Student Centers for general meetings and general events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Providing food for E-Board recruitment, as well as for general events to support programs run."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 311,
+        "submission_id": 89624361,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

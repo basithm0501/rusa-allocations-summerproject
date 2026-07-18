@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1491",
+    "name": "Women in Business",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Women in Business is a student-led organization dedicated to providing women the opportunities, education, and skills necessary to succeed in a business environment. Founded in 2013 in affiliation with the Rutgers Business School, our mission is to empower women to understand and reach their highest potential while inspiring them to uplift and empower the lives of others.",
+    "contact_name": "Vidhi Parekh",
+    "contact_position": "Treasurer",
+    "contact_email": "vp637@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    113
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1443.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 270.0,
+          "description": "We request $150 for Mailchimp which is our primary contact to our members. Due to the size of our organization and number of people on our mailing list, we need a paid subscription for the service. We generally send out 3 emails per week (Monday, Tuesday, and Thursday) but more when promoting are larger events like our annual Gala. We are requesting $120 to cover a Canva Pro subscription for the year. Canva is the primary design tool we use to create all promotional materials, including flyers for general meetings, events, the annual charity gala, and our annual conference. It is also used to design and schedule Instagram content, which helps increase member engagement and event attendance. The cost is $120 for a yearly subscription or $15/month for 8 months during the school year, totaling the same amount."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 823.0,
+          "description": "Our 2 general meetings are Peer to Peer: The Inside Scoop With WIB and Map your Major. We plan to cater food which I have provided cost breakdowns in the additional excel sheet I submitted but also below in case you need.Peer to Peer: We plan to cater food for this event consisting of a selection of hot and cold items to accommodate approximately 60 attendees. The order includes 4 trays of mac & cheese ($26.99 each), 1 Greek salad ($61.69), 2 trays of hot assorted sandwiches ($69.99 each), and 4 orders of cookies ($22.49 each), bringing the subtotal to $399.59. In addition, we have included an estimated delivery fee of $25 and sales tax of $34.26, resulting in a final total of $458.85.Map your Major: We plan to cater food for this event from Gerlanda’s to accommodate approximately 70 attendees. The order includes 1 cheese platter ($37.50), 7 cheese pizzas ($18.25 each), 4 pepperoni pizzas ($21.25 each), and 1 dessert platter ($75.00), bringing the subtotal to $325.25. In addition, we have included an estimated delivery/service fee of $22.90 and sales tax of $16.00, resulting in a final total of $364.15. This catering setup provides a variety of options for attendees and supports strong engagement and participation at the event."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 350.0,
+          "description": "We are requesting $350 for promotional giveaways, including WIB-branded t-shirts and pens, to be distributed freely to students at club events and tabling opportunities such as involvement fairs. These items will be available to any student interested in learning more about WIB and are intended to increase visibility, encourage engagement, and support membership growth. Providing branded materials helps establish a consistent presence on campus and allows students to stay connected with the organization beyond individual events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 113,
+        "submission_id": 88670119,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Annual Charity Gala",
+      "total_requested": 9100.0,
+      "details": {
+        "description": "This is WIB’s annual charity gala, our largest and most impactful event of the semester. In previous years, this event has been held at the Zimmerli Art Museum with catering from Twin Oaks. The event typically includes a musical performance by a Rutgers performing arts group, a speech on behalf of WIB, and a guest speaker representing the charity we are supporting. Attendees include WIB members, Rutgers students, and members of the local community, particularly those connected to the women-centered organization we are supporting. Last year, proceeds were donated to Women Aware, a local domestic violence shelter.We anticipate approximately 200 attendees, consistent with prior years. This event serves as both a professional networking opportunity and a large-scale community engagement initiative. Funding will support venue booking, catering, audio/visual services, and event supplies such as table décor, centerpieces, and printed materials.Based on prior year costs and expected increases due to inflation, we are requesting updated funding for key expenses. Catering costs through Twin Oaks were approximately $4,000 last year for attendees; given anticipated increases in food pricing and potential adjustments for attendance, we are requesting $4,500 for catering. Additionally, the Zimmerli venue booking increased in cost last year, so we are requesting $3,500 for the venue. Audio and sound services previously cost $500, and due to rising service costs, we are requesting $600. We are also requesting $500 for supplies and décor, which WIB organizes and sets up independently.This event will generate revenue through ticket sales, with pricing in compliance with RUSA guidelines ($10 for undergraduate students). Approximately 70% of proceeds will be donated to a local women-centered charity, with the remaining 30% supporting WIB’s general revenue. This event not only provides a meaningful professional and social experience for students but also allows WIB to give back to the local community in a tangible way.",
+        "dates": "12/5/2026",
+        "attendance": "200",
+        "location": "Zimmerli Art Musuem",
+        "admission_fee": "$10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 4100.0,
+          "description": "We are requesting funding for the venue and necessary equipment for our Annual Charity Gala, which we plan to host at the Zimmerli Art Museum. Last year, we requested $3,000 for the venue, and due to expected increases in pricing and inflation, we are requesting $3,500 this year to account for higher rental and setup costs.In addition, we require professional audio and sound equipment to support speeches, announcements, and performances during the event. Last year, sound services through an external vendor cost $500, and due to rising service costs, we are requesting $600 for audio equipment and setup.These costs are essential to ensure the event is executed at a professional standard, accommodating approximately 200 attendees and multiple program components throughout the evening."
+        },
+        {
+          "category": "food",
+          "amount": 4500.0,
+          "description": "We are requesting funding for catering services for the Annual Charity Gala, which we plan to source from Twin Oaks Caterers. Last year, catering for approximately 200 attendees totaled $4,079, and due to anticipated increases in food and service costs, we are requesting $4,500 this year to account for inflation and potential adjustments in pricing.Food will be served buffet-style to accommodate a large number of attendees efficiently and to ensure a professional dining experience. Based on an expected attendance of approximately 200 guests, this cost reflects an estimated per-person cost consistent with prior years’ pricing and current market rates for catering services."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "We are requesting $500 for event supplies and décor for the Annual Charity Gala, consistent with last year’s funding request. These funds will be used for items such as tablecloths, centerpieces, printed programs, and other decorative materials to enhance the overall presentation of the event.WIB is responsible for designing, organizing, and setting up all decor elements independently, which allows us to create a cohesive and professional atmosphere while keeping costs efficient. These supplies are essential to ensuring the event aligns with the formal nature of the gala and provides a high-quality experience for approximately 200 attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 113,
+        "submission_id": 88670119,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Front & Center: Women Leading Wall Street",
+      "total_requested": 773.08,
+      "details": {
+        "description": "This panel-style event will feature women working in front office finance roles on Wall Street, including investment banking, sales & trading, and equity research. Panelists ranging from analysts to senior professionals will share their recruiting journeys, day-to-day responsibilities, and advice on breaking into competitive roles. The event will begin with a moderated discussion, followed by an open Q&A and informal networking. Students will gain insight into the recruiting process, interview expectations, and how to stand out, while also hearing candid perspectives on building a career and advancing as women in finance.",
+        "dates": "10/7/2026",
+        "attendance": "90",
+        "location": "201AB",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 131.25,
+          "description": "The room will be set up in Theatre style with just chairs, so the costs for this is as follows: $131.25 for the room with Meeting Room Workshop 1 Package (Data Projector, Laptop, Screen, Sound)."
+        },
+        {
+          "category": "food",
+          "amount": 641.83,
+          "description": "We are expecting approximately 90 attendees, and we plan to cater from Panera Bread to provide sandwiches, salads, chips, cookies, and beverages.  We plan to cater food for this event consisting of a combination of hot and cold items to accommodate approximately 90 attendees. The order includes 3 trays of mac & cheese ($26.99 each), 1 Greek salad ($61.69), 5 trays of hot assorted sandwiches ($69.99 each), and 4 orders of cookies ($22.49 each), bringing the subtotal to $582.57. In addition, we have included an estimated delivery fee of $25 and sales tax of $34.26, resulting in a final total of $641.83."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 113,
+        "submission_id": 88670119,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Welcome Back with WIB + Speed Networking",
+      "total_requested": 861.76,
+      "details": {
+        "description": "This event is one we hold every semester where we introduce WIB, our mission, goals, and what to expect for the upcoming year. Additionally, we will review membership requirements, opportunities for growth and leadership, and our points system. The majority of the meeting will be a speed networking session designed to help students connect with one another. Each student will participate in quick and short rounds of peer networking and answer a set amount of questions to get to know each other.",
+        "dates": "09/16/2026",
+        "attendance": "100",
+        "past_attendance": "around 100 people",
+        "location": "LSC Room 201AB",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 131.25,
+          "description": "The room will be set up in Theatre style with just chairs, so the costs for this is as follows: $131.25 for the room with Meeting Room Workshop 1 Package (Data Projector, Laptop, Screen, Sound)."
+        },
+        {
+          "category": "food",
+          "amount": 730.51,
+          "description": "We plan to cater food for this event consisting of a variety of hot and cold items to accommodate approximately 100 attendees. The order includes 4 trays of mac & cheese ($26.99 each), 2 Greek salads ($61.69 each), 5 trays of hot assorted sandwiches ($69.99 each), and 4 orders of cookies ($22.49 each), bringing the subtotal to $671.25. In addition, we have included an estimated delivery fee of $25 and sales tax of $34.26, resulting in a final total of $730.51. This catering setup ensures a range of options for attendees and supports strong engagement and participation at the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 113,
+        "submission_id": 88670119,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Resume Revamp: Shaping Your Story for Success – September 23, 2026",
+      "total_requested": 590.1,
+      "details": {
+        "event description": "For this meeting, we will host a short presentation focused on effective resume-building strategies, followed by a review workshop. Attendees will bring a copy of their current resume and be paired with an employee or executive board member for personalized feedback and suggestions for improvement. This meeting is designed to help students strengthen their resumes ahead of internship and job application cycles, especially as many begin applying for summer opportunities. By offering one-on-one support from experienced peers, we aim to create a low-pressure, collaborative environment where students can leave with actionable insights. We anticipate approximately 60 students in attendance.",
+        "location": "LSC Room 201AB",
+        "admission fee": "0",
+        "attendance": "60"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 131.25,
+          "description": "The room will be set up in Theatre style with just chairs, so the costs for this is as follows: $131.25 for the room with Meeting Room Workshop 1 Package (Data Projector, Laptop, Screen, Sound)."
+        },
+        {
+          "category": "Food",
+          "amount": 458.85,
+          "description": "We plan to cater food for this event consisting of a selection of hot and cold items to accommodate approximately 60 attendees. The order includes 4 trays of mac & cheese ($26.99 each), 1 Greek salad ($61.69), 2 trays of hot assorted sandwiches ($69.99 each), and 4 orders of cookies ($22.49 each), bringing the subtotal to $399.59. In addition, we have included an estimated delivery fee of $25 and sales tax of $34.26, resulting in a final total of $458.85. This catering setup provides a variety of options for attendees and supports strong engagement and participation at the event."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 113,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Brand Battle: Marketing Moves – November 18, 2026",
+      "total_requested": 495.4,
+      "details": {
+        "event description": "Students will have the opportunity to develop and pitch innovative marketing ideas for real or hypothetical companies, working in teams to craft compelling campaigns that showcase creativity, strategy, and persuasion. This hands-on event will provide participants with guidance, feedback, and mentorship from peers, faculty, and industry professionals. In collaboration with RAMS, attendees will not only sharpen their marketing and presentation skills but also gain experience in team collaboration, brand storytelling, and real-world campaign strategy. The event will conclude with teams presenting their pitches to a panel of judges, with the chance to win recognition, prizes, and valuable networking opportunities.",
+        "location": "LSC Room 201AB",
+        "admission fee": "0",
+        "attendance": "70"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 131.25,
+          "description": "$131.25 for the room with Meeting Room Workshop 1 Package (Data Projector, Laptop, Screen, Sound), setup roundtable style if possible"
+        },
+        {
+          "category": "Food",
+          "amount": 364.15,
+          "description": "We plan to cater food for this event from Gerlanda’s to accommodate approximately 70 attendees. The order includes 1 cheese platter ($37.50), 7 cheese pizzas ($18.25 each), 4 pepperoni pizzas ($21.25 each), and 1 dessert platter ($75.00), bringing the subtotal to $325.25. In addition, we have included an estimated delivery/service fee of $22.90 and sales tax of $16.00, resulting in a final total of $364.15. This catering setup provides a variety of options for attendees and supports strong engagement and participation at the event."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 113,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Map Your Major – November 4, 2026",
+      "total_requested": 495.4,
+      "details": {
+        "event description": "Students will have the chance to explore every major at Rutgers Business School with guidance from the people who know them best: a current student and a faculty member from each program. Attendees will hear firsthand experiences, ask questions, and gain valuable insight into coursework, career paths, and opportunities associated with each major. This event is designed to help students make informed decisions about their academic direction and confidently choose the major that aligns with their interests and long-term goals.",
+        "location": "LSC Room 201AB",
+        "admission fee": 0,
+        "attendance": "70 people"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 131.25,
+          "description": "$131.25 for the room with Meeting Room Workshop 1 Package (Data Projector, Laptop, Screen, Sound), setup roundtable style if possible"
+        },
+        {
+          "category": "Food",
+          "amount": 364.15,
+          "description": "We plan to cater food for this event from Gerlanda’s to accommodate approximately 70 attendees. The order includes 1 cheese platter ($37.50), 7 cheese pizzas ($18.25 each), 4 pepperoni pizzas ($21.25 each), and 1 dessert platter ($75.00), bringing the subtotal to $325.25. In addition, we have included an estimated delivery/service fee of $22.90 and sales tax of $16.00, resulting in a final total of $364.15. This catering setup provides a variety of options for attendees and supports strong engagement and participation at the event."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 113,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Peer to Peer: The Inside Scoop With WIB – December 2, 2026",
+      "total_requested": 590.1,
+      "details": {
+        "event description": "This roundtable-style event will focus on fostering community and peer-to-peer support within the club through informal mentorship conversations. Each table will be led by at least one club member, guiding discussions on a variety of Rutgers-related topics including recommended SAS courses, professors students have found helpful, tips for succeeding in challenging classes, and platforms to use when searching for internships. Other topics will include how to become a TA, the benefits of campus involvement, interview preparation, exploring different career paths, making the most of career fairs, fitting study abroad into demanding majors, navigating burnout, managing double majors and minors, finding research or on-campus job opportunities, applying to selective programs like Road to Wall Street, and building relationships with professors for future recommendations. The event is designed to create a space where students can share practical advice, learn from one another’s experiences, and build connections within the club.",
+        "location": "LSC Room 201AB",
+        "admission fee": 0,
+        "attendance": "60 people"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 131.25,
+          "description": "LSC Room 201AB booking, setup roundtable style"
+        },
+        {
+          "category": "Food",
+          "amount": 458.85,
+          "description": "We plan to cater food for this event consisting of a selection of hot and cold items to accommodate approximately 60 attendees. The order includes 4 trays of mac & cheese ($26.99 each), 1 Greek salad ($61.69), 2 trays of hot assorted sandwiches ($69.99 each), and 4 orders of cookies ($22.49 each), bringing the subtotal to $399.59. In addition, we have included an estimated delivery fee of $25 and sales tax of $34.26, resulting in a final total of $458.85."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 113,
+        "request_slot": "STANDALONE 4"
+      },
+      "sequence": 8
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Vision Boards: Crafting Your Next Chapter – October 21, 2026",
+      "total_requested": 3037.05,
+      "details": {
+        "event description": "This interactive event invites students to reflect on their goals and intentionally design what comes next. Using magazines, paper, and creative materials, participants will build vision boards that represent their future careers, personal growth, and lifestyle aspirations. The session will begin with a short presentation on setting clear, realistic goals and turning ideas into action, followed by guided time to create their vision boards. Students will leave with a visual roadmap of their next chapter, along with a stronger sense of direction and motivation as they move forward.",
+        "location": "LSC 201AB",
+        "admission fee": 0,
+        "attendance": "70 people"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 131.25,
+          "description": "$131.25 for the room with Meeting Room Workshop 1 Package (Data Projector, Laptop, Screen, Sound), setup roundtable style"
+        },
+        {
+          "category": "Food",
+          "amount": 584.8,
+          "description": "We plan to cater food for this event from Panera to accommodate approximately 70 attendees. The order includes 7 trays of mac & cheese ($26.99 each), 1 Greek salad ($61.69), 2 trays of hot assorted sandwiches ($69.99 each), and 6 orders of cookies ($22.49 each), bringing the subtotal to $525.54. In addition, we have included an estimated delivery fee of $25 and sales tax of $34.26, resulting in a final total of $584.80."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 150.0,
+          "description": "We are requesting $150 for vision board supplies, which will be used for our Vision Boards event. These supplies include poster boards (6 packs of 18-count boards at approximately $8 each), magazines for inspiration (2 for approximately $16), and additional materials such as glue sticks, scissors, tape, and markers. These items are essential for allowing participants to fully engage in the activity and create personalized vision boards. Providing these supplies ensures that all attendees can participate regardless of prior materials and supports a hands-on, interactive experience."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 113,
+        "request_slot": "STANDALONE 5"
+      },
+      "sequence": 9
+    }
+  ]
+}

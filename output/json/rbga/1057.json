@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1057",
+    "name": "Association of Marketing and Strategy",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "The Rutgers Association of Marketing & Strategy is a student-run club that runs events and activities dedicated to students pursuing careers in marketing. Our goal is to provide opportunities to learn from, gain exposure to, and interact with marketing and strategy professionals from diverse industry segments. RAMS also serves as an information and networking resource for business professionals, undergraduate students, alumni, and faculty. We focus on building the marketing skills and knowledge of members to position them as competitive candidates in the modern workplace.",
+    "contact_name": "Eshika Shrivastava",
+    "contact_position": "Treasurer",
+    "contact_email": "es1200@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    174
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1557.99,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "This money will be used for the cleanup fee that we get charged for when having an event in RBS. We plan to have 8 events next semester, and the maximum we get charged per event is $150. $150x 8 is $1200."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 50.0,
+          "description": "For our first General Interest meeting, we require funding for prepackaged snacks, such as a box of chips, which is approximately $20, and 2 cases of soda (30 soda cans) for $30. The total for these two items would be $50. Our first introductory event is designed to immerse new and prospective members into RAMS by outlining what the club offers, what meetings involve, and how students can actively get involved. Beyond a general overview, the event will focus heavily on networking fundamentals and personal branding, giving students practical tools they can immediately apply in professional settings. Members will participate in interactive networking activities, including practicing their elevator pitch, learning how to confidently introduce themselves, and understanding how to communicate their value clearly and compellingly. The session will emphasize that in today’s competitive landscape, marketing yourself is just as important as marketing a product. The requested budget will be used for light refreshments, creating a welcoming environment that encourages participation and supports a strong start to the semester."
+        },
+        {
+          "category": "software_website",
+          "amount": 307.99,
+          "description": "We require funding for a Google One plan, which is 19.99 per year. Additionally, we require a WIX subscription, which costs $36 per month for 4 months, totaling $144. Lastly, we require a Canva subscription, which is $144 for a yearly subscription. The total costs for all of these subscriptions is $307.99."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 174,
+        "submission_id": 89083091,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Entertainment Marketing and Public Relations",
+      "total_requested": 930.0,
+      "details": {
+        "description": "This event is career-oriented, exposing students to another avenue they can pursue with a marketing degree. Focusing on how marketing overlaps with communications and public relations, we will discuss what an entertainment marketer does, how to get into the industry, and also discuss modern examples of entertainment marketing. Additionally, we will discuss how marketing strategies have adapted to contemporary society (e.g., increased streaming services, social media, etc.). We plan to have a guest speaker currently working in the entertainment industry.",
+        "dates": "11/19",
+        "attendance": "40",
+        "location": "Rutgers Business School",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "This cost is for room cleanup for events held in the Rutgers Business School Building."
+        },
+        {
+          "category": "food",
+          "amount": 780.0,
+          "description": "We plan to get the Deli Sandwich Plater from Gerlandas which is priced $19/person x 40 people= $760. For refreshments we would like to get Drinks + Soda  which will be $20. The total cost for this event will be $780."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 174,
+        "submission_id": 89083091,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Small Business Marketing",
+      "total_requested": 440.0,
+      "details": {
+        "description": "Our guest speaker will discuss the creation of their business and how to sustainably grow a company with various marketing channels. In addition, they could discuss how marketing for a small business differs from working for a large multinational conglomerate. The goal here is to educate members, and hopefully, we can collaborate with the entrepreneurial society and connect it to starting your own business and marketing small businesses. This event is more focused on education, with the speaker discussing the benefits and challenges of starting and running a small business, as well as how to best market your business to maximize its growth.",
+        "dates": "10/22",
+        "attendance": "50",
+        "location": "Rutgers Business School",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "This cost is for room cleanup for events held in the Rutgers Business School Building."
+        },
+        {
+          "category": "food",
+          "amount": 290.0,
+          "description": "We plan to get 3 large finger sandwich platters. The cost breakdown for this is 3 x $90= $270. We would also like to get drinks for $20. The total cost for food and beverage for this event us $290."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 174,
+        "submission_id": 89083091,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Social Media/Digital Marketing Case Competition",
+      "total_requested": 400.0,
+      "details": {
+        "description": "For our digital marketing case competition, groups will either create a reel advertising a product/brand or create a content calendar that garners the most engagement. The goal is career development and hands-on experience. Participants will be tasked with creating storyboards or a plan for a social media campaign for a new product rollout. We will also discuss how metrics would be tracked and the KPIs to consider. Judges will be digital marketing professors or professionals. At the end of this event, students will have experience creating new and exciting social media campaigns to connect with consumers and boost brand engagement.",
+        "dates": "10/8",
+        "attendance": "50",
+        "past_attendance": "50",
+        "location": "Rutgers Business School",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "This is the cleanup cost for events in RBS."
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "We plan to get pizza from Gerlandas. Since our expected attendance is 40 people, we plan to get 80 slices. Each pie has 8 slices, so we would need to get 20 pies. Each pie costs approximately $23, so the total cost for pizza would be $230. In addition we plan to get drinks and soda for $20. The total food and beverage cost will be $250."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 174,
+        "submission_id": 89083091,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers Sports Management Collab",
+      "total_requested": 400.0,
+      "details": {
+        "event description": "This event will introduce students to the dynamic world of sports marketing, with a focus on college athletics and brand building. Featuring guest speaker Kelli Zinn, students will gain firsthand insight into how athletic programs strategically market themselves to build strong fan bases, enhance school spirit, and drive engagement. Through real examples from Rutgers Athletics and beyond, the event will explore how branding, storytelling, and fan experience play a critical role in the success of college sports programs. Students will then have a chance to ask questions about entering the field of sports marketing allowing for advice to advance their professional growth and network.",
+        "location": "Rutgers Business School",
+        "admission fee": "0",
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 150.0,
+          "description": "clean up free for events held in RBS."
+        },
+        {
+          "category": "Food",
+          "amount": 250.0,
+          "description": "We plan to get pizza from gerlandas. Based on previous attendance, we want to get 80 slices and each pie has 8 slices so this would be 10 pies. Each pie cost $23 so the total cost for this would be $230. We also want to get drinks and soda which is $20. The total cost for food will be $250."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 174,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fashion Marketing",
+      "total_requested": 260.0,
+      "details": {
+        "event description": "This event centers on the fashion industry and how it markets new product lines, fashion shows/weeks, as well as how fashion trends influence our culture, and vice versa. We would also take a look at popular examples of fashion marketing. A potential activity we could do is have students break into groups and be tasked with marketing either an upcoming fashion week or a seasonal line. Students would brainstorm how to best market a physical event or a potential new product drop. The goal of this meeting would be to educate students about the career in fashion marketing, engage with them, and give them an activity they hopefully enjoy. In addition, it would be great if FORM is able to collaborate with us, and they can also talk about what they do as an exclusively fashion-oriented marketing club.",
+        "location": "Rutgers Business School",
+        "admission fee": "0",
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 150.0,
+          "description": "clean up free for events held in RBS."
+        },
+        {
+          "category": "Food",
+          "amount": 110.0,
+          "description": "We plan to get finger food from gerlandas. Based on previous attendance, a cookie tray which is priced at $75. We also want to get drinks for $20. Additionally, there is a catering fee that is $15. the total cost for food would be $110."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 174,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "standalone event",
+      "name": "B2B Marketing",
+      "total_requested": 400.0,
+      "details": {
+        "event description": "This event introduces students to business-to-business (B2B) marketing within the financial industry, highlighting how marketing extends far beyond traditional consumer-focused roles. Through discussions led by a finance club or industry speaker, students will explore how banks, financial institutions, and software providers market their services to other businesses, not just individual consumers. We will present real-life examples of how businesses market to each other.  The goal of this event is to educate students and give them insight into a career field they may not have been previously familiar with. The intersection between marketing and finance is not discussed enough, and this will give students the chance to see a more analytical approach to marketing and how marketing to consumers varies from marketing to other businesses.",
+        "location": "Rutgers Business School",
+        "admission fee": 0,
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 150.0,
+          "description": "clean up free for events held in RBS."
+        },
+        {
+          "category": "Food",
+          "amount": 250.0,
+          "description": "We plan to get pizza from gerlandas. Based on previous attendance, we want to get 80 slices and each pie has 8 slices so this would be 10 pies. Each pie cost $23 so the total cost for this would be $230. We also want to get drinks and soda which is $20. The total cost for food will be $250."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 174,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rams Wrapped",
+      "total_requested": 400.0,
+      "details": {
+        "event description": "This event will serve as an interactive, end of year recap of RAMS’ most impactful events, initiatives, and member experiences presented in a personalized, data-driven format similar to Spotify Wrapped. Members will see their “year in marketing,” including events attended, skills developed, and moments that defined their growth. The event will explore how leading brands use end of year wrap ups to strengthen consumer relationships, increase engagement, and reinforce brand loyalty including examples like Spotify, Duolingo, Apple Replay. This event will reinforce key marketing skills needed in their career and understand the importance of understanding the consumer and audience when strategizing campaigns, preparing for their career or internship goals.",
+        "location": "Rutgers Business School",
+        "admission fee": 0,
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 150.0,
+          "description": "clean up free for events held in RBS."
+        },
+        {
+          "category": "Food",
+          "amount": 250.0,
+          "description": "We plan to get pizza from gerlandas. Based on previous attendance, we want to get 80 slices and each pie has 8 slices so this would be 10 pies. Each pie cost $23 so the total cost for this would be $230. We also want to get drinks and soda which is $20. The total cost for food will be $250."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 174,
+        "request_slot": "STANDALONE 4"
+      },
+      "sequence": 8
+    }
+  ]
+}

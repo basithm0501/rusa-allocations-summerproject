@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1875",
+    "name": "Jewish Allies and Queers",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Jewish Allies and Queers is an organization aimed towards creating an affirming environment for LGBTQ+ Jews and their allies through discussion based and event based meetings. We discuss navigating the world as an LGBTQ+ Jew and actively work towards further visibility and validation of our inter-sectional identities. Visit our instagram (@rutgersJAQs) to see more information about events and more!",
+    "contact_name": "Mya Baitz",
+    "contact_position": "President",
+    "contact_email": "mb2137@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    134
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Tablecloths for crafting events, banners for service events"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Paper/plastic goods for food at all of our events, bags/containers to store extra supplies and transport creations from service events to service destination"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1200.0,
+          "description": "We attempt to provide dinner and snacks at every one of our meetings, which can average to about $100 per meeting (ex: sushi, pizza, chinese takeout, cookies, doughnuts, soft drinks)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 134,
+        "submission_id": 88869113,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Speaker Event",
+      "total_requested": 550.0,
+      "details": {
+        "description": "We would like to either bring in or do a zoom session with queer advocate Robyn Ochs, editor of Bi Women Quarterly. She offers sessions/courses that discuss academic research and experience in LGBTQ+ history, politics, and advocacy, as well as current issues of contention (ex: biphobia/erasure, binary of labels, understanding new identity letters).",
+        "dates": "October 28, 2026",
+        "attendance": "20",
+        "location": "Pavlovsky Student Office, Rutgers Hillel, 70 College Avenue",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 5.0,
+          "description": "Tablecloth for food/drink"
+        },
+        {
+          "category": "food",
+          "amount": 130.0,
+          "description": "Sushi Dinner"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 15.0,
+          "description": "Paper/plastic goods for food and drink, as well as printing necessary source sheets"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 400.0,
+          "description": "This will be for the speaker alone, Robyn Ochs"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 134,
+        "submission_id": 88869113,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

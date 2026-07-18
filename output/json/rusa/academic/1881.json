@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1881",
+    "name": "Rutgers University Moot Court Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The establishment of a Moot Court organization at face value would provide students from all different backgrounds the opportunity to explore Constitutional Law and appellate advocacy. Students would attain so much more than understanding the legal system in the United States. In fact, students would learn the ability to advance their analytical, research, public speaking and writing skills.  This organization would not only improve their skills, which are applicable in any field, but also foster a community of driven and passionate individuals from all different backgrounds. What will make this organization inherently different from any other organization on campus is for the simple fact we are not looking for one particular candidate. We do not just want students interested in pursuing a career in law or politics. We want to recruit students from different areas of study such as the School of Engineering and the School of Arts and Sciences. In this organization there would be a strong concentration on oral advocacy skills and it would require participants to use legal principles and constitutional knowledge to develop sound arguments. In this unique format, will we help foster increased civic awareness. In America's political discourse today it is incumbent on universities and institutions of higher learning to develop students who will take a more active role in our governmental and legal communities to effect positive change. Yet, the most important thing to note is that the core of this organization is to empower others, to help them realize they have a voice and that they can learn how to use it effectively to speak for themselves and others.",
+    "contact_name": "Isabella Vallejo",
+    "contact_position": "Treasurer",
+    "contact_email": "vallejoisabellaa@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    439
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1025.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 450.0,
+          "description": "Funding is requested to cover the cost of reserving a meeting space for general body meetings, specifically in the College Avenue Student Center. This amount also accounts for associated room setup and electricity/equipment costs needed to run meetings effectively."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 75.0,
+          "description": "General office supplies for semesterly organization upkeep, including paper, folders, pens, markers, and sign-in materials used for weekly meetings and administrative needs."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Light refreshments for general body meetings to support attendance and engagement during regular organizational meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "Small branded promotional items, such as pens or stickers, distributed freely to students interested in Rutgers Moot Court during outreach and general meetings."
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "Website hosting, domain renewal, or organization account costs used to maintain Rutgers Moot Court’s online presence and communication."
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "Copies of informational materials, meeting handouts, and organizational documents distributed during meetings."
+        },
+        {
+          "category": "other",
+          "amount": 50.0,
+          "description": "Storage and miscellaneous semesterly upkeep costs directly related to maintaining organizational materials."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 439,
+        "submission_id": 89859678,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "LSAT Nights",
+      "total_requested": 910.0,
+      "details": {
+        "description": "LSAT Nights is a series designed to help Rutgers Moot Court members and other interested students become more familiar with the Law School Admission Test and the law school preparation process. Through guided sessions, participants will learn about the structure of the LSAT, practice core skills such as logical reasoning and reading comprehension, and gain exposure to strategies that support law school readiness. This series aligns with the mission of Rutgers Moot Court by promoting legal education, critical thinking, and professional development for students interested in the legal field.",
+        "installments": 4,
+        "dates": "09/23/2026 10/07/2026 10/21/2026 11/04/2026",
+        "attendance": "60-80",
+        "past_attendance": "This program is expected to draw consistent attendance from Rutgers Moot Court members and other pre-law students, with an estimated 15–25 attendees per session.",
+        "location": "09/23/2026 – College Avenue Student Center 10/07/2026 – Academic Building 10/21/2026 – College Avenue Student Center 11/04/2026 – Academic Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Funding is requested to support room reservation and related equipment/setup costs for hosting the LSAT Nights series in campus meeting spaces."
+        },
+        {
+          "category": "food",
+          "amount": 240.0,
+          "description": "Funding is requested to provide light refreshments during each installment of the series in order to support attendance and engagement during evening educational programs."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Funding is requested for printed practice materials, handouts, worksheets, sign-in sheets, and other educational supplies needed for participants during the LSAT Nights series."
+        },
+        {
+          "category": "other",
+          "amount": 50.0,
+          "description": "Funding is requested for additional program support materials, including folders, pens, and other small items necessary to facilitate the series."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 439,
+        "submission_id": 89859678,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Law School Visits",
+      "total_requested": 990.0,
+      "details": {
+        "installments": "Yes, 2 Installments.",
+        "location": "Rutgers Law School Newark and Seton Hall Law School",
+        "description": "These trips support Rutgers Moot Court’s mission of preparing students for legal advocacy, professional development, and future careers in law. By visiting law schools and legal institutions, members gain firsthand exposure to legal education, courtroom environments, and professional pathways within the legal field. These experiences help students better understand the transition from undergraduate study to law school while strengthening their interest in public speaking, argumentation, and the legal profession.",
+        "attendance": "12 members",
+        "dates": "09/25/2026 10/16/2026 11/13/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 750.0,
+          "description": "Funding is requested to cover round-trip transportation expenses for members attending off-campus trips, including van rental, train fare, gas, tolls, and parking costs associated with travel to law schools and legal institutions."
+        },
+        {
+          "category": "food",
+          "amount": 240.0,
+          "description": "Funding is requested to provide light meals or refreshments for students during travel days, especially for trips that require members to be off campus for extended periods of time."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 439,
+        "submission_id": 89859678,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "AMCA Competitions",
+      "total_requested": 1900.0,
+      "details": {
+        "installments": "Yes, Series Trip. 3-6 installments.",
+        "location": "Various competition sites in the Tri-State Area, depending on AMCA competition placement and scheduling.",
+        "description": "The AMCA Competitions are directly relevant to Rutgers Moot Court’s mission of developing students’ advocacy, critical thinking, public speaking, and legal reasoning skills through competitive academic experiences. Participation in these competitions allows members to apply courtroom procedure, argumentation, and case analysis in a real competitive setting while representing Rutgers University. These trips also help members build professionalism, teamwork, and confidence in legal and advocacy-based environments.",
+        "attendance": "6 members",
+        "dates": "09/27/2026 10/18/2026 11/08/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 900.0,
+          "description": "Funding is requested to cover round-trip transportation costs for team members traveling to AMCA competitions, including vehicle rental, gas, tolls, and/or train fare for multiple competition dates throughout the semester."
+        },
+        {
+          "category": "parking",
+          "amount": 150.0,
+          "description": "Funding is requested to cover parking costs associated with transportation to and from off-campus competition sites for each installment in the series."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Funding is requested to provide meals for student competitors during travel days and competition participation, as these events often require members to be off campus for extended periods of time."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 500.0,
+          "description": "Funding is requested to cover competition registration and entry fees required for Rutgers Moot Court members to participate in AMCA events throughout the semester."
+        },
+        {
+          "category": "other",
+          "amount": 60.0,
+          "description": "Funding is requested for additional trip-related costs such as printing competition materials, itinerary copies, and other necessary travel-related supplies."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 439,
+        "submission_id": 89859678,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

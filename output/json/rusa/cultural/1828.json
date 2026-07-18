@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1828",
+    "name": "Nepali Student Association Club (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of this organization is to celebrate, preserve, and promote Nepali culture within the Rutgers community by creating an inclusive space for students to connect, learn, and engage. Through cultural events, educational initiatives, and community outreach, we aim to highlight Nepal’s rich traditions, values, and heritage while fostering a sense of belonging and unity among students of all backgrounds. Additionally, we strive to empower members through leadership opportunities, collaboration, and meaningful contributions to both campus life and the broader community.",
+    "contact_name": "Spreha Pradhanang",
+    "contact_position": "Vice President",
+    "contact_email": "rutgersnsa@gmail.com",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    278
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 390.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 75.0,
+          "description": "Reservation of meeting spaces for recurring general body meetings throughout the semester, including any associated setup costs such as basic audio/visual equipment (e.g., projector or speakers) needed to support presentations and member engagement."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 25.0,
+          "description": "General supplies used for the ongoing operation of the organization, including paper, markers, folders, and materials needed for planning meetings, member engagement, and administrative tasks throughout the semester."
+        },
+        {
+          "category": "advertising",
+          "amount": 15.0,
+          "description": "Printing flyers and promoting the event through social media platforms such as Instagram and Facebook to increase awareness, encourage attendance, and engage new and returning members."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "Purchase of ingredients and/or catering for chaat pate and light refreshments to provide attendees with a cultural food experience. Food will be distributed to all participants to encourage engagement, introduce Nepali cuisine, and enhance the overall event experience."
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "No software or website-related expenses are requested for this event, as it does not require any paid platforms or hosting services."
+        },
+        {
+          "category": "duplications",
+          "amount": 25.0,
+          "description": "Printing copies of event materials such as sign-in sheets and informational handouts about the organization and upcoming events to distribute to attendees."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "No phone-related expenses are requested for this event."
+        },
+        {
+          "category": "other",
+          "amount": 30.0,
+          "description": "Miscellaneous logistical costs related to event setup and execution, such as minor materials or storage needed to organize supplies for the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 278,
+        "submission_id": 89582350,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Dashain & Tihar Cultural Education and Engagement Program",
+      "total_requested": 850.0,
+      "details": {
+        "description": "The Dashain & Tihar Cultural Education and Engagement Program aims to introduce and educate the Rutgers community about two of the most significant Nepali festivals through interactive cultural programming. The event will feature traditional music, performances, and educational elements that highlight the history, values, and customs associated with Dashain and Tihar.The goal of this program is to promote cultural awareness, foster inclusivity, and create a space for students of all backgrounds to engage with and learn about Nepali traditions.",
+        "dates": "October 23, 2026",
+        "attendance": "40-60",
+        "location": "College Avenue Student Center – Multipurpose Room",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Reservation of a large event space at the College Avenue Student Center, including audio/visual equipment such as microphones and speakers, and setup required for cultural performances and presentations."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "No cost of advertising all will be done through NSA instagram"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Culturally relevant food and beverages provided to attendees as a key component of the program, allowing participants to experience traditional Nepali cuisine while engaging in cultural learning."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Decorations and materials used to create an immersive cultural environment, as well as printed informational materials and programs explaining the significance of Dashain and Tihar."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 150.0,
+          "description": "Student-led or local cultural performers providing traditional Nepali music and dance performances to enhance the educational and cultural experience of the program."
+        },
+        {
+          "category": "other",
+          "amount": 50.0,
+          "description": "Miscellaneous logistical costs related to event coordination and setup."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 278,
+        "submission_id": 89582350,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Nepali New Year Cultural Education and Community Engagement Program",
+      "total_requested": 300.0,
+      "details": {
+        "description": "The Nepali New Year Cultural Education and Community Engagement Program aims to introduce the Rutgers community to the cultural significance of the Nepali New Year through interactive programming, performances, and educational elements.The program will highlight traditions, music, and cultural practices associated with the Nepali New Year while creating opportunities for students to engage, learn, and connect. The goal is to promote cultural awareness, foster inclusivity, and strengthen community engagement through an immersive and educational cultural experience.",
+        "dates": "April 16, 2027",
+        "attendance": "80–120",
+        "past_attendance": "80",
+        "location": "College Avenue Student Center – Multipurpose Room",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Reservation of a large event space, including audio/visual equipment such as microphones and speakers to support performances and presentations."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "no advertising cost, will be posting on NSA Instagram."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "Culturally relevant food and beverages provided to attendees to enhance the educational experience and introduce participants to traditional Nepali cuisine."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Decorations and materials used to create a culturally immersive environment, along with printed informational materials about Nepali New Year traditions."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 278,
+        "submission_id": 89582350,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Community Soccer Engagement and Fundraising Program",
+      "total_requested": 756.0,
+      "details": {
+        "event description": "The Community Soccer Engagement and Fundraising Program aims to bring students together through recreational sports while promoting teamwork, physical activity, and community engagement. The event will consist of organized soccer matches where participants can engage in friendly competition while learning about the organization and its initiatives.This program seeks to foster community connections, encourage student involvement, and provide an inclusive environment for engagement through sports-based programming.",
+        "location": "Busch Campus Recreation Field",
+        "admission fee": "Non-Rutgers Guests: $10",
+        "attendance": "80-100"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 531.0,
+          "description": "Reservation of outdoor recreational space and equipment setup, including field usage and any necessary equipment such as goals or sound equipment for coordination."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0
+        },
+        {
+          "category": "Other",
+          "amount": 0.0,
+          "description": "coordination and setup."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 278,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Nepali Culinary Workshop: Momo Making and Cultural Experience",
+      "total_requested": 400.0,
+      "details": {
+        "location": "College Avenue Student Center – Meeting Room",
+        "attendance": "18-20"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 50.0,
+          "description": "Reservation of a meeting space and any necessary setup, including tables and basic equipment for organizing the workshop."
+        },
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "Purchase of ingredients required for momo preparation, including dough, fillings, and cooking materials, distributed to participants as part of the"
+        },
+        {
+          "category": "Food",
+          "amount": 350.0,
+          "description": "educational experience."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 278,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Welcome night with Chaat Pate",
+      "total_requested": 270.0,
+      "details": {
+        "event description": "The Nepali Culture Introduction and Community Engagement Program is designed to welcome new and returning members while introducing the Rutgers community to elements of Nepali culture. The program will include an educational overview of the organization, interactive activities, and opportunities for participants to learn about Nepali traditions through culturally relevant experiences.The goal of this program is to foster early engagement, build a sense of community, and create an inclusive environment where students of all backgrounds can connect and learn",
+        "location": "College Avenue Student Center – Meeting Room",
+        "attendance": "18-20"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 50.0,
+          "description": "Reservation of a meeting space and any necessary setup, including tables and basic equipment for organizing the workshop."
+        },
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "Culturally relevant refreshments (such as chaat pate) provided to introduce attendees to Nepali cuisine and enhance the cultural learning"
+        },
+        {
+          "category": "Food",
+          "amount": 180.0,
+          "description": "experience. Materials such as sign-in sheets, informational handouts, and basic supplies used for engagement"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 40.0,
+          "description": "activities."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 278,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 6
+    }
+  ]
+}

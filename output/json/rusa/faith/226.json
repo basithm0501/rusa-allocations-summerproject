@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "226",
+    "name": "Catholic Students (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Catholic is a student organization that aims to support students in living out and exploring their Catholic faith while at Rutgers. In partnership with the Roman Catholic Diocese of Metuchen, it brings together students, faculty, and staff to grow spiritually, serve others, and build genuine community. Through regular events like faith discussions, retreats, shared meals, and service opportunities, like outreach events and service trips, the group creates space for both personal growth and meaningful connection. Overall, Rutgers Catholic exists to complement student life by offering a welcoming community centered on faith, friendship, and service to others.",
+    "contact_name": "Sophie Hardy",
+    "contact_position": "Treasurer",
+    "contact_email": "sjh235@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    53
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "Basically, for equipment and setup costs associated with hosting large weekly meetings for 60–100 students. We need better audio equipment (microphones and speakers) to ensure audibility in larger rooms, a projector and screen usage for presentations and discussion materials, and room setup materials such as tables and basic environmental enhancements to create a structured and welcoming meeting space."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 800.0,
+          "description": "Shared educational materials used during weekly meetings, including Bibles, catechisms, and other faith-based texts that support structured discussions and learning. We also need notebooks, pens, pencils, markers, poster paper, and other general office supplies."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "As of right now, we do not anticipate any advertising costs."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2500.0,
+          "description": "Food for recurring weekly programming held about three times per week. Attendance usually ranges from 50–100 students depending on the event and timing. Providing food helps keep these gatherings open and accessible, and encourages students to stay and participate, especially those coming between classes or attending multiple events in a week. Funding would support light meals and refreshments throughout the semester and help maintain a consistent, welcoming environment for a large and active student community."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "As of right now, we do not anticipate holding any promotional giveaways."
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "As of right now, we do not anticipate any software costs."
+        },
+        {
+          "category": "duplications",
+          "amount": 200.0,
+          "description": "Costs for printing or buying handouts, discussion guides, and catechetical materials used during weekly sessions."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "As of right now, we do not anticipate any phone charge costs."
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "As of right now, we do not anticipate any uniform costs."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "No other costs are anticipated at this time"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 53,
+        "submission_id": 88352611,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Student Discipleship Formation Series",
+      "total_requested": 7100.0,
+      "details": {
+        "description": "The Weekly Catholic Formation Series is the core recurring program of Rutgers Catholic, designed to form students intellectually, spiritually, and communally through structured weekly gatherings. The series integrates prayer, praise and worship, scripture study, speaker presentations, and small group discussion, alongside shared meals that foster community among students.Each week includes multiple coordinated gatherings such as formation nights, men’s and women’s nights, and a weekly student Mass with dinner prepared and shared by students. These gatherings are designed to support faith development, build community, and provide consistent opportunities for spiritual engagement.",
+        "installments": "7",
+        "dates": "Our series installments take place starting from the week of 8/23/2026-12/13/2026",
+        "attendance": "1000–2000 students total attendance across all installments (approx. 60–120 students per event for multiple weekly gatherings)",
+        "location": "Catholic Center at Rutgers (84 Somerset St) and designated campus spaces for meetings and Mass",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "Costs associated with hosting large weekly formation events, men’s and women’s nights, and student Mass programming. This includes audio equipment (microphones and speakers), projector usage for talks and formation content, and room setup materials to accommodate large groups of 60–100 students per gathering. Equipment supports consistent weekly programming across multiple events each week."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "We don't anticipate advertising costs"
+        },
+        {
+          "category": "food",
+          "amount": 3000.0,
+          "description": "Food for multiple weekly formation gatherings including formation nights, men’s and women’s nights, weekly student Mass dinners, and monthly large-scale events. Programming regularly serves 60–100 students per gathering, with food provided to encourage participation, accessibility, and community building across all weekly events"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Supplies used across weekly formation programming, including Bibles, catechisms, study resources, event materials, and basic setup items for prayer, worship, and instruments for praise & worship."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1000.0,
+          "description": "We do plan on hiring several guest speakers and instrumentalists for our events and worship services, though we do not have the names of specific individuals or groups up until we begin directly planning the specific event or liturgy."
+        },
+        {
+          "category": "other",
+          "amount": 600.0,
+          "description": "Costs associated with service programming and outreach activities, including transportation assistance, supplies for volunteer service projects, and materials needed for off-campus service initiatives conducted throughout the semester."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 53,
+        "submission_id": 88352611,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

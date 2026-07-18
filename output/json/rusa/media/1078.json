@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1078",
+    "name": "The Examiner",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Examiner, the student-run pre-health journal of Rutgers University, publishes an edition of carefully crafted articles each semester that reflects the interests of the Rutgers student body. Each issue covers a broad range of themes, including public health, healthcare disparities, developments in novel research, and more. Our articles are read and enjoyed by students of all academic backgrounds. The Examiner staff helps each new journalist hone in on their writing abilities–a crucial skill for researchers and healthcare professionals alike.",
+    "contact_name": "Prahalad Rana",
+    "contact_position": "Treasurer",
+    "contact_email": "psr67@scarletmail.rutgers.edu",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    5
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 910.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 560.0,
+          "description": "We will be needing 4 cheese pizzas per meeting next semester. Each in person meeting is every other week and the cost of thepizzas is $70+ together."
+        },
+        {
+          "category": "software_website",
+          "amount": 350.0,
+          "description": "The website we use to publish our journals is called Issuu.com and requires a monthly subscription. Additionally, we use Canva toedit our articles and this requires an annual subscription of $120."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 5,
+        "submission_id": 88259268,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "publication",
+      "name": "RU Examiner",
+      "total_requested": 400.0,
+      "details": {
+        "description": "The Examiner, the student-run pre-health journal of Rutgers University, prints an edition of carefully crafted articles each semester that reflects the interests of the student body at Rutgers. Each issue covers a broad range of themes, including public health, disparities in healthcare, developments in novel research studies, and so on. Our articles are read and enjoyed by students of all academic backgrounds. The Examiner staff helps each new journalist hone in on their writing abilities–a crucial skill for researchers and healthcare professionals alike.",
+        "publication_type": "Journal",
+        "magazine_journal_number_of_issues": 1,
+        "magazine_journal_copies_per_issue": 60,
+        "magazine_journal_pages_per_issue": 25,
+        "magazine_journal_cost_per_page": 0.26,
+        "magazine_journal_cost_per_issue": 6.5
+      },
+      "line_items": [
+        {
+          "category": "magazine_journal_printing",
+          "amount": 400.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 5,
+        "submission_id": 88259268,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "472",
+    "name": "Undergraduate Linguistics Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of Linguistics Club shall be to create an environment that encourages undergraduate Rutgers students to exploretheoretical and applied linguistics and form connections while discussing linguistic ideas together. The club shall do this byconducting events for undergraduate linguistics students, as well as undergraduates interested in linguistics to further develop theirown work, and establish outreach to linguists within and outside the Rutgers linguistics department.",
+    "contact_name": "Ezra Anthony",
+    "contact_position": "Treasurer",
+    "contact_email": "opa14@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    95
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1220.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Poster supplies for involvement fair, paper, pens and markers for meeting activities"
+        },
+        {
+          "category": "advertising",
+          "amount": 20.0,
+          "description": "Printing money to give out flyers at involvement fair"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 550.0,
+          "description": "Pizza for 5 meetings at $110 per meeting"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 600.0,
+          "description": "20-30 shirts"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 95,
+        "submission_id": 88566847,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Guest Speaker Dr. Laurel MacKenzie on Sociolinguistics",
+      "total_requested": 1050.0,
+      "details": {
+        "description": "A presentation on francophone linguistics in an investigative manner, engaging members comprehensively into professional and academic linguistic work as well as covering a general Romance linguistic influence.",
+        "dates": "10/15/2026",
+        "attendance": "100",
+        "location": "Rutgers Academic Building East",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Cost of Room Reservation"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Printing Flyers"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 500.0,
+          "description": "Dr. Laurel MacKenzie- Speaker Fee: $500"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 95,
+        "submission_id": 88566847,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "United Nations Headquarters Tour and Language Briefing",
+      "total_requested": 1982.7,
+      "details": {
+        "installments": "No",
+        "location": "United Nations Headquarters in New York City, NY",
+        "description": "On this trip to the United Nations, we will have a tour of the United Nation building and have a language related briefing. This willgive students an insight on the field of translation and how the UN navigates the diverse array of languages spoken in theirheadquarters.",
+        "attendance": "25",
+        "dates": "11/13/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 842.5,
+          "description": "$33.70 per person$24.70 per person round trip on NJ Transit train + $9 per person for subway rides"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 765.2,
+          "description": "$21/person +$25.20 booking fee + $215 for group briefing"
+        },
+        {
+          "category": "food",
+          "amount": 375.0,
+          "description": "$15/person"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 95,
+        "submission_id": 88566847,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2129",
+    "name": "Rutgers Cheese Club",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "Our purpose as the Cheese Club, is to spread the love of all things associated with cheese. We hope to educate our members to the different types of cheese and the cultures which they originate from. We also want to explore quickly expanding the options for vegan variations of cheese so that we may include the lactose intolerant community and vegans.",
+    "contact_name": "Samuel Aregood",
+    "contact_position": "President",
+    "contact_email": "sea129@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    246
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 6240.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Room Rental (50) x 8 meetings"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 250.0,
+          "description": "General Supplies: Pencils, paper, folders, napkins, plates, plastic cutlery, plastic cups"
+        },
+        {
+          "category": "advertising",
+          "amount": 400.0,
+          "description": "Stickers (100x30) printing posters (10x10)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 4000.0,
+          "description": "Gerlandas Catering (100x8), Food Architects Catering (200x8), RU Dining Catering (200x8)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1500.0,
+          "description": "Cheese Hats (30x50)"
+        },
+        {
+          "category": "software_website",
+          "amount": 320.0,
+          "description": "Website Development (300), Web Domain fees (20)"
+        },
+        {
+          "category": "other",
+          "amount": 20.0,
+          "description": "extension cords (2 x 10)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 246,
+        "submission_id": 89485256,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Cheese Bonfire",
+      "total_requested": 9236.84,
+      "details": {
+        "description": "We will be hosting our second Cheese Bonfire event. Our event last year was small, so this year we plan on going bigger and better. There will be a bonfire, live music, outdoor heaters, and seating. This will involve professional cheesemonger Michele Adams as well as catered food from food trucks, bringing students together to warm up by a bonfire with cheese.",
+        "dates": "12/4/2026",
+        "attendance": "200",
+        "location": "Diener Park",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1738.0,
+          "description": "Diener Park (4 hours x $202) Live Music ( 4 bands x $350) Rectangular Table (8 ft.) $9.00 x 10 Folding Chairs $2.00 x 20 Round Tables"
+        },
+        {
+          "category": "advertising",
+          "amount": 298.84,
+          "description": "Flyers (50 x $5) Vinyl banner ($48.84)"
+        },
+        {
+          "category": "food",
+          "amount": 6425.0,
+          "description": "RU Dining/Food Architects/Gerlandas catering (Large Cheese platters (10 x 75), pizzas (20 x $18.75) pastas (5 x $200), water bottles(50 x2), food trucks (2 x 2100)"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 600.0,
+          "description": "Michele Adams-Mongering: 400, DJ: 200"
+        },
+        {
+          "category": "other",
+          "amount": 775.0,
+          "description": "Bounce House (775)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 246,
+        "submission_id": 89485256,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Cheese Bake-Off",
+      "total_requested": 1754.0,
+      "details": {
+        "description": "We will have a grilled cheese bake-off to bring together the foodies and cheese-heads of Rutgers. Teams will compete to make a grilled cheese that will wow the judges and win them first place. We will have a guest judge review the grilled cheeses and choose a winner.",
+        "dates": "10/22/2026",
+        "attendance": "75",
+        "location": "Food Science Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 25.0,
+          "description": "100 colored sheets of paper"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "8 teams: $50 budget for supplies/ingredients"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "plates, plastic cutlerly decorations for the space"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1310.0,
+          "description": "Guest judge, 3 hours for $1000 + $10 parking pass, photographer (300)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 246,
+        "submission_id": 89485256,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Olsson's Fine Foods Cheese Class",
+      "total_requested": 840.0,
+      "details": {
+        "installments": "2",
+        "location": "53 Palmer Square W, Princeton, NJ 08542",
+        "description": "This trip will teach members how to make mozzarella. Through this hands-on experience, club members will get a richer understanding of how mozzarella is made. This trip will leave members with the life-long skill of making their own fresh mozzarella.",
+        "attendance": 12,
+        "dates": "10/10/2026, 10/17/2026"
+      },
+      "line_items": [
+        {
+          "category": "admission_registration_fees",
+          "amount": 840.0,
+          "description": "$35 per person x 12 people x 2 trips"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 246,
+        "submission_id": 89485256,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

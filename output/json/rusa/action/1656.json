@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1656",
+    "name": "Queer Caucus",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The title of this organization shall be the Queer Caucus. The purpose of this organization shall be to serve as a representative body for LGBTQA organizations within Rutgers University.",
+    "contact_name": "Jakob Pender",
+    "contact_position": "President",
+    "contact_email": "jcp286@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    445
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Room reservations for bi semesterly town halls, chartering meetings in accessible rooms (not SJE)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "Provide food and snacks for biweekly chartering meetings, bi semesterly town halls planned"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "Candy or snacks for involvement fair in beginning of Fall"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 445,
+        "submission_id": 89862068,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Winter Paint and Sip",
+      "total_requested": 950.0,
+      "details": {
+        "description": "At the end of the Fall semester we try to bring the community together through a winter paint and sip. We invite all chartered orgs to co sponsor and join us as we sit at roundtables and share experiences while creating crafts and enjoying dinner and boba.",
+        "dates": "December 4",
+        "attendance": "50",
+        "location": "Douglass Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Cost for table cloths, microphones and set up for accessibility"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "Boba and light snacks for an estimated 50 people"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Crafts and canvases for painting while at tables"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 445,
+        "submission_id": 89862068,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

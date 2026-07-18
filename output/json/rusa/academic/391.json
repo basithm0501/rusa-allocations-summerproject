@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "391",
+    "name": "Undergraduate Anthropology Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The primary purposes of the Undergraduate Anthropology Club will be:1.\tTo uphold its members’ anthropological pursuits.2.\tTo enhance undergraduate collaboration with the Department of Anthropology.3.\tTo provide a medium where student concerns under all professional divisions of anthropology shall be represented.4.\tTo provide opportunities that will heighten the development of members’ interests in the field of anthropology.5.\tTo provide a forum for further discussion and learning of current issues in anthropology.6.\tTo support member participation in activities related to the field of anthropology occurring within and without Rutgers University.7.\tTo contribute undergraduate representation in departmental functions as deemed necessary by its members and the Anthropology Department.8.\tIt is the mission of the Undergraduate Anthropology Club to support its members’ knowledge of anthropology, and to aid its members in any way possible towards achieving their goals within the field.",
+    "contact_name": "Kevin Vilorio",
+    "contact_position": "Treasurer",
+    "contact_email": "kdv31@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    119
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 900.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Supplies for our weekly activities. Previous activities include clay (for caveman tool making), perfume making kit (for meeting on Pheromones and evolution), construction paper (for drawing activities), jewelery making supplies (for cultural jewlery)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "We provide snacks for every meeting each week that we keep to individual chip bags, candy, and cookies. Then, for our last meeting, we provide catered food, typically totaling ~$300"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 119,
+        "submission_id": 88720324,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Career Event - how to use your anthropology degree",
+      "total_requested": 550.0,
+      "details": {
+        "description": "Our goal with this program is to tell students the different ways they can use their degree and how they should be preparing for this now. Often, with anthropology, the most common option after undergrad is to graduate school, but with this program, we would like to show there are more options than academia and more school. We want 3 alumni to come in to talk about their career paths, and then we will hold a presentation on networking tips, job hunting, resources at Rutgers, how to connect with professors, and resume refining. This would be a catered event since it would be marketed to the entire department and outsiders if interested.",
+        "dates": "November 13th",
+        "attendance": "40 people",
+        "location": "Ruth Adams Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Catering from Rutgers suppliers like Efes"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Printing of papers to be handed out at meeting with tips"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 119,
+        "submission_id": 88720324,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Museum Trip",
+      "total_requested": 1160.0,
+      "details": {
+        "installments": "no",
+        "location": "MET Cloisters",
+        "description": "Teach anthropology club members about historical culture through art and architecture. This trip will serve to talk about how archaeologists find and restore hundreds of years-old works, as well as how history and human culture can still be understood today through art.",
+        "attendance": "15",
+        "dates": "October 24th"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 500.0,
+          "description": "33.1 per round trip to NYC. 33.1x15 = 496.5"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 260.0,
+          "description": "17 per ticket x 15 = 255"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "25 per person x 15 = 375 + tip"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 119,
+        "submission_id": 88720324,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

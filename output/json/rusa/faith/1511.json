@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1511",
+    "name": "Christians on Campus",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Christians on Campus (RUCOC) strives to foster believers in their growth in Christ through acomprehensive studying and enjoying the Word of God as spiritual nourishment, establishing believers in healthylife practices, participating in regional collegiate conferences, and providing opportunities to volunteer with anational nonprofit organization to disseminate Bibles and free Christian literature. RUCOC provides a means forstudents to connect and endeavor with other students in a Christian network, enhancing their collegiate Christianexperience, while providing a longitudinal view of the Christian life spanning beyond their academic years.",
+    "contact_name": "Shiloh Duan",
+    "contact_position": "President",
+    "contact_email": "sjd220@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    239
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1150.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "We will be using it to pay for papers, pens, markers, and banners in order to help us in displaying information at meetings or for certain activities during the meetings such as note taking."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 900.0,
+          "description": "300$/month for the 3 months of the semester"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 239,
+        "submission_id": 89463393,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Gospel Forum",
+      "total_requested": 550.0,
+      "details": {
+        "description": "To hold Christian discussions and to answer any questions regarding Christian faith with local guest speakers from NY and NJ for the edification and benefit to college students. This event will also serve as an outreach to the campus.",
+        "dates": "11/11/2025",
+        "attendance": "50",
+        "past_attendance": "50",
+        "location": "Livingston or Busch or College Ave Student Center Multipurpose Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "We will be utilizing flyers and posters to advertise the gospel forum to students on all campuses."
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "We will be providing food to students through approved Rutgers vendors."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 239,
+        "submission_id": 89463393,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Northeast College Conference",
+      "total_requested": 2350.0,
+      "details": {
+        "installments": "No",
+        "location": "Kingston Penuel Christian Camp",
+        "description": "For personal edification by meeting with other Christians, studying the Bible, discussing Christian topics, performing volunteer activities, and reaching out to the local community and college campus",
+        "attendance": 15,
+        "dates": "11/06/2026-11/08/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 250.0,
+          "description": "Help cover carpooling fees such as gas and toll fees as we will be carpooling down to the conference site."
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Help cover the cost of food for the trip to and back from the conference site."
+        },
+        {
+          "category": "lodging",
+          "amount": 1500.0,
+          "description": "Help cover the fee of staying overnight at the conference site."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 350.0,
+          "description": "Help cover the cost of registration fees for club members, especially for those who may not be able to cover it themselves."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 239,
+        "submission_id": 89463393,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

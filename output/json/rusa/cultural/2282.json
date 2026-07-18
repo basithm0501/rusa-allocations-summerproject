@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2282",
+    "name": "Aro and Ace Alliance",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Ace and Aro Alliance aims to create a safe and inclusive space for individuals who identify on the Asexual or Aromantic spectrums, while fostering a welcoming community for students questioning their sexuality and supportive allies eager to learn about the Asexual and Aromantic spectrum. Dedicated to serving Rutgers University, the Alliance provides opportunities for personal growth and mutual understanding through community meetings, social events, and educational initiatives.While similar to other LGBTQ+ organizations, this Alliance specifically focuses on uplifting Asexual and Aromantic identities—often overlooked within the broader LGBTQ+ community. Recognizing the challenges faced by Asexual and Aromantic individuals, including marginalization from both straight and Queer spaces due to misconceptions about sexual and romantic attraction, the Alliance offers a unique and vital source of solidarity and education.By championing inclusivity and understanding, the Ace and Aro Alliance seeks to bridge gaps in awareness and foster harmony across the Queer community, making space for every voice on the spectrum to feel valued and heard.",
+    "contact_name": "Esha Kamath",
+    "contact_position": "Co-President",
+    "contact_email": "enk41@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    48
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 7500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Rental for Academic Building for larger events"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Tape, Glue, Scissors, Poster Boards, Paper (White, Colored), Table Clothes"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Colored Flyers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 5000.0,
+          "description": "Since, our meetings are at night around dinner time, we like to have food available for our members. This would involve pizza, water, coke beverages, pre-packaged snacks, plates, napkins, utensils, cups. We will also try other catering options/cuisines that are found in Busch Student Center. During special seasonal events, we will also need money for candies, chocolates, other individually packaged treats. We would need at least $100 per catering order per meeting."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 2000.0,
+          "description": "T-shirts and tote bags. Since we have more general members in the club we would like to design t-shirts and tote bags for them."
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "We need 8 page pamphlets, and we need about 50 color copies of these pamphlets."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 48,
+        "submission_id": 88332701,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Ace Week Extravaganza",
+      "total_requested": 900.0,
+      "details": {
+        "description": "We will do a fair to celebrate the Ace week at the end of October, while also enticing and welcoming in any new members. We will have several stations set up including tables for friendship bracelet making, letters to friends, styrofoam cake painting, ace-themed cards against humanity and other various games. We also plan on getting catering from different cultural locations and various forms of cupcakes for members to try.",
+        "dates": "10/26/26",
+        "attendance": "50",
+        "location": "College Ave Student Center Multipurpose Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Renting College Ave Multipurpose Room for multiple hours"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "We plan on getting catering from different cultural locations"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "We would want streamers and other various decorations for the room along with table cloths."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 48,
+        "submission_id": 88332701,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "What is Love?",
+      "total_requested": 750.0,
+      "details": {
+        "description": "A series of events discussing the different forms of love and how we encounter and experience them. Each week we will focus on a different form of love including but not limited to: platonic, romantic, familial, sexual, and queerplatonic",
+        "installments": 7,
+        "dates": "10/7/26, 10/14/26, 10/21/26, 11/4/26, 11/11/26, 11/18/26, 11/25/26",
+        "attendance": "50",
+        "location": "SJE",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "We would be holding these events in the night time and would like to get food to help attract members"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "We would need tablecloths and wall decorations to make the atmosphere feel welcoming and get the members to open up about their experiences"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 48,
+        "submission_id": 88332701,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

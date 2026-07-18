@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2067",
+    "name": "Brain Exercise Initiative",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is to foster a network of students that will develop and administer targeted brain exercises to healthy elderly individuals and elderly with neurodegenerative conditions at retirement homes, memory clinics and other geriatric facilities to maintain and improve memory and cognitive function. We coordinate with several nursing homes to find volunteer session times.",
+    "contact_name": "Irene Kweon",
+    "contact_position": "President for 2026-2027",
+    "contact_email": "irene.kweon@rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    55
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2740.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 60.0,
+          "description": "We want to have office supplies like poster board, a large set of markers, papers, and other decorative items to use in representing our club during the club fair and also to provide a variety of decorative options for the bag making event we hold each semester to give back to the nursing home residents we work with. A set of markers cost from 20~30 dollars, leaving the other 10 dollars for posters, and 20 dollars for miscellaneous art supplies like colored paper and pens."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We need flyers to hand out to prospective volunteers during any tabling event opportunity. Handing out flyers during the involvement fair last time really gained more active volunteers participating in our sessions and increased club engagement overall. Campus printing services charge 25 cents per color page, so 400 pages will cost $100."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 2300.0,
+          "description": "There has been a huge increase in volunteers who are trained and are actively participating in volunteer sessions available throughout the semester. We give away T-shirts with our logo to some of the most active volunteers, and our last purchase was around $600 for 56 shirts. Considering that our active volunteers list totals to 206, and we anticipate we will have an increase in that active roster after the involvement fair 2026 Fall. We want to prepare around 200 shirts ($10 x 200 = $2000). Additionally, we wish to provide office supplies with our logo like pen or post-it notes. At Rutgers Swag, 250-pack of ball point pen with logo costs $145 without taxes and additional costs. 500-pack of sticky notes cost $175 without additional costs. We are requesting a fund of $2300 for the purchase of shirts, pens, and post it notes for the volunteers."
+        },
+        {
+          "category": "software_website",
+          "amount": 280.0,
+          "description": "We are requesting $300 for maintaining our three gmail accounts for club managements: general communication with volunteers, compliance-related communication (DocuSigns, travel waiver processing), nursing home communication (weekly emails to 3 nursing homes regarding session date confirmation and any additional information). Our mailing list surpasses 500 people, and having these accounts separately for different purposes allows smooth management of the organization. Business starter costs $7/month per account with annual commitment. 3 accounts totals up to $7 x12 x 3 = $252 + taxes/fees. We are requesting $280 to cover this service for the entire year."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 55,
+        "submission_id": 88354529,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Thank You bag making event",
+      "total_requested": 2470.0,
+      "details": {
+        "description": "We will hold an in-person event where our members can make goodie bags for the nursing home residents we work with. These bags will be decorated by our volunteers using art supplies to serve as a meaningful thank you to our residents. This event is a way for us to celebrate the time we have put into the organization throughout the semester, and serves as a way for our volunteers to meet each other outside of sessions. We hold this event every semester and it is our main event for the semester.",
+        "dates": "12/7/26",
+        "attendance": "80",
+        "location": "Livingston Student Center Collaborative Learning Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "The fee for renting the room during the spring 2025 semester was $300 for room rental for 1 event. This included the applicable organization and room for the LSC Collaborative Learning Center."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "We are able to advertise the event through our club infrastructure including GroupMe, email, and social media."
+        },
+        {
+          "category": "food",
+          "amount": 745.0,
+          "description": "2 slices of pizza feeds one person. Each pizza has 8 slices, feeding 4 people per pie. For the expected attendance of 80 people, we will need 20 pizzas. Gerlanda’s pizzas cost $23 per pie. Cost: 20 x $23 = $460Salads: 4 large trays (approximately 20 servings per tray), each tray costs $40.                        $40 x 4 = $160Drinks (water/soda) estimated cost: $75Desserts (cookies/brownies/fruit trays) estimated cost: $50Total food cost: $460 + $160 + $75 + $50 = $745"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1325.0,
+          "description": "In previous semesters, we purchased supplies to create thank-you bags for our residents. We will be out of supplies by the time of this event, so we hope to secure additional funding to purchase new materials for this semester’s event. This will ensure that the seniors feel appreciated and that our volunteers have everything they need to assemble the bags efficiently.We plan to prepare 100 thank-you bags to distribute to all of the seniors our organization works with between our two current nursing homes (Bristal and Eastern) and one potential new nursing home (Parker). Each bag will include the following items:- Gift bag – $0.50 each × 100 = $50- Personalized card (cardstock with other cutout designs) – $0.50 each × 100 = $50- Custom pen – $1.50 each × 100 = $150- Small notepad – $1.00 each × 100 = $100- Cozy socks – $2.00 each × 100 = $200- Lip balm – $1.50 each × 100 = $150- Large print puzzle book – $2.50 each × 100 = $250- Stress ball – $1.75 each × 100 = $175- Wooden brain teaser puzzle – $1.00 each × 100 = $100- Travel-sized hand lotion – $1.00 each × 100 = $100Total Estimated Budget:$50 + $50 + $150 + $100 + $200 + $150 + $250 + $175 + $100 + $100 = $1,325"
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "We would like to purchase some additional supplies such as glue sticks and markers for our volunteers when making the bags, budgeting around $75 for markers and art supplies and $25 for glue sticks."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 55,
+        "submission_id": 88354529,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Volunteering at Nursing Homes near New Brunswick (4 times a week for 12 weeks)",
+      "total_requested": 4800.0,
+      "details": {
+        "installments": "48",
+        "location": "The Bristal Assisted Living at Somerset located at 1870 Easton Ave, Somerset, NJ 08873, NJ Eastern Star at 111 Finderne Ave, Bridgewater, NJ 08807, Parker at Landing Lane located 501 Easton Ave, New Brunswick, NJ 08901",
+        "description": "The purpose of the organization is to provide students an opportunity to develop and administer targeted brain exercise activities with elderly individuals who are healthy or have existing neurodegenerative conditions at retirement homes, memory clinics, and other geriatric facilities. These trips are the foundation of our organization, allowing groups of students to travel to nursing homes and work with specific residents to work on the exercise packets weekly. During Spring 2026, we offered 2 sessions per week at Bristal, 1 session a week at Eastern nursing home. Next semester we will work with 3 nursing homes, adding a schedule for Parker at Landing Lane nursing home 1 session a week.",
+        "attendance": "8~10",
+        "dates": "9/7/2026~12/10/2026 (13 weeks - Thanksgiving break) every Monday, Tuesday, Wednesday, and Thursday"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 4800.0,
+          "description": "Over the past semesters, the average cost of rideshare to or from a nursing home has been between $20~$28. Considering we have a maximum of 10 volunteers per session, this requires two rides going to nursing homes and back to campus (Uber XL holds up to 6 people only; about $100 per session). Assuming the ride cost as $25, $25 x 4 x 48 trips = $4800 for the upcoming semester. We are seeing consistent volunteer sign ups from our active members. Your funding supports their experiences for pursuing care for the elders and the core mission of our organization. We appreciate this very much and hope to continue serving the neurodegenerative elders around the New Brunswick campus through continued volunteer sessions."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 55,
+        "submission_id": 88354529,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

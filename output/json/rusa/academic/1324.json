@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1324",
+    "name": "Mobile App Development Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of RUMAD is to empower students to develop custom mobile applications on different interfaces. RUMAD strives to enhance the development achievements of all its present and future members.",
+    "contact_name": "Hiya Mavani",
+    "contact_position": "President",
+    "contact_email": "hpm27@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    100
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3320.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1740.0,
+          "description": "We plan to have 20 events between our accelerator program and public events throughout the semester and all of them would require a projector. We will be bringing our own laptops to these events so each event would be $87 for the Meeting Room Workshop Package 2, totaling to $1740."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "We plan to have 5 events for our accelerator program, catering to 40 people."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "software_website",
+          "amount": 780.0,
+          "description": "We want to give our students a program called Udemy that gives access to development courses to support our accelerator program. Gives AI powered coding exercises to prep students for industry certifications."
+        },
+        {
+          "category": "duplications",
+          "amount": 30.0,
+          "description": "We have about 30 people in our program, and each person will have their own subscription."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 100,
+        "submission_id": 88581475,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Frontend Development Series",
+      "total_requested": 1109.0,
+      "details": {
+        "description": "For those who are passionate about app development but aren’t sure where to start, RUMAD has two semester-long mentorship programs in the fall ; one of them is known as the Frontend Development Series. The program teaches you how to get started with app building from the very beginning, focused on UI/UX, introduces you to peers whom you will grow with and mentors that will help guide you along the way. The Frontend series offered ensures participants can learn how to build the frontend of a website using a tech stack of their choice. At the end of the program, students get the opportunity to participate in a mini-hackathon, where they partner with other students to showcase their frontend skills that they have learned over the course of the semester.",
+        "installments": "7",
+        "dates": "9/9/2026, 9/23/2026, 10/7/2026, 10/21/2026, 11/4/2026, 11/18/2026, 12/2/2026, 12/9/2026",
+        "attendance": "15",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 609.0,
+          "description": "We plan to have 7 events for our Frontend program all of them would require a projector. We will be bringing our own laptops to these events so each event would be $87 for the Meeting Room Workshop Package 2, totaling to $609."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Pizza catering for Frontend Series events"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 100,
+        "submission_id": 88581475,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Backend Accelerator Program",
+      "total_requested": 1109.0,
+      "details": {
+        "description": "For those who are passionate about app development but aren’t sure where to start, RUMAD has two semester-long mentorship programs in the fall; one of them is known as the Backend Accelerator Program. The program – focused on API building and database management – teaches you how to get started with app building from the very beginning introduces you to peers whom you will grow with, and mentors that will help guide you along the way. The Backend series offered ensures participants can learn how to build the backend of a website using a tech stack of their choice. At the end of the program, students get the opportunity to participate in a mini-hackathon, where they partner with other students to showcase their backend skills that they have learned over the course of the semester.",
+        "installments": 7,
+        "dates": "9/9/2026, 9/23/2026, 10/7/2026, 10/21/2026, 11/4/2026, 11/18/2026, 12/2/2026, 12/9/2026",
+        "attendance": "15",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 609.0,
+          "description": "We plan to have 7 events for our Backend program all of them would require a projector. We will be bringing our own laptops to these events so each event would be $87 for the Meeting Room Workshop Package 2, totaling to $609."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Pizza catering for Backend Program events."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 100,
+        "submission_id": 88581475,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1988",
+    "name": "IseCos Cosplay Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a means for students with an interest in cosplaying to form bonds with others in a safe and respective space to flourish their love for cosplay.",
+    "contact_name": "Sidney Wai",
+    "contact_position": "President",
+    "contact_email": "ruisecoscosplayclub@gmail.com",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    66
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2050.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "Renting rooms for general meetings with different room layouts to add more tables and a projector"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Scissors, glue, thread, pins, clips, paper"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Paper flyers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Snacks, drinks, and pizza for meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 66,
+        "submission_id": 88431946,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Holiday Cosplay Masquarade",
+      "total_requested": 600.0,
+      "details": {
+        "description": "Celebrate the holidays in festive cosplay. A community-building event where members can showcase their cosplay craftsmanship or perform a skit, dance, or song in cosplay on stage. Allows members to display their hard work and connect with other members.",
+        "dates": "12/05/2026",
+        "attendance": "50",
+        "location": "Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Room rental and photobooth"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Flyers"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "Pizza and snacks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Decorations and costumes"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 66,
+        "submission_id": 88431946,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Workshops",
+      "total_requested": 3750.0,
+      "details": {
+        "description": "Workshops teaching and providing a space for members to learn cosplay crafting skills and techniques with the necessary supplies. Allows members to apply these skills to their projects. Also allows members to help each other and build community.",
+        "installments": "7",
+        "dates": "9/13/2026, 9/27/2026, 10/11/2026, 10/25/2026, 11/8/2026, 11/22/2026, 12/6/2026",
+        "attendance": "150",
+        "location": "LSC/BSC/CASC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Room rentals with different room layouts, with more tables for attendees to work on, and a projector."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Flyers"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Snacks, beverages, and pizza"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1500.0,
+          "description": "Cosplay supplies: wig heads, stands, dress forms, hair spray, hair curlers, wig crimpers, costumes, crafting foam, fabric, sewing supplies"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 66,
+        "submission_id": 88431946,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Derpycon",
+      "total_requested": 1350.0,
+      "details": {
+        "installments": "1",
+        "location": "Hyatt Regency New Brunswick",
+        "description": "DerpyCon is New Jersey’s Anime, Gaming, Sci-Fi, and Comic Convention, bringing every nerdy genre under one roof.  Held since 2014, DerpyCon has been providing New Jersey a premier geek event filled with panels, concerts, video gaming, cosplay, vendors, dances, LARPs, artists, and so much more!  DerpyCon 2026 will be held on October 30 – November 1, 2026 at the Hyatt Regency in New Brunswick, NJ.It is a relevant to our mission because it is a place for people to show off their cosplays and build community with other cosplayers.",
+        "attendance": 15,
+        "dates": "10/30/2026, 10/31/2026, 11/01/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 0.0,
+          "description": "We will walk. It is 10 minutes from The Yard walking."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1350.0,
+          "description": "Tickets for DerpyCon"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 66,
+        "submission_id": 88431946,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

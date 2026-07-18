@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2296",
+    "name": "Muslim Tech Collaborative",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to provide a community for Muslims at Rutgers todevelop their careers in Computer Science or Engineering by engaging in programs that teach them howto build full-stack applications, work with local businesses, learning from community leaders andinfluencers, and socializing with like-minded people.",
+    "contact_name": "Ashmal Alvi",
+    "contact_position": "Treasurer",
+    "contact_email": "aha106@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    304
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 350.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "room booking fee"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 150.0,
+          "description": "pizza from approved vendor"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "no storage but would like to request one"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 304,
+        "submission_id": 89614038,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Unlock the Network",
+      "total_requested": 510.0,
+      "details": {
+        "description": "It's time to UNLOCK your network. MSA Ladders x MTC x MiM is hosting a HUGE networking event, inviting professionals from diverse fields for you to gain practical guidance for your next steps!Expect speakers, group networking sessions, and refreshments.Wednesday, Mar 25, 7:30 PM @ AB4450",
+        "dates": "03/25/2026",
+        "attendance": "65",
+        "location": "College Ave ABE 4450",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Room rental free"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "pizza from approved vendor (sizzle & slice)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 60.0,
+          "description": "Table covers, name tags, and general supplies for speaker gifts."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "N/a"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 304,
+        "submission_id": 89614038,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Code for Impact Hackathon",
+      "total_requested": 500.0,
+      "details": {
+        "description": "Ready to code for change? Join us for our very FIRST hackathon: Code For ImpactSaturday, April 4 11 AM - 7 PMCollege Avenue GymCollaborate, innovate, and build real solutions across our impact tracks:Climate, Health, Disaster ResponseLearn more: https://www.mtchackathon.com/",
+        "dates": "04/04/2026",
+        "attendance": "50",
+        "location": "College Avenue Gym",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Tables and chairs"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Pizza from approved vendor - Sizzle & SliceSnacks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Table covers"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "N/a"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "N/a"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 304,
+        "submission_id": 89614038,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Stack your story: Portfolio Workshop",
+      "total_requested": 200.0,
+      "details": {
+        "description": "It's time to stack your story! Stop pushing off that portfolio project.We're bringing you an exclusive workshop on how to build a portfolio that actually gets you hired. We'll be exploring the power of vo to help you move from localhost to hired.Whether you're a freshman just starting or a senior applying to jobs.. it's time to toss the fear!And what is an MTC event without the proper fuel?MT-CAFE is BACK!We will have Matcha and Coffee to help you lock in while you build.Hatchery @ Alex LibraryWednesday, April 15th 7:30 PMLet's build together. See you all there InshaAllah!",
+        "dates": "04/15/2026",
+        "attendance": "30",
+        "past_attendance": "17",
+        "location": "Hatchery @ Alex Library",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 50.0,
+          "description": "Renting fee"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "Sizzle and Slice - approved vendor pizza"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "N/a"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "N/a"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "N/a"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 304,
+        "submission_id": 89614038,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

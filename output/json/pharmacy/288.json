@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "288",
+    "name": "Pharmacy ISPOR Intn'l Soc of Pharm.",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "The mission statement of this organization is to:- Provide an environment where students can share knowledge in pharmacoeconomics and health outcomes research.- Serve as a bridge in bringing together students interested in pharmacoeconomics and members of the pharmaceutical industry, health-related organizations, and academia.- Act as a resource for new students interested in pharmacoeconomics and outcomes research.- Provide an opportunity for student chapter members to become familiar with the affairs of ISPOR as well as have representation in its affairs.",
+    "contact_name": "Richa Shah",
+    "contact_position": "President-Elect",
+    "contact_email": "rs2120@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    382
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Trifold, markers, etc necessary for fall events, including EMSOP involvement fair and tabling events"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "ISPOR hosts multiple organizational meetings and events that host guest speaker/lecturers throughout the year. The food for these events costs about $250 to account for all  attendees."
+        },
+        {
+          "category": "software_website",
+          "amount": 240.0,
+          "description": "The mailchip mailing list subscription cost for the standard plan is $240 for the year. We use this to maintain contact with everyone signed up for updates regarding ISPOR events, fundraisers, and guest lecture events"
+        },
+        {
+          "category": "other",
+          "amount": 110.0,
+          "description": "For accommodations for guest speakers/lecturers that come to our meetings."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 382,
+        "submission_id": 89821498,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

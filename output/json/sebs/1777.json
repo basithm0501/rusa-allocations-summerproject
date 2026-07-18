@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1777",
+    "name": "Students of Environmental and Energy Development",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "S.E.E.D. provides students a community for learning environmentally progressive technologies and practices, a network of professionals and professors, and a platform for individuals to lead or partake in relevant projects and competitions. By bringing together the environmentally concerned, S.E.E.D. strives to go beyond awareness and motivates our members to implement new environmental technologies and solutions for a more sustainable future. The hope is to create leaders of tomorrow who reduce the impact humans make on the environment and change how society creates and uses energy.  Hard work, passion, and creativity are the principles S.E.E.D. abides by.",
+    "contact_name": "Nieko Chu",
+    "contact_position": "Treasurer",
+    "contact_email": "acc298@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    292
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 623.75,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 350.0,
+          "description": "tabling supplies: new table cloth, stickers, snacks, posters, merch"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 273.75,
+          "description": "15 pizzas from Gerlanda's over the course of the semester for general meetings, $18.25 each"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 292,
+        "submission_id": 89606550,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Weekly Project Meetings",
+      "total_requested": 2042.01,
+      "details": {
+        "description": "Our club manages 5 environmental/engineering projects every semester that meet weekly. 1. Biodiversity: design and maintain a native pollinator garden on Busch campus2. Drone: build a drone from the ground up to efficiently disperse native seeds3. RAMEN: build an air quality monitor network to measure particulate matter around bus stops and residence halls4. Insect Innitiative: build an insect hotel to promote pollinator populations around campus5. Bioplastics: design and test bioplastic recipes to create biodegradable toys, preparation for school workshops",
+        "installments": "7",
+        "dates": "9/16/2026, 9/23/2026, 9/30/26, 10/14/2026, 10/21/2026, 11/11/2026, 11/18/2026",
+        "attendance": "50",
+        "location": "Richard Weeks Concepts Lab",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2042.01,
+          "description": "itemized budget here: https://docs.google.com/spreadsheets/d/1uyOQ50jjk06-pXe8M5FqBvLkiCZ0D5yLnlUH49DAJIs/edit?usp=sharing"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 292,
+        "submission_id": 89606550,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

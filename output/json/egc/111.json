@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "111",
+    "name": "Pi Tau Sigma",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "Rutgers Tau Iota Chapter of Pi Tau Sigma aims at rewarding distinguished mechanical engineering students, and improving scholarship in this field. It works together with the department of mechanical engineering as well as Rutgers University in solving mutual problems, but it does this while striving for the overall objective of Pi Tau Sigma in fostering excellence in mechanical engineers.",
+    "contact_name": "Mirella Richard",
+    "contact_position": "Treasurer",
+    "contact_email": "mir76@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    357
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Pi Tau Sigma Career Fair",
+      "total_requested": 4225.0,
+      "details": {
+        "description": "A professional career fair hosted jointly with four other universities, connecting mechanical engineering students with industry recruiters and companies. The goal is to provide students with networking opportunities, internship and full-time job prospects, and professional development exposure.",
+        "dates": "10/15/2026",
+        "attendance": "250",
+        "location": "Multipurpose Room, Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1650.0,
+          "description": "Full-day rental of Multipurpose Room at Busch Student Center ($500), podium ($25), 2 wireless microphones at full-day rate ($400), coat rack ($25), 10 registration/food tables ($150), room setup/breakdown fee ($50), cleaning fee ($500)."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Printed flyers distributed across Rutgers campuses and Student Centers, alongside organic social media posts on Instagram and LinkedIn."
+        },
+        {
+          "category": "food",
+          "amount": 2400.0,
+          "description": "Catering provided by Rutgers Dining Services for the employers"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 125.0,
+          "description": "Name badge inserts for all attendees and company representatives, packs of Sharpie markers for badge writing, printed event programs/schedules for attendees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 357,
+        "submission_id": 89739932,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pi Tau Sigma Career Fair Preparation Workshop",
+      "total_requested": 1656.0,
+      "details": {
+        "description": "A professional development workshop preparing mechanical engineering students for the upcoming career fair. Includes resume reviews, mock interviews, and a keynote talk by an external industry speaker to provide students with actionable strategies for career fair success.",
+        "dates": "10/1/26",
+        "attendance": "50",
+        "location": "Concepts Lab RWH",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Printed flyers distributed across Rutgers campuses and Student Centers, alongside organic social media posts on Instagram and LinkedIn. Also advertising on television on campus."
+        },
+        {
+          "category": "food",
+          "amount": 91.0,
+          "description": "Cookies, Water, Fruit platter, Pretzels , name badge inserts from Amazon ($14.99). Scaled to approximately 100 people from original 300-person quantities. Total: ~$106 before tax."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 15.0,
+          "description": "Name badge inserts from Amazon for attendee identification during the workshop."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "Dr. Sean Bradshaw"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 357,
+        "submission_id": 89739932,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pi Tau Sigma Induction Ceremony",
+      "total_requested": 300.0,
+      "details": {
+        "description": "A formal induction ceremony welcoming new members into Pi Tau Sigma, the Mechanical Engineering Honor Society. The event recognizes academic excellence and introduces inductees to the society's mission, values, and future opportunities.",
+        "dates": "11/27/26",
+        "attendance": "20",
+        "past_attendance": "~20 students",
+        "location": "Center Hall BSC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Projector and speaker equipment rental for the induction ceremony presentation."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "Pizza, water & snacks for attendees following the induction ceremony"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 357,
+        "submission_id": 89739932,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pi Tau Sigma Ice Cream Social",
+      "total_requested": 200.0,
+      "details": {
+        "event description": "A welcome event for newly inducted Pi Tau Sigma members to meet the board, connect with peers, and learn about upcoming opportunities and initiatives within the honor society.",
+        "location": "Concept Lab - (RWH)",
+        "admission fee": "0",
+        "attendance": "30"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 50.0,
+          "description": "Printed flyers distributed across Rutgers campuses and organic social media posts on Instagram and LinkedIn."
+        },
+        {
+          "category": "Food",
+          "amount": 150.0,
+          "description": "Store-bought ice cream, toppings including sprinkles, hot fudge, and whipped cream, and serving supplies including cups, spoons, and napkins."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 357,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    }
+  ]
+}

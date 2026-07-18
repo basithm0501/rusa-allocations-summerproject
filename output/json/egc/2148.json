@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2148",
+    "name": "A's 4 All / A4A",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The purpose of the organization is to bring students together to safely modify toys and devices for children with physical and developmental disabilities. This initiative provides children with free adaptive devices while offering students the opportunity to explore various fields of engineering while contributing to communities beyond Rutgers.",
+    "contact_name": "Gabriel Endres",
+    "contact_position": "President",
+    "contact_email": "gse19@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    182
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 1000.0,
+          "description": "Tool kits, paper products, organizational tools (folders, binders, paper clips, staplers), cables, chargers, pens and pencils, batteries, tape, white board, shelves."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Poster printing at the Makerspace for Rutgers Day and the Involvement Fair"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "Food/drinks for weekly project building meeting."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 3000.0,
+          "description": "T-shirts, pens, stickers, for involvement fair and Rutgers Day, and quarter zips for E-board members."
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "A SolidWorks subscription to support prototyping and the development of detailed 3D CAD models for our projects."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 182,
+        "submission_id": 89143928,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "capital",
+      "name": "Ride on Car Project #1",
+      "total_requested": 2300.0,
+      "details": {
+        "project description": "Project that involves working on modifying a ride-on car for a specific child with physical disabilities. For each car modification, we need to purchase materials that will allow us to adapt the vehicle, ensuring it meets the child’s unique needs.",
+        "active member count": "20",
+        "stage (new build, iteration, maintenance, etc.)": "New Build",
+        "expected outcome (competition, prototype, research, etc)": "Giveaway to Family at Showcase"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 1600.0,
+          "description": "Car purchase, PVC, spray paint, LED lights, head rest, wiring for electronic modifications, wire connectors, motor controllers, child-specific customizations Power tools, drill bits, sand paper,"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 500.0,
+          "description": "saw blades 5-point harness and safety"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 200.0,
+          "description": "supports"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 182,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "capital",
+      "name": "Ride on Car Project #2",
+      "total_requested": 2300.0,
+      "details": {
+        "project description": "Project that involves working on modifying a ride-on car for a specific child with physical disabilities. For each car modification, we need to purchase materials that will allow us to adapt the vehicle, ensuring it meets the child’s unique needs.",
+        "active member count": 20,
+        "stage (new build, iteration, maintenance, etc.)": "New Build",
+        "expected outcome (competition, prototype, research, etc)": "Giveaway to Family at Showcase"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 1600.0,
+          "description": "Car purchase, PVC, spray paint, LED lights, head rest, wiring for electronic modifications, wire connectors, motor controllers, child-specific customizations Power tools, drill bits, sand paper,"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 500.0,
+          "description": "saw blades 5-point harness and safety"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 200.0,
+          "description": "supports"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 182,
+        "request_slot": "CAPITAL 2"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "capital",
+      "name": "Ride on Car Project #3",
+      "total_requested": 2300.0,
+      "details": {
+        "project description": "Project that involves working on modifying a ride-on car for a specific child with physical disabilities. For each car modification, we need to purchase materials that will allow us to adapt the vehicle, ensuring it meets the child’s unique needs.",
+        "active member count": 20,
+        "stage (new build, iteration, maintenance, etc.)": "New Build",
+        "expected outcome (competition, prototype, research, etc)": "Giveaway to Family at Showcase"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 1600.0,
+          "description": "Car purchase, PVC, spray paint, LED lights, head rest, wiring for electronic modifications, wire connectors, motor controllers, child-specific customizations Power tools, drill bits, sand paper,"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 500.0,
+          "description": "saw blades 5-point harness and safety"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 200.0,
+          "description": "supports"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 182,
+        "request_slot": "CAPITAL 3"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "capital",
+      "name": "Montessori Board Project",
+      "total_requested": 2400.0,
+      "details": {
+        "project description": "Project that involves working on modifying a ride-on car for a specific child with physical disabilities. For each car modification, we need to purchase materials that will allow us to adapt the vehicle, ensuring it meets the child’s unique needs.",
+        "active member count": 20,
+        "stage (new build, iteration, maintenance, etc.)": "New Build",
+        "expected outcome (competition, prototype, research, etc)": "Giveaway to Family at Showcase"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 1500.0,
+          "description": "Electronics, 3-D printing, wood, weatherproofing, wiring, arduino controllers, paint, sealer, custom toy design, metal, metal cutting, LED lights, wire connectors Power tools, drill bits, sand paper,"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 500.0,
+          "description": "saw blades Electronics safety cover, rubber lining for the entire thing, and"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 400.0,
+          "description": "sealant for the outer surface"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 182,
+        "request_slot": "CAPITAL 4"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "capital",
+      "name": "Tricycle Project",
+      "total_requested": 2200.0,
+      "details": {
+        "project description": "Project that involves students working hands-on to modify a childrens tricycle for specific needs of a child with disabilities. For this, there is some specialy modifications that need to be made to allow both the child to have some control as well as the parents to ensure safety.",
+        "active member count": 25
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 1600.0,
+          "description": "Purchase of the tricycle, aluminum support, new chair design and materials, hardware to control the tricycle, new foot pedal design and modification, customization of the body Power tools, drill bits, sand paper,"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 500.0,
+          "description": "saw blades"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 100.0,
+          "description": "5-point harness and head support"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 182,
+        "request_slot": "CAPITAL 5"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "standalone event",
+      "name": "End of Semester Project Showcase Event",
+      "total_requested": 2600.0,
+      "details": {
+        "description": "A closing event held at the end of each semester to showcase and present the personalized projects we’ve designed for individual children. We invite the children and their families, along with club members and faculty mentors who supported us throughout the process, to celebrate the impact of our work and the community behind it.",
+        "dates": "December 6, 2026",
+        "attendance": "120",
+        "location": "The MPR -- Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Booking the MPR at the Busch Student Center (includes sound equipment and stage)"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Buying and making posters at the makerspace to promote our event."
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Sandwiches, coffee, soda and water, snacks, fruit platters."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1200.0,
+          "description": "We will be decorating the MPR tables, the stage, and the entrance. We also plan to include a variety of toys and activity setups, such as a small basketball hoop, ball pit, and additional play elements for children to enjoy."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 182,
+        "submission_id": 89143928,
+        "request_slot": 1
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Skills Building Workshop",
+      "total_requested": 966.0,
+      "details": {
+        "event description": "This will be focused on learning skills such as design and development through computer modeling (CAD), woodshop skills, power tool usage, and safety measures. Students will have the opportunity to learn about the engineering design process and practice it for themselves through interactive demos and experiements. We want to showcase the imporatance of problem solving and the opportunities that can come from having technical skills.",
+        "location": "The Cove - Busch Student Center",
+        "attendance": "OPEN TO ALL"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 366.0,
+          "description": "Room booking fee and sound equpiment Will send out through Enginering"
+        },
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "email- free"
+        },
+        {
+          "category": "Food",
+          "amount": 400.0,
+          "description": "Pizza for 50 students Educational material, wood supplies for practice, safety glasses for participants, extra batteries for power tools,"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 200.0,
+          "description": "additional teaching supplies."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 182,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 8
+    },
+    {
+      "request_type": "series event",
+      "name": "Packing Events",
+      "total_requested": 1300.0,
+      "details": {
+        "description": "We will have multiple packing events in which we will make and pack gift bags for children at the Rutgers Children's Specialized Hospital.",
+        "installments": 4,
+        "dates": "09/28/2026, 10/26/2026, 11/23/16, 12/04/2026",
+        "attendance": "30, 30, 30, 30",
+        "location": "Concepts Lab -- Richard Weeks Hall of Engineering/ Old Engineering Building -- C - Wing",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "$800 total will cover all four events, including pizza along with soda and water."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "A total budget of $500 will support all four events, covering supplies for gift bags, activity materials, and extensive decorations. Each event will be themed around seasonal occasions such as Halloween, Thanksgiving, and Christmas, with decorations and activities tailored accordingly. The final event, held before finals week, will be designed as a “de-stress” event."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 182,
+        "submission_id": 89143928,
+        "request_slot": 2
+      },
+      "sequence": 9
+    }
+  ]
+}

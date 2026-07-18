@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "363",
+    "name": "Dhol Effect",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization is to reimagine South-Asian musical culture in a modern, Western context. As a fusion band, the organization mixes styles of music through vocalists, instrumentalists, and the founding percussion instrument, the Dhol. Performing at cultural and charity events all over campus, the organization strives to cultivate appreciation and awareness for the regional music of South Asia, while simultaneously providing a network for student members to refine their musical abilities through mentorship.",
+    "contact_name": "Aditri Chauhan",
+    "contact_position": "President",
+    "contact_email": "rudholeffect@gmail.com",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    282
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Microphones, XLR cables, quarter-inch cables, microphone stands, monitors/speakers, and other instrumental/vocal equipment needed to accommodate new members and their instruments."
+        },
+        {
+          "category": "uniforms",
+          "amount": 1500.0,
+          "description": "Band uniforms (custom apparel with organization logo and member name) for all members to be worn for events/performances."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 282,
+        "submission_id": 89600441,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Team Music Museum Trip",
+      "total_requested": 1500.0,
+      "details": {
+        "installments": "No",
+        "location": "New York City, New York",
+        "description": "This trip would not only contribute to the overall bonding of our band, but would be an excellent learning opportunity. As a musical fusion performance group, understanding the historical context of music and musical performance is central to our organization's mission. As we strive to reimagine South Asian music in a Western context, gathering information on Western music gives us more tools and language to execute creative arrangements. Learning about a diversity of styles allows us to apply new knowledge to our sets, offer our talents to a more diverse array of shows on campus, and better give our members an opportunity to refine their musical abilities.",
+        "attendance": "20",
+        "dates": "11/26/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 400.0,
+          "description": "Parking for between 5-10 cars for the full day trip."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 1100.0,
+          "description": "Tickets to be purchased for expected number of museum trip attendees (20)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 282,
+        "submission_id": 89600441,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

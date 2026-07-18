@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "512",
+    "name": "Chemistry Society (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the Rutgers Chemistry Society (RCS) is to enhance the Rutgers' experience for undergraduate students interested in chemistry and related science fields. We raise awareness of the opportunities within chemistry fields and explore the importance of both the academic and industrial fields of chemistry. The organization will serve as a forum for social and intellectual interactions among students interested in chemistry and related fields. The society will also organize a variety of science-related activities and events, both on and off campus, like holiday-themed, hands-on experiments and science seminars. The organization will aid in meeting the mission of Rutgers University, as a whole, and Rutgers College by providing a forum for intellectual interactions among students. Lastly, the society will help the community at-large by organizing volunteering/mentoring events at nearby schools and science centers. We encourage everyone interested in all types of chemistry to join us!",
+    "contact_name": "Chelsea S Sisule",
+    "contact_position": "Treasurer",
+    "contact_email": "css195@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    259
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1050.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Distributions of posters, cards and other staples product with the club's name and logo for general student body and potential members."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Food including snack, catering, and pizza for general meeting and speaker events."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "Swag for members interested, such as t-shirts, crewnecks and other materials."
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Travel refunds for speakers from either academia and/or industry coming from out of state."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 259,
+        "submission_id": 89539464,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1387",
+    "name": "Future Teachers of America",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of Future Teachers Association is to provide a network for students with a stronginterest in teaching and\\or education. Interest in teaching is not limited strictly to school settings. Itmay also include students interested in coaching, a desire to improve mentoring or tutoring skills,and all of the alike. This organization allows students with a common interest to work and cometogether to build off each other’s passions in the field of teaching and education. This will offer allstudents interested in such fields the proper tools and opportunities to elevate beneficial experienceand preparation in the career of teaching. We plan to hold events that benefit education includingbut not limited to, holding school supply donation drives, book drives, engage in tutoring andmentoring programs, hold opportunities to practice and build teaching skills, provide speakersexperienced in teaching\\education field on campus, and discuss prevalent issues in our educationsystem. The Future Teachers Association will provide a network for students with commonaspirations and future career goals to assist one another and build lasting friendships during their undergraduate studies and beyond. The Future Teachers Association allows students aspiring tobecome teachers help make Rutgers University not only be recognized for teaching at the graduatelevel, but at the undergraduate level as well. We believe that teachers are at the core of building andcreating promising futures which lead to a strong community, state, and nation. We believe studentsof all ages deserve qualified, experienced, and passionate teachers in their classrooms—thisorganization provides more opportunities for such a vision to be achieved. Therefore, as anorganization, we want to assure students will leave Rutgers University with the proper experience,effective skills, valuable knowledge, and a long lasting network to enter the critical profession ofteaching and other related fields.",
+    "contact_name": "Violet Bolyard",
+    "contact_position": "treasurer 2026-2027",
+    "contact_email": "vsb38@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    24
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 350.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 350.0,
+          "description": "Food for general meetings: pizza, snacks, chips, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 24,
+        "submission_id": 88273031,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Craft and Paint Night",
+      "total_requested": 140.0,
+      "details": {
+        "description": "We plan on having a craft and paint night at one of our meetings. We will have painting and friendship bracelet making activities. The goal is to encourage attendees to network, destress, and get creative.",
+        "dates": "10/26/2026",
+        "attendance": "25",
+        "location": "Rutgers GSE",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 140.0,
+          "description": "Mini canvases - $20 Paint brushes - $20 Paints and markers - $40 Tablecloths - $20 Plates and cups for paint - $10 Bracelet making kit - $30"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 24,
+        "submission_id": 88273031,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "GSE Panel",
+      "total_requested": 450.0,
+      "details": {
+        "description": "The FTA would invite students currently in the Graduate School of Education (GSE) to come sit in a panel and the current members of the FTA would be able to ask this panel questions about there experiences in the GSE and any other questions related to the GSE or teaching. We did this last semester and we had the best turn out for any meeting and many members enjoyed being able to ask current students in the GSE any questions as our members are all working towards getting into the GSE.",
+        "dates": "11/09/2026",
+        "attendance": "30",
+        "past_attendance": "18",
+        "location": "GSE Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 450.0,
+          "description": "Qdoba catering chicken hot bar for 30 people, including cost of delivery and tax is $447.31. We ordered a smaller hot bar from Qdoba for our last GSE Panel with 18 people and we ran out of food, so we want to get more food for our next event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 24,
+        "submission_id": 88273031,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

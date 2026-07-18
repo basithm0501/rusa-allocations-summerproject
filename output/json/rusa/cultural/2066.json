@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2066",
+    "name": "Japanese Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "JSA will provide a strong and safe community for students with similar backgrounds and/or interests in celebrating and learning about Japanese culture. Members can share goals and experiences through all of the popular and smaller aspects that make up Japanese culture. We will be holding events such as game nights and festivals throughout the year for members, prospective members, and anyone interested in attending. Overall, we hope to create a welcoming community and environment for anyone who is interested in learning about Japanese culture.",
+    "contact_name": "Toma Takamatsu",
+    "contact_position": "President",
+    "contact_email": "rutgersjsa@gmail.com",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    285
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 8200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "We get charged for setup fees when we change the setup of the rooms that we reserve. We also have presentations for all of our events that require audio and visual equipment fees to utilize the equipment in the room. For our larger events, we also rent out tech equipment that has a high cost."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 2000.0,
+          "description": "Funds are allocated for arts, crafts, and general office supplies. As a cultural organization, a core part of our mission involves hands-on activities. This budget will cover materials needed for members to create decorations for our events and to participate in recurring arts and crafts workshops, which are a key way we share Japanese culture and engage the Rutgers community. We also try to create handmade decorations for our general meetings and cultural events."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "The budget will cover the costs of printing flyers, posters, and banners to publicize our meetings and events. We want to reach the broader Rutgers community, promote Japanese culture, attract new members, and ensure strong participation in our activities."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2000.0,
+          "description": "We try to provide food at all of our events. This budget will cover costs for providing packaged snacks and drinks at general meetings and smaller events. It also includes funds to begin ordering catered food, allowing us to share Japanese cuisine at larger cultural events."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1500.0,
+          "description": "We have started giving away keychains and stickers this semester and have found a lot of success in it. We plan on giving away larger promotional merch such as custom design t-shirts, tote bags, and other apparel next semester."
+        },
+        {
+          "category": "software_website",
+          "amount": 550.0,
+          "description": "We currently have subscriptions for hosting/building our website, graphic design tools, video-editing tools, etc."
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "We want to start renting out a storage space starting in the Fall."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 285,
+        "submission_id": 89602204,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Obakeyashiki",
+      "total_requested": 7450.0,
+      "details": {
+        "description": "We will host a Japanese haunted maze called Obakeyashiki. For Obakeyashiki, we will recreate a Japanese-style haunted maze where attendees will be able to walk through the maze, getting scared throughout. Through authentic set design and choreographed scares, the attraction simulates a walk-through encounter with legendary spirits to engage and entertain participants.",
+        "dates": "10/31/26",
+        "attendance": "250",
+        "location": "College Ave Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "These funds will cover our room and equipment rental costs.  We will need a large space to host the maze. We also need audio equipment for this event, such as a microphone and speakers, to enhance the haunted maze experience."
+        },
+        {
+          "category": "advertising",
+          "amount": 450.0,
+          "description": "We will make flyers to advertise our event on campus."
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "We will provide snacks and catered drinks to our participants."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2500.0,
+          "description": "We need to create the entire structure of the maze through our supplies. For example, we need to spend money on buying PVC Pipes, a large tarp to act as the ceiling of the maze, and we also need supplies such as costumes and makeup for our E-board who will be scaring the attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 285,
+        "submission_id": 89602204,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Izakaya Night",
+      "total_requested": 5100.0,
+      "details": {
+        "description": "For izakaya night, we are recreating a traditional Japanese izakaya, where attendees will be able to eat snacks, play games, and engage in activities. This is a cultural showcase designed to recreate the social and culinary atmosphere of a traditional Japanese \"stay-drink-place.\" This event provides a communal space where students can experience authentic Japanese hospitality through the sampling of traditional appetizers and participation in culturally significant games and activities. By simulating this aspect of Japanese daily life, the event aims to promote cultural awareness, encourage peer networking, and strengthen the sense of community within the university’s diverse student body.",
+        "dates": "11/20/26",
+        "attendance": "200",
+        "location": "Cook Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "We will need a large space to host this event. We will also need the necessary equipment, such as speakers, microphones, and a projector, to recreate the atmosphere. We will also need extra tables and chairs to seat all of our event attendees."
+        },
+        {
+          "category": "advertising",
+          "amount": 400.0,
+          "description": "We will make flyers and posters to advertise our event on campus."
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "We will need to buy a large amount of drinks and snacks to give out to our event attendees. We will also request catered food and boba for our attendees to enjoy throughout the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "We will be using supplies for a lot of decorations, such as lights, game equipment, and other activities that we will be holding. These supplies are necessary to ensure a professional-grade experience that promotes student engagement while maintaining the aesthetic integrity of the cultural showcase. Ultimately, these investments will provide the tangible resources required to host a safe, high-quality social event for the Rutgers community."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 285,
+        "submission_id": 89602204,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

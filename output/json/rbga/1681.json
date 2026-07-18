@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1681",
+    "name": "Personal Finance Club",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Personal Finance Definition: “All financial decisions and activities of an individual, this could include budgeting, insurance, savings, investing, debt servicing, mortgages and more (investopedia).”Problem: After graduation, many students feel as if college has prepared them for the 'real world.' But the reality is, many students do not understand how to properly manage their finances or know the basics of personal finance. This club aims to add another option on campus for students to learn more about personal finance. Purpose : The purpose of RPFC is to promote financial empowerment and to prepare students for life outside of college by teaching personal finance skills.",
+    "contact_name": "Caylee Zanga",
+    "contact_position": "President (2026-2027)",
+    "contact_email": "cmz77@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    194
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2620.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "This will cover General Interest Meetings and Series Program"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 120.0,
+          "description": "we need this funding to buy trifold, printing, and other accessories"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "We plan to host one general meeting with 50 people with 20 pizza pies and drinks."
+        },
+        {
+          "category": "software_website",
+          "amount": 500.0,
+          "description": "We need this amount for canva subscription and website"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 194,
+        "submission_id": 89189319,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Speaker Series - 1",
+      "total_requested": 3250.0,
+      "details": {
+        "description": "We plan to host a speaker series featuring students and professionals with experience in asset and wealth management. Across multiple installments, speakers will share insights on their internship experiences, recruiting processes, and career preparation strategies. Each session will focus on different roles, firms, and career paths within the industry to provide a well-rounded perspective. The goal of this series is to help students better understand the asset and wealth management space, develop practical recruiting strategies, and learn directly from peers and professionals who have successfully navigated the process. The program is designed to be educational, career-focused, and accessible to students from all backgrounds interested in finance. We anticipate consistent attendance across all installments and aim to create an engaging environment that encourages discussion, networking, and knowledge-sharing.",
+        "installments": "5",
+        "dates": "09/15/2026, 10/06/2026, 10/20/2026, 11/03/2026, 12/01/2026",
+        "attendance": "300",
+        "location": "Rutgers Business School",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 750.0,
+          "description": "5 events for 150 = 750"
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "500 per event times 5"
+        },
+        {
+          "category": "other",
+          "amount": 5.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 194,
+        "submission_id": 89189319,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

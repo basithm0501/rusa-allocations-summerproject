@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2046",
+    "name": "French Arts Culture & Inclusive Language Experience",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of FACILE is to create a safe environment to learn French arts, culture, and language. Our goal is to always provide Rutgers students with a judgment-free space where they can connect with each other through French culture and language. FACILE hopes to create immersive and unforgettable cultural experiences for all members.",
+    "contact_name": "AYMAN MAHMOUD",
+    "contact_position": "President",
+    "contact_email": "am3125@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    118
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2900.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "A few times a semester we rent rooms, specifically during the College Avenue Student Center. For example, we have rented room 411A a few times and this costs $50 to be able to rent, which we Rutgers deducts from our budget. We would like to continue renting rooms in College Avenue as they are more spacious and central to find, however this includes higher cost. We are requesting $400 which will be able to cover many meetings at the College Avenue Student Center, especially for big Gala Christmas events which will be costly in renting bigger rooms in College Avenue."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 1050.0,
+          "description": "Office supplies are definitely the biggest cost. These include many of the crafts that our organization does and is central to what we do. As Rutgers French Club, our events are based on French learning through interactive activities as many University clubs are regarding La Francophonie/French-Language based organizations. These Office Supplies include markers, posters, painting canvases, mug painting canvases, French boardgames, French flags, props, and a table setup. With 10-14 meetings planned, purchasing equipment for our members to do crafts adds up very quickly. Our club is designed to be able to do interactive activities as you are having conversational practice in learning the French language and different Francophone cultures around the world. Many of these office supplies will be used in doing crafts of various different Francophone countries from North American, European, African and Caribbean to have our members be culturally enriched while practicing their language skills and interacting with other students."
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "As the only Rutgers French Club at Rutgers, advertising will need to be very important, as too many university students are still unaware our club exists. Everybody knows of French Club as a thing, but many university students unless they are actively searching for it, do not realize there is a central French Club here at Rutgers for students who want to practice and learn one of the most learned languages, and one of the biggest language clubs that are very connected with other French Clubs. We would like to heavily market our club more, through flyers, posters, club t-shirts for our members to wear on meeting days, and marketing collaborations with French bakeries near Rutgers to grab the attention of students to join French Club. We would like to push promotional advertising on Instagram and TikTok so students can better find our social media and keep in touch with the club."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "Food is a central club of French Club. At every meeting, without aspects like French pastries, the club feels very incomplete. We have noticed not only the attendance spikes when students know we will be offering pastries such as croissants and quiche, but also a much more interactive atmosphere. When students and staff think of French Club, they think of pain au chocolat, les croissants, and quiche, etc. without these foods, the club is a much more boring and less social overall. Since we will have around 10-14 meetings, an average price of $75 per meeting for an average attendance of 30+ is about 2-3 dollars per member per meeting, which is a good amount to make sure students get to enjoy French cuisine while they interact in French learning. The club is incomplete without French cuisine as that is a big part of French culture, therefore for our specific club the food aspect is crucial."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "There are often French language contests, especially during big holidays which during the Fall semester will include Christmas, Réveillon, bûche de Noël contest, and King's day. These holidays will include competitions which we would like to purchase items such as French shirts, mugs, and design a specific Rutgers French Club medal to give out to winners."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 118,
+        "submission_id": 88718887,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

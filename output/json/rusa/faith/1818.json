@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1818",
+    "name": "Buddhism Association (Rutgers University)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers University Buddhist Association (RUBA) provides an inclusive Sangha for students who are interested in Buddhist culture to make friends, discuss Buddhism in their daily life, and practice Buddhist meditation. We often invite local speakers from various monasteries and temples to hear Dharma talks and engage in discussions about our interpretations of Buddhism and how it fits into our daily lives. All types of Buddhists and curious people are welcome",
+    "contact_name": "Laina Yiu",
+    "contact_position": "Treasurer",
+    "contact_email": "ly321@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    163
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 410.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "For making a banner for the organization"
+        },
+        {
+          "category": "advertising",
+          "amount": 10.0,
+          "description": "For printing fliers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "For tea, snacks, etc."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "For t-shirts, stickers, and mugs"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 163,
+        "submission_id": 89045671,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Meditation Retreat",
+      "total_requested": 75.0,
+      "details": {
+        "installments": "No",
+        "location": "29 Ridgeway Ave, West Orange, NJ 07052",
+        "description": "Going on a retreat would allow us to meditate for much longer than just a general meeting would allow us to. We'd be able to immerse ourselves deeper into our meditation, and it'd give us a chance to observe monks in their practice. It's another way for us to connect with Buddhism.",
+        "attendance": "10",
+        "dates": "09/25/2026,09/26/2026,09/27/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 75.0,
+          "description": "For tolls and gas"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 163,
+        "submission_id": 89045671,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Meditation Retreat at Empty Cloud",
+      "total_requested": 75.0,
+      "details": {
+        "Description of Trip": "Going on a retreat would allow us to meditate for much longer than just a general meeting would allow us to. We'd be able to immerse ourselves deeper into our meditation, and it'd give us a chance to observe monks in their connect with Buddhism.",
+        "Number of installments (1 if it is not a series)": "1 29 Ridgeway Ave, West Orange, NJ",
+        "Location": "07052",
+        "Date(s)": "09/25/2026,09/26/2026,09/27/2026",
+        "Attendance": "10"
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 75.0,
+          "description": "For tolls and gas"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 163,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 3
+    }
+  ]
+}

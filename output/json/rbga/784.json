@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "784",
+    "name": "Little Investment Bankers of Rutgers (LIBOR)",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "LIBOR is Rutgers University’s student-run finance organization. Our purpose is to prepare students for careers in financial services. We focus on placing students in \"front-office\" positions at leading firms on Wall Street.",
+    "contact_name": "Aadesh Anand",
+    "contact_position": "Co-President",
+    "contact_email": "aa2752@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    132
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 6583.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 5200.0,
+          "description": "Setup maintenance costs: $65/hr. 2 hours to setup and cleanup each through IPO (4 hours) x 20 meetings throughout semester = 5200. Attendance to backup request (link): https://docs.google.com/spreadsheets/d/1k_bvftTXL2ITjI9GQNSZOgp8WhBZO1Hv399u3fjoZxs/edit?usp=sharing- Separated by SheetLocations: RBS, Academic Building and Tillet Hall."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 150.0,
+          "description": "Supplies for Fall 2026 Involvement Fair"
+        },
+        {
+          "category": "software_website",
+          "amount": 1288.0,
+          "description": "Squarespace annual plan x2 (rulibor.com & rutgerssmf.com): 288Mailchimp (Standard) plan - $135/month for 7 months (June - Dec): 945"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 132,
+        "submission_id": 88866404,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1798",
+    "name": "RU Modeling Team (F.A.C.E)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "F.A.C.E Modeling Team's purpose is to develop every one of our members’ senses of fashion, help them to understand the art of their actions, build and maintain confidence levels all the while becoming more entertaining as individuals. In this organization, we can make anyone into a model, no experience is required!We pride ourselves in what we do. Many of the faces that have passed through the organization went on in their careers- whether that be fashion-related or not- and have been more than very successful. We have multiple contract-signed models who have worked for large campaigns. We have members who teach masterclasses on financial independence, we have had members who became fashion designers and members who went on to work for magazines.Overall, no matter where life takes you, being a part of F.A.C.E. is no coincidence.",
+    "contact_name": "Altrean Alan",
+    "contact_position": "Vice President & Treasurer",
+    "contact_email": "aka150@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    365
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 13250.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 6000.0,
+          "description": "Throughout the semester, our club hosts a variety of events and practices that are typically held in an MPR room. These regular meetings allow members to rehearse, develop their modeling skills, and prepare for upcoming showcases. In addition, we organize an annual fashion show, which serves as our club’s main event. Hosting this show involves several significant expenses, including hiring performers and DJs, securing necessary equipment, and purchasing food and supplies for the participating models. The additional funding would help ensure that these events and the fashion show are well-organized, professional, and enjoyable for both participants and attendees."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 550.0,
+          "description": "Throughout the semester, we require various supplies to support our models and club activities. For each practice, we rent speakers from the Student Centers to ensure that rehearsals run smoothly and allow members to properly practice runway walks and choreography. Additionally, funding is needed to assist with building the stage for our fashion show and to purchase essential materials such as costumes, lighting equipment, and set design elements. These resources are necessary to create a well-organized and professional production that allows our members to fully showcase their work and talent."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Funding is also needed to support our Public Relations team as they document and promote the club’s activities throughout the semester. These funds would help the team obtain updated filming equipment and purchase necessary editing software. Access to these tools would allow them to create high-quality photos and videos that capture our events, practices, and fashion show, while also helping us promote the club and maintain a strong presence on social media and other platforms."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "We also provide food for our club members during events and at our annual fashion show. Offering refreshments helps ensure that our models and participants remain well-nourished and energized, especially during long rehearsals and event days. Providing food supports the well-being of our members and helps create a positive and supportive environment for everyone involved."
+        },
+        {
+          "category": "other",
+          "amount": 6000.0,
+          "description": "The extra $5,000 would help the club expand membership and host collaborative events with other student organizations, promote body positivity and confidence, and create inclusive programming for students interested in fashion, modeling, and creative expression. Modeling requires high-quality portfolio images. The extra funding could support professional photoshoots, backdrops, lighting equipment, and editing services, giving members stronger portfolios for internships, agencies, or creative careers. The club may need additional funds for outfits, accessories, and styling materials used during photoshoots, runway practice, and club events. Having a shared wardrobe allows members to experiment with different looks without needing to purchase expensive clothing themselves. The additional $5,000 would also support the organization of a formal night hosted by the club. This event would provide members with the opportunity to celebrate their work and accomplishments throughout the semester in a formal and engaging setting. Funding would help cover event-related expenses such as venue setup, decorations, and other necessary arrangements to ensure a well-organized and memorable experience for all attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 365,
+        "submission_id": 89744943,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "capital",
+      "name": "Events",
+      "total_requested": 6000.0,
+      "details": {
+        "project description": "This project supports the Modeling Club’s practices, workshops, networking events, and an annual fashion show. Funding will be used for stage construction, lighting and set design, costumes, PR documentation equipment, speaker rentals, and external services such as DJs and performers. These resources will help create professional- quality events while supporting member development and club visibility.",
+        "active member count": "400 Iteration and event production for the annual showcase and semester",
+        "stage (new build, iteration, maintenance, etc.)": "programming. Annual fashion show production, networking panel event, member portfolio development, and club promotional",
+        "expected outcome (competition, prototype, research, etc)": "media."
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 2000.0,
+          "description": "Costumes, stage materials, lighting equipment, and set design materials for the fashion show. Filming equipment and accessories for the Public Relations team to document events and create"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 1000.0,
+          "description": "promotional content. Supplies to ensure safe stage setup and organized event"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 500.0,
+          "description": "logistics. Maintenance and replacement of club equipment used during practices and"
+        },
+        {
+          "category": "maintenance & repairs",
+          "amount": 500.0,
+          "description": "events. DJs, performers, and professional guests for the fashion show and"
+        },
+        {
+          "category": "external services",
+          "amount": 1500.0,
+          "description": "networking panel. Food and refreshments for models and members during practices, events, and the fashion"
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "show."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 365,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Networking Panel (F.A.C.E RU Modeling Team)",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "This networking panel will provide our club members with the opportunity to hear from alumni and professionals within the fashion and entertainment industries. These speakers will share their experiences, discuss their career journeys, and offer insight into how they achieved their current positions. The event will allow members to gain valuable advice, learn about potential career paths, and build meaningful connections with individuals who have firsthand experience in these fields.",
+        "dates": "October 6th, 2026",
+        "attendance": "20-100",
+        "location": "15 Seminary Pl, New Brunswick, NJ 08901",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "We would also like to reserve a room in the Academic Building to host a networking panel event. This event would provide our members with the opportunity to connect with industry professionals, learn about careers related to modeling and fashion, and gain valuable insights through discussion and mentorship. Securing an appropriate space in the Academic Building would allow us to host the panel in a professional setting that encourages engagement and meaningful conversation."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "We would like to provide a buffet-style meal at the event. Following the panel discussion, attendees will have the opportunity to enjoy food while engaging in informal, friendly conversations with one another."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 365,
+        "submission_id": 89744943,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Panel",
+      "total_requested": 1500.0,
+      "details": {
+        "event description": "This networking panel will provide our club members with the opportunity to hear from alumni and professionals within the fashion and entertainment industries. These speakers will share their experiences, discuss their career journeys, and offer insight into how they achieved their current positions. The event will allow members to gain valuable advice, learn about potential career paths, and build meaningful connections with individuals who have firsthand experience in these fields.",
+        "location": "Academic Building",
+        "attendance": "20-100"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 500.0,
+          "description": "We would also like to reserve a room in the Academic Building to host a networking panel event. This event would provide our members with the opportunity to connect with industry professionals, learn about careers related to modeling and fashion, and gain valuable insights through discussion and mentorship. Securing an appropriate space in the Academic Building would allow us to host the panel in a professional setting that encourages engagement and meaningful conversation."
+        },
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "We would like to provide a buffet- style meal at the event. Following the panel discussion, attendees will have the opportunity to enjoy food while engaging in informal, friendly conversations with"
+        },
+        {
+          "category": "Food",
+          "amount": 1000.0,
+          "description": "one another."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 0.0,
+          "description": "Contract: Film Rights/Royalties Contract: Speaker fee Contract: Accompanist Contract: DJ Contract: Live Music/performance Contract: Other"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 365,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    }
+  ]
+}

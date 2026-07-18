@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1888",
+    "name": "Nu Rho Psi",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to prepare undergraduates at all stages of neuroscience research at Rutgers University for induction into the Nu Rho Psi Honor Society. This includes beginner-level students just starting their careers in research as well as senior-level students intending to enter a countrywide network of neuroscience researchers post-graduation. In line with nationally established values of the honor society, the primary goals of this club are to: encourage professional interest and excellence in neuroscience scholarship, award recognition to students who have achieved such excellence, encourage intellectual and social interaction between students, faculty and professionals in neuroscience and related fields, promote career development, increase public awareness of neuroscience and its benefits for the individual and society, and encourage service to the community.",
+    "contact_name": "Alexandra Tutak",
+    "contact_position": "President",
+    "contact_email": "aat170@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    4
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "Psych 301"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "social media, groupme"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "Assortment of boba, snacks, or catering per meeting"
+        },
+        {
+          "category": "other",
+          "amount": 600.0,
+          "description": "Plates, napkins, utensils, cups"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 4,
+        "submission_id": 88258911,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Nu Rho Psi Mocktail Mixer",
+      "total_requested": 1115.0,
+      "details": {
+        "description": "Nu Rho Psi will invite undergraduate researchers and research faculty to mingle with students interested in research. This will be an opportunity for students, especially freshmen, to connect with researchers (both students and faculty), learn more about research opportunities at Rutgers, and explore their research interests.",
+        "dates": "09/30/2026",
+        "attendance": "60",
+        "location": "Psych 105 or Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Psych 105 does not charge, but if the room is unavailable we may need to rent a room at BSC"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "groupme, social media"
+        },
+        {
+          "category": "food",
+          "amount": 1065.0,
+          "description": "Boba for guests: 600Dessert Board (Walmart) (x3): 40Pizza (Gerlandas) (x15): 350Soda: 75"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Neuroscience themed decorations"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 4,
+        "submission_id": 88258911,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "End of Year Hot Cocoa Social",
+      "total_requested": 825.0,
+      "details": {
+        "description": "Students will be able to socialize with others, reflect on NRP’s semester, and get cozy while watching a movie.",
+        "dates": "12/01/2026",
+        "attendance": "35",
+        "location": "Psych 105 or Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Our first choice is psych 105 but if the room is unavailable we may need to rent a room at BSC"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "groupme, social media"
+        },
+        {
+          "category": "food",
+          "amount": 725.0,
+          "description": "Boba for guests: 350Hot Chocolate: 350Dessert Board (Walmart) (x1): 15Pizza (Gerlandas) (x3): 60Soda: 50"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Plates, napkins, utensils"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 4,
+        "submission_id": 88258911,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Lab Tour",
+      "total_requested": 500.0,
+      "details": {
+        "description": "Students interested in research will have the opportunity to explore a lab and see the inside of a lab.",
+        "dates": "10/01/2026",
+        "attendance": "15",
+        "past_attendance": "0",
+        "location": "Psychology Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "contracts_and_rights",
+          "amount": 500.0,
+          "description": "We may provide an honorarium for the lab for hosting our tour, whether it is a catered lunch or just a standard honorarium."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 4,
+        "submission_id": 88258911,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

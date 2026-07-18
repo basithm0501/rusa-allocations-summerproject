@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2053",
+    "name": "BIPOC @ MGSA",
+    "governing_council": "Mason Gross Student Government Association",
+    "governing_council_folder": "mgsga",
+    "mission": "We are the MGSA BIPOC Student Organization. The purpose of this organization is to integrate music, dance, visual arts, theatre, and other arts disciplines at Rutgers by acknowledging Black/Indigenous/Latinx/Asian/POC influences and artists. We aim to provide a hub of networking opportunities for these artistic students, offer a platform of artists for on-campus performances for organizations, and address BIPOC artistic history, as well as discuss current events that are not incorporated in our curriculums. We value the opinions of our peers, works in progress, as well as artistic freedom, and aim to support one another while providing valuable feedback.",
+    "contact_name": "Stephanie Tan",
+    "contact_position": "Co-President Chair",
+    "contact_email": "sat250@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    383
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5550.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 750.0,
+          "description": "This fund will be used to push pins, puddy, nails, tape, camera film, pens, pencils, etc for events like our resume workshop, headshot events, cultural art gallery auctions, and artist alleys."
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "This fund will be used to purchase flyers, posters, banners for our events like our resume workshop, headshot events, cultural art gallery auctions, artist alleys, bingos, and general meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "This funding will be used to provide catering for events hosted for the MGSA and the Rutgers community. Because our events take place in the off-campus Civic Square Building, and many MGSA students are commuters, they often do not have access to campus dining plans like other students. By offering a variety of food options at our events throughout the semester, we aim to support students by ensuring they have access to meals during their time on campus. Additionally, providing food that students can take with them helps reduce their out-of-pocket expenses, allowing them to better allocate their limited resources toward essential costs such as art supplies, parking, and commuting to MGSA."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 2000.0,
+          "description": "This fund will go towards buying art supplies such as dark room camera film, art and design drawing supplies, mouses and keyboard, headphones, projectors, etc for students to be able to use instead of it coming it out of their own pocket or renting it from the universitys equipment cage."
+        },
+        {
+          "category": "uniforms",
+          "amount": 1500.0,
+          "description": "BIPOC @ MGSA members need t-shirts, tank tops, hoodies for when we host our events indoor and outdoors. Often times when the temperature is not being regulated in Civic Square Building it makes it uncomfortable for us to operate in extreme heat, or the freezing cold."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 383,
+        "submission_id": 89822971,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Supporting Student Artist",
+      "total_requested": 5000.0,
+      "details": {
+        "description": "1) Headshot/ Portfolio Review/ Resume Workshop Our Headshot/ Portfolio Review/ Resume Workshop is to help students prepare life after graduation, internship opportunity's, job interviews and more. The art world is a very strict especially towards people of color, and its important that students are aware of how to prepare for it so they can get these opportunity's. We will have guest art and design faculty attend and MGSA student alumni attend the event who have real world experience to help students prepare.2) Student Artist TalkOur student artist talk invites students to show any current artwork, project, portfolio they are working on and have other MGSA/ Rutgers students critique it to provide feedback to help the student. 3) Artist AlleyA student-run Artist Alley showcasing the creative talent of our community. We are inviting artists to table, sell, and share their original work, including prints, apparel, jewelry, stickers, figurines, zines, and more! (Each artist will be provided a table and will keep 100% of their profits.)4) Hispanic Heritage Month Celebration An event of celebration for Hispanic Heritage Month for ALL students to celebrate Hispanic students and faculty members of MGSA. Students and faculty will have the opportunity to give speeches to the community, display artwork from Hispanic MGSA students that will be for sale, performances by Hispanic MGSA dance and theater students, and an opportunity for tabling by other Hispanic orgs.",
+        "installments": "7",
+        "dates": "9/18/2026, 10/2/2026, 10/9/2025, 10/31/2026, 11/13/2026, 11/20/2026, 12/4/2026",
+        "attendance": "210",
+        "location": "Civic Square Building/ Mason Gross School of the Arts",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "$50 for each of the events in the series to purchase flyers/posters to hang around campus."
+        },
+        {
+          "category": "food",
+          "amount": 3000.0,
+          "description": "This funding will be used to provide catering for events hosted for the MGSA and the Rutgers community. Because our events take place in the off-campus Civic Square Building, and many MGSA students are commuters, they often do not have access to campus dining plans like other students. By offering a variety of food options at our events throughout the semester, we aim to support students by ensuring they have access to meals during their time on campus. Additionally, providing food that students can take with them helps reduce their out-of-pocket expenses, allowing them to better allocate their limited resources toward essential costs such as art supplies, parking, and commuting to MGSA."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2600.0,
+          "description": "$300 for each artist ally, one which is Halloween themed, the other is Winter themed.The $2000 will be spread across all the events to buy supplies such as the prizes for the artist alley stamp rally, decor, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 383,
+        "submission_id": 89822971,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Galleries/ Theaters",
+      "total_requested": 1810.0,
+      "details": {
+        "installments": "4",
+        "location": "Princeton Art Museum, The Met, The MOMA, Broadway Performance",
+        "description": "This series of trips is designed to support the academic, creative, and professional development of BIPOC students within our art student organization by providing access to culturally significant institutions and live performance experiences that directly align with their fields of study. Visits to institutions such as the Princeton University Art Museum, The Metropolitan Museum of Art, and Museum of Modern Art will allow art and design students to engage directly with historically and culturally significant works. These museums house collections that span global histories, including works by artists of the African diaspora and other underrepresented communities. For BIPOC students, experiencing these works in person is especially impactful, as it fosters a deeper connection to artistic legacies, encourages critical thinking, and inspires new approaches within their own creative practices.",
+        "attendance": "15",
+        "dates": "9/26/2025, 10/24/2026, 11/14/2026, 12/12/2026"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "$50 budget to advertise posters to apply to attend the event."
+        },
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 500.0,
+          "description": "268.64 (2 car for all the trips) Toll for peak hours holland tunnel200$ for parking fees for each trip"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 1110.0,
+          "description": "For 15 students visiting all three museums:Princeton University Art Museum → $0 total (free)The Metropolitan Museum of Art → $255 total (if using $17 student price)Museum of Modern Art → $255 totalBroadway Show Tickets →$600 total"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 383,
+        "submission_id": 89822971,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

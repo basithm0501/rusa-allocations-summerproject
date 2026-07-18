@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2121",
+    "name": "Legwork for Lungs",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization is to host an annual 5k and mile walk event in November toraise money for lung cancer research within Memorial Sloan Kettering Cancer Center,specifically Dr. Paul K. Paik’s research. Legwork for Lungs allows students to engageprofessionally and socially with other students and local organizations through outreach andvolunteer events.",
+    "contact_name": "Nina Johnson",
+    "contact_position": "President",
+    "contact_email": "nj340@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    103
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 476.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Room rental for in-person meetings and events."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 60.0,
+          "description": "For ribbons and pins to make cancer ribbons and promotional pins to add to our runner goodiebags for future 5k events. Also to create goodies to donate to those impacted by lung cancer."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We create paper flier handouts for our future 5k/Mi event and order ~1,000 copies to be printedprofessionally each year."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "To order pizza and snacks for meetings to thank members for their efforts and interest in ourcause!"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "I want to order more promotional giveaways like custom pens, wrist bands, and water bottles to promote our organization this year."
+        },
+        {
+          "category": "software_website",
+          "amount": 16.0,
+          "description": "Our domain https://legworkforlungs.org/, which expires in April 2026, costs $15.16 to berenewed for the year."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 103,
+        "submission_id": 88583930,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "2026 5K Run and Mile Walk",
+      "total_requested": 1600.0,
+      "details": {
+        "description": "The Legwork for Lungs 5K Run and Mile Walk is a student-led initiative committed to raising awareness and funding for lung cancer research. We organize annual 5K runs and 1-mile walk community events to support groundbreaking research at Memorial Sloan Kettering Cancer Center (MSKCC). Currently, we have raised over $30,000 in total to support Dr. Paik's research efforts at MSKCC. This year, we aim to raise $5,000 more through this event.",
+        "dates": "November 7th, 2026",
+        "attendance": "200",
+        "location": "Buccleuch Park, New Brunswick NJ 08901",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers, lawn fence signs, Facebook/Instagram advertising"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Breakfast items: coffee, muffins, bagels, cream cheese, bananas, apples, granola bars, bottled water, energy drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Balloon pole/arch, posters, table cloths"
+        },
+        {
+          "category": "other",
+          "amount": 1200.0,
+          "description": "Park reservation ($330), 100 custom t-shirts for giveaway, and other giveaways: wristbands, chapsticks, bib numbers, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 103,
+        "submission_id": 88583930,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

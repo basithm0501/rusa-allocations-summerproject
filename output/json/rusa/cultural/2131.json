@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2131",
+    "name": "Raíces Ecuatorianas en América",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Raíces Ecuatorianas en América (REA) aims to unite Ecuadorians and South Latin Americans of diverse backgrounds at Rutgers University to share their culture and create a social network for Ecuadorians. By fostering a sense of community and promoting cultural exchange, REA seeks to provide support and resources for its members while also promoting awareness and appreciation for Ecuadorian culture and heritage on campus.",
+    "contact_name": "Ryan Muriel",
+    "contact_position": "Treasurer",
+    "contact_email": "rpm155@scarletmail.rutgers",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    232
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 900.0,
+          "description": "Descubre EcuadorLocation: Livingston Student Center – Collaborative Learning CenterEquipment: ProjectorEquinoccio de OtoñoLocation: Livingston Student Center – Collaborative Learning CenterEquipment: ProjectorRaíces y Ritmos: The Roots of Ecuadorian Folk TraditionsLocation: Livingston Student Center – Collaborative Learning CenterEquipment: ProjectorDía de los DifuntosLocation: Livingston Student Center – Collaborative Learning Center or CLACEquipment: ProjectorBaila ConmigoLocation: Cook/Douglass Campus – Passion PuddleRelájate con NosotrosLocation: Livingston Student Center – Collaborative Learning CenterEquipment: ProjectorAño ViejoLocation: Cook Student Center – Multipurpose Room ABCEquipment: Projector, tablecloths, speakers, stage, tables"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Name tags, markers, post cards,"
+        },
+        {
+          "category": "advertising",
+          "amount": 400.0,
+          "description": "Printed flyers, event banners, sign-in sheets, display materials, and branded tablecloths"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2500.0,
+          "description": "Food and beverages will include Coca-Cola products along with light refreshments such as chips, pizza, meriendas, antojitos, tea, cookies, and assorted desserts to encourage attendance and create a welcoming environment for members."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "Giveaways will include larger incentive items such as a digital camera, blanket, board game, and banquet tickets, which will be distributed to participants to encourage engagement and attendance at events."
+        },
+        {
+          "category": "uniforms",
+          "amount": 900.0,
+          "description": "Custom designs shirt (short and long sleeve) for E- board members to present themselves throughout the year,"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "General supplies will include last-minute Amazon purchases, utensils, balloons, paper goods, napkins, and cleaning supplies to support event setup, operations, and cleanup."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 232,
+        "submission_id": 89408001,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "EcuaVolley",
+      "total_requested": 740.0,
+      "details": {
+        "description": "EcuaVolley is a recreational sand volleyball event aimed at building community, promoting cultural engagement, and encouraging student participation through a fun and active environment. The program will bring students together while highlighting Ecuadorian culture through sport and social interaction.",
+        "dates": "9/11/2026",
+        "attendance": "60",
+        "location": "Werblin recreation center Sand Courts",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "Recreation"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Printed flyers will be distributed across campus and digital promotions will be shared through social media platforms to increase event visibility and attendance."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Light refreshments will be provided, including beverages (Coca-Cola products) and snacks such as chips and aguas frescas to keep participants hydrated and engaged throughout the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Supplies will include volleyball-related items, event setup materials, and general supplies such as coolers, cups, napkins, and serving materials."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 300.0
+        },
+        {
+          "category": "other",
+          "amount": 90.0,
+          "description": "Additional miscellaneous expenses may include small unforeseen costs such as last-minute purchases, transportation of materials, or minor event support items necessary to ensure smooth execution of the program."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 232,
+        "submission_id": 89408001,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Año Viejo",
+      "total_requested": 4925.0,
+      "details": {
+        "description": "Año Viejo is a cultural program that celebrates Ecuadorian traditions by reflecting on the past year and welcoming the new year through symbolic activities, performances, and community engagement. The event aims to educate attendees on cultural practices while fostering unity and cultural appreciation among students.",
+        "dates": "12/4/2026",
+        "attendance": "220",
+        "location": "Cook Student Center – Multipurpose Room ABC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 450.0,
+          "description": "Costs include setup and use of event space equipment such as projector, sound system, stage setup, tables, and chairs required for performances and presentations."
+        },
+        {
+          "category": "advertising",
+          "amount": 75.0,
+          "description": "Printed flyers and digital promotions through social media platforms will be used to increase awareness and encourage student participation."
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "Catering will include culturally relevant food and beverages such as traditional Ecuadorian dishes, snacks, Coca-Cola products, and desserts to enhance the cultural experience and engagement of attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 900.0,
+          "description": "Supplies will include decorative elements such as themed centerpieces, tablecloths, cultural backdrops, and signage to create an immersive environment. Additional materials will support cultural displays and traditional Año Viejo elements, including items for symbolic activities, display boards, printed materials, and setup supplies needed to properly organize and present the event space."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1800.0
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Additional miscellaneous expenses may include cleaning supplies, garbage bags, event setup stands, balloon arch materials, mirrors for display and cultural elements, and other last-minute items needed to support event setup, presentation, and cleanup."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 232,
+        "submission_id": 89408001,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

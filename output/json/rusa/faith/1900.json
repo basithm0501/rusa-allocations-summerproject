@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1900",
+    "name": "First Love Fellowship",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "R20 (Ready @ 20) Church on Campus is an initiative by First Love Church Worldwide to reach young people on different campuses for Jesus. We believe that now more than ever, people can have a real relationship with Jesus Christ beyond just attending church as we’ve known it. We want to introduce you to love, excitement, and freedom in your relationship with God as you get to know Him, not just as a religion. Jesus loves you so much. He wants you to be saved and to have a loving and exciting relationship with Him. If this is you, come talk to us at any of our tabling events, or join us at one of our services or Bible studies on campus. Love you, and welcome to a new and exciting life with Jesus!",
+    "contact_name": "Oluwatobi Odukoya",
+    "contact_position": "President",
+    "contact_email": "oo164@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    331
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Coffee & Christ",
+      "total_requested": 2000.0,
+      "details": {
+        "description": "Coffee and Christ is a live, podcast-style gathering where students come together over food and drinks to talk about faith, life, and scripture in a real and engaging way. It’s interactive, so people can ask questions, hear honest answers, and be part of the conversation. The goal is to create a space that feels open and welcoming, where students can learn, share perspectives, and build new friendships while growing in their faith together",
+        "dates": "10-23-2026",
+        "attendance": "200",
+        "location": "College Avenue Student Center Multi-purpose room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "The funds will cover the cost of reserving a comfortable and accessible space and all the equipment needed to make the experience run smoothly and feel inviting. This includes chairs for attendees and stools for the panel so the setup feels more like a live podcast than a formal event. Microphones and speakers are important so everyone can clearly hear both the discussion and audience questions, especially in a larger space. Adding couches creates a relaxed, lounge-style atmosphere that makes the environment more conversational."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Funds will be used for flyers, posters, photo booths, and social media promotions to spread awareness about the event and encourage campus participation. This includes designing and printing flyers and posters to place around campus and hand out to students so more people know what’s happening and feel invited. The photo booth adds a fun, interactive element that encourages people to engage, take pictures with friends, and share their experience, which also helps promote the event organically. On the digital side, funds will support creating and boosting social media content like posts, stories, and short videos to reach a wider audience and keep people updated."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "This will cover refreshments such as coffee, donuts, pastries, snacks, and drinks provided during the event to create a welcoming environment. Having these available helps make the space feel more comfortable and encourages attendees to stay, engage in conversation, and connect with others, supporting fellowship throughout the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "This will cover basic supplies and simple decorations like tablecloths, banners, brochures, as well as things like signage, table displays, lighting (such as string lights), and small centerpieces, all used to set up the event space and create an inviting atmosphere for the attendees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 331,
+        "submission_id": 89713435,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Friendsgiving",
+      "total_requested": 2000.0,
+      "details": {
+        "description": "This Thanksgiving-themed celebration, held the week before Thanksgiving, brings together members of our organization and other students on campus for a relaxed, fun evening. The event creates a comfortable space for meaningful conversations about Jesus while people enjoy games, activities, and food together. Attendees will have the chance to connect, make new friends, and reflect on what they’ve been thankful for throughout the semester. The goal is to build community, strengthen friendships, and create a space where people can openly share their gratitude and how it connects to their faith.",
+        "dates": "11-23-2026",
+        "attendance": "100",
+        "past_attendance": "67",
+        "location": "Livingston Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "We plan to reserve a large event space if possible to create a fun and welcoming space for attendees to enjoy great food, games, and fellowship. To enhance the experience, we will need a sound system with speakers and microphones to play good music and make announcements."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "We plan to flyer around campus, have tabling sessions around campus that will get students' attention. This would include flyers and posters highlighting the event's fun atmosphere, with games, food, and music. We would also advertise on student center TVs and social media to ensure maximum visibility and engagement."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "We will provide a variety of food and beverages to create a warm, welcoming atmosphere for all attendees. Since food is a key part of creating an authentic Thanksgiving-themed experience, we want to provide plenty of food and beverages that will encourage nice fellowship as attendees enjoy great food while engaging in games and meaningful conversations. Having a lot of food will make the event feel complete, reinforcing the spirit of gratitude and community."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 331,
+        "submission_id": 89713435,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Faith & Life",
+      "total_requested": 5000.0,
+      "details": {
+        "description": "The Faith and Life Series serves as a weekly campus gathering focused on integrating faith into the everyday experiences of campus students. For creating a consistent space for students to come together for worship, relevant teaching, and community. The series focuses on helping students connect their faith to everyday life, including the challenges and experiences of college. The goal is to support spiritual growth, build meaningful relationships, and encourage students to live out their faith both on campus and beyond.",
+        "installments": "14",
+        "dates": "09-13-26, 09-20-26, 09-27-26, 10-04-26, 10-11-26, 10-18-26, 10-25-26, 11-01-26, 11-08-26, 11-15-26, 11-22-26, 12-06-26, 12-13-26, 12-20-26",
+        "attendance": "150",
+        "location": "College Avenue, Livingston and Busch Student Centers (multi-purpose room)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3500.0,
+          "description": "The funds will help cover the costs of reserving a large room and everything needed to actually make it work well for our events. This includes things like a stage so speakers and ministrations are visible, chairs for attendees, and a data projector with a large screen so we can show slides, lyrics, or videos during the program. There are also setup charges, which cover the time and effort it takes to arrange the space, set up equipment, and make sure everything is ready before people arrive. In addition, there’s an early access fee, which helps cover student labor and staffing needed to open the space earlier than usual, so we have enough time to prepare."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "The funds will be used for flyers and social media promotions to spread awareness about the event and encourage campus participation. This includes designing and printing flyers to post in high-traffic areas around campus, as well as handing them out to students during tabling to personally invite them. On the digital side, funds will support creating and boosting social media content, such as posts, stories, and short videos, to reach a wider audience and keep people consistently informed about upcoming gatherings and any other details"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "This will cover light refreshments, such as snacks and drinks, provided after the event to help create a warm and welcoming environment. Offering food and beverages gives people a reason to stay, relax, and connect with others after the program, making it easier for new attendees to feel comfortable and included. It also supports intentional community-building by giving students space to have conversations, build friendships, and continue discussions from the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "This will cover basic supplies and simple decorations, such as tablecloths, banners, and brochures, to set up the event space and make it feel welcoming and put together. It also includes printed materials such as brochures or handouts that share more information about the ministry, upcoming events, and ways to get involved, which guests can take with them."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 331,
+        "submission_id": 89713435,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

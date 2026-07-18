@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1944",
+    "name": "Hong Kong Student Organization",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Hong Kong Student Association is a multilingual and multicultural society that works to expand the knowledge of cultural adjustment, education, and to create a community for students from different cultural backgrounds at Rutgers. Additionally, we are dedicated to spreading Hong Kong culture through organizational events and meetings. Our ultimate mission is to provide a warmand welcoming community for students at Rutgers to embrace their cultural heritage as well as to learn about Hong Kong cultures such as famous Hong Kong street foods and unique landmarks.",
+    "contact_name": "Chloe Zheng",
+    "contact_position": "Treasurer",
+    "contact_email": "cxz5@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    126
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3970.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1700.0,
+          "description": "Projector, sound, stage, and room rental for the whole day"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "Decorations for various booths with different stations"
+        },
+        {
+          "category": "advertising",
+          "amount": 70.0,
+          "description": "Posters and Flyers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1100.0,
+          "description": "Catering for general members"
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "Canva subscription to create professional and cultural visuals for social media posts, as well as for maintaining our website"
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "Flyers of big event distributed to all general interest meetings"
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "Storage fees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 126,
+        "submission_id": 88802622,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Temple Street",
+      "total_requested": 9900.0,
+      "details": {
+        "description": "Temple Street is an immersive cultural event inspired by Hong Kong’s iconic Temple Street Night Market, bringing its vibrant energy, rich traditions, and dynamic nightlife to campus. Hosted by the Hong Kong Student Association, the event aims to celebrate and share Hong Kong’s unique street culture through a lively mix of performances, traditional and modern games, authentic street food, and local vendors. More than just a night of festivities, Temple Street fosters community engagement by providing a space for cultural exchange and appreciation.",
+        "dates": "11/14/2026",
+        "attendance": "200",
+        "location": "Busch Multipurpose Room",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Cost for renting room for entire day, including speakers, mics, stage, chairs, tables, projector"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers and brochures for general members attending the event and before"
+        },
+        {
+          "category": "food",
+          "amount": 2700.0,
+          "description": "Cost for catering (most likely from noodle gourmet) to replicate foods in Hong Kong culture with additional snacks and drinks, such as boba, water, and meeting food accomodations for those who need"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1200.0,
+          "description": "Supplies for photobooth, each of the 8 stations to resemble some aspect of Hong Kong culture, various decorations to emulate the streets of Hong Kong during Temple Street, including grids, lights, banners, and stands"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 5000.0,
+          "description": "Music from headliner artists (TBD) and accompanying sound and light equipment from KSound"
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "Filming supplies and editing softwares"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 126,
+        "submission_id": 88802622,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "HKSA Mocktail Event",
+      "total_requested": 1900.0,
+      "details": {
+        "description": "An interactive opportunity for HKSA members to try out all the different types of Hong Kong drinks, ranging from the classic Hong Kong milk teas to the various mountain teas. It encourages members to learn more about the British and Chinese influences on Hong Kong's food and culture. Members are able to grab a drink and enjoy an/or learn how to create their own beverages.",
+        "dates": "10/19/2026",
+        "attendance": "100",
+        "location": "Livingston Student Center",
+        "admission_fee": "3"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Cost for renting room, projector, speakers"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Cost of different Hong Kong drinks (from caterer or restaurant), cost of cups, jugs, napkins, utensils, sugar, tea bags, water, milk, cream, etc."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Cost of blender, water cooler, ice cooler, thermos, kettle/bottle knives spoons, cutting boards, straws. Also cost of decorations todecorate the room, for the photo-booth, and table cloths to prevent spills."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 126,
+        "submission_id": 88802622,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "HKSA Dim Sum Interactive Event",
+      "total_requested": 3070.0,
+      "details": {
+        "description": "The HKSA Dim Sum Interactive Event is a series that creates a warm and welcoming entertainment for students at Rutgers to have dim sum at an authentic Chinese restaurant. The series program will provide an opportunity for Rutgers Students to learn how to use Cantonese and Mandarin to order dim sum and talk with other Rutgers students. Members of HKSA can also utilize this opportunity to expand their knowledge of Hong Kong culture.",
+        "installments": 4,
+        "dates": "9/19/2026, 10/10/2026, 11/14/2026, 12/12/2026",
+        "attendance": "160",
+        "location": "19 US-22, Green Brook Township, NJ 08812",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 70.0,
+          "description": "Flyers to pass around for general interest meetings"
+        },
+        {
+          "category": "food",
+          "amount": 3000.0,
+          "description": "Cost for dim sum orders for all trips"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 126,
+        "submission_id": 88802622,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

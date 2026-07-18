@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1495",
+    "name": "Queer & Asian",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Q&A: Queer and Asian aims to be an open forum, safer space, and a place of community for Asian Pacific Islander and Desi American LGBTQA+ students through discussion and programming that promotes community building and social education.Q&A: Queer & Asian was founded in 2010 as \"B.R.I.D.G.E.\", a discussion group centered around the intersection of LGBTQA+ and Asian identities. Since then, the group has grown and evolved into a community of queer/trans Asian students, faculty, staff, and allies. We work very closely with both the Center for Social Justice Education and LGBT Communities and the Asian American Cultural Center.Growth is a core principle of our organization that manifests entirely in the change and inclusivity of the Queer and Asian intersection that encompasses every facet of the Asian diaspora. The mission for growth is directed towards reaching all aspects of the community and providing the safety and comfort of a large and diverse diaspora intersection.",
+    "contact_name": "Max Mendez",
+    "contact_position": "President",
+    "contact_email": "jam1116@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    348
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Rental of MPR space, A/V system, tables, chairs, and mic"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Snacks and drinks, catering from food vendor."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 348,
+        "submission_id": 89737594,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Colors Across Asia",
+      "total_requested": 1130.0,
+      "details": {
+        "description": "Discussion and dinner about queerness and colorism within the APIDA diaspora.",
+        "dates": "11/13/2026",
+        "attendance": "50",
+        "location": "College Ave MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "room booking, mic, tables, chairs, A/V"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "catering from an Asian vendor for food and drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 30.0,
+          "description": "table cloths, wall decor"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 348,
+        "submission_id": 89737594,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

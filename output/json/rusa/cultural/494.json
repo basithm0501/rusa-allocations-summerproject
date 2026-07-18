@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "494",
+    "name": "Taiwanese American Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers TASA, the Taiwanese American Student Association, strives to promote and build awareness of Taiwaneseculture, food, and language in the Rutgers community while educating and empowering the next generation of ournationʼs leaders. Through various cultural and social activities, TASA seeks to unify students of every background withan interest in celebrating Taiwanese culture.",
+    "contact_name": "Perry Chu",
+    "contact_position": "President",
+    "contact_email": "pc833@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    187
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 11500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3500.0,
+          "description": "TASA requires funds for speakers and microphones to amplify our voices, ensuring they reach everyone in the crowd. Additionally, a projector is essential for both entertainment and sharing important information. We also need support to rent the Livingston MPR, which will be the venue for our event. Since our events typically draw a large audience, having a stage will further enhance the experience by making the presentation more visible and engaging for everyone."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 800.0,
+          "description": "In order to create a successful event, materials must be used not only to organize the room, but also to add decoration and ambiance. Supplies such as scissors, tape, paper, pens, staplers, markers, colored pencils, hot glue, and glue are all necessary to execute such an occasion, and name tags are key to make sure names are known and to assist general member interaction."
+        },
+        {
+          "category": "advertising",
+          "amount": 700.0,
+          "description": "In order to increase TASA’s exposure to the community, we need to market ourselves to the general public. This involves securing funds for flyers, posters, banners, and mascots to promote our organization and ourselves, and rent out TV advertising space at the Student Centers and the Yard."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "General Members are given pre-packaged snacks and drinks to feed them, entice them into attending, and to share Taiwanese culture in a novel, innovative way."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 600.0,
+          "description": "To attract members to come to our events, we need money to give away our merchandise, whichinclude pens, bottles, t-shirts, stickers, and notebooks."
+        },
+        {
+          "category": "software_website",
+          "amount": 500.0,
+          "description": "For students inside Rutgers and organizations outside to learn about who we are and what to do, we run a website that displays our information. We need this money to invest in our upkeep of this pivotal tool."
+        },
+        {
+          "category": "duplications",
+          "amount": 300.0,
+          "description": "We need this for handouts and brochures that we hand out during different meetings or tabling events."
+        },
+        {
+          "category": "other",
+          "amount": 3600.0,
+          "description": "Unfortunately, as our on-campus storage lockers are insufficient for our equipment, we need to rent off-campus storage space to hold the items that we use to host entertaining events. Important equipment inside our rental include speakers, marley floor panels, commercial party tents, lighting, and other miscellaneous storage bins."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 187,
+        "submission_id": 89151335,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Freestyle",
+      "total_requested": 23500.0,
+      "details": {
+        "description": "Freestyle is our annual talent showcase in December that celebrates the rich diversity, talentedvoices, and incredible achievements of the Rutgers Asian American community. Freestyle provides aplatform for all students, clubs, and greek life organizations to display their extraordinary talents—such as dancing and singing. We’d also like to book a headliner, who is traditionally an AsianAmerican singer, to perform for at the end of the event. Traditional Taiwanese food will be served toan estimated 700 attendees at Nicholas Music Hall. This year’s Freestyle will celebrate the rich,complex history and resilience of the Asian American Pacific Islander Community. Despite the spreadof anti-AAPI hate crimes during a global pandemic, we have not only survived, but fought back—speaking out against racism and honoring our heritage. This year, we are donating our proceeds toThe Asian American Foundation to support their efforts to both protect the community and advocatefor every classroom to teach AAPI history. In past Freestyles, we have donated to the Asian MentalHealth Collective, Send Chinatown Love, and Elijah’s Promise. Furthermore, due to increaseddemand for this event, we will be moving to Nicholas Music Hall to accommodate more attendees.",
+        "dates": "12/6/2026",
+        "attendance": "700",
+        "location": "Douglass Campus, Nicholas Music Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "As we are moving to Nicholas Music Hall, a much larger venue, we will need new equipment to cater to the larger number of students. This includes a projector to both entertain our guests with our film and to disseminate information. We will also need the proper microphones and sound system to communicate with our much larger audience. Finally, we require funding to support room rental costs."
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "To reach out to the largest market possible, so that everyone has the opportunity to come to our event, it takes a very involved advertising campaign. This involves colorful flyers, banners, and posters draped all over campus, as well as social media advertisements on Facebook, Instagram, and TikTok."
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "It requires a very large amount of money to feed a very large audience, especially with increasing food prices. We will need funding for small snacks such as meat buns, omelets, fried doughnuts, and small cakes. Furthermore, we also supply beverages such as soy milk, congee, and milk tea. We will be providing culturally authentic dinner food catering from Red Onion Chinese Restaurant, as well as bubble tea from Tiger Sugar."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1500.0,
+          "description": "To adorn our sizable event space, we will need paint, foam boards, glue, streamers, lights, lanterns, and other decorations to transport our patrons to Taiwan. Furthermore, we will need supplies for each station to ensure each person is properly entertained."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 12000.0,
+          "description": "Live music/performance - $10000, This year, we are looking to contract Luke Chiang, a popular Taiwanese-American artist, to perform. We need a headliner to draw people to our event to inspire and entertain them with an experience they could never attain anywhere else."
+        },
+        {
+          "category": "other",
+          "amount": 2000.0,
+          "description": "This year, we are looking to contract Endevre Technologies LLC for photos, videos, and processing for our event. In order to make our event as special as possible, we record every moment in order to ensure that we can produce recaps and allow our audience to relive the lively performances from our sister organizations, guest performers, and headliner. In addition to this, they will be providing us with a photo booth which will allow our guests to take polaroids and produce photo strips."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 187,
+        "submission_id": 89151335,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Price is Right",
+      "total_requested": 18300.0,
+      "details": {
+        "description": "Price is Right is our annual showcase of Taiwan, showing our audience its rich history, culture, and landmarks. By transporting our attendees to Taiwan, we hope to show them what our beautiful country has to offer, giving them a taste of the magic and customs of our island while playing an accessible game show. We serve Taiwanese food to the estimated 500 attendees at the CASC MPR, and we also host live performances featuring traditional and contemporary Taiwanese music and dance, including a headliner to perform at the end of the event.",
+        "dates": "11/12/2026",
+        "attendance": "500",
+        "past_attendance": "324",
+        "location": "College Avenue Student Center MPR A/B + Gathering Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "We will need equipment to fill out the larger space of the CASC, including multiple projectors for both rooms and dual microphones and sound systems to communicate information with our large, split audience. We also require funding for room rental costs."
+        },
+        {
+          "category": "advertising",
+          "amount": 800.0,
+          "description": "We have an intensive advertising campaign to make sure everyone has an opportunity to attend this event. This includes colorful flyers, banners, and posters, as well as online advertisements on Facebook, Instagram, and TikTok."
+        },
+        {
+          "category": "food",
+          "amount": 3000.0,
+          "description": "A huge aspect of Taiwanese culture is its food. We need funding for small snacks and beverages such as meat buns, omelets, fried doughnuts, and small cakes, soy milk, coffee, and milk tea. We will be providing culturally authentic dinner food from Red Onion Chinese Restaurant, and bubble tea from Tiger Sugar."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1500.0,
+          "description": "We will need paint, foam boards, glue, streamers, lights, lanterns, and other decorations to bring our patrons to Taiwan. We will also need supplies for each station to ensure each person is able to do our activities and has a craft to go home with."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 10000.0,
+          "description": "(If you are applying for Contracts and Rights, please list the names of the contracted professionals (or whom you intend to contract). You may only pay a student or faculty  member to perform or speak through generated revenue.)Having professional accompanists such as John Li and Brian Wu gives us music during the event and supports our headliner. Having a headliner will attract and entertain our audience with an exclusive, once-in-a-lifetime experience. This year, we are looking to contract Sunkis, a Taiwanese-American artist, to perform for us. Sunkis has performed for our organization before, so we believe that we will garner a lot of interest with his return. We will also be hiring a DJ, WUKONG, to support our performers and to mix music as well. Finally, we are hiring both event photographers Christopher Park, Jundy Lacuata, Mason Liu, and Aidan Ma and a photo booth from the Lacuata family to capture this unique event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 187,
+        "submission_id": 89151335,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mocktail",
+      "total_requested": 8000.0,
+      "details": {
+        "event description": "Mocktail is one of our annual signature events that features Taiwanese food and drinks for our attendees, while decorating the space to transform it into a space in Jiufen, a beautiful town in Taiwan. Every year, we also host traditional and contemporary Taiwanese music and dance as entertainment for our attendees.",
+        "location": "Busch MPR",
+        "admission fee": "0",
+        "attendance": "250"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 3000.0,
+          "description": "We need sound and lighting equipment in order to transform Busch MPR into an unforgettable experience. In addition, we require additional funding for room booking costs."
+        },
+        {
+          "category": "Advertising",
+          "amount": 500.0,
+          "description": "We will be hosting an intensive advertising campaign to make sure everyone has the opportunity to attend our event."
+        },
+        {
+          "category": "Food",
+          "amount": 3000.0,
+          "description": "As this event is Mocktail, we need funds to create delicious drinks for our attendees to enjoy. In addition, we cater small snacks, such as buns and crackers from Sunmerry bakery, a Taiwanese-originating bakery."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 1500.0,
+          "description": "We will need a large amount of decorations and lighting in order to ensure that our attendees feel as if they have been transported to Taiwan. This includes lanterns, centerpieces, table and chair covers, etc. for every table."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 187,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    }
+  ]
+}

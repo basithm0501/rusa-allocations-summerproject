@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1409",
+    "name": "Makerspace Club",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The mission of the club is to familiarize students with commercial and personal level craft and manufacturing machines through tutorials and creative workshops.",
+    "contact_name": "Ajay Balakrishnan",
+    "contact_position": "President",
+    "contact_email": "ab2644@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    254
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 920.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 20.0,
+          "description": "Poster materials for advertisement at common area spaces and recruiting events like Involvement Fair, School Showcases, Rutgers Day. Includes poster paper, posterboard, printer paper."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Club will provide light refreshments for most meetings (snacks, lemonade), with pizza days for larger events."
+        },
+        {
+          "category": "other",
+          "amount": 600.0,
+          "description": "Looking to expand the 3D-printing arm of the club and need a machine to allow for access to 3D modeling and 3D printing workshops. A 3D printer that can operate at the quality required for the club costs around $600.00."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 254,
+        "submission_id": 89496762,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Collaboration events: Process Introduction",
+      "total_requested": 360.0,
+      "details": {
+        "description": "Similar to Makerspace Workshops (See \"Series\"), the goal is to work with other student organizations and introduce their members to commercial-grade machines they might be using in their work. The procedure is very similar: a workshop specific to a process, tool, or machine is run. Students will follow guides and guidance from board members to create designs and plans for creation. All materials will be provided by the club, with no cost put on any of the participants. Some student organizations RU Makers has collaborated with in the past include the American Society of Mechanical Engineers, Engineers Without Borders, Art and Design Club, Creation of Games Society, and Origami Club.",
+        "dates": "Not yet set",
+        "attendance": "50",
+        "location": "Rutgers Makerspace: 35 Berrue Cir, Piscataway, NJ 08854",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 10.0,
+          "description": "Poster materials for advertisement at common area spaces. Includes poster paper, and printer paper."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "Club will provide pizza for collaboration meetings."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Workshop supplies for the collaboration events. Materials are the same as the workshops (see \"Series\"). Examples of supplies bought may include (but are not limited to): Sticker paper, printer paper, button pin materials, circuit components (resistors, capacitors), wood sheets, acrylic sheets, 3D printing filament, felt material, epoxy resin, silicon molds."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 254,
+        "submission_id": 89496762,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Collaboration events: Process Introduction",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "Weekly workshop series dedicated to introducing the different machines offered at the Rutgers Makerspace. Each week will have a project dedicated to the use of one machine. Example 1: Light Stands are acryllic pieces with designs engraved and cut out on a Laser Cutter and installed onto bases. Example 2: Custom T-shirts are 100% polyester shirts heat pressed with custom designs. The designs are printed onto transfer paper, which are then applied to the shirt via a heat press. Example 3: Button pins are designs printed onto paper, cut out using a circle cutter, and pressed between 2 plates to create a pin.",
+        "installments": "7",
+        "dates": "Alternating Tuesdays, Wednesday (Tentative): 09/02/2026 & 09/08/2026, 09/16/2026 & 09/22/2026, 09/30/2026 & 10/06/2026, 10/14/2026 & 10/20/2026, 10/28/2026 & 11/03/2026, 11/11/2026 & 11/17/2026, 12/02/2026 & 12/08/2026",
+        "attendance": "400",
+        "location": "All events: Rutgers Makerspace: 35 Berrue Cir, Piscataway, NJ 08854",
+        "admission_fee": "0.00"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "0.00"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1500.0,
+          "description": "Workshop supplies for the series events. Examples of supplies bought may include (but are not limited to): Sticker paper, printer paper, button pin materials, circuit components (resistors, capacitors), wood sheets, acrylic sheets, 3D printing filament, felt material, epoxy resin, silicon molds."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 254,
+        "submission_id": 89496762,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

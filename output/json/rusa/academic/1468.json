@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1468",
+    "name": "Future Healthcare Administrators",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Future Healthcare Administrators (FHA) is a professional student organization dedicated to networking events, professional development opportunities, and social gatherings for students interested in healthcare administration. Our mission is to provide a platform for students to connect with industry professionals, develop essential skills, and explore career pathways in the dynamic field of healthcare management.Our vision is to empower students from diverse backgrounds to assume roles as change agents that improve the health of local, regional, and global communities. Our values are professional growth, leadership, and community collaboration.",
+    "contact_name": "Arzu Malik",
+    "contact_position": "President",
+    "contact_email": "fharutgers@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    262
+  ],
+  "requests": []
+}

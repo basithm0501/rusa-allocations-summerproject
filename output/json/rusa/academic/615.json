@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "615",
+    "name": "Society of Physics Students",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of SPS is to develop the Rutgers Physics community, which includes all students who are interested in physics, to promote interaction between undergraduates and the faculty of the Rutgers Physics department, to encourage a general understanding and appreciation for physics as a whole throughout the Rutgers Community, and to represent Rutgers in the national Society of Physics Students organization.",
+    "contact_name": "Keshav Badri",
+    "contact_position": "Vice President",
+    "contact_email": "rutgerssps@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    127
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "No room rental or equipment costs included."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Costs for markers, chalk, staples, and paper. Helps service the SPS Undergraduate Physics Lounge."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "No advertising costs included."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "$400 would fund pizza and snacks at various meetings, including professional development and social events, the remaining $100 would fund collaboration events such as Star Party."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 50.0,
+          "description": "Funds 6 T-shirts that can be given away at collaboration events."
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "No software or website costs."
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "No duplication costs."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "No phone charges costs."
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "No uniform costs."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 127,
+        "submission_id": 88849416,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Undergraduate Physics Symposium",
+      "total_requested": 475.0,
+      "details": {
+        "description": "This event is an undergraduate physics symposium through which senior students are encouraged to present their senior thesis work, and other students are encouraged to present topics of their choosing. The best performing presenters in this series is decided by a vote and is awarded a certificate alongside other prizes. We hope this event will provide motivation for undergraduate students to excel in research and academics in order to present their work to a wider audience.",
+        "dates": "12/9/2026",
+        "attendance": "45",
+        "location": "Department of Physics & Astronomy Room 330W",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "This will cover the cost of sandwich platters and beverages catered from Gerlanda's for the event."
+        },
+        {
+          "category": "other",
+          "amount": 75.0,
+          "description": "Funds gift cards that will be given away to the presentations voted the best by attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 127,
+        "submission_id": 88849416,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Research Talks",
+      "total_requested": 600.0,
+      "details": {
+        "description": "This program showcases professors, graduate students, and undergraduates to present their research work to our general audience. These talks are aimed towards younger undergraduates who are still finding their way into research and are looking for advice in the Physical Sciences field. Our presenters are encouraged to structure their presentations to be understandable by a general audience, enhancing science communication and collaboration.",
+        "installments": "7",
+        "dates": "9/23/2026, 10/6/2026, 10/14/2026, 10/28/2026, 11/10/2026, 11/18/2026, 12/2/2026",
+        "attendance": "150",
+        "location": "Department of Physics & Astronomy Room 330W",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Includes 4 cheese pizzas per event and some snacks and drinks."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 127,
+        "submission_id": 88849416,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Field trip to American Museum of Natural History",
+      "total_requested": 946.5,
+      "details": {
+        "installments": "No",
+        "location": "American Museum of Natural History, 200 Central Park W, New York, New York",
+        "description": "On this trip, we hope to connect our students with industry professionals in non-academic fields of physics, alongside providing our students with an experience that lets them learn more about physics-adjacent natural sciences.",
+        "attendance": 15,
+        "dates": "11/7/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 496.5,
+          "description": "Train tickets from New Brunswick Train Station to NY Penn Station for 15 adults, round-trip. $33.10 per person."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 450.0,
+          "description": "Tickets for admission into the American Museum of Natural History. $30 per person."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 127,
+        "submission_id": 88849416,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

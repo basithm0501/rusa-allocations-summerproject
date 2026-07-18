@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1292",
+    "name": "Sangam - A South Indian Foundation (Rutgers University)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We hope to raise awareness about the South Indian culture through our large events and general meetings. Our general meetings are centered on building and fostering a community by playing various games and celebrating our holidays and traditions. In addition to general meetings, we also have themed formals every semester and also have community service events to give back to the community. The Sangam family welcomes students of all ethnicities and backgrounds to join us as we embrace our roots.",
+    "contact_name": "Keerthana Ramaswamy",
+    "contact_position": "President",
+    "contact_email": "kr812@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    9
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1350.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Meeting for our club typically require us to purchase the presentation package for rooms that we book, this come out to approximately ~100 per meeting, with 5-6 meetings it would cost us around $600"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 750.0,
+          "description": "In order for us to purchase snacks and refreshments for general meeting that have anywhere from 30-50 students in attendance we need approximately $750"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 9,
+        "submission_id": 88269527,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Sangam Kalyanam",
+      "total_requested": 6350.0,
+      "details": {
+        "description": "RU Sangam’s mission is to raise awareness about South Indian culture while building a welcoming and inclusive community. Our formal events embody this mission by providing a platform where culture, connection, and celebration come together in an elegant setting. A themed formal (mock wedding) allows members and guests to experience South Indian culture in a meaningful and immersive way through traditional attire, music, food, and performances that highlight the beauty and diversity of our heritage. These events go beyond entertainment; they serve as a space for cultural education and appreciation, inviting students of all backgrounds to learn about and engage with our traditions.",
+        "dates": "11/30/2026",
+        "attendance": "280",
+        "location": "College Avenue Student Center Multipurpose Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "The College Avenue Student Center MPR reservation costs $600 for the presentation package that we need for the event."
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "Sangam as a South Indian focused organization requires use of specialty caterers to get food at our events. In years past, the total bill to cater for 280 attendees has come up to $4000"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 750.0,
+          "description": "In order to put up decorations in the entryway, photobooth with backdrop, table settings, and stage decorations we need $750."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1000.0,
+          "description": "We will be having a live DJ preform for our open dance floor at the end of the night, his rate is $500 We will be renting a photobooth, and in years prior this has costed us $500"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 9,
+        "submission_id": 88269527,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Sangam Jeopardy Night",
+      "total_requested": 500.0,
+      "details": {
+        "description": "While RU Sangam’s mission centers on celebrating South Indian culture and fostering community, our Jeopardy Night event reflects the heart of that mission in a lighter, more social way. The event creates a fun and inclusive space for students of all backgrounds to meet new people, make friends, and strengthen connections within the Sangam family. In South Indian culture, and across all cultures, relationships and community are at the core of celebration, and this event brings that spirit to life in a modern, engaging format. By hosting an event that promotes interaction, laughter, and togetherness, Sangam continues to build the sense of belonging that defines our organization. Whether participants find new friends or something more, the event fulfills our goal of bringing people together to embrace connection, culture, and community.",
+        "dates": "10/21/2026",
+        "attendance": "60",
+        "location": "BSC 174",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Room booking for the Busch Student Center with the presentation package is $200."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "For this event we would love to use our specialized caterers to purchase food for the event this can come up to $300 including food and drink."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 9,
+        "submission_id": 88269527,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Sangam General Interesting Meeting",
+      "total_requested": 600.0,
+      "details": {
+        "description": "While RU Sangam’s mission centers on celebrating South Indian culture and fostering community, our General Interest Meeting event reflects the heart of that mission in a lighter, more social way. The event creates a fun and inclusive space for students of all backgrounds to meet new people, make friends, and strengthen connections within the Sangam family. In South Indian culture, and across all cultures, relationships and community are at the core of celebration, and this event brings that spirit to life in a modern, engaging format. By hosting an event that promotes interaction, laughter, and togetherness, Sangam continues to build the sense of belonging that defines our organization. Whether participants find new friends or something more, the event fulfills our goal of bringing people together to embrace connection, culture, and community.",
+        "dates": "09/09/2026",
+        "attendance": "50",
+        "past_attendance": "75",
+        "location": "Busch Center Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0
+        },
+        {
+          "category": "food",
+          "amount": 400.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 9,
+        "submission_id": 88269527,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

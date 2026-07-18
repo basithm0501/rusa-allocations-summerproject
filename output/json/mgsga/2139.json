@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2139",
+    "name": "Brass Band",
+    "governing_council": "Mason Gross Student Government Association",
+    "governing_council_folder": "mgsga",
+    "mission": "The purpose of the Rutgers University Brass Band is to serve as an artistic, musical, and educational experience that fosters musicianship, excellence, and student growth through the preparation and quality performances of brass band repertoire.",
+    "contact_name": "Alex Massuet",
+    "contact_position": "President",
+    "contact_email": "arm478@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    310
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "$800 to purchase a tenor horn. This instrument is crucial for the performance of the brass band, but is also an uncommon instrument for a potential member to own. We would provide the instrument to a member to use for the semester.$200 to purchase two Denis Wick mouthpieces for the instrument."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "500 to purchase music for the year. This music will be rehearsed and performed for public concerts."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 310,
+        "submission_id": 89620640,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Concert Program",
+      "total_requested": 100.0,
+      "details": {
+        "description": "The concert program will serve as the public performance aspect in fulfilling the organization's mission. Concerts typically last 1 hour or more performing  6-8 works, one of which will be a world premiere by a Rutgers composer.",
+        "dates": "11/7/2026",
+        "attendance": "90 (25 person band plus audience)",
+        "location": "Nicholas Music Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "$50 to commission a poster to advertise the concert"
+        },
+        {
+          "category": "food",
+          "amount": 50.0,
+          "description": "Celebratory doughnuts for the band"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 310,
+        "submission_id": 89620640,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fundraising Program",
+      "total_requested": 75.0,
+      "details": {
+        "description": "This program would be to raise funds to support the brass band. Funds would go towards supporting the band's financial needs for purchasing instruments, mouthpieces, music, or related. A $1 donation will get a person one piece of tape they can use to tape our music director to a wall.",
+        "dates": "11/15/2026",
+        "attendance": "40+",
+        "past_attendance": "Not held in the past",
+        "location": "Bettenbender Plaza",
+        "admission_fee": "1"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 25.0,
+          "description": "For doughnuts, extra incentive for people to be interested in the event"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "For rolls of duck tape to use for the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 310,
+        "submission_id": 89620640,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

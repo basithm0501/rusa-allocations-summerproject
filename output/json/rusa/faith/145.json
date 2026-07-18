@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "145",
+    "name": "Intervarsity Multi-Ethnic Christian Fellowship",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To explore the unifying, cross-cultural and cross-racial appeal of the Gospel of Jesus Christ through a community of students and faculty who follow Jesus Christ as Savior and Lord: growing in love for God, God's word, and God's people of every ethnicity.",
+    "contact_name": "Jonathan Zeng",
+    "contact_position": "Treasurer",
+    "contact_email": "jonathan.zeng@rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    30
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 9120.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 5900.0,
+          "description": "45 General weekly events for Livingston Chapter, Cook/Douglass Chapter, and Greek IV Chapter(estimated $120 per event, 15 events per chapter, two new chapters planted last semester);Worship equipment (music stands, mic stands, mic cases, guitar stands, speaker stands, newcables, cable bags)"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 220.0,
+          "description": "Supplies for outreach events, 5 open small groups, and our Cook/Doug Chapter and Greek IVChapter which are open to all Rutgers students in all walks of life."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1.5,
+          "description": "Monthly, we will be providing catering for our general meetings which are open to all students,estimated at $10 per person and we are expecting 50 people per meeting."
+        },
+        {
+          "category": "other",
+          "amount": 1500.0,
+          "description": "As InterVarsity MultiEthnic Christian Fellowship, this semester we want to focus on bringing inimpactful speakers to hear different experiences that would relate to all Rutgers students. Wewould like to be able to compensate these speakers the standard amount for honorariums, whichis about $300 per session, with 5 sessions planned."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 30,
+        "submission_id": 88281732,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "InterVarsity Christmas Party",
+      "total_requested": 3250.0,
+      "details": {
+        "description": "The Christmas Party is not just any celebration during the time of Christmas, at the end of theSemester. It is a core event to the Christian faith, of which InterVarsity is a part, when Jesus wasborn. The birth of God as a man to begin the salvation of mankind - that is worthy of beingcelebrated. This celebration will be an opportunity for InterVarsity to display on a joyousoccasion the true meaning and value of Christmas. Often, the view of Christmas held in society is that of Santa, presents, holiday lights, and Christmas trees. As a student organization, we seek to provide other students a fun and engaging way to learn about this central tenet of the faith by means of a celebration, indeed, as it should be celebrated. Tackling such misconceptions will allow the Rutgers community to find a newfound appreciation of faith, and InterVarsity hopes that students piqued by the Christmas Party will continue to return to learn more about what happened to Jesus after His birth. At the Christmas Party, it will not only be a time of celebration with worship, food, and games, but the educational value of the night will be in the message shared by one of our leaders, chronicling the birth of Jesus as it truly is. The birth of Jesus is not just a joyous occasion for the members of InterVarsity, but is indeed a moment which InterVarsity desires to celebrate with everyone. Historically, this program has allowed the newer students who have joined InterVarsity to begin exercising their leadership by coordinating this event with only some assistance, using their own judgment and decision-making skills to create a memorable program. This opportunity offers them a fun, interactive experience to discover their leadership strengths and weaknesses, as well as to learn how to begin leading at InterVarsity.",
+        "dates": "December 3rd, 2026",
+        "attendance": "100",
+        "location": "Busch student center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "We want to book either the Cove or the MPR, with full projector/screen. theater chair, and room setup."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Creating marketing materials to distribute to students and buy ads for Instagram"
+        },
+        {
+          "category": "food",
+          "amount": 2250.0,
+          "description": "Dinner catering, the vendor is TBD, and the previous catering order from last year was $2000 for100 people, so we expect around the same amount for this event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Decorations for the room, gingerbread house kits and other games, painting stations, tablecloths, and Christmas decorations."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 30,
+        "submission_id": 88281732,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Friendsgiving Event",
+      "total_requested": 600.0,
+      "details": {
+        "description": "During the Thanksgiving season, we come together as a community to reflect on God’s goodness and give thanks for His many blessings. The Friendsgiving gathering will be filled with food, fellowship, and meaningful connection. This is a space to build friendships, share stories, and celebrate gratitude together.",
+        "dates": "November 14, 2026",
+        "attendance": "70",
+        "past_attendance": "Around 70 people",
+        "location": "Busch McCormick MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Room rental cost, as well as other logistical costs like setup"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Although this Friendsgiving event is more potluck style, where people cook and bring in their own food, there usually aren't too many people who end up cooking, so we need to order food so there's enough food."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Including photo booth and other games,  tablecloths, and supplies and decorations."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 30,
+        "submission_id": 88281732,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "New Student Outreach",
+      "total_requested": 2350.0,
+      "details": {
+        "description": "Outreaching to current and incoming Rutgers students. Last semester, we were able to reach outto around 1000 students, and this upcoming semester, we have high hopes and aspirations todouble that amount. During this one-month period, we will be providing food to students, we arealso planning to be involved in the Rutgers-organized move-in team and we would like to offermove-in supplies for the incoming students. We are also planning to do tabling throughout allfour campuses, providing information about the club and giving away Bibles and other items.",
+        "installments": 6,
+        "dates": "8/30/2026, 8/31/2026, 9/1/2026, 9/2/2026, 9/3/2026, 9/4/2026",
+        "attendance": "420",
+        "location": "College Ave for 2 events, additional 1 event for each campus",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1800.0,
+          "description": "For three of the events, we will be catering for the students and we are expect 70 people perevent"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 550.0,
+          "description": "Flyers, boards, and custom printed handout infographic cards (we used 900 cards last semesterwhich was around $400)."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 30,
+        "submission_id": 88281732,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

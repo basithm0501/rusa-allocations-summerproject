@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "84",
+    "name": "Orthodox Christian Campus Ministries / OCCM",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The goals of Orthodox Christian Campus Ministries (OCCM) are to encourage students to excel both in their academic and personal lives as well as to educate Rutgers students about Orthodoxy in modern society. OCCM can achieve these goals of encouragement and education through self-worth and informational events, respectively. We also emphasize community service as a meaningful way to bring Rutgers students together and to support the well-being of the less fortunate in New Brunswick. OCCM is an organization aimed at providing students, regardless of religious views or cultural background, with hope, acceptance, forums that allow people to discuss ideas and learn from one another, and opportunities to contribute to the community. In short, our mission is to foster a welcoming community organization that spreads positivity, service, and education to others, all while giving students and faculty a deeper insight into Orthodox Christianity. Thankfully, our mission has been successful over the years through the support of Rutgers as it enables us to continue encouraging and educating others.",
+    "contact_name": "Michael Tony",
+    "contact_position": "Treasurer",
+    "contact_email": "mpt91@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    31
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5480.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "Blue Room rental at Douglass Student Center for weekly general meetings and to provide service packages for events requiring a projector, screen, and sound system. Also, to provide equipment for special event nights, such as movie nights."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Staplers, Staples, Tape, Scissors, Pens/Pencils, Folders, Paper, Paper Cutter"
+        },
+        {
+          "category": "advertising",
+          "amount": 400.0,
+          "description": "Colored flyers for general meetings and business cards to be given out during tabling 2x a week"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1800.0,
+          "description": "Snacks, drinks, and food for our 2 weekly general meetings (80+ people)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 600.0,
+          "description": "Pens, water bottles, bookmarks, bags, etc purchased from swagbyconsolidus.com to give out during tabling."
+        },
+        {
+          "category": "software_website",
+          "amount": 180.0,
+          "description": "Maintenance of the OCCM website, fees for updates, monthly subscription to Canvas Pro, and plugins from WordPress."
+        },
+        {
+          "category": "duplications",
+          "amount": 200.0,
+          "description": "Copies for printouts are to be given out during meetings and tabling."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 100.0,
+          "description": "Maintenance costs of OCCM call and text line."
+        },
+        {
+          "category": "other",
+          "amount": 1200.0,
+          "description": "The introduction of our weekly Bible Study, in addition to our general meeting, has significantly expanded our ability to engage with and support our community. The requested funds would be allocated to providing physical Bibles, refreshments, room reservations, and necessary equipment like a sound system. Storage containers for outside-of-school storage, as well as equipment for special events like movie nights or paint nights, with two special events per semester, each costing $300 Overall, without the requested $5,480, we will be unable to maintain our general meetings, tabling events, and Bible Studies, which many students rely on and greatly benefit from."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 31,
+        "submission_id": 88282128,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Jesus Awareness Day",
+      "total_requested": 11000.0,
+      "details": {
+        "description": "Jesus Awareness Day (JAD) is our opportunity to raise awareness within the Rutgers community about Oriental Orthodox Christianity and the teachings of Jesus Christ. This event is designed to educate, providing a deeper understanding that can inspire personal growth and meaningful change in students’ lives. Our ultimate goal is to create a welcoming and engaging environment where students feel safe and comfortable asking questions about Christianity. Through various interactive stations, we aim to foster an inclusive atmosphere where everyone can find something relatable and meaningful. Additionally, we incorporate service elements throughout the event, offering students the opportunity to contribute to positive change in the larger community.",
+        "dates": "10/14/26",
+        "attendance": "700+",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "Location rental, tables/chairs, microphone rental, sound system rental"
+        },
+        {
+          "category": "advertising",
+          "amount": 1200.0,
+          "description": "Flyers, banners hung in the student centers, posters for bus stops, business cards, stickers"
+        },
+        {
+          "category": "food",
+          "amount": 5300.0,
+          "description": "Cotton candy machine rental, Gerlanda's Pizza, sub sandwiches, trays of desserts, water, sodas (Coca Cola)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2500.0,
+          "description": "Napkins, plates, cups, food warmers, food trays, table clothes, balloons, balloon weights, banners, banner stands, poster boards, paint/markers, printouts to be given out during the event"
+        },
+        {
+          "category": "other",
+          "amount": 1000.0,
+          "description": "Interactive games/activities at each station, such as, spin the wheel, handmade card station (and associated necessities (i.e. markers, stickers, bracelets, etc))"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 31,
+        "submission_id": 88282128,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Give Thanks",
+      "total_requested": 10846.55,
+      "details": {
+        "description": "Give Thanks is our way of uniting the Rutgers Community through a day of Thanksgiving. Rutgers is a very large school with genuinely beneficial social interaction very scarce to be found. We want to return the mentality of thanksgiving to the Rutgers campus. Our organization, and more importantly Christianity, is centered on fellowship with one another and “loving your neighbor”. We strongly believe that the only way for us to “survive” the college experience is to continue to encourage one another. This event, as it has every year, will uplift fallen spirits and keep us focused on the ideas of thanksgiving and encouragement. Give Thanks offers a very relaxing environment where anyone who might be stressed or overburdened with responsibility can unwind at our event. Through this relaxed atmosphere, we hope to showcase the virtue of thanksgiving to other Rutgers students. Through the aid of a food can drive, we also hope to help many shelters across New Brunswick. We always get a very large number of people at this event, and by getting a single can from each person, we could donate a massive amount of food to homeless shelters that are in dire need. This will also bolster Rutgers’ public image in the New Brunswick community. This service to our community will be monumental, and we will also share the gift of giving with each person at the dinner. With your help, we will unite our Rutgers family and continue giving back to the community.",
+        "dates": "11/19/2026",
+        "attendance": "450+",
+        "past_attendance": "450 attendants (270 recorded)",
+        "location": "Trayes Hall in Douglass Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1236.75,
+          "description": "Room rental, medium stage, microphone(s) rental, sound system rental, sound technician, tables/chair rentals."
+        },
+        {
+          "category": "advertising",
+          "amount": 1100.0,
+          "description": "Banners hung in the student centers, colored flyers in the libraries & classroom buildings, business cards, Daily Targum ad, paid social media ads (Facebook and Instagram), digital advertisements on the TV's in student centers, stickers, cards, video advertisement supplies (i.e skit equipment, customs, etc)."
+        },
+        {
+          "category": "food",
+          "amount": 4200.0,
+          "description": "Catered food by Rutgers to feed 450+ people (always runs out too early), Coca-Cola beverages, special station."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 3400.0,
+          "description": "Table cloths, decorative centerpieces, food trays/food warmers, posters, balloons/balloon arrangements, balloon weights, markers/paint, several containers for food can drive, photo booth backdrop, props needed for photobooths, plates, utensils, napkins, foil trays, runners, decorations around the room, backdrop, backdrop props, skit costumes, skit props, camera, hand-held stabilizer."
+        },
+        {
+          "category": "other",
+          "amount": 909.8,
+          "description": "Items for community service: (homeless packages, hats and gloves, body wash + shampoo, deodorant, hand sanitizer, hand warmers).Misc: (Ziploc bags, trash bags, gift bags)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 31,
+        "submission_id": 88282128,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Jesus Awareness Day",
+      "total_requested": 11000.0,
+      "details": {
+        "event description": "Jesus Awareness Day (JAD) is our opportunity to raise awareness within the Rutgers community about Oriental Orthodox Christianity and the teachings of Jesus Christ. This event is designed to educate, providing a deeper understanding that can inspire personal growth and meaningful change in students’ lives. Our ultimate goal is to create a welcoming and engaging environment where students feel safe and comfortable asking questions about Christianity. Through various interactive stations, we aim to foster an inclusive atmosphere where everyone can find something relatable and meaningful. Additionally, we incorporate service elements throughout the event, offering students the opportunity to contribute to positive change in the larger community.",
+        "location": "Busch Student Center",
+        "admission fee": "$0.00",
+        "attendance": "700+"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 1000.0,
+          "description": "Location rental, tables/chairs, microphone rental, sound system rental Flyers, banners hung in the student centers, posters for bus stops, business cards,"
+        },
+        {
+          "category": "Advertising",
+          "amount": 1200.0,
+          "description": "stickers Cotton candy machine rental, Gerlanda's Pizza, sub sandwiches, trays of desserts,"
+        },
+        {
+          "category": "Food",
+          "amount": 5300.0,
+          "description": "water, sodas (Coca Cola) Napkins, plates, cups, food warmers, food trays, table clothes, balloons, balloon weights, banners, banner stands, poster boards, paint/markers, printouts to be given"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 2500.0,
+          "description": "out during the event Contract: Film Rights/Royalties - Contract: Speaker fee - Contract: Accompanist - Contract: DJ - Contract: Live Music/performance - Contract: Other - Interactive games/activities at each station, such as, spin the wheel, handmade card station (and associated necessities (i.e."
+        },
+        {
+          "category": "Other",
+          "amount": 1000.0,
+          "description": "markers, stickers, bracelets, etc))"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 31,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Give Thanks",
+      "total_requested": 10846.55,
+      "details": {
+        "event description": "Give Thanks is our way of uniting the Rutgers Community through a day of Thanksgiving. Rutgers is a very large school with genuinely beneficial social interaction very hard to find. We want to return the mentality of thanksgiving to the Rutgers campus. Our organization, and more importantly Christianity, is centered on fellowship strongly believe that the only way for us to “survive” the college experience is to continue to year, will uplift fallen spirits and keep us focused on the ideas of thanksgiving and encouragement. Give Thanks offers a very relaxing environment where anyone who might be stressed or overburdened with responsibility can unwind at our event. Through this relaxed atmosphere, we hope drive, we also hope to help many shelters across New Brunswick. We always get a very large number of people at this event, and by getting a single can from each person, we could donate a are in dire need. This will also bolster Rutgers’ public image in the New Brunswick community. This service to our community will be monumental, and we will also share the gift of giving with each person at the dinner. With your help, we will unite our Rutgers family and continue giving back to the community.",
+        "location": "Trayes Hall in Douglass Student Center",
+        "admission fee": "$0.00",
+        "attendance": "450 attendants (270 recorded)"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 1236.75,
+          "description": "Room rental, medium stage, microphone(s) rental, sound system rental, sound technician, tables/chair rentals. Banners hung in the student centers, colored flyers in the libraries & classroom buildings, business cards, Daily Targum ad, paid social media ads (Facebook and Instagram), digital advertisements on the TV's in student centers, stickers, cards, video advertisement supplies (i.e skit"
+        },
+        {
+          "category": "Advertising",
+          "amount": 1100.0,
+          "description": "equipment, customs, etc). Catered food by Rutgers to feed 450+ people (always runs out too early), Coca-"
+        },
+        {
+          "category": "Food",
+          "amount": 4200.0,
+          "description": "Cola beverages, special station. Table cloths, decorative centerpieces, food trays/food warmers, posters, balloons/balloon arrangements, balloon weights, markers/paint, several containers for food can drive, photo booth backdrop, props needed for photobooths, plates, utensils, napkins, foil trays, runners, decorations around the room, backdrop, backdrop props, skit costumes, skit props,"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 3400.0,
+          "description": "camera, hand-held stabilizer. Contract: Film Rights/Royalties - Contract: Speaker fee - Contract: Accompanist - Contract: DJ - Contract: Live Music/performance - Contract: Other - Items for community service: (homeless packages, hats and gloves, body wash + shampoo, deodorant, hand sanitizer, hand warmers). Misc: (Ziploc bags, trash bags,"
+        },
+        {
+          "category": "Other",
+          "amount": 909.8,
+          "description": "gift bags)."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 31,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 5
+    }
+  ]
+}

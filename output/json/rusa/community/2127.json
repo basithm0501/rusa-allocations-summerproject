@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2127",
+    "name": "RU Inclusive",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To provide a network for students with a strong interest in diversity, equity, and inclusion (DEI) in the workplace, by providing a forum for students to discuss, debate, and implement workplace diversity, equity, and inclusion related topics and/or strategies. The organization will offer programming designed to inform students about current diversity, equity, and inclusion practices, as well as how they can be future diversity, equity, and inclusion leaders in their workplaces.",
+    "contact_name": "Wren Lieberman",
+    "contact_position": "President",
+    "contact_email": "Al1675@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    267
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "We utilize sound equipment and presentation tools for our meetings."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "These supplies are crucial for tracking our membership and attendance for our meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "For each meeting we typically provide food that costs around $50 per meeting. This is critical given our meeting times and it helps retain membership."
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "This would be for our Canvas premium payment, which is used in our marketing and outreach."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 267,
+        "submission_id": 89557315,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

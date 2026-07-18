@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "754",
+    "name": "G.H. Cook Biochemistry & Microbiology Club",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The mission of the G.H. Cook Biochemistry & Microbiology Club is to foster fellowship and a sense of camaraderie between faculty and students, stimulate interest in the fields of biochemistry and microbiology, provide academic support and career advice to students interested in biochemistry and microbiology, and to hold fundraising events for charitable causes in line with the club’s mission.  The club offers an opportunity for biochemistry and microbiology students of all academic levels to meet, visit, and exchange views and experiences with other members and faculty.  The club focuses on topics directly related to biochemistry and microbiology majors, but all majors are welcome to join.  The club seeks to assist students in exploring graduate education, placement opportunities, and current research trends within the fields as well as to encourage community outreach and involvement both within and beyond the scope of Rutgers University.",
+    "contact_name": "Serena Yee",
+    "contact_position": "Treasurer",
+    "contact_email": "sby7@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    124
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 669.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 393.75,
+          "description": "TV equipment charge for 3 meetings (131.25*3) to display educational slides/activity instructions"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 275.25,
+          "description": "3 meetings of $91.75 Gerlanda's catered: 2 cheese pizza (19.25*2), 1 pepperoni pizza (22.25), 8 Coca Cola products (2*8), and service fee ($15)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 124,
+        "submission_id": 88799787,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Microbe Escape Room",
+      "total_requested": 242.99,
+      "details": {
+        "description": "A microbiology themed escape room to engage and educate students on various pathogens and methods of identification.",
+        "dates": "10/12/2026",
+        "attendance": "15",
+        "location": "Merle V Adams Room at Cook Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 131.25,
+          "description": "TV charge for displaying escape room instructions & educational slides"
+        },
+        {
+          "category": "food",
+          "amount": 91.75,
+          "description": "Gerlanda's Cheese pizza (2 * $19.25) Pepperoni pizza (1 * $22.25) 8 canned soda (8 * $2) Delivery charge ($15)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 19.99,
+          "description": "30 Pre-made Microscope Slides (19.99) https://a.co/d/0CHcF8n"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 124,
+        "submission_id": 88799787,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Making Sourdough Starters",
+      "total_requested": 153.96,
+      "details": {
+        "description": "A sourdough starter creation event that will be free for all attendees in order to learn about the process of fermentation, yeasts' role in creating baked goods, and fermentation's applications in food science.",
+        "dates": "10/26/2026",
+        "attendance": "20",
+        "past_attendance": "17",
+        "location": "NJC Lounge in Douglass Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 91.75,
+          "description": "Cheese pizza (2 * $19.25) Pepperoni pizza (1 * $22.25) 8 canned soda (8 * $2) Delivery charge ($15)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 62.21,
+          "description": "1 All purpose unbleached flour($12.99) https://a.co/d/5DSOKXJ 2 boxes of mason jars walmart ($20.19) 12 Wooden spoons (12 * $1.67 each) https://a.co/d/fgMNnbC 1 pack Measuring cups ($8.99) https://a.co/d/1g0BxQ7"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 124,
+        "submission_id": 88799787,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Career Speaker Series",
+      "total_requested": 669.0,
+      "details": {
+        "description": "The career series will expose our club members to different careers to have post-graduation and provide valuable networking opportunities. The speakers will be past alumni from Rutgers or industry guests. The event will be free for all attendees.",
+        "installments": "3",
+        "dates": "09/21/2026, 09/28/2026, 10/5/2026",
+        "attendance": "15",
+        "location": "Merle V Adams Room in Cook Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 393.75,
+          "description": "TV equipment charge (131.25 per) to display speaker or their accompanying slidedeck"
+        },
+        {
+          "category": "food",
+          "amount": 275.25,
+          "description": "Gerlanda's catering per program ($91.75 per): 2 cheese pizza (19.25*2), 1 pepperoni pizza (22.25), 8 Coca Cola products (2*8), and service fee ($15)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 124,
+        "submission_id": 88799787,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

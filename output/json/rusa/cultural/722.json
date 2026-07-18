@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "722",
+    "name": "Desi Intercultural Youth Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The goal of the Desi Intercultural Youth Association is to spread South Asian Culture among the Rutgers Community by hosting various events throughout the year. We hope to achieve South Asian Unity throughout Rutgers University through performances, the arts, discussions, celebrations of various South Asian holidays, and programs that bring to light the issues facing the South Asian community. We also hope to unify all of the Rutgers community and hope to inform people who are interested in our culture via our events, since they are displays of cultural food, clothing, and performances.",
+    "contact_name": "Tanay Kodimala",
+    "contact_position": "Treasurer",
+    "contact_email": "tk731@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    86
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "We usually need some equipment within the room such as tables or extension cords which add to the cost."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 250.0,
+          "description": "Pens, banners, poster board, materials; We would like to purchase office supplies such as pens, paper,  poster board, craft materials and tape."
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "For advertising for events we would like to use banners, business cards and various flyers."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Pizza is provided to those who attend our general meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "We'd like to buy DIYA branded pens for people who attend our events, and promotional shirts as well"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 86,
+        "submission_id": 88508463,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Diwali Dhamaka",
+      "total_requested": 5197.0,
+      "details": {
+        "description": "Diwali Dhamaka is an event we hold every year around the time of Diwali. Diwali is the Indian holiday known as the \"Festival of Lights\" which symbolizes the triumph of good over evil. We try to embody this holiday by serving classic Indian dishes and encouraging attendees to dress in traditional Indian clothing. Our  main goal for this event is to inform the Rutgers community about what Indian culture is about, we do this through food, clothing, having our DJ play Bollywood music as well as asking various organizations to perform at our event.",
+        "dates": "10/23/26",
+        "attendance": "300",
+        "location": "Rutgers Student Center, 126 College Ave, New Brunswick, NJ 08901",
+        "admission_fee": "15"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 447.0,
+          "description": "The allocated funds would be used for the room charge, stage, sound and various set-up fees."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "The allocated funds would be used for promotion of the event via flyers and banners."
+        },
+        {
+          "category": "food",
+          "amount": 2200.0,
+          "description": "The allocated funds would be used for a full South Asian dinner, dishes including paneer tikka, naan, biryani, and other South Asian delicacies. We would also use the funds for Coca-Cola beverage products and water."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "The allocated funds would be used for balloons, tablecloths, table centerpieces, and light decorations."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2150.0,
+          "description": "Angad Arora – DJ Services (including lighting and speaker system): $1,800Shivam Patel – Photography/Photo Booth Services: $350"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 86,
+        "submission_id": 88508463,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Kalyanam",
+      "total_requested": 4797.0,
+      "details": {
+        "description": "Kalyanam is a large-scale cultural formal that celebrates South Asian traditions, music, and community through an immersive and festive experience. The event brings together students for an evening of celebration featuring a live DJ, dance, and interactive elements that highlight the vibrancy of South Asian culture.This year, we are proud to partner with another student organization to co-host the event, allowing us to expand our reach and create a more inclusive and collaborative atmosphere. By combining resources and networks, both organizations aim to foster stronger connections across communities while delivering a high-quality, memorable experience for all attendees.",
+        "dates": "12/3/26",
+        "attendance": "300",
+        "location": "Rutgers Student Center, 126 College Ave, New Brunswick, NJ 08901",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 447.0,
+          "description": "The allocated funds would be used for the room charge, stage, sound and various set-up fees."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "The allocated funds would be used for the promotion of the event via flyers and banners."
+        },
+        {
+          "category": "food",
+          "amount": 1800.0,
+          "description": "The allocated funds will be used to provide a variety of South Asian appetizers and main entrées, including items such as paneer tikka, chicken 65, and gobi (cauliflower dishes). Additionally, funds will cover beverages such as mango lassi, chai, Coca-Cola products, and water for attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "The allocated funds would be used for balloons, tablecloths, table centerpieces and light decorations."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2150.0,
+          "description": "Varun Iyer – DJ Services (including lighting and speaker system): $1,800 Shivam Patel – Photography/Photo Booth Services: $350"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 86,
+        "submission_id": 88508463,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

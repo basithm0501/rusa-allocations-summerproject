@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "686",
+    "name": "Ascend Pan-Asian Leaders",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Is to continuously influence and encourage the development of professional development in professionals and students while serving as a collective voice for the Asian and Pacific Islander community in the field of business.",
+    "contact_name": "Emma Man",
+    "contact_position": "Treasurer",
+    "contact_email": "ascend.ru@gmail.com"
+  },
+  "source_rows": [
+    11
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4470.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2500.0,
+          "description": "Room Rentals, cost of projectors,  rent cost for room setup, and clean up for the day for each meeting."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 450.0,
+          "description": "Decorations and badges for different professional panelist events"
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Professional posters and flyers that are posted on boards and advertised to students and professionals"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "Catering for general members including food and refreshments from approved vendors including but not limited to Panera, Noodle Gourmet, Gong Cha, and Food Architect."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "Supplies for involvement fair, such as Ascend T-Shirts, pens, bags, magnets, and pins."
+        },
+        {
+          "category": "software_website",
+          "amount": 150.0,
+          "description": "Canva subscription to create professional, corporate visuals for social media posts (LinkedIn and Instagram) and publishing our newsletter/for our website"
+        },
+        {
+          "category": "duplications",
+          "amount": 70.0,
+          "description": "Flyers for big events distributed throughout general panelist events"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Funding for editing supplies (camera replacement), tech support fees, and program printing across all events"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 11,
+        "submission_id": 88269583,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Multi-Major Mixer",
+      "total_requested": 3600.0,
+      "details": {
+        "description": "Our Multi-Major Mixer serves as a strategic networking event connecting business students with recruiters and professionals across diverse industries during peak recruitment season. Approximately 170 attendees will participate in this cross-functional professional development opportunity designed to expose members to various career pathways including consumer goods, technology, professional services, and healthcare. The event structure features strategic networking discussions in designated breakout areas where students rotate through sessions with company representatives, followed by an interactive panel discussion where industry professionals share insights on career exploration and industry transitions. The informal dining portion allows conversations to continue in a relaxed setting, maximizing relationship-building opportunities across multiple business sectors. These costs will cover room reservations, set up fees, supplies, premium refreshments, badges, food, and equipment usage that will cover for professionals visiting and speaking at the organization.",
+        "dates": "10/14/2026",
+        "attendance": "170",
+        "location": "Rutgers Business School 2nd Floor Lounge and Conference rooms",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Funding for different room rentals, projectors, speakers, microphones"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Funding for professional flyers, printing out posters"
+        },
+        {
+          "category": "food",
+          "amount": 1900.0,
+          "description": "Cost of catering for professionals coming in from large companies and general members including food and refreshments from approved vendors including but not limited to Panera, Noodle Gourmet, Gong Cha, and Food Architect."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Banners for representing professionals and their companies, organizations to professionals and general members, pins to hold up banners"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 900.0,
+          "description": "Our event will consist of business professionals from different industries including Deloitte, Prudential, Merck, Bend Bioscience, JP Morgan Chase and Co., GAF, MARS, and many more under finance, accounting, pharmaceuticals, technology, and manufacturing. Will comply and fill out the necessary contract in advance, two weeks before the event."
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Funding for editing supplies and software for presentations"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 11,
+        "submission_id": 88269583,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Spotlight Asian Industries",
+      "total_requested": 2650.0,
+      "details": {
+        "description": "Our Spotlight Asian Industries event is a professionally focused cultural-business experience designed to highlight the dynamic industries shaping Asia’s global economic influence. Approximately 170 attendees and feature interactive industry-themed stations representing key industries across different Asian countries, including technology, manufacturing/supply chain, finance, marketing, and leadership. Each station will be led executive board members who will guide participants through hands-on activities and discussions centered on real-world business practices within countries across all of Asia. Activities will include mock business pitches, market entry strategy challenges, and collaborative problem-solving scenarios reflecting current industry trends in Asia.This event aims to deepen students’ understanding of Asia’s role in global business while equipping them with practical knowledge relevant to internships, careers, and international opportunities. It also fosters an appreciation for the diversity and complexity of Asian markets while strengthening professional and cultural competency. We will spread our cost into supplies and decorations for the event for providing with the activities listed as well as food, refreshments, and the room booking fee.",
+        "dates": "10/28/2026",
+        "attendance": "170",
+        "location": "Rutgers Business School, Room 1144",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Funding for room rentals, projectors, speakers, microphones"
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Funding for professional flyers, printing out posters"
+        },
+        {
+          "category": "food",
+          "amount": 1800.0,
+          "description": "Catering for professionals coming in from large companies and general members throughout all series meetings including food and refreshments from approved vendors including but not limited to Panera, Noodle Gourmet, Gong Cha, and Food Architect."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Banners for representing professionals and their companies, organizations to professionals and general members."
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Funding for editing supplies and software for presentations"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 11,
+        "submission_id": 88269583,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Panel and Workshop Professional Development Events",
+      "total_requested": 6300.0,
+      "details": {
+        "description": "The Ascend Professional Development Panels is a series that serves as a comprehensive professional and academic guidance event connecting current business students with successful Rutgers Business School alumni and professionals from Ascend's New Jersey Chapter program from diverse industry backgrounds and academic concentrations. We will provide workshops as well that caters to business development in improving resumes, interviews, and internships. Approximately 150 total attendees will participate in this mentorship-focused program designed to provide practical insights on degree completion strategies, course selection optimization, internship procurement, and navigating the transition from student to professional. The event features a moderated panel discussion discussing minority experiences where alumni share their career trajectories and respond to predetermined questions covering academic planning, recruitment experiences, and leveraging Rutgers resources effectively. Following the structured panel, attendees engage in an open Q&A format allowing for personalized advice and deeper exploration of topics relevant to their individual career interests. This direct access to accomplished alumni provides members with actionable guidance and networking connections that extend beyond graduation. These costs will be going into funding refreshments, catering, name tags, equipment, projectors, drinks, supplies, and contracts.",
+        "installments": 6,
+        "dates": "09/09/2026, 09/19/2026, 09/30/2026, 11/04/2026, 11/18/2026, 12/02/2026",
+        "attendance": "150",
+        "location": "Rutgers Business School, 5th floor lounge, 2nd Floor lounge, Room 1144 locations in range of these events.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 900.0,
+          "description": "Funding for different room rentals, projectors, speakers, microphones through all installments."
+        },
+        {
+          "category": "advertising",
+          "amount": 600.0,
+          "description": "Funding for professional flyers, printing out posters through all installments."
+        },
+        {
+          "category": "food",
+          "amount": 2800.0,
+          "description": "Catering for professionals coming in from large companies and general members throughout all series meetings including food and refreshments from approved vendors including but not limited to Panera, Noodle Gourmet, Gong Cha, and Food Architect."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Banners for representing professionals and their companies, organizations to professionals and general members, pins to hold up banners through all installments"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "Most of our events will consist of business professionals from different industries including Deloitte, Prudential, Merck, Bend Bioscience, JP Morgan Chase and Co., GAF, MARS, and many more under finance, accounting, pharmaceuticals, technology, and manufacturing. Will comply and fill out the necessary contract in advance, two weeks before the event."
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Funding for editing supplies and software for presentations through all installments."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 11,
+        "submission_id": 88269583,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

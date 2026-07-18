@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "63",
+    "name": "Bengali Students Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Bengali Students Association, established in 1997, focuses on uniting the Bengali community here at Rutgers University. The organization illustrates the diverse cultures of Bengali communities worldwide. Through dance, song, discussions, and various public events, the association will expose other cultures to our own rich culture. It is thus our goal to maintain such exposure and strengthen the sense of Bengali identity. With these aims, we strive not only to share our culture with others, but we also help to establish our own identity, educate others, and preserve the Bengali culture, extending within and beyond the University borders.",
+    "contact_name": "Ansana Khan",
+    "contact_position": "Vice President of Treasury",
+    "contact_email": "aak338@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    112
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1100.0,
+          "description": "Costs for projectors, speakers, laptops, mics"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 600.0,
+          "description": "Paper, pen, markers, construction paper, paint, painting canvas, paintbrush, coloring pencils"
+        },
+        {
+          "category": "advertising",
+          "amount": 450.0,
+          "description": "Fliers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2500.0,
+          "description": "Food from guru palace"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 450.0,
+          "description": "Custom BSA pens, stickers, pins, sunglasses, t-shirts"
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 112,
+        "submission_id": 88668799,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Holud Raat",
+      "total_requested": 15000.0,
+      "details": {
+        "description": "A Holud Ceremony, also known as a Haldi Ceremony, is a traditional body turmeric ceremony performed before the Wedding. The ceremony preps and pampers the Bride & Groom (Bou ar Bor) with the company of close friends & family. Our Holud Raat is a night for you to dress up in your nicest desi fits, apply some hold/haldi (turmeric) on yourself and/or the bride + groom, enjoy some delicious desi food + snacks, and dance away the night!! We will be featuring the following to embrace and showcase our cultural traditions: §Henna Holud (Turmeric) Flowers/Garlands Bengali Sweets and Snacks",
+        "dates": "November 21st, 2026",
+        "attendance": "250",
+        "location": "Trayes Hall",
+        "admission_fee": "RU Students: $8 / Non-Rutgers Students: $10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "Room: Trayes Hall, Microphones, Speakers, Stage, Projector"
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Fliers and tabling"
+        },
+        {
+          "category": "food",
+          "amount": 5500.0,
+          "description": "Appetizers and Full Course meal from Guru Palace for 250 people"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1900.0,
+          "description": "Henna, Holud, Lighting, Backdrop, Tablecloth, Photobooth, Table centerpiece, stage decor, tabling decor"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 6100.0,
+          "description": "DJ: Sargam - $1800, Photographer: Harshil - $800, 360 Photobooth - $500, Event Coordinator: $2400, Chai Cart- $600"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 112,
+        "submission_id": 88668799,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Tiger Fest",
+      "total_requested": 14550.0,
+      "details": {
+        "description": "A carnival-themed event with games, food, performances, and prizes!!️ This is our first event of the semester where we will be showcasing Bengali culture through various games, competitions and cultural activities such as teaching students how to speak and write basic Bangla phrases. We aim to use this event to introduce BSA to the Rutgers Community and attract new members.",
+        "dates": "10/02/25",
+        "attendance": "250",
+        "location": "Busch Student Center MPR",
+        "admission_fee": "Free Event"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1100.0,
+          "description": "Microphone, Speakers, Stage, projector, laptop"
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Flier and tabling"
+        },
+        {
+          "category": "food",
+          "amount": 5000.0,
+          "description": "Appetizers and full course meal from Guru Palace for 250 guests."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2500.0,
+          "description": "Caram Board, 15 different games, prizes, backdrop, tablecloth, center piece, stage decor, table decor, photobooth"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 5650.0,
+          "description": "DJ: Sagar - $1900, Boktiar Shots- $1000, 360 Photobooth - $500, Chai Cart- $600, Event Coordinator- $1650"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 112,
+        "submission_id": 88668799,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1184",
+    "name": "Palestine Children's Relief Fund",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The PCRF shall aim to raise awareness of the unique and complex problems facing children living in the Middle East. We will work to address these issues through donations and fundraising events. We remain a non-political and non-religious organization dedicated to healing the wounds of war and struggle in the region. This organization shall promote dialogue about these humanitarian issues and introduce a concrete manner to engage the Rutgers community in volunteer work and humanitarian aid. All funds raised by this chapter will be allocated to the national chapter of the PCRF. These funds will be used to locate and treat children from the Middle East who need local medical care that they would be unable to receive in the current situation that they are in. This organization will work with local doctors and hospitals in the region to find host families for children seeking treatment and medical care. The PCRF - Rutgers chapter is registered with the Department of Student Involvement. Follow @pcrf_ru on Instagram to stay updated!",
+    "contact_name": "Yusuf Aboelezz",
+    "contact_position": "Fundraising Coordinator",
+    "contact_email": "yaa55@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    82
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "PCRF General Body Meeting",
+      "total_requested": 2850.0,
+      "details": {
+        "description": "Students will be introduced to PCRF’s mission and our work both on and off campus this semester. The event is designed to promote awareness of ongoing humanitarian medicalcrises while also fostering a strong sense of community among members. Attendees will engage in a series of fun and interactive games using props and team-based challenges thatencourage conversation, collaboration, and connection. The goal is to build excitement about being part of PCRF while helping students get to know one another in a relaxed,engaging environment. Food will be served to create a welcoming space for all participants.",
+        "dates": "09/17/2026",
+        "attendance": "165",
+        "location": "Busch SC Cove",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "We need to rent The Cove (BSC) for the event, which will cost an estimated $150 - $250. Additionally, audio/visual equipment is essential for presentations, estimated at $100 - $150.Tables and chairs are included with the venue rental."
+        },
+        {
+          "category": "advertising",
+          "amount": 350.0,
+          "description": "To promote the PCRF General Body Meeting, we will require funds for both physical and digital advertising. This includes flyers and posters, estimated at $100 - $250, and a digitalmarketing campaign using Canva for design and promotion, estimated at $50 - $100. These efforts will help raise awareness, attract participants, and highlight the importance ofPCRF’s mission."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "We will provide light catering for dinner and refreshments, estimated at $10 per person for 80-100 attendees, totaling $800 - 1000. Additionally, we will offer beverages such as water,soda, and juice, with an estimated cost of $100 - $150. These refreshments will help create a welcoming atmosphere and keep participants engaged throughout the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "For the Interactive Humanitarian Simulation, we require various supplies and materials. This includes props and printed materials for the stations, estimated at $300 - $500, as well asname tags and markers for participants ($20 - $30). Prizes or incentives for the icebreaker activity are estimated at $50 - $75. Decorations to create an engaging environment areprojected to cost $150 - $200, while printed materials for event information will cost $50 - $75. These items will enhance the immersive and interactive aspects of the event, making itboth educational and engaging."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 82,
+        "submission_id": 88493504,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Falafel and Philanthropy",
+      "total_requested": 6300.0,
+      "details": {
+        "description": "Students will learn about the mission and impact of PCRF both on campus and globally throughout the semester. This event will highlight the current humanitarian medical crises inthe Middle East and showcase how our organization is working to address them. Attendees will engage in a hands-on tatreez (traditional Arab embroidery) activity, offering ameaningful connection to Palestinian culture and heritage. The program will also feature a guest speaker who has participated in a medical mission, sharing firsthand experiences toinspire and inform the Rutgers community. Traditional cultural foods will be served, creating a warm and immersive environment that blends education, culture, and advocacy.",
+        "dates": "11/12/2026",
+        "attendance": "250",
+        "location": "Busch Student Center - Cove",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "We require around $1,000 for the rental of Livingston Hall A, along with tables and chairs, to accommodate our event. Additionally, audio/visual equipment is essential for our guestspeaker presentation."
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "We need funds for advertising, including both physical and digital marketing materials. This includes posters, flyers, and a digital campaign with the help of paid software like Canva to boost event visibility on social media platforms."
+        },
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "For Food and Beverage, we plan to serve traditional Palestinian foods, including falafel, at an estimated cost of $10 per person. With an expected attendance of 100 participants, thetotal cost is projected to be $800-$1,000. Additionally, we will provide beverages such as soda, water, and juice, with an estimated cost of $200."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 3000.0,
+          "description": "For Supplies, Materials, and Decorations, we require tatreez embroidery kits (needle, thread, fabric) for each participant, estimated at $30 per kit for 80-100 attendees, totaling$2,400-$3,000. Additionally, we will need decorations to reflect Palestinian culture, with an estimated cost of $100-$150."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 800.0,
+          "description": "For Contracts and Rights, we are coordinating with Sarah Alrayyes, a representative from PCRF National, to bring a healthcare professional who has recently participated in a medical mission in the Middle East. This speaker will provide valuable insights into the humanitarian efforts in the region. The estimated honorarium is $200-$400, with additional costs of $400-$600 for travel and accommodation, if required. Their contribution is vital to inspiring our audience and raising awareness for our cause."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 82,
+        "submission_id": 88493504,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Gather for Gaza",
+      "total_requested": 4750.0,
+      "details": {
+        "description": "Gather for Gaza is an awareness-focused event aimed at educating the campus community about the ongoing humanitarian crisisin Gaza. The program will highlight the severe shortages of medical supplies, access to care, and basic resources affectingcivilians, especially children. The event will feature speakers from PCRF National who will share firsthand insights about currentconditions and the organization’s ongoing medical and humanitarian efforts. This gathering will serve as both an educational forumand a space of solidarity and action.",
+        "dates": "10/9/26",
+        "attendance": "150",
+        "past_attendance": "140",
+        "location": "Haraz Coffee House New Brunswick",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "Requesting funds to reserve a space large enough for speaker presentations and audience seating, including any necessaryaudio/visual equipment like microphones and a projector for informational visuals"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Funds requested to advertise the event across campus and online via flyers, posters, and social media promotion to ensuremaximum turnout and outreach."
+        },
+        {
+          "category": "food",
+          "amount": 750.0,
+          "description": "Light refreshments for attendees to create a welcoming environment. This helps boost turnout and encourages attendees to stay forthe entire program."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 750.0,
+          "description": "Requesting funds for event signage, educational handouts, banners, and decoration materials that align with the theme and tone ofthe event.Contracts and Rights (formerly Entertainment/Honorarium)"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "Requesting $1,500 to cover honorariums for invited speakers from PCRF National who will be traveling to campus to present onmedical and humanitarian conditions in Gaza"
+        },
+        {
+          "category": "other",
+          "amount": 250.0,
+          "description": "Buffer for any last-minute or unanticipated costs (e.g., tech support, parking passes for guests, or extra seating needs)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 82,
+        "submission_id": 88493504,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

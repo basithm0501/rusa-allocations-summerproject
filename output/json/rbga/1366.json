@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1366",
+    "name": "Business Information Technology Society",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "The Business Information Technology Society (BITS) is a student-led organization at Rutgers Business School dedicated to exploring the intersection of business, technology, and data-driven decision making. Our mission is to equip students with the technical, analytical, and professional skills necessary to succeed in rapidly evolving industries such as consulting, fintech, data analytics, and emerging technologies.BITS serves as a bridge between students and industry by leveraging a strong network of corporate partners and alumni to deliver high-impact programming. Through technical workshops, career development sessions, speaker panels, and experiential learning opportunities, we provide members with both practical skill-building and direct exposure to industry professionals.Beyond professional development, BITS fosters a collaborative and growth-oriented community where students can engage meaningfully with peers, mentors, and recruiters. Our goal is to develop well-rounded, career-ready individuals who can confidently navigate and contribute to the modern business and technology landscape.",
+    "contact_name": "Shaun Mammen Sydney",
+    "contact_position": "Treasurer",
+    "contact_email": "sm2665@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    136
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1690.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Introduction to BITS (General Interest Meeting) on 9/16/2026: $200We will reserve a room in Livingston Student Center (LSC) Room 201AB for September 16th, so we estimate $200 for custodial fees, room rental, and a microphone and podium, especially as we are reserving both sections of the room. Our attendance last Fall was 90 - 100 students, and hence we need a medium-sized room (non-partitioned).BITS Mentorship General Meeting on 9/28/2026: $200We will reserve a room in LSC for end of September, so we estimate $200 for custodial fees, room rental, and a microphone and podium. As we typically expect 50- 60 attendees along with 10-15 Internal board/volunteers for this type of event, we will need both sections of the Student Center room booked.BITS Recruitment Information Session on 10/05/2026: $200Regarding internal recruitment for a BITS member, this meeting will be in high demand. We will reserve a room in LSC for October 5th, so we estimate $200 for custodial fees, room rental, and a microphone and podium. In Fall 2025, we had 82 participants, and hence we will need a medium-sized room for this General meeting."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "$100 advertising and printing budget would allocate $50 toward 250 QR code cards at about $0.20 each, linking to RSVP forms, the updated website, and interest pages to maximize engagement. Around $25 would go toward 125 black and white flyers at approximately $0.20 each to maintain campus-wide awareness. About $15 would fund 7 color posters at roughly $2 each for high-traffic areas like student centers and RBS. The remaining $10 would cover 10 table signs at about $1 each and a small buffer for reprints or last-minute adjustments."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 700.0,
+          "description": "Introduction to BITS (General Interest Meeting) on 9/16/2026: $250For Fall 2025 Introduction GIM on 9/9/25, about 60 RBS students filled out our attendance on Suitable(REAL), while 34 non-RBS students filled out our regular attendance form. Hence, in Fall 2025, we had about 90 participants attend our GIM.  Similarly, we expect about 90 people to attend the Fall 2026 GIM, as our Fall meetings are more popular, especially with new freshmen. We estimate $250 for Gerlanda's Pizza, where we will get 12 pizzas for $20 each (average price from selection of Margherita, Buffalo Chicken, Pepperoni, and cheese pizza), and we estimate that each pie will feed 8 people (90 students / 12 pies).BITS Mentorship General Meeting on 9/28/2026: $200We estimate $200 for Gerlanda's Pizza, where we will get 9 pizzas for $20 each (average price from selection of Margherita, Buffalo Chicken, Pepperoni, and cheese pizza) for $180, along with any potential service charges for $20. The last time we had mentorship mixer was Fall 2024, and the club has grown considerably since then. In Fall 2024, we had 15 mentors and 37 mentees sign up (total 52 people), and we expect about 60 people to attend the Mentorship Mixer for Fall 2026, and for each pie to feed 7 people. (60 people / 9 pizzas)BITS Recruitment Information Session on 10/05/2026: $250We estimate $250 for Gerlanda's Pizza, where we will get 12 pizzas for $20 each (average price from the selection of Margherita, Buffalo Chicken, Pepperoni, and cheese pizza), and reserve $10 for any service charges. In Fall 2025, we had 80 participants attend our Recruitment Info Session. Similarly, we expect about 80 people to attend the Fall 2026 Recruitment Info Session, and for each pie to feed 7 people. Total = $700"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 60.0,
+          "description": "Supplies for Fall 2026 Involvement Fair: As we are tabling for Involvement Fair, we hope to have small giveaways to attract students to our table. Around $35 would go toward 175 small giveaways such as stickers or pens at roughly $0.20 each to attract students and increase engagement. Approximately $25 would be used for light individually packaged snacks, such as an assortment of candy, around 100 pieces at $0.25 each, to draw traffic to the table."
+        },
+        {
+          "category": "software_website",
+          "amount": 120.0,
+          "description": "BITS requires $30 per month for 4 months, for a Webflow subscription. This is to maintain and update its website, which has been actively developed by the internal website development team and serves as a central hub for student engagement and information."
+        },
+        {
+          "category": "other",
+          "amount": 110.0,
+          "description": "Involvement Fair 2026: $90Involvement Fair budget of $90 would allocate about $50 toward a branded table banner or cloth to create a professional and recognizable setup that can be reused each year.  About $20 would cover table setup materials like tri-fold boards, display stands, or signage holders. The remaining $20 would serve as a buffer for replacements, additional supplies, tape, markers, and other smaller utility items.Calendly Subscription: $20Calendly for recruitment interview scheduling - $10/month for two months. Total is $20 for the interview period for prospective internal BITS members.The total for \"Other\" costs, with involvement fair and Calendly subscription, is $110."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 136,
+        "submission_id": 88907035,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "BITS BAIT Career Expo",
+      "total_requested": 4000.0,
+      "details": {
+        "description": "This event functions as a large-scale career fair catered towards Business School students in a technical major such as Business analytics, computer science, data science etc. Attendees will be able to talk and ask questions with representatives from different companies and learn more about careers in data science, consutling, and analytics related to the BAIT major. In Fall 2025, we had 10 companies accept their invite to the BAIT expo, which included: KPMG, Prudential, Grant Thornton, Johnson & Johnson, Ernst & Young, Bank of America, Barclays, BNY, Siemens, and Bessemer Trust. According to our Fall 2025 Attendance, we hosted 175 students who were able to network with 20 career professionals and recruiters, spanning 10 companies in 4 different industries within business and technology.",
+        "dates": "09/21/2026",
+        "attendance": "175",
+        "location": "Livingston Student Center, 84 Joyce Kilmer Ave, Piscataway, NJ",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "We will also need $400 for room/equipment rental (such as podium, microphones, standard rectangular tables for each of the 10 companies) as this event is held in the Multi Purpose Room in Livingston Student Center, and service time is typically 4-5 hours long for the entire event. This includes the clean up fee for the food. Due to the large scale of this event we would need both MPR sections booked."
+        },
+        {
+          "category": "food",
+          "amount": 3400.0,
+          "description": "BAIT Expo 9/21/2026:According to our Fall 2025 Attendance, we hosted 175 students. The food will be sandwich boxes from Panera, will be served along with various drinks. Due to our consistent growth, we estimate 200 people to attend the event and $17 for Panera Catering boxes for each person. This totals to $3400 for food. This is expected, and similar to the $3000 - $3500 we typically pay for food for large corporate events."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "A $200 decorations and supplies budget for the BAIT Expo, designed for roughly 200 attendees rotating in and out, would allocate about $80 toward professional signage, including 4 large foam boards at roughly $20 each for company sections, directions, and schedules to manage the flow of students. Around $40 would go toward name tags and holders, about 200 at $0.20 each, to support networking between students and employers. Approximately $30 would be used for 3 tri-fold boards at $10 each for check-in and event information. About $30 would cover printed directional signs and schedules, around 60 sheets at $0.50 each, to guide attendees efficiently. The remaining $20 would go toward supplies like tape, markers, extension cords, and clipboards to ensure smooth operations throughout the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 136,
+        "submission_id": 88907035,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Technical Coding Workshop - Code Battle Royale",
+      "total_requested": 1710.0,
+      "details": {
+        "description": "The Code Battle Royale is a technical, interactive event designed to simulate real interview-style problem solving in a competitive format. The event will begin with an instructional workshop covering core Python concepts commonly tested in technical interviews, such as data structures, loops, conditionals, and basic algorithms. Participants will then apply these skills in a relay-style competition where all teams start with the same set of questions, and each correct answer allows them to advance. This is not a case competition, but purely a test of technical knowledge through a competitive game. The first team to complete all challenges wins. We expect approximately 80 participants based on similar competitive technical workshop attendance, especially since our Datathon this past Spring 2026 had 80 confirmed attendees.",
+        "dates": "10/12/2026",
+        "attendance": "80",
+        "past_attendance": "80 attendees",
+        "location": "Rutgers Business School, 100 Rockafeller Road, Piscataway, NJ",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 260.0,
+          "description": "For room expenses, we are budgeting $260 to reserve an appropriate space such as an RBS lounge that can accommodate both the instructional workshop and the competition format, while also permitting food. This estimate accounts for extended usage time, likely 4 to 6 hours, as well as any setup and custodial requirements."
+        },
+        {
+          "category": "food",
+          "amount": 1300.0,
+          "description": "For food, we are allocating $1,300 using Qdoba catering to support a longer, high-engagement event. This includes one Fajita Veggie Bar for approximately $525 serving 40 people and one Chicken Bar for approximately $550 serving 40 people, totaling $1075. To ensure sufficient quantity for all 75 attendees, we are accounting for overlap and second servings given the duration of the event. An additional $150 is allocated for beverages, including bottled water and soda at roughly $1.50 per unit for about 100 drinks. The remaining $75 covers service fees, delivery, and setup."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "For decorations and supplies, we are allocating $150 to create an engaging and organized environment. This includes $40 for tablecloths and basic table setup materials, assuming around 8 tables at $5 each. Another $35 will go toward a themed poster board and visual branding at the entrance to establish the competitive atmosphere. Approximately $25 will be used for name tags for 75 participants at about $0.30 each. Around $30 will cover printed materials such as problem sheets, instructions, and bracket tracking sheets, roughly 60 to 70 pages at $0.50 each. The remaining $20 will be used for supplies like markers, tape, and small whiteboards or scratch paper to support team collaboration during the competition."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "N/A: no speakers or presenters"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 136,
+        "submission_id": 88907035,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "TED Talk X IBM",
+      "total_requested": 890.0,
+      "details": {
+        "event description": "Dated 11/17/2026. This event is designed as a technical and professional development workshop in collaboration with IBM, where students will learn how to structure and deliver impactful “TED Talk-style” presentations. Unlike traditional speaker events, this session emphasizes hands-on skill building rather than passive listening, allowing students to actively practice communicating technical concepts in a clear and compelling way. The workshop will focus on storytelling, presentation structure, and translating complex ideas into accessible insights, with guidance from industry professionals. The event will conclude with a networking session, giving students the opportunity to engage with professionals and peers. We expect approximately 50 attendees based on similar workshop-style events.",
+        "location": "Rutgers Business School, 100 Rockafeller Road, Piscataway, NJ",
+        "admission fee": "0",
+        "attendance": "50"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 260.0,
+          "description": "We are requesting $260 for room, equipment, and custodial fees to secure a space that accommodates both the workshop and networking components, including seating, A/V setup, and cleaning. This will be a lounge area in RBS"
+        },
+        {
+          "category": "Food",
+          "amount": 530.0,
+          "description": "For food, we are allocating $530 through Gerlanda’s Pizza to support attendance and engagement throughout the session. The order includes 5 cheese pizzas at $18.75 each, totaling $93.75, and 10 specialty pizzas at $22.50 each, totaling $225, for a combined pizza cost of $318.75. In addition, we will purchase 50 beverages at $2 each, totaling $100. The remaining approximately $110 accounts for tax and any service or delivery-related fees. This provides about 2 to 3 slices per attendee and supports a smooth transition into networking."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "For decorations and supplies, we are allocating $100 to create a professional and engaging environment. This includes $30 for tablecloths, $15 for name tags to facilitate networking, $40 for a printed poster board at the entrance, and $15 for miscellaneous supplies such as markers, tape, and signage."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 136,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "BAIT Corporate Relations Program 2",
+      "total_requested": 850.0,
+      "details": {
+        "event description": "Dated 11/23/2026. This event is designed as a networking and presentation session between BITS members and a partnering company, primarily targeting our corporate sponsors and internal members. Attendees will have the opportunity to develop professional skills by engaging with experienced alumni and upperclassmen, particularly within BAIT-related career paths. The event may also include a short presentation or interactive workshop led by the company to provide insight into industry roles, expectations, and career preparation. We expect approximately 60 attendees based on similar corporate engagement events.",
+        "location": "Rutgers Business School, 100 Rockafeller Road, Piscataway, NJ",
+        "admission fee": "0",
+        "attendance": "50"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 150.0,
+          "description": "For room expenses, we are budgeting $150 to reserve a space such as a student center room or RBS lounge that supports both networking and presentation components. This estimate accounts for a few hours of usage, along with any custodial or setup requirements associated with the space."
+        },
+        {
+          "category": "Food",
+          "amount": 600.0,
+          "description": "For food, we are allocating $600 and plan to cater through Gerlanda’s Pizza. This includes approximately 25 pizzas at an average of $20 each, totaling $500, which allows for about 2 to 3 slices per attendee. An additional $80 will be used for beverages, including bottled water and soda at roughly $1 per unit for around 80 drinks. The remaining $20 is allocated for delivery or service-related fees. This adjusted estimate ensures sufficient food coverage while staying within budget and reflects a more efficient cost per attendee than the initial projection."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "For decorations and supplies, we are allocating $100 to create a professional and welcoming environment. This includes $40 for a reusable branded banner to strengthen the club’s presence, $25 for a printed poster board at the entrance to highlight the company and event details, $20 for tablecloths and basic setup materials, and $15 for name tags for approximately 60 attendees to facilitate networking and interaction."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 136,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "series event",
+      "name": "Fintech Equity Research Challenge (2 Days)",
+      "total_requested": 3550.0,
+      "details": {
+        "description": "The Fintech Equity Research Challenge is a new annual competition where students will work in teams to analyze a case and real world insights and present a full in depth research report with queries, code, and analysis, including valuation, industry analysis, and investment recommendations. Students will work in teams to create an investment recommendation to be presented by the end of the project on Day 2. To make this more technology focused as well, we will provide SQL and excel data and also we will teach students to use Excel in analyzing Discounted Cash Flow models. Day 1 will focus on building foundational knowledge and preparing participants for the competition. It will take place in RBS Room 1071 or another classroom and will include workshops on financial modeling, valuation techniques such as discounted cash flow, comparable companies valuation, equity research report structuring, basic data analysis techniques, and presentation skills. When collecting data, students will be encouraged to use the web or Bloomberg to get financial data and then to use Tableau/SQL/Excel to visualize and analyze it. As student teams produce equity research reports through their applications of software and related methodologies, this enables us to have an intersection of finance and technology. Since this is a new event, we are using our previous large consulting case competition held in Spring 2025 as a benchmark to estimate attendance, structure, and associated costs.  We had 92 attendees for this competitionDay 2 of the Fintech Equity Research Challenge will focus on final team presentations, where participants present their equity research reports, valuation models, and investment recommendations to a panel of judges. This panel will include senior BITS members and industry professionals, such as representatives from Barclays and other collaborating organizations. This structure closely mirrors Day 2 of our Datathon held in Spring 2026, and our cost assumptions are based on that event. We expect approximately 80 attendees, including participants, judges, and volunteers. (70 case participants and 10 volunteers)",
+        "installments": 2,
+        "dates": "10/23/2026, 11/07/2026",
+        "attendance": "90",
+        "location": "Rutgers Business School & Livingston Student Center, Piscataway, NJ",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "Fintech Research Challenge (Day 1) 10/23/2026: $400Day 1 will focus on building foundational knowledge and preparing participants for the competition. It will take place in RBS Room 1071 or another classroom and will include workshops on financial modeling, valuation techniques such as discounted cash flow, comparable companies valuation, equity research report structuring, basic data analysis techniques, and presentation skills. In addition to the classroom, we will also reserve either the 2nd floor lounge or the 5th floor lounge to serve food and host potential speaker sessions with industry professionals who can support students in their projects. The technical workshops will be led by experienced BITS members, and we plan to include a panel of industry experts with CFA backgrounds or experience in financial research. Due to booking both a classroom and a lounge, along with extended usage of 6 to 8 hours and associated setup and cleaning requirements, we estimate approximately $400 in room and custodial fees.Fintech Research Challenge (Day 2) 11/07/2026: $400The event will be hosted in the Livingston Multipurpose Room (Livi MPR) to accommodate a larger audience and create a professional presentation environment. We are allocating $400 for the room, which accounts for extended usage of approximately 4 to 6 hours, as well as setup, A/V support, and custodial services required for a formal presentation setting.Total = 800"
+        },
+        {
+          "category": "food",
+          "amount": 2350.0,
+          "description": "Day 1 Food Costs: $600Based on our BITS X PCT X RCG Case competition attendance in Spring 2025, we expect approximately 92 participants. Similarly, this will be a longer, workshop-heavy event, so light food will be provided. We plan to use Gerlanda’s Pizza as the caterer and estimate a total cost of $600. This includes 20 pizzas at an average of $20 each, totaling $400, based on a mix of Margherita, Buffalo Chicken, Pepperoni, and cheese options. In addition, we will purchase bottled water and soda at $1 per unit, totaling $125 for beverages. We are also allocating $75 to cover any service charges or delivery fees. We expect each pizza to serve about 5 people ( 20 pizzas for 92 participants). Given that Day 1 will run for approximately 6 to 8 hours, which is longer than our typical events, this quantity is intended to accommodate participants across two meal periods.Day 2 Food Costs: $1750For food, we are budgeting $1,750 with catering from Panera Bread. This estimate is informed by our Datathon Day 2 spending of $1,221 for 70 attendees, with an increase to account for higher expected demand, pricing changes, and service fees, while excluding taxes in accordance with university policy. The allocation includes approximately $1,530 for Panera catering boxes, where each box is $17 to feed 90 attendees. The catering also includes salads for $100 to provide a full meal experience for attendees during a longer event. An additional $70 is allocated for bottled water, with any remaining amount ($50) covering delivery and service fees.Total = 2350"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "Day 1 Supplies/Decor: $200A total of $200 would be allocated for decorations and supplies, including $60 for wall decorations such as balloons and streamers to create a photo area for participants. Another $45 would go toward a themed poster board at the entrance to enhance the event’s visual appeal. Approximately $30 would be used for name tags for participants to support networking, and $20 would cover directional signage to guide students throughout the workshop. The remaining $45 would be allocated for table supplies, including 10 clipboards at $3 each and pens and markers in bulk for team use.Day 2 Supplies/Decor: $200We are allocating $200 to enhance the professionalism and organization of the event. This includes $60 for updated signage and poster boards that cannot be reused from Day 1, such as final presentation schedules and sponsor recognition displays. Approximately $50 will be used for name tags and holders for 90 attendees at about $0.50 each to support networking. Around $40 will go toward printed materials, including judging sheets, agendas, and team identifiers, roughly 80 pages at $0.50 each. Another $30 will be allocated for presentation supplies such as clickers, markers, and table materials for judges. The remaining $20 will serve as a buffer for last-minute needs, replacements, or additional setup materials to ensure smooth event execution."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "N/A: Free speakers or panelists."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 136,
+        "submission_id": 88907035,
+        "request_slot": 2
+      },
+      "sequence": 6
+    }
+  ]
+}

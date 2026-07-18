@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "178",
+    "name": "Chinese Dance Troupe",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RCDT’s mission is to educate the community about the beautiful art form of Chinese dance. At guest performances and in our annual spring showcase, we share the traditional costumes, customs, and stories of China and the Chinese Diaspora. In our weekly meetings and annual field trips, the Troupe also creates a space where the traditions and practice of Chinese Dance can be passed down to the next generation.",
+    "contact_name": "Jessica Chang",
+    "contact_position": "Treasurer",
+    "contact_email": "jessica.chang@rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    222
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "Glue and tape to repair swords, fans, umbrellas, and other props used in our dancesPens and Markers"
+        },
+        {
+          "category": "uniforms",
+          "amount": 1000.0,
+          "description": "We plan on purchasing costumes for the new dances our club is teaching in the fall semester. RCDT typically teaches 3-4 dances in the fall, which will be worn at performances that we are invited to perform at and eventually at our annual showcase in April. Historically, RCDT has performed at events such as the  Omega Phi Chi Multicultural Showcase, CSO Cares, the Verse One showcase, the RCC Winter Solstice event, and the Asian Student Council Winter Formal in the fall semester. Costumes can range from $30-$50 per piece, and since our club membership has increased from 11 to 20 members this year, we anticipate needing to purchase more pieces than last year."
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "We would like to purchase a camera for photoshoots and advertising in general. In addition, we would also like to purchase cabinets and storage boxes to better store and preserve our props and equipment for future use. At the moment, many of our costumes are being stored in bags because we ran out of space in the current cabinets we have. Due to this method of storage, insects often crawl into them and they gather dust. This makes them unpleasant to take out and reuse for new dances. With new storage containers, we would be able to better preserve the costumes we purchase each year."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 222,
+        "submission_id": 89336414,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Annual NYC Chinese Dance Workshop Trip",
+      "total_requested": 1875.0,
+      "details": {
+        "installments": "1",
+        "location": "New York City, New York",
+        "description": "This event is a group trip to New York City where our members can attend activities and performances, giving them meaningful opportunities to bond and learn more about Chinese culture. These activities include learning niche cultural dances through workshops, viewing live Chinese performances, and enjoying cultural food. Through these shared experiences, members will deepen their connections with one another, fostering friendships while learning more about the culture.",
+        "attendance": "25",
+        "dates": "11/21/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 875.0,
+          "description": "Round trip tickets to New York Penn Station from the New Brunswick station are about $35 dollars per person."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 375.0,
+          "description": "To attend these workshops, we usually have to pay an entrance/workshop/teaching fee to the studio and the teacher. Depending on the program we go to, tickets range from $10 a person to $15 a person"
+        },
+        {
+          "category": "food",
+          "amount": 625.0,
+          "description": "Everybody should be able to purchase $25 dollars worth of food and refreshments such as bubble tea, Chinese cuisine, etc for lunch/snack/dinner."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 222,
+        "submission_id": 89336414,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Triple8 Dance Workshop",
+      "total_requested": 1000.0,
+      "details": {
+        "installments": "1",
+        "location": "Princeton, NJ",
+        "description": "This event is a collaboration with Triple8 in Princeton for a dance collaboration. During this event, we will teach the Triple8 dance group choreography and Triple8 will teach a combination to us. The night will be concluded with a group dinner and dessert.",
+        "attendance": "25",
+        "dates": "10/24/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 500.0,
+          "description": "The round trip train tickets from the New Brunswick Station to the Princeton Station are approximately $20."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Food and refreshment covers a group dinner with the members of Rutgers Chinese Dance Troupe and members of Triple8, for a total of $20 per person. A group dinner is provided as well as bubble tea as refreshments."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 222,
+        "submission_id": 89336414,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

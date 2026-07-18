@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1831",
+    "name": "Charity Water",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "It’s hard not to think about water today. In the Western world, we face growing concerns about our stewardship of the world’s most precious resource. There’s talk of shortages, evidence of reservoirs and aquifers drying up, and of course, plenty of people who simply do not care. But forget about us. Most of us have never really faced long-term thirst. We have never had to leave our houses and walk over five miles to fetch water. We simply turn on the tap, and water comes out. Clean. Yet there are 771 million people on the planet who don’t have clean water. That is a huge number. In fact, it’s twice the number of people who live in the United States. 1 in 10 people around the world does not have access to the most basic human needs. Something we cannot imagine going 12 hours without. Here, we would like to introduce you to a few of those 771 million. They are very real, and they need our help. They didn’t choose to be born into a place where the only source of water was a polluted swamp. And we didn’t choose to be born in a country where even the homeless can access clean water and a toilet. We invite you to put yourself in their shoes. Follow them on their daily journey. Carry 80 pounds of water in yellow fuel cans. Dig with their children in the sand for water. Line up at a well and wait eight hours for a turn. Now, make a decision to help. We’re not offering grand solutions and billion-dollar schemes, but instead, simple things that work. Things as freshwater wells, rainwater catchments, and sand filters. For about $40 a person, we know how to help millions.",
+    "contact_name": "Chi Ekemezie",
+    "contact_position": "Treasurer",
+    "contact_email": "cne24@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    93
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1412.96,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 626.0,
+          "description": "Fees from student center to use projector"
+        },
+        {
+          "category": "advertising",
+          "amount": 39.99,
+          "description": "Flyers for involvement fair -$39.99 for 50 flyers handed out at involvement fair"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 446.97,
+          "description": "We either have snacks or food at every meeting. Our meetings occur every other Wednesday with food being catered from Gerlandas or snacks that consist of individual chip bags. Our gerlanda's order that feeds our members is usually 118 and the chip box is 11.98."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 300.0,
+          "description": "T-shirts, sweatshirts, tote bags, and stickers are given to people at some of our meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 93,
+        "submission_id": 88554558,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Water Gala",
+      "total_requested": 1499.99,
+      "details": {
+        "description": "Join Charity Water for a fun night at our Water Gala! Multiple clubs provide entertainment plus you get to support a good cause! All ticket sales go to our charity water page which helps the water crisis.",
+        "dates": "11/14/2026",
+        "attendance": "70",
+        "location": "College Ave MPR",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 660.0,
+          "description": "This is how much the student center charges to rent the room, setup the equipment, and costs for two microphones, podium, and a stage."
+        },
+        {
+          "category": "advertising",
+          "amount": 39.99,
+          "description": "how much staples charges for flyers to distribute around the school."
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "The cost of catering from Gerlanda's and drinks for people"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Cost of extra decorations to fit the theme that we may not have"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 93,
+        "submission_id": 88554558,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1958",
+    "name": "Albanian Roots",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students who are Albanian or have an interest in Albanian culture. We will give students the opportunity to connect with others and learn more about the country of Albania.",
+    "contact_name": "Aleks Marku",
+    "contact_position": "Co-President",
+    "contact_email": "markumaleks@gmail.com",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    17
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3040.03,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1575.0,
+          "description": "The Rutgers Albanian Club meets weekly to update the club on current cultural initiatives across New Jersey and New York City. We always have presentations prepared and require audio/visual to present. On College Avenue, to use the TV for an hour meeting the cost is $175. The Cost is also $175 on Busch campus for the Meeting Room Workshop Package 1. Since we receive a 25% discount we would have to pay $131.25 for these packages each time we meet.We will have 12 general meetings total which will require the use of these packages. Therefore, we require 12*$131.25 = $1575 for general meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 807.44,
+          "description": "To make out meetings more appealing and culturally significant, we like to bring snacks to every meeting. We keep it simple and bring 3 boxes of Turkish Delight from a local Albanian market. Each box costs $13.99 and we have 20 members show up to every meeting. We also bring one box of napkins ($3.99). Therefore, each general meeting requires $45.96 for food. Since we have 12 meetings, the total cost is $551.52 for food per meeting.As a treat to the club, we also have two meetings in which we bring 3 pies of Byrek. With delivery costs, each Byrek costs $31.99. For three byreks, that is $95.97.For two meetings, that is $255.92 total."
+        },
+        {
+          "category": "other",
+          "amount": 657.86,
+          "description": "As a part of our club’s identity, each chapter of the Albanian club (one chapter for our club = 1 semester), we get custom made Albanian T-shirts for the club. Our designer at Underground Printing charges $16.20 per shirt. Although around 20 students show up to each meeting, the maximum number of students who show up to the club meetings is 30, so we like to have 30 custom shirts made. $16.20 * 30 = $486, plus shipping of $15.99, results in a total of $501.99.At our involvement fairs we also bring a bundle of around 100 small Albanian flags. Off Amazon, 25 small flags was $8.98- “25 PCS Albania Handheld Small Flag,Albanian Albanés Hand held Mini Decor Decoration Banner” on Amazon (Three packages = $35.92). We also give out pens to Albanian individuals who sign up and plan to join the club. We only bring about 20 of these pens since we don’t expect more than 20 people to sign up. One pack of four pens is $23.99 (“Albanian Flag Coat of Arms Cute Ballpoint Pens” on Amazon). We need 5 packs, which totals to $119.95."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 17,
+        "submission_id": 88270727,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Speaker Series - Social Engagement and Cultural Remembrance",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "The Rutgers Albanian Club seeks to host a Speaker Series Program that brings influential Albanian leaders/professionals to campus to engage with students. This program will serve as a platform for meaningful dialogue about culture, diaspora, leadership, and identity, while strengthening ties between Rutgers students and the broader Albanian community.Through keynote talks, panel discussions, and Q&A sessions, students will have the opportunity to learn directly from inspiring figures, ask questions, and gain insights into the importance of cultural heritage and community engagement. In the past, we have had the opportunity to meet with the President and Prime Minister of Kosovo. This Speaker Series will ideally do something similar in highlighting the significance of culture and diaspora while fostering intellectual curiosity and pride among our members.The program aligns with our mission of celebrating and sharing Albanian culture while fostering community, friendship, and collaboration. It will create a welcoming environment where students can connect, exchange ideas, and build lasting networks with peers and distinguished guests.",
+        "installments": 3,
+        "dates": "10/02/2026, 11/06/2026, 12/01/2026",
+        "attendance": "30",
+        "location": "Cook Douglass",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "We will host this program over the course of a few days. It will be a few hour session in one of Cook Douglass's event rooms. This will require funding of at least $500."
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Light catering (snacks, drinks) for attendees at 3–4 events (~30 people each). Refreshments are expected and important to the environment."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Microphones, projectors, decorations, and printing materials."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 17,
+        "submission_id": 88270727,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

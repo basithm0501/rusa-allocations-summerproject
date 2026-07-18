@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1897",
+    "name": "Praise Emmaus Ministry",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We are a campus ministry that empowers both believers and non-believers to explore Christian community building in the least invasive, most hospitable way: the House Church. We seek to restore the New Testament church model (Acts 2:42-47), and are committed to meeting every week in small accountability groups. These groups spend their time sharing and listening to each others' stories, enjoying a meal together, blessing one another, discussing questions in the Bible, and celebrating life together. The term “house” church does not refer to a physical house, but instead signifies the smaller version of the local church, similar to an accountability group. Our students do not own homes and we intend to meet on campus. Our ministry stands out because we prioritize active involvement from each member to explore their beliefs and serve one another. It is our belief that the Christian lifestyle requires more than just sitting through a worship service, because it also requires active community building and accountability. Thus, our members are not merely attendees, but they are actively building each other up to form the next generation of Christian leaders. So, we intend to meet in small empowering House Churches weekly, gather as a large group monthly, and serve the community together throughout the year. By doing so, it is our aim to be one family that loves God, loves each other, and loves the world.",
+    "contact_name": "Janae Li",
+    "contact_position": "Treasurer",
+    "contact_email": "jal695@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    341
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "room reservation fees ($100), sound equipment and rentals ($100), stage setup ($100)"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "pens, pencils, markers, paper, scissors, glue, tape, stapler, staples"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "fliers, printer money, paper, ink"
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "Slack premium subscription for communication"
+        },
+        {
+          "category": "duplications",
+          "amount": 50.0,
+          "description": "programs to be distrubuted during meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 341,
+        "submission_id": 89733716,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Winter Coffeehouse",
+      "total_requested": 900.0,
+      "details": {
+        "description": "A talent show to end off the fall semester and showcase our members' talents. Attendance is usually around 200 people, and proceeds are used towards donation to our annual missions trip to Atlanta, Georgia.",
+        "dates": "12/8/26",
+        "attendance": "200",
+        "location": "Livingston Multipurpose Room",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Sound equipment, stage setup, room rental fees, audio/visual equipment"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "printing flyers"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "light refreshments to enjoy (drinks and snacks)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "cardboard, poster board, markers, colored pencils, pencils, pens, paper, tape, staples, glue, streamers, fake flowers, photobooth backdrop"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 100.0,
+          "description": "$100 speaker fee for Guest Pastor Nikkie Kim from Princeton Theological Seminary to speak at our event"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 341,
+        "submission_id": 89733716,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Emmaus Tuesday Fellowship Nights",
+      "total_requested": 150.0,
+      "details": {
+        "description": "The purpose of these is to build relationships within the club by playing fun games and doing activities together that create a sense of bonding and belonging. This event series will take place biweekly to promote friendship and getting to know new people within our large club.",
+        "installments": 6,
+        "dates": "09/08/2026, 09/22/2026, 10/6/2026, 10/20/2026, 11/3/2026, 11/17/2026",
+        "attendance": "150",
+        "location": "Tillett Hall room 232",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "fliers"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "decorations, notebooks, pens, paper, clay, beads, yarn, string"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 341,
+        "submission_id": 89733716,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

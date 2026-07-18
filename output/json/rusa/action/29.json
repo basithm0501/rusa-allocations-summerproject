@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "29",
+    "name": "Democrats (Rutgers University)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Democrats seeks to promote awareness and involvement in Democratic politics both within and beyond the Rutgers community.",
+    "contact_name": "Avery Gordon",
+    "contact_position": "President",
+    "contact_email": "amg652@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    101
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "Rutgers Democrats Speaker Series",
+      "total_requested": 300.0,
+      "details": {
+        "description": "Democratic elected officials from across the state will be invited to speak to club members, answer questions, and promote opportunities for internships.",
+        "installments": "5",
+        "dates": "09/16/2026, 09/30/2026, 10/14/2026, 11/04/2026, 11/18/2026",
+        "attendance": "125",
+        "location": "College Avenue Student Center, Room 411",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Purchasing pizza and soda which will be free for all attendees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 101,
+        "submission_id": 88582813,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Trip to NJ-7 to Canvass for Rebecca Bennett",
+      "total_requested": 300.0,
+      "details": {
+        "installments": "1",
+        "location": "Rahway, NJ",
+        "description": "Visit New Jersey's 7th congressional district to speak to voters and raise support for Rebecca Bennett's campaign.",
+        "attendance": 15,
+        "dates": "10/24/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 100.0,
+          "description": "Reimbursements for gas cost"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Food stipends for students and water for canvassers."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 101,
+        "submission_id": 88582813,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Trip to NJ State House",
+      "total_requested": 650.0,
+      "details": {
+        "installments": "1",
+        "location": "The State House, Trenton, NJ",
+        "description": "To introduce members to the functions of state government by giving them the opportunity to observe the proceedings of the state legislature.",
+        "attendance": 20,
+        "dates": "10/05/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 450.0,
+          "description": "Paying for two-way train tickets from New Brunswick to Trenton."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Money for food stipends."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 101,
+        "submission_id": 88582813,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

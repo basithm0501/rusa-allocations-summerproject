@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "218",
+    "name": "Haitian Association (Rutgers, HARU)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to educate the Rutgers University community about the history, and culture of the Haitian people.  Its other purpose is to eradicate all the stereotypes and misconceptions about Haiti and provide a friendly environment for students of Haitian descent and any others interested in learning about the beautiful culture.  Its main objective is to form a bridge of the various cultures existing within the university.",
+    "contact_name": "Stacy Jeune",
+    "contact_position": "President (2025-2026)",
+    "contact_email": "smj185@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    129
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 751.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 236.0,
+          "description": "Every fall semester, the Haitian Association at Rutgers University offers 2 active movement general body meetings, Konpa 101. These events are held at the recreation centers' MPR, which costs $118/hr"
+        },
+        {
+          "category": "advertising",
+          "amount": 70.0,
+          "description": "Printed flyers - $20 Customized hardcover cards - $50"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 245.0,
+          "description": "For all general body meetings, the Haitian Association at Rutgers University (H.A.R.U.) offers a variety of snacks and beverages to create a better experience for our attendees. For each event, snacks and beverages total to $35, and with approximately 7 events in the semester, our total cost is $245."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "Pens and small stickers will be ordered as promotional items for the involvement fair, for anyone interested to grab. Leftovers will be present at general body meetings for whoever is interested."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 129,
+        "submission_id": 88855727,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Evening in the heart of Haiti",
+      "total_requested": 607373.0,
+      "details": {
+        "description": "HARU’s “Evening in the Heart of Haiti” is a philanthropic gala night whose purpose is to educate the public on Haitian culture by immersing them in an atmosphere full of Haitian history, music, dance, and cuisine. We recognize that there are many stigmas surrounding our beautiful culture; therefore, each year, to combat them, we provide our peers an opportunity to spend an evening in the heart of Haiti, thus allowing us the chance to educate them on the beautiful realities of our culture. Every year, we select a philanthropic cause to support and an organization whose mission addresses a pressing issue in the community. In summary, the goal of “Evening in the heart of Haiti” is to raise awareness of the Haitian issues to the larger Rutgers community and forge relationships among other Haitian Organizations from other universities.",
+        "dates": "11/07/2026",
+        "attendance": "150",
+        "location": "Trayes Hall - Douglass Student Center",
+        "admission_fee": "RU - $10  , Non-RU - $15"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 878.75,
+          "description": "Room charge - $350Tablecloth - $168.75Projector - 123.75Screen - $30Early/ late access - $150Computer - 56.25"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Paper Flyer and hard card printouts"
+        },
+        {
+          "category": "food",
+          "amount": 1545.0,
+          "description": "Stewed chicken (2 large pans) - $400Black rice (rice and peas, 3 large pans) - $525Baked mac and cheese (2 large pans) - $300Fish whitening ( 2 large pans) - $300Salad - $75 Chiktay (cod fish, appetizer) - $75Discount - $200Beverages + ice - $70"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1300.0,
+          "description": "Feathers, beads, utensil set (plate, spoons, forks, knives, cups), decorative palm trees, decorative masks, decorative flowers, balloon arch, flags, decorative drink umbrellas, mocktail decorations, serving utensils, napkins, table runners, chair covers, pillars - $650Decoration service team - $500Hard print out copy of the menu/ itinerary  - $30Guest souvenirs (H.A.R.U. merch) - $120"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2300.0,
+          "description": "Dj - $400Host - $250Photobooth - $300Photographer - $350Live traditional Haitian band - $1000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 129,
+        "submission_id": 88855727,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Paint and sip",
+      "total_requested": 365.0,
+      "details": {
+        "description": "The Haitian Association at Rutgers University (HARU) organizes a Paint & Sip Welcome Event designed to foster community, cultural engagement, and student involvement at the start of the academic year. This event will serve as an interactive and welcoming space for incoming freshmen, transfer students, and returning members to connect with one another while learning more about Haitian culture and HARU’s mission on campus.The purpose of this event is to ease the transition for new students by providing a relaxed, creative environment where they can build meaningful connections and feel a sense of belonging early in the semester. Through guided painting and culturally inspired elements, participants will be introduced to aspects of Haitian art, expression, and community values. Additionally, this event will function as an outreach initiative to increase awareness of HARU, encouraging student engagement in future programming centered on cultural education, service, and advocacy.",
+        "dates": "09/16/2026",
+        "attendance": "70",
+        "location": "Paul Robenson Cultural Center (PRCC)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Flyer-making software, flyer print out + hard copy print out"
+        },
+        {
+          "category": "food",
+          "amount": 145.0,
+          "description": "Sprite, Juices - 35Variety chips box - 35Finger food - 75"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 170.0,
+          "description": "canvas, eagles, paint kit (paint+brushes) - $120 Mocktail style cups - $50"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 129,
+        "submission_id": 88855727,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Haunted House",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "The Haitian Association at Rutgers University (HARU) is organizing a Haitian-Inspired Haunted House Experience, an immersive cultural event that connects the themes of Halloween with Haiti’s Day of the Dead traditions, particularly Fèt Gede. This event is designed to provide students with both an engaging and educational experience that highlights Haitian history, spirituality, and cultural heritage in an interactive format.The purpose of this event is to create a unique opportunity for students to learn about Haitian cultural practices surrounding life, death, and ancestral remembrance. While Halloween is widely recognized in the United States, this event will introduce participants to the rich significance of Fèt Gede, a Haitian tradition that honors the spirits of the dead through celebration, storytelling, and symbolic imagery. By blending a haunted house experience with cultural education, HARU aims to challenge misconceptions, promote cultural awareness, and celebrate the depth of Haitian heritage.Attendees will walk through themed spaces that incorporate elements of Haitian folklore, history, and spiritual symbolism, accompanied by guided explanations and storytelling. This interactive approach encourages students to not only engage with the experience but also gain a deeper understanding of Haitian identity and traditions",
+        "dates": "10/28/2026",
+        "attendance": "40",
+        "location": "Paul Robeson Cultural Center (PRCC)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Promo video/ vidrographer - $150Print out copies, flyer software, hard copy - $50"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "Drinks - $40Food ( Haitian patties, chiktay, finger foods) - $360"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "costumes - $120 Grave stones, spider webs, lights, fake animals and elements, tape, trash bags, fake machetes - $180"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 600.0,
+          "description": "Photographer - $200Face paint gede artist - $400"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 129,
+        "submission_id": 88855727,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

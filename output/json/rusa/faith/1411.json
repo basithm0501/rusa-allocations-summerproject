@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1411",
+    "name": "Grace Extended",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To invite everyone to experience a truly personal, transformative relationship with Jesus Christ (not an associative or social one), by exemplifying the palpable presence of God through our community. This would include, but is not limited to, the practice of small group bible studies, large group gatherings, community service, and local outreach.",
+    "contact_name": "Tony Lu",
+    "contact_position": "President",
+    "contact_email": "tl807@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    351
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 650.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "For room rental and audio/visual equipment setup for weekly tuesday night meetings."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Office supplies for logistical and weekly student leader meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Food for weekly tuesday meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 351,
+        "submission_id": 89738041,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

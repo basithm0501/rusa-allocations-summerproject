@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "154",
+    "name": "Association of International Relations",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of the Association of International Relations shall be: to increase the level of understanding, interest, and debate of topics on international affairs for students of all ages, to promote a better understanding of the global political environment in which we currently live, and to offer Rutgers students the opportunity to participate by both competing in and hosting Model United Nations conferences.",
+    "contact_name": "Liam Carroll",
+    "contact_position": "President",
+    "contact_email": "ljc206@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    202
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers International Security Council",
+      "total_requested": 5702.0,
+      "details": {
+        "description": "The Rutgers International Simulation Conference (RISC) is a student-led Model United Nations conference designed to provide high school delegates with an immersive experience in international diplomacy, policy analysis, and multilateral negotiation. The conference seeks to simulate the workings of the United Nations by engaging participants in structured debate, resolution writing, and crisis/problem-solving across a range of global issues, including international security, human rights, economic development, and environmental sustainability.Beyond academic enrichment, RISC serves as an accessible entry point into Model UN for emerging delegations while also challenging experienced participants through competitive and dynamic committee environments. By bringing together approximately 100 students from diverse schools and backgrounds, the conference promotes civic engagement, intercultural understanding, and leadership development within a structured and educational framework.Most importantly, RISC serves as a connection for other schools to explore and experience Rutgers-New Brunswick and we strive to expand the conference every year.",
+        "dates": "11/12-15/2026",
+        "attendance": "130",
+        "location": "College Ave Student Center, Douglass Student Center",
+        "admission_fee": "40 per delegate, 35 per advisor, 50 per delegation"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 4688.0,
+          "description": "We are renting more 10 rooms including the mpr at Douglass student center and College Ave Student Center and needing technology equipment."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "This will be the food provided to staffers of the conference"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 714.0,
+          "description": "We will be needing lanyards, card holders, and nameplate placards (Paper) for all attendees and staffers, gavels for every committee."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 202,
+        "submission_id": 89238114,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "UPMUNC (University of Pennsylvnaia Model United Nations Conference)",
+      "total_requested": 4424.0,
+      "details": {
+        "installments": "No",
+        "location": "University of Pennsylvania",
+        "description": "UPMUNC claims thousands of individuals as alumni who have appreciated the conference’s innovation, magnitude, and spirit. With a fifty-eight year history and the setting of America’s first capital and home to the nation’s first diplomat, Benjamin Franklin, UPMUNC epitomizes the university-level Model United Nations Experience. A Personalized ExperienceThe twenty-five member secretariat leads a staff of over 100 Penn students, the core of the UPMUNC experience. With a shared passion for international affairs and a wide range of academic interests and expertise, our trained staff powers UPMUNC with enthusiasm, professionalism, and a down-to-earth attitude. The large staff ensures a high staff to delegate ration during conference — quick responses and a smoothly orchestrated four days are a given. A Passion for InnovationAt UPMUNC we aspire to better ourselves through innovation, and this year we will settle for nothing less. In the past, we have added our dynamic committee topics and formats, Summer & Opportunities fair, and prominent committee speakers. For UPMUNC 58, we are planning on many additions, including further integration of technology, more social experiences, and, as always, new and intriguing committees.An UPMUNC SpiritBeyond academics, world issues, and building, UPMUNC is guaranteed to bring you fun. Located in the heart of Philadelphia, restaurants, shops, and history are at every delegate’s fingertips, along with the series of daily events and activities we have in store for you.At this conference, our delegates will be able to apply the skillsets they learn in the weekly meetings and network with other schools to foster good communication. Dates are not confirmed but will be in October.",
+        "attendance": "12",
+        "dates": "10/22-25/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 600.0,
+          "description": "We will be taking the Amtrak from the New Brunswick Station to Penn Station in Philly. Around 50 per ticket and we are sending 12 people."
+        },
+        {
+          "category": "lodging",
+          "amount": 2664.0,
+          "description": "Hotel will be with the partner hotel of the organization, the base rate is 296 per night, we would stay for 3 nights and need 4 rooms."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1160.0,
+          "description": "140 per delegation, 85 per delegate."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 202,
+        "submission_id": 89238114,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "UNCMUN (University of North Carolina - Chapel Hill)",
+      "total_requested": 7590.0,
+      "details": {
+        "installments": "No",
+        "location": "University of North Carolina - Chapel Hill",
+        "description": "At UNCMUNC, we pride ourselves on running some of the most innovative committees on the circuit. For years, we've pushed the boundaries of what Model United Nations can be, a prime example being our signature dynamic crisis that lets delegates juggle multiple committee positions simultaneously. We also stay true to the classics, whether that be General Assemblies tackling polarizing issues, or traditional crisis committees with creative topics you won't find anywhere else. At this conference, our delegates will be able to apply the skillsets they learn in the weekly meetings and network with other schools to foster good communication. Dates are not confirmed but will be in October.",
+        "attendance": 8,
+        "dates": "11/18-22/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 2000.0,
+          "description": "125 per person via Amtrak from New Brunswick to North Carolina"
+        },
+        {
+          "category": "lodging",
+          "amount": 4650.0,
+          "description": "465 base rate at partner hotel, 2 rooms, 5 nights due to train schedule."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 940.0,
+          "description": "100 per delegation, 105 per delegate."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 202,
+        "submission_id": 89238114,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

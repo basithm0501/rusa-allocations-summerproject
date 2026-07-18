@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "74",
+    "name": "Twese",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this student organization is to provide academic and cultural integration assistance to African students, friends of Africa and also to provide a medium for social and intellectual interaction.",
+    "contact_name": "Chidi Diribe",
+    "contact_position": "President",
+    "contact_email": "hcd24@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    29
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 8600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 4000.0,
+          "description": "Cost for reservation at Student Centers for GBMs and Stand Alone Programs. Last semester we spent over $2000 on room rental."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "This is for Involvement Fair supplies."
+        },
+        {
+          "category": "advertising",
+          "amount": 800.0,
+          "description": "We pay people outside the organization to make flyers for our events. This will also be used towards merchandise."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1600.0,
+          "description": "This involves food from Gerlanda's and Olaide's Kitchen for our end of semester and Independence celebration events."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 800.0,
+          "description": "Used towards Merchandise including T-shirts and wristbands to giveaway to students during the involvement fair."
+        },
+        {
+          "category": "duplications",
+          "amount": 1000.0,
+          "description": "Flyers that we give out during our banquet that seats 250 people."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 29,
+        "submission_id": 88277963,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "The Blueprint: African Diaspora's Biggest Pageant",
+      "total_requested": 35000.0,
+      "details": {
+        "description": "The Blueprint: African Diaspora's Biggest Pageant is a celebration of identity, culture, and excellence across the African diaspora. This event brings together individuals from diverse backgrounds to showcase beauty, talent, intelligence, and purpose, all rooted in the richness of African heritage. Through dynamic performances, cultural presentations, and sophisticated storytelling, contestants embody what it means to represent where they come from and the future they are building. The Blueprint highlights confidence, leadership, and authenticity that redefines traditional pageantry by placing equal emphasis on impact and representation. As the African diaspora continues to shape global culture, this event serves as a platform to honor its legacy while empowering the next generation of change makers.",
+        "dates": "11/15/2026",
+        "attendance": "200",
+        "location": "Douglass Student Center, Trayes Hall",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "This will be for room and equipment provided by the student center, including sound, microphones, stage, and lighting."
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "This will be used for itinerary flyers for the event as well as merchandise."
+        },
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "This is for the cost of food and beverage for 200 attendees. This is to ensure everyone is fed at this event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 10000.0,
+          "description": "This is for balloons, table & chair decor, plates, tongs, napkins, cutlery, food sign labels, cups, etc."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 15000.0,
+          "description": "Interlude Series- DJ, one of the best curators in the tri-state that will draw people to the event off name alone, $1500.MAVO - viral speaker on TikTok, asking price $6500 for 30 minute speech & performance. DammiePhotography- Our org main photographer, asking price $1000FourthWard - Videography group: $500Twese Dance Troupe - Prolific dance group : $500"
+        },
+        {
+          "category": "other",
+          "amount": 5000.0,
+          "description": "Photo Booth - $800360 camera - $800Event Banner/backdrop - $400Throne Chair - $200Lighting - $600Clothing & Fabric - $400"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 29,
+        "submission_id": 88277963,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "The Twese Cup",
+      "total_requested": 2000.0,
+      "details": {
+        "description": "The Twese Cup is a soccer tournament that celebrates unity, pride, and excellence across the diaspora. This tournament brings together elite teams representing diverse countries and cultures to compete at the highest level. This event will bring an immersive experience, featuring vibrant music and performances and community engagement that will reflect the spirit of Twese both on and off the field. This is open to all members of the Rutgers community.",
+        "dates": "10/01/2026",
+        "attendance": "100",
+        "location": "Werblin Soccer Field",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "This will be for the fields"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers for event"
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Catered food from Olaides Kitchen."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "This is for water and energy drinks for participants"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 29,
+        "submission_id": 88277963,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

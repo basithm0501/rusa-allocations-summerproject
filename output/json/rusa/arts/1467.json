@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1467",
+    "name": "HARU Kpop Dance Cover Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization is to provide a network for students with a strong interest in learning and performing choreography from popular songs in Korea and who seek to pass on the specific style of Korean pop music to the community in and around Rutgers. The members will be provided an opportunity to display their individual talents.",
+    "contact_name": "Abbie Chu",
+    "contact_position": "Treasurer ('26-'27)",
+    "contact_email": "haru.kdcc@gmail.com/ hc1077@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    71
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1300.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "These funds will be used to cover any room rental fees associated with our general meetings and boardmeetings. While we strive to secure free campus spaces, some locations may require rental fees, especially forlarger gatherings or specialized dance spaces. This funding would ensure that our club can continue to holdmeetings and rehearsals without financial barriers."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "With attendance ranging from at least 100 to 250 members at our general meetings, these funds will be directedtoward providing refreshments, including beverages, snacks, and catering services. Typically, this includes boba tea and typical Asian snacks and sweets."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "These funds will be used for promotional giveaways to encourage engagement and retention at our generalmeetings. Items such as plushies, stickers, keychains, or small accessories will help build community andrecognize member participation."
+        },
+        {
+          "category": "uniforms",
+          "amount": 300.0,
+          "description": "These funds will be used to support general members who may need financial assistance in purchasingaccessories or attire required for performances. Typically, members cover the cost of their own performanceoutfits, with some participating in up to five dances per semester for both showcase and YouTube coverfilming. These expenses are paid out of pocket, so this funding would help alleviate the financial burden onmembers."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 71,
+        "submission_id": 88443343,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "HARU Fall 2026 Showcase",
+      "total_requested": 7200.0,
+      "details": {
+        "description": "Haru’s Fall Showcase is our premier semester-end performance, bringing together the Rutgers community foran electrifying night of K-pop dance. With an average attendance of up to 500 guests, the showcase features around20 high-quality performances by dedicated members who have trained throughout the semester to bringiconic choreography to life. This event is open to all Rutgers students, families, and alumni—completely freeof charge—to foster an inclusive space where K-pop fans and dance enthusiasts can celebrate together. Thenight will be filled with engaging emcees, professional lighting services, and a full stage setup to create animmersive concert-like experience. Attendees can enjoy pre-packaged snacks, refreshments, and excitinggiveaways while cheering on performers. Our goal is to cultivate a welcoming and high-energy atmospherethat highlights the passion, dedication, and talent within our community. Whether performing or watching,every guest will leave feeling inspired and connected through the shared love of music and dance.",
+        "dates": "November 22nd, 2026",
+        "attendance": "550",
+        "location": "Trayes Hall - Douglass Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "We request $800 to cover room rentals for auditions, dress rehearsals, and showcases, including the CollegeAvenue Student Center MPR and Trayes Hall, with stage setup included. Rental costs were $672.50 for ourSpring 2025 Showcase and  $541.00  for our Fall 2025 Showcase. Additional funds will go towardequipment purchases, such as speakers or microphones, to enhance performance quality."
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "We request $2,500 for food and beverages for 500 guests and performers at our showcase. Poland Spring water cases, Sprite/Coca Cola soda pallets, Korean Banana Milk and Milkis drinks, Lay's Chips Variety Pack, and an assortment of asian snacks (Pocky, Mochi, Hi-Chew). This will also cover catering for our performers, including noodle gourmet."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "We request $500 for stage and venue decorations, photo booth props, performance costumes, and printedprogram booklets for our showcase. This includes $300 for stage and venue decorations such as backdrops,banners, and additional lighting arrangements, $100 for photo booth props like hats, glasses, and signs, and $100 for printing program booklets for guests to follow along with the performances."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3100.0,
+          "description": "KSound LLC--Lighting: $2350Nate Shin, Arnold Nguyen, Sean Chen, Zyd Tuazon, Photographers: $400"
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "We request $300 in additional funds to cover various miscellaneous expenses for our K-pop cover danceshowcase. This amount will be used for unforeseen needs such as last-minute supplies, additional props,emergency repairs to equipment, extra lighting or sound equipment purchases, or any unexpected logisticalcosts that may arise during the event preparation."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 71,
+        "submission_id": 88443343,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "HARU Coffeehouse",
+      "total_requested": 2200.0,
+      "details": {
+        "description": "Haru Coffeehouse is a fun event series where club members come together to showcase their talents in acasual setting. Whether it’s performing a dance routine, singing, or showing any other talent, this is anopportunity for members to express themselves in a relaxed environment. We provide pre-packaged snacksand boba from Tiger Sugar to enjoy while socializing and cheering on fellow performers. It’s a great way tobond, connect, and support each other in a fun, no-pressure atmosphere.",
+        "installments": 2,
+        "dates": "10/16/2026 and 12/04/2026",
+        "attendance": "120",
+        "location": "Hickman Hall Room 138",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "We request $300 for room and equipment costs for our coffeehouse series. This would help cover our room reservations, stage, sound, microphone, and any other technological expenses."
+        },
+        {
+          "category": "food",
+          "amount": 1400.0,
+          "description": "We request $1400 for food and beverages for our Tiger Sugar orders and HMart Pre-packaged drinks andsnacks for our general members. Our Tiger Sugar order is around $500 (x2 for our two installments), and with the rest of the funds we purchase a variety of snacks from HMart (Choco Pie, Pocky, Banana Milk, Milkis, Hi-Chew)."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "We request $500 for supplies and decor for our coffeehouse series. We will use this to purchase decorations such as banners, softer lighting arrangements, and table setups for our snack booth to create a welcoming environment. We will also have microphones and speakers for our performers and event emcees to use."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 71,
+        "submission_id": 88443343,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

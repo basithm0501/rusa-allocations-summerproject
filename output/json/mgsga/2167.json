@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2167",
+    "name": "Music Technology Club",
+    "governing_council": "Mason Gross Student Government Association",
+    "governing_council_folder": "mgsga",
+    "mission": "The purpose of the organization is to provide a place for students to learn and engage with different types of music technology while giving them a space to develop and showcase musical and technical creativity. RUMTC wants members to learn about different elements of music, looking at production and composition from a unique technical perspective. Members will be able to connect with others interested in music and music technology.",
+    "contact_name": "Payton Blisset",
+    "contact_position": "President",
+    "contact_email": "prb72@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    321
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "General Meetings",
+      "total_requested": 560.0,
+      "details": {
+        "description": "The goal of the general meetings is for those who are interested in music technology to come and talk about songs or projects they've been working on. Also, in the middle of the meeting, we have people split into groups and we tell them to make a track based off of any limitations that we have for them.",
+        "installments": "7",
+        "dates": "10/02/2026, 10/16/2026, 10/30/2026, 11/13/2026, 11/27/2026, 12/4/2026, 12/18/2026",
+        "attendance": "10 people",
+        "location": "Bauer Room, Mortensen Hall Basement",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "The room rental is free."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Advertising is free."
+        },
+        {
+          "category": "food",
+          "amount": 560.0,
+          "description": "$80 for pizza every single meeting."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "No extra supplied needed."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 321,
+        "submission_id": 89680500,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

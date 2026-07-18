@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1474",
+    "name": "Craft to Cure",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Craft to Cure is a philanthropic organization, where students get to make and decorate crafts to donate to different communities. We have donated to elderly homes, children's hospitals, anti-domestic violence organizations, and homeless shelters. As an organization that will personally construct products for enriching the establishments we will be providing voluntary service to, wewelcome all students who want to contribute and help to local communities while also adding their personal creativity in a relaxing setting. By donating our handcrafted gifts, we can help serve as a reminder to people to remain hopeful and optimistic. We donate to a different establishment every month and adjust our craft to the needs of those involved.",
+    "contact_name": "Olivia Huang",
+    "contact_position": "Co-Vice President",
+    "contact_email": "osh13@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    411
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 574.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 474.0,
+          "description": "Craft supplies including but not limited to paints, pens, pencils, markers, envelopes, erasers, paper, glue, scissors, colored papers, poster board, felt, colored pencils, etc. pliers with wire cutting blade (4)($36) craft knife(3)($12)sand paper (4)($12)hot glue gun (5)($50)washi tape (3)($45)scissors (20)($20)Mod Podge (2) ($14)Christmas lights ($10)Tea light candles ($20)Table cloths ($20)Command hooks ($10)Mason jars (5 cases of 12-count), ($45) Tape ($10)Plates, forks, spoons, napkins, cups, knives ($20)Banners100 yards of White Paper ($20) streamers ($10) stockings ($20) Cotton ($20) White paint ($20) Glitter ($10) Construction paper($20) pinecones ($10) Styrofoam ($10) Craft Sticks ($10)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "Food, snacks, and drinks for general interest meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 411,
+        "submission_id": 89850234,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Craft to Cure HoliDIY",
+      "total_requested": 180.0,
+      "details": {
+        "description": "The purpose of this event is to give students at Rutgers a taste of what our club does. Our club mission is to raise money for community service and to make crafts that can be donated towards charities and shelters. We will be making holiday influenced crafts at this event and have live music and catered food from Subway and Dunkin Donuts. Most importantly, through this event, wehope to educate all the students who attend the importance of charity. By encouraging students to make crafts for donation, they gain a sense of community and responsibility towards those who need help. We hope to inspire all those who attend to continue donating to charities in the future as well as participation in charitable events that benefit society overall. This event is a stress reliever and a thank you to all of our general members who attended our meetings throughout the year.",
+        "dates": "12/13/2026",
+        "attendance": "50",
+        "location": "Busch Student Center Room 174",
+        "admission_fee": "$0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Gerlanda's PizzaDrinks Snacks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 80.0,
+          "description": "Glue\t$16.14Centerpieces\t$12.99Backdrop\t$11.33Ornaments\t$11.99Bags\t$9.49Stickers\t$8.99Foam sheets\t$14.96Tissue paper\t$9.99Contact paper\t$6.99Glitter\t$9.99"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 411,
+        "submission_id": 89850234,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

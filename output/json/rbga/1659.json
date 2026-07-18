@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1659",
+    "name": "Quantitative Finance Club",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Our goal is to bring quant lessons and opportunities to Rutgers students. This includes workshops on core quantitative skills spanning mathematics, finance, and computer science, as well as recruiting/speaker events and competitions to show off your own skills. Through our wide range of events, we hope to expose club members to the exciting world of quant, while preparing them to break in.",
+    "contact_name": "Eileen Rashduni",
+    "contact_position": "President",
+    "contact_email": "er816@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    155
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1980.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "Weekly projector cost $56.25. 56.25 * 14 = ~$790"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "$100 for general club business cards to give out at fairs/meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "$500 for food to give out to our club members at GIM, alumni events, panels, and workshops."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "$50 for pens to use at workshops. $350 for shirts to distribute to club members at one of the club's workshops."
+        },
+        {
+          "category": "software_website",
+          "amount": 180.0,
+          "description": "$180 needed to pay for 4 Business Starter Google Workspace accounts used to secure official club email domains for sponsorship outreach to firms like Jane Street and WorldQuant."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 155,
+        "submission_id": 88997820,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Jane Street Estimathon",
+      "total_requested": 400.0,
+      "details": {
+        "description": "Planning to host this event and have our members compete. Hosted this event Fall 2025 too. A team-based experience aimed to give students an inside look at quant activities. Other schools in the area have also run this event such University of Virginia and Princeton University. Expecting 50 members to show up.",
+        "dates": "10/21/2026",
+        "attendance": "50",
+        "location": "RBS",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Projector ($56.25 each) * 2 rooms = $112.50."
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Food from Gerlanda's. 1 large platter = $75, 6 pizzas ($18 each) = $108, 25 Coca-Cola drinks ($2 each) = $50. Total for food: $233."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 155,
+        "submission_id": 88997820,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Superday Simulator",
+      "total_requested": 640.0,
+      "details": {
+        "description": "Mock Superday experience, with several short rounds of interviews. This event is to give students exposure for what they can expect in the final rounds of a recruiting timeline (aka Superdays).",
+        "dates": "11/14/2026",
+        "attendance": "40",
+        "past_attendance": "25",
+        "location": "RBS",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Need two rooms booked, each with a projector. Projector ($56.25 each) * 2 rooms = $112.50."
+        },
+        {
+          "category": "food",
+          "amount": 450.0,
+          "description": "Food from Gerlanda's. 2 large platters = $150, 8 pizzas ($18 each) = $144, 50 Coca-Cola drinks ($2 each) = $100. Total for food: $394."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 40.0,
+          "description": "$40 for tablecloth."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 155,
+        "submission_id": 88997820,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "8th Annual Lehigh Quant/Financial Engineering Conference",
+      "total_requested": 600.0,
+      "details": {
+        "installments": "No",
+        "location": "Ben Franklin Technology Partners of Northeastern Pennsylvania",
+        "description": "Market simulations and realistic case studies are the main gist of the competition. This event is a unique opportunity to represent Rutgers and learn more about the quant industry. Some topics covered are ChatGPT/Fed Sentiment, Multi Factor Modeling, and the Lehigh PA 100 Stock Index.",
+        "attendance": "15",
+        "dates": "11/21/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 0.0,
+          "description": "Eboard members will drive everyone."
+        },
+        {
+          "category": "food",
+          "amount": 450.0,
+          "description": "$30 per person."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 150.0,
+          "description": "$10/person."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "TBD."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 155,
+        "submission_id": 88997820,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

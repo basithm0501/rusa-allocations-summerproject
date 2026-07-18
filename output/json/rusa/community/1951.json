@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1951",
+    "name": "Sister2Sister (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RU Sister2Sister is a community service-based organization that seeks to spread breast cancer awareness through education, advocacy, and programming on all Rutgers University campuses. We maintain the mission of Sister2Sister, Inc. by providing knowledge to the Rutgers community and utilizing volunteers for the benefit of all underserved women, whether newly diagnosed or survivors, during treatment. RU Sister2Sister and its respective members will work to raise awareness about breast cancer and how students can feel empowered to directly affect the lives of those who have been affected by breast cancer in anyway. The organization will show students different ways, beside donating money to raise awareness, how they can make a change. Although Sister2Sister, Inc. demographic attracts many underserved women of varying races and ethnicities, the organization is not exclusive to just women---men are also welcome. Therefore, RU Sister2Sister is not geared solely towards women on campus but open to all and everyone who would like to be further education on breast cancer and get involved in its awareness.",
+    "contact_name": "Faryal Bibi",
+    "contact_position": "Program Manager",
+    "contact_email": "fb347@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    369
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1194.97,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 97.0,
+          "description": "$75 - projector $23.- screen medium"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 202.97,
+          "description": "182.5 - Catering Cheese Pizza Pies from Gerlandas 20.97 - Water Bottle Cases"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 895.0,
+          "description": "$132 - Sister2Sister Pens $435 - Rutgers Water Bottles $325 - Pink Rutgers Bracelets"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 369,
+        "submission_id": 89780871,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "RUSister2Sister Annual 5K Walk",
+      "total_requested": 621.0,
+      "details": {
+        "description": "The RU Sister2Sister Breast Cancer Awareness Walk aims to raise awareness about breast cancer and provide crucial support to individuals and families affected by the disease. By bringing together community members for a day of education, solidarity, and fundraising, the program seeks to empower participants with knowledge about prevention and treatment options while generating funds to enhance Sister2Sister's resources and outreach efforts. Ultimately, the goal is to foster a supportive environment that encourages dialogue, understanding, and hope in the fight against breast cancer.",
+        "dates": "April 19th, 2026",
+        "attendance": "100",
+        "location": "Buccleuch Park",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 175.0,
+          "description": "150 - Buccleuch park rental for three hours 25 - application fee"
+        },
+        {
+          "category": "food",
+          "amount": 243.0,
+          "description": "35 - cases of water 85 - fruit and cream cheese spread 69 - bagels and english muffins 54 - multipack of snacks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 203.0,
+          "description": "17 - directory signs for Buccleuch Park 32 - tablecloths and utensils 154 - Goodie bags"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 369,
+        "submission_id": 89780871,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Paint it Pink",
+      "total_requested": 656.0,
+      "details": {
+        "description": "Paint It Pink is a paint and sip event, where guests can join us in de-stressing after midterms! Participants will be given a canvas, paints, and brushes to paint what their hearts desire! If participants are willing to donate their art pieces to us, they will be featured at our breast cancer awareness art gala event later this semester! All proceeds we make from that event will be donated directly to Sister2Sister Inc. in assisting their programs for breast cancer patients and families.",
+        "dates": "February 24, 2026",
+        "attendance": "40",
+        "location": "Livingston Student Center ABC -202",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 115.0,
+          "description": "10 - table 15 - microphone 15 - speaker 75 - projector"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "N/a"
+        },
+        {
+          "category": "food",
+          "amount": 276.0,
+          "description": "140 - Assorted sandwiches (Mediterranean veggie sandwich, smokehouse BBQ chicken sandwich, bacon turkey bravo sandwich, turkey sandwich, steak & arugula sandwich, chips 56 - Caesar salad with chicken 27 - Mac & Cheese 23 - Cookies + Brownies 30 - Drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 265.0,
+          "description": "90 - Tables 60 - Canvases 100 - Acrylic Paints 15 - Brushes"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "N/a"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 369,
+        "submission_id": 89780871,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

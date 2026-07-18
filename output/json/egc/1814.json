@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1814",
+    "name": "Engineering Honors Council",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "This council is hereby formed to promote an inclusive community for students in the School of Engineering Honors Academy, Engineering Honor Societies, and Honors College. We emphasize providing opportunities for student engagement and mentorship to develop a skilled and well-rounded engineering student body while also giving students the tools they need to be successful engineers both at Rutgers and in the world after graduating.",
+    "contact_name": "Tyler Abbassi",
+    "contact_position": "President",
+    "contact_email": "ruhonorscouncil@gmail.com"
+  },
+  "source_rows": [
+    45
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Industry Mentorship Alumni Mixer",
+      "total_requested": 1200.0,
+      "details": {
+        "description": "The honors engineering alumni mixer will be a networking event that brings together current students and graduates to connect, share experiences, and build professional relationships. Attendees have the opportunity to learn about different career paths, gain industry insights, and seek advice from those with real-world experience. Alumni will speak and students will have the opportunity to ask questions.",
+        "dates": "9/23/2026",
+        "attendance": "100",
+        "location": "Richard Weeks Hall of Engineering",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "Catering from Efes Mediterranean Grill"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 45,
+        "submission_id": 88311851,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Outreach Hygiene Kit Making",
+      "total_requested": 500.0,
+      "details": {
+        "description": "The REHC Outreach hygiene kit packing event will be a hands-on volunteer activity where participants assemble essential care packages for individuals in need. Attendees work together to sort and pack toiletries while raising awareness about local needs.",
+        "dates": "11/18/2026",
+        "attendance": "70",
+        "past_attendance": "70",
+        "location": "Richard Weeks Hall of Engineering",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Gerlanda's pizza for attendees"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Supplies for hygiene kit making (toiletries, bags, etc.)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 45,
+        "submission_id": 88311851,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Keynote Program",
+      "total_requested": 1200.0,
+      "details": {
+        "description": "The REHC keynote speaker events will features a distinguished professional who shares their experiences, insights, and expertise with an audience of honors engineering students. The talk often highlights career journeys, industry trends, and lessons learned. Attendees will have the opportunity to gain knowledge and engage with the speaker through questions and discussion. There will be four keynotes held in the semester, each with a different speaker.",
+        "installments": "4",
+        "dates": "10/7/2026, 10/21/2026, 11/4/2026. 12/9/2026",
+        "attendance": "130 per keynote",
+        "location": "Richard Weeks Hall of Engineering",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "Gerlanda's pizza and drinks"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 45,
+        "submission_id": 88311851,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

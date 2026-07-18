@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "649",
+    "name": "Russian Culture Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Aimed to bring awareness to those interesed in Russian culture.",
+    "contact_name": "Polina Provotorova",
+    "contact_position": "Treasurer",
+    "contact_email": "rurussianclub@gmail.com",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    207
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1050.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "We need projectors, music and room rentals for some of our events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 350.0,
+          "description": "We have Russian cultural food at every meeting, it is important for our club to have food at every meeting because we are a cultural club and this is representative of our culture. We also get food for special holidays and we get pizza on some meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "we give away prizes for our bingo events, and jeopardy events such as legos, cards and plushies."
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "Decorations (table clothes, ribbons, statues), items for crafts (felt,  Legos,  gingerbread houses, paint, markers) and  supplies (pastic cups, forks, spoons, and plates)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 207,
+        "submission_id": 89251208,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Christmas/New years event",
+      "total_requested": 500.0,
+      "details": {
+        "description": "We will have a christmas/new years party, where we will have food and activities and watch cultural christmas shows. This party will be celebrated in a Russian style with russian cartoons, activities and russian food and soda.",
+        "dates": "Unknown as of right now because of group members schedule, most likely in december.",
+        "attendance": "15",
+        "location": "Unknown",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "We need to get a room rental and projector."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "We will buy russian food, or cater, bring soda and candy."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Table cloths, table decorations."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 207,
+        "submission_id": 89251208,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Christmas/New Years Party",
+      "total_requested": 500.0,
+      "details": {
+        "event description": "Christmas/New Years Party for russian club at the end of the year",
+        "location": "Unknown",
+        "admission fee": "0",
+        "attendance": "15"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 200.0,
+          "description": "room rental and projector"
+        },
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "russian food, cater food, candy, soda"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "Table clothes and table decorations"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 207,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 3
+    }
+  ]
+}

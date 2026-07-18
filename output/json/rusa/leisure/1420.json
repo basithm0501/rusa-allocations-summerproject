@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1420",
+    "name": "Ice Hockey ACHA D3/ACDC",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is to provide students with the opportunity to continue their competitive hockey careers against other colleges in the American Collegiate Hockey Association (ACHA). Our goals are as follows:1. Provide an opportunity for students to practice and continue playing hockey in competitive games.2. Emphasize and provide leadership, personal development, and philanthropic opportunities for members of the team.3. Create a tightly-knit community of players, coaches, families, and fans of the program.4. Serve as a model club sport organization for Rutgers University and represent it well at the national level.",
+    "contact_name": "Kai Inoue",
+    "contact_position": "President",
+    "contact_email": "kai.inoue@rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    65
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 41000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 41000.0,
+          "description": "Locker room and ice rental"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 65,
+        "submission_id": 88431375,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "496",
+    "name": "Scarlet Cross - The Medieval History and Reenactment Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is to educate the public and help our members actively learn about the Medieval period through research, hands on experience, and historical re-enactment.",
+    "contact_name": "Pablo Pereda",
+    "contact_position": "President",
+    "contact_email": "rutgersscarletcross@rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    33
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1675.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 175.0,
+          "description": "Crafting supplies [foam, glue etc], sewing materials, supplies for making posters"
+        },
+        {
+          "category": "other",
+          "amount": 1500.0,
+          "description": "Safety equipment (such as 14-gauge metal helmets), leather for armor crafting, brocades, satins, ribbon, boning and lace trim for medieval clothing reproduction, and resources for maintaining and repairing reenactment equipment."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 33,
+        "submission_id": 88287915,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Yule Festivities",
+      "total_requested": 510.0,
+      "details": {
+        "description": "Yule festivities reenactment of medieval era traditions from across cultures and time spans. The goal of this program is to bring light to lesser known festivities that acted as precursors to modern holidays and traditions. This will be accomplished through presentations and hands on activities for students.",
+        "dates": "December 2025 (TBD)",
+        "attendance": "35",
+        "location": "Douglass Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 110.0,
+          "description": "Pizza, water, and soda, for all club members"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "Equipment, costumes, and props"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 33,
+        "submission_id": 88287915,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "New York (Tuxedo) Renaissance Fair",
+      "total_requested": 1915.0,
+      "details": {
+        "installments": "No",
+        "location": "600 Rt. 17A, Tuxedo, NY",
+        "description": "First-hand experience of medieval reenactment for members of the club. An opportunity to learn hands on about medieval culture through performances, reenactments, and crafts.",
+        "attendance": 25,
+        "dates": "October 3rd or 4th based on availability of prices"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 150.0,
+          "description": "Reimbursement for gas for student drives"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 1755.0,
+          "description": "Each ticket is around 65 with tax and accounting for up to 27 members if needed."
+        },
+        {
+          "category": "food",
+          "amount": 10.0,
+          "description": "Water"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 33,
+        "submission_id": 88287915,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

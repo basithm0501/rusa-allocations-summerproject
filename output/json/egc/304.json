@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "304",
+    "name": "Omega Chi Epsilon (OXE)",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The objective of this organization shall be to recognize and promote high scholarship, original investigation, and professional service in Chemical Engineering.This Society is organized exclusively for charitable, educational, and scientific purposes including, for such purposes, the making of distributions to organizations that qualify as exempt organizations under Section 501(c) (3) of the Internal Revenue Code of 1954 (or the corresponding provision of any future United States Internal Revenue Law).",
+    "contact_name": "Kyla Groh",
+    "contact_position": "Treasurer",
+    "contact_email": "kcg85@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    255
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1450.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 800.0,
+          "description": "We are requesting funding to support OXE-branded merchandise such as t-shirts and sweatshirts, which serve as an effective way to advertise our organization across campus and at events. When members wear OXE apparel, it increases visibility, promotes engagement, and helps attract new members. This support will allow us to strengthen our presence and represent OXE in a unified and professional way."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "OXE co-hosts with AIChE (American Institute of Chemical Engineers) weekly meetings with professors and students. We buy snacks and coffee for the event."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "We will provide Chemical and Biochemical Engineering pins and pens as giveaways during outreach events. We will also distribute OXE pens during induction ceremonies to recognize and celebrate membership in our honors society. Distributing pens/pins after induction reinforces a positive association with the organization and encourages continued engagement and representation of our society."
+        },
+        {
+          "category": "other",
+          "amount": 50.0,
+          "description": "Updating OXE posters in the Chemical Engineering Wing hallway."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 255,
+        "submission_id": 89497774,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "OXE Induction",
+      "total_requested": 500.0,
+      "details": {
+        "description": "OXE is an honors society that inducts eligible chemical engineering students that meet the GPA requirement per semester.",
+        "dates": "November 18th",
+        "attendance": "25-35",
+        "location": "Old Engineering Building C-Wing Room 223.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "We provide dinner and drinks for our inductees, e-board, and advisor during these OXE inductions. In the past, we've done Chipotle catering."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 255,
+        "submission_id": 89497774,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Interns Present",
+      "total_requested": 900.0,
+      "details": {
+        "description": "Interns Present is an OXE (Omega Chi Epsilon) and AIChE (American Institute of Chemical Engineers) hosted event.  Interns Present is a great opportunity for chemical engineers to share their work experience to help perfect public speaking abilities while also helping younger chemical engineers learn more about the field. We invite alumni to judge the posters. However, the posters that we use for the presentations were previously covered by the department, and that will not be the case for this upcoming semester.",
+        "dates": "October 14th",
+        "attendance": "35-40",
+        "location": "Richard Weeks Hall Second Floor Atrium",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "We provide dinner and beverages for our presenters, judges, and advisors who attend the OXE and AIChE Interns Present, typically from Gerlanda's."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "We print posters for our presenters to present about their internships. Each poster is about $50 per person."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 255,
+        "submission_id": 89497774,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Course Schedule Planner Night",
+      "total_requested": 350.0,
+      "details": {
+        "description": "Course Schedule Planner Night is a time where students get to build their schedules together. Good opportunity to talk to upperclassmen and get opinions.",
+        "dates": "November 4th",
+        "attendance": "30",
+        "past_attendance": "25",
+        "location": "Old Engineering Building C-Wing Room C 115.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 350.0,
+          "description": "We provide food (typically pizza) and beverages during Course Schedule Planner Night."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 255,
+        "submission_id": 89497774,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Kits to Heart",
+      "total_requested": 280.0,
+      "details": {
+        "event description": "Kits to Heart is a service event where any student can create encourging cards and decorate kits to children fighting cancer.",
+        "location": "Old Engineering Building C-Wing Room C233",
+        "admission fee": "0",
+        "attendance": "30"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "Pizza and drinks from Gerlandas"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 80.0,
+          "description": "Stickers, pens, markers to decorate the kits and cards."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 255,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Study Night",
+      "total_requested": 250.0,
+      "details": {
+        "event description": "Study Night is an academic event where students get together and study. It is a good event for students to gather together, connect, and bond while they study for classes.",
+        "location": "Old Engineering Building C-Wing C115",
+        "admission fee": "0",
+        "attendance": "25"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 250.0,
+          "description": "Pizza and drinks from Gerlandas"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 255,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "standalone event",
+      "name": "OXE Bowling",
+      "total_requested": 300.0,
+      "details": {
+        "event description": "OXE Bowling is an event for students to destress and bond at the end of the semester.",
+        "location": "Majestic Lanes in Hopelawn, NJ on 12/5/25.",
+        "admission fee": 0,
+        "attendance": "35"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 0.0,
+          "description": "Buying food on their own."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 300.0,
+          "description": "Buying bowling lanes and bowling shoes for 2 hour time slots."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 255,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Halloween Party",
+      "total_requested": 300.0,
+      "details": {
+        "event description": "The Halloween Party is a cohosted event with AIChE for all chemical engineering students to come together and \"celebrate\" Halloween. It is a good event for students to make connections and lasting memories within the department.",
+        "location": "Old Engineering Building C-Wing Room C115",
+        "admission fee": 0,
+        "attendance": "45-50"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 250.0,
+          "description": "Pizza and drinks from Gerlandas."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "Halloween Decor and candy for the event."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 255,
+        "request_slot": "STANDALONE 4"
+      },
+      "sequence": 8
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Craft and Sip",
+      "total_requested": 250.0,
+      "details": {
+        "event description": "Craft and Sip is an event for students to gather together and socialize while they craft and enjoy food and beverages.",
+        "location": "Old Engineering Building C-Wing Room C115",
+        "admission fee": 0,
+        "attendance": "25"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 150.0,
+          "description": "Bagels from 'OBagel in New Brunswick and drinks from Walmart."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "Crafts supplies, like airdry clay, paint, paint brushes, markers, etc."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 255,
+        "request_slot": "STANDALONE 5"
+      },
+      "sequence": 9
+    }
+  ]
+}

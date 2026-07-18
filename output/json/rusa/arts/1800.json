@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1800",
+    "name": "Verse One Dance Troupe",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Verse One is Rutgers University’s first audition-free, inclusive dance troupe, dedicated to providing a supportive environment for dancers and lowering accessibility barriers to dance, especially for beginners. Our mission is to cultivate growth, creativity, and respect within the dance community. We train in the fundamentals of various street dance styles, develop choreography, and showcase our work through campus and regional performances. Additionally, we host workshops open to the public led by renowned dancers from New Jersey and New York to inspire and elevate our members, as well as give back to the dance community.",
+    "contact_name": "Vannessa Chan",
+    "contact_position": "President/Captain",
+    "contact_email": "vannessalchan@gmail.com",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    319
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4364.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 214.0,
+          "description": "$107/hour Livi Multipurpose Room A/B, 2 hours, $214. This will be for an official practice space with mirrors so we can properly assess our general members before our first official Rutgers performance for the semester. This is really important since we have limited space in our everyday meetings. It is important for dancers to experience a spacious area with mirrors for their growth."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 340.0,
+          "description": "$17/pack of electrolyte/hydrating drinks for dancers, provided for half (every other GIM) of our general interest meetings (40/2 = 20), $17*20 meetings = $340."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1150.0,
+          "description": "$20/shirt, 50 shirts, $20*50 = $1000, $3/sticker, 50 stickers, $3*50 = $150 == $1150"
+        },
+        {
+          "category": "software_website",
+          "amount": 60.0,
+          "description": "$15/month basic website subscription, 4 months in one semester, 15*4 = 60. This is very important for members to share their experiences with our club, and for other Rutgers and members of the dance community to view past performances, fundraisers, and initiatives. This will serve as a centralized place to document our projects, especially as we approach our 20th anniversary,"
+        },
+        {
+          "category": "uniforms",
+          "amount": 2500.0,
+          "description": "$40/uniform, approximately 60 members, 40*60 = 2500"
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Storage: $25/month, 4 months in a semester, 4*25 = $100"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 319,
+        "submission_id": 89675522,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Verse One Dance Troupe Fall 2025 Showcase",
+      "total_requested": 4140.0,
+      "details": {
+        "description": "Our annual fall showcase dedicated to bringing together over 12 performing teams from the Rutgers and wider NJ/NY dance community. Given high barriers or dance teams to showcase their love for dance, we grant teams admission into our event, free of performer fees. Given Verse One’s broader role in the dance community, we aim to showcase the art of dance to the Rutgers community.",
+        "dates": "November  21, 2026 (TENTATIVE), but always on a Saturday of November",
+        "attendance": "400, the form uploaded is only from presales, not including performer attendance and at-door sales.",
+        "location": "Trayes Hall, Douglass Student Center, New Brunswick",
+        "admission_fee": "7 -  Rutgers Students/Faculty, 9 - Non Rutgers"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1050.0,
+          "description": "$350 for room venue, $350 for equipment (microphones, speakers, projector, etc), $350 miscellaneous charges (tables, additional chairs, etc)"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "$10 printing flyers/pamphlets, $40 printing big posters"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "This will account for buying dasani water, sodas, and snacks for attendees and performers. We like to provide free snacks for attendees and performers as a part of the experience, and so they can interact with our general member volunteers and to alleviate the stress of performing."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 340.0,
+          "description": "$200 for photobooth, $20 garlands, $50, props/removable wall decor, $20 seat decor, $50 additional decor"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2100.0,
+          "description": "$800 for DJ, $150 for Photographer, $150 for Videographer, $1000 (marked as Other) outsourcing from a lighting company used by other RU-organizations."
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "$300 miscellaneous charges (tables, chairs, tablecloths)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 319,
+        "submission_id": 89675522,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Verse One Community-Day",
+      "total_requested": 570.0,
+      "details": {
+        "description": "The aim of this event is to honor our general members for their hard work throughout the semester, and to reflect on their growth as dancers and contributors of the broader dance community. This event will be on the last day of our season, post-performances and workshops, to celebrate the work of our team. During this time, we give superlatives to each member, share food from our respective cultures, bring in teachers from the community to share their experiences as previous members of Verse One, and give each member an opportunity to showcase their own choreography. We have informally held these gatherings with no funding, which unfortunately requires some members to spend their own out-of-pocket money, which may hinder some members from attending.",
+        "dates": "Deecmber 10, 2026",
+        "attendance": "80",
+        "past_attendance": "75",
+        "location": "Lucy Stone Hall, Livingston Campus",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "This includes Rutgers-approved catering such as Szechwan Ichiban, Gerlandas Pizza, Dasani water, etc. for our  members."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 270.0,
+          "description": "$3 Superlative awards/member, 80 (expected attendance) * 5 = 240, $10 streamers, $20 lighting. Awards will be given to each member for the unique work they have contributed to our annual showcase and their growth as dancers on the training/primary team."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 319,
+        "submission_id": 89675522,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Prelude East Coast 2026",
+      "total_requested": 2220.0,
+      "details": {
+        "installments": "No",
+        "location": "Queensborough Performing Arts Center, New York",
+        "description": "Every year, we have opened the show of Prelude East Coast to display the growth of dancers and showcase the new generation of dancers in the east coast dance community. This is to inspire members who have experiences continuous barriers to dance such as prices of class, transportation limitations, hostile environments etc. Exposing them to bigger, more involved dance teams in the community also expands our networks with teachers that are able to teach our team for free, and allows us to represent Rutgers as a proliferating dance community.",
+        "attendance": 65,
+        "dates": "December 5th, 2026 (TENTATIVE)"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 315.0,
+          "description": "$20 gas/car, $15 tolls/car, approximately 9 cars, 20 + 15 = 35, 35*9 = $315"
+        },
+        {
+          "category": "food",
+          "amount": 85.0,
+          "description": "$17/pack of electrolyte/hydration packs, approximately 5 packs needed to provide for entire team, 17*5 = 85"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1820.0,
+          "description": "$28 per performer, approximately 65 members, 65*28 = 1820"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 319,
+        "submission_id": 89675522,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

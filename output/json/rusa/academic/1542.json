@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1542",
+    "name": "Kidney Disease Screening and Awareness Program",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RU KDSAP exists to fulfill the mission of its two partners, the Rutgers Kidney Disease Awareness and Screening Program (RU KDSAP) and the American Society of Nephrology (ASN), to promote interest in careers in nephrology through 1.\tStudent-organized in-campus career development symposia and2.\tOutreach programs to identify people at risk for chronic kidney disease in medically underserved communities. Students will be aided by practicing nephrologists who volunteer their time to help students-college and medical school - understand the risk factors for chronic kidney disease and the increasing need for medical professionals to help combat it.",
+    "contact_name": "Vidhi Shah",
+    "contact_position": "Vice President of Programming",
+    "contact_email": "vs900@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    316
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 750.0,
+          "description": "Our club relies heavily on audio-visual equipment, especially for our training events. When we train our members on kidney screening stations we require audiovisual equipment for presentations and video demonstration. To train them also on proper safety and HIPPA guidelines we need AV."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "We require office supplies to hold our kidney screenings. This is more important for kidney screenings - writing utensils and many file folders for screenings to hold patient questionnaires and consultation forms."
+        },
+        {
+          "category": "advertising",
+          "amount": 250.0,
+          "description": "Our club seeks to advertise to students and the surrounding communities to offer these free kidney screenings. Because our club is completely nonprofit and purely for the benefit of the community our club needs to be able to advertise our events to people interested in a kidney screening. As it is one of the leading causes of death in the UnitedStates and our club is for the benefit of the community, advertisements such as fliers and signs/banners are important for our club."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "We supplement our meetings/events with healthy food to promote kidney health. A budget for food is important to spreading our message of kidney health."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 316,
+        "submission_id": 89653660,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Kidney Screening Event",
+      "total_requested": 400.0,
+      "details": {
+        "installments": "2",
+        "location": "Cornerstone Christian Church in Somerset, the YMCA at the Piscataway Community Center, and other Soup Kitchens/Community Centers",
+        "description": "The goal of this trip is to offer free kidney screenings to the public through the medium of a soup kitchen or religious group. They offer their location for our use and we can utilize their communities to spread awareness and screen their community for kidney disease - one of the leading causes of death in the United States.",
+        "attendance": "15",
+        "dates": "10/24/2026 and 11/21/2026"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "We require advertising for our kidney screenings to spread the word to the public that we are offering free consultations with a physician regarding their risk of kidney disease."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "An important part of kidney awareness is diet. Having healthy foods and drinks to accompany our kidney screenings are important."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 316,
+        "submission_id": 89653660,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

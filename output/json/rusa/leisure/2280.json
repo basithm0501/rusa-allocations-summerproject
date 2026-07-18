@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2280",
+    "name": "Surfing Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to create a positive environment for Rutgers University students in which to engage in surfing. Members will be able to engage in this activity by attending various Fall meetings at local beaches along the New Jersey Shore. In addition to embracing their outdoor passions, students can foster their leadership skills through various roles.The RU Surfing Club will achieve its purpose by organizing and promoting non-competitive surfing within the student body, offering leadership positions to students in the form of administrative roles within the club, and providing students with the opportunity to participate in the sport at a recreational level.Additionally, the club will promote the conservation of our beaches and oceans, allowing members to participate in this mission by hosting Fall and Spring beach cleanup days.",
+    "contact_name": "Sean Monaghan",
+    "contact_position": "President",
+    "contact_email": "sjm457@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    54
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4794.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 4000.0,
+          "description": "Purchase of soft-top surfboards for surfing lessons and surfing trips. Along with surfboards, there is an associated cost for surfboard leashes (for safety), surfboard wax, surfboard fins, and rash guards (to prevent chafing). We also expect to host 20+ members regularly, so some of these funds will be used room rentals on campus."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "For fliers to be hung around campus advertising club events and meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Food and drinks for members during General Meetings (from approved Rutgers vendors, such as Gerlanda's Pizza)."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "Promotional shirts that can be won during planned surfing trips."
+        },
+        {
+          "category": "software_website",
+          "amount": 144.0,
+          "description": "Canva Premium for designing fliers and social media advertising."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 54,
+        "submission_id": 88353684,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Surfing Trip",
+      "total_requested": 3239.0,
+      "details": {
+        "installments": "This is a series trip to be done multiple times throughout the semester. Our club will travel to local beaches here in New Jersey to for surfing trips, and we will have 4 such trips.",
+        "location": "Possible locations (dependent on swell and other weather conditions affecting surf): Manasquan, NJ; Monmouth, NJ; Asbury Park, NJ; Sandy Hook, NJ; Long Branch, NJ",
+        "description": "The goal of this club is to foster a community of surfers by bringing together students with a common passion and introducing the sport to beginners. The only way to surf is to travel to the magnificent Jersey Shore, where there are a plethora of beaches with surfing conditions for all skill levels. These trips will be necessary to see our mission through, as we cannot surf without going to a beach.",
+        "attendance": "25",
+        "dates": "Tentative dates: 09/12/2026, 09/26/2026, 10/03/2026, 10/17/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 119.0,
+          "description": "Estimating cost of tolls from New Brunswick, NJ to Monmouth, NJ for 7 cars to be $29.75, and across 4 trips"
+        },
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "Food and drinks cost, estimating a $20 meal for 25 attendees for 4 trips."
+        },
+        {
+          "category": "other",
+          "amount": 1120.0,
+          "description": "Estimating $40 for gasoline cost for a round trip to Monmouth, NJ for 7 cars across 4 trips."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 54,
+        "submission_id": 88353684,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Beach Cleanup",
+      "total_requested": 663.0,
+      "details": {
+        "installments": "This will not be a series trip",
+        "location": "Tentative Locations: Monmouth, NJ; Manasquan, NJ; Point Pleasant, NJ; Asbury Park, NJ; Sandy Hook, NJ;",
+        "description": "To make our members aware of the human impact on ocean life, we will conduct a beach cleanup to give back to our oceans and help keep our local beaches clean from the hazards that endanger our wildlife.",
+        "attendance": 25,
+        "dates": "Tentative date: 11/14/2026"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 20.0,
+          "description": "General advertising with fliers."
+        },
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 63.0,
+          "description": "Estimating $4.50 tolls one way, and for a two-way trip $9.00, for 7 cars."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Estimating an average cost of $20 per person for 25 attendees."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Cost for contractor trash bags and disposable gloves for trash cleanup."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 54,
+        "submission_id": 88353684,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

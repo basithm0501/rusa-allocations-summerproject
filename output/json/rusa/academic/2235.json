@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2235",
+    "name": "Graduate Society of Healthcare Leaders (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of Graduate Society of Healthcare Leaders (GSHL) is to provide our RutgersUniversity and Edward J. Bloustein graduate student body with educational programming andresources to foster professional development within varied healthcare administration and clinicalfields.",
+    "contact_name": "Ayushi Patel",
+    "contact_position": "Treasurer",
+    "contact_email": "asp271@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    41
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Supplies for events"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "Food supplied for events"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 41,
+        "submission_id": 88308524,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

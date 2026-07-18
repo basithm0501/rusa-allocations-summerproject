@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2161",
+    "name": "Muslims in Medicine",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Muslims in Medicine (MiM) is an inclusive student organization open to all students, regardless of religious background, who are interested in pursuing careers in medicine and healthcare. The organization aims to foster professional development, mentorship, community service, and ethical leadership, while providing a supportive space that integrates faith, service, and medical professionalism. The club is inclusive organization open to all students interested in healthcare careers. It promotes professional development, mentorship, community service, and ethical leadership within medicine.",
+    "contact_name": "Ayesha Siddiqui",
+    "contact_position": "Treasurer",
+    "contact_email": "as4311@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    427
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Medical Career Panel",
+      "total_requested": 3950.0,
+      "details": {
+        "description": "The Medical Career Panel is a large-scale academic and professional development event designed to connect Rutgers students with successful Muslim professionals across diverse fields, including healthcare, technology, business, and public service. The event will feature multiple career panels, a keynote speaker, and a structured networking session to provide students with insight into career pathways, application processes, and strategies for professional success while maintaining personal values. The goal of this program is to promote career readiness, mentorship, and post-graduate success by offering students direct access to professionals and alumni. This event also aims to foster community engagement and provide guidance on navigating competitive fields through experiential learning and networking opportunities.",
+        "dates": "09/23/2026",
+        "attendance": "150–200 students",
+        "location": "Cook Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "Costs include reservation of a large multipurpose room capable of hosting 150–200 attendees, along with necessary audiovisual equipment such as microphones, speakers, projector, and stage setup to facilitate panel discussions and presentations."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Funds will be used for digital and physical marketing, including flyers, posters, and social media promotion to ensure high student turnout and awareness across campus."
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "We will provide a catered halal dinner with assorted sandwiches, wraps, vegetarian options, and beverages for approximately 150-200 attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 800.0,
+          "description": "Supplies will include printed workshop materials such as résumés templates and scheduling handouts, a professionally printed banner, signage for the event, and simple table décor to create a formal workshop atmosphere."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 300.0,
+          "description": "We plan to cover travel expenses for invited alumni speakers to ensure their participation in the conference."
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "We plan to cover $200 per speaker for travel expenses as well as an additional allocation for side costs such as meals, parking, and unforeseen expenses to ensure a professional and accommodating experience for all invited alumni."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 427,
+        "submission_id": 89854601,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "CPR Certification",
+      "total_requested": 2350.0,
+      "details": {
+        "description": "The CPR & First Aid Certification Workshop is a hands-on training program designed to equip Rutgers students with life-saving skills, including cardiopulmonary resuscitation (CPR), automated external defibrillator (AED) use, and basic first aid techniques. The workshop will be led by certified instructors and will provide participants with an official CPR certification upon completion. The goal of this program is to promote student safety, public health awareness, and emergency preparedness. By offering practical, real-world skills, this event supports both personal and professional development, particularly for students pursuing careers in healthcare, public service, and community leadership.",
+        "dates": "11/05/2026",
+        "attendance": "70",
+        "location": "Busch Cove",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Reservation of a multipurpose room with open space required for hands-on CPR training, along with audiovisual equipment for instructional demonstrations."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Funds will support promotional materials including flyers, posters, and digital outreach to increase awareness and participation among students interested in healthcare and safety training."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Light refreshments (snacks and beverages) will be provided to participants during the multi-hour certification session to support engagement and attendance."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Printing of instructional materials, certificates (if needed), name tags, and general workshop supplies to facilitate an organized and professional training environment."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1200.0,
+          "description": "Certified CPR/AED Instructor (through organizations such as American Red Cross or American Heart Association): $1,200 This fee includes professional instruction, training materials, use of CPR mannequins and AED simulators, and official certification for participants."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Additional costs for instructor travel reimbursement, parking permits, and contingency expenses."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 427,
+        "submission_id": 89854601,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "MCAT Workshop",
+      "total_requested": 2900.0,
+      "details": {
+        "description": "The MCAT Strategy & Preparation Workshop is a comprehensive academic support event designed to help Rutgers students effectively prepare for the Medical College Admission Test (MCAT). The workshop will be led by experienced instructors and will cover key topics including test structure, content review strategies, study planning, and test-taking techniques. The goal of this program is to promote academic success and career readiness by providing students with the tools and strategies needed to succeed on a critical graduate school admissions exam. This workshop is especially beneficial for pre-med and pre-health students and supports their long-term educational and professional goals.",
+        "dates": "12/16/2026",
+        "attendance": "90 students",
+        "past_attendance": "92",
+        "location": "Livingston Gathering Lounge",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Reservation of a lecture-style room equipped with projector, screen, and microphone to facilitate a structured academic workshop presentation."
+        },
+        {
+          "category": "advertising",
+          "amount": 120.0,
+          "description": "Funds will be used for promotional efforts including printed flyers, digital marketing, and outreach to pre-health organizations to maximize student participation."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Light refreshments (snacks and beverages) will be provided during the workshop to support engagement and attendance for this multi-hour academic session."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 180.0,
+          "description": "Printing of study guides, workshop handouts, note-taking materials, and informational packets related to MCAT preparation."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "Professional MCAT Instructor (e.g., instructor affiliated with Kaplan or The Princeton Review): The instructor will lead the session, provide expert guidance on MCAT preparation strategies, and deliver structured academic content to support student success."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Miscellaneous costs including speaker transportation reimbursement, parking permits, and contingency expenses."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 427,
+        "submission_id": 89854601,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

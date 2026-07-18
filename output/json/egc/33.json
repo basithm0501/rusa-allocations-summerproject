@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "33",
+    "name": "Phi Sigma Rho",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "Phi Sigma Rho National Sorority was founded in 1984 at Purdue University as the first social sorority for engineers. The vision of Phi Sigma Rho is to be the foremost sorority for women in engineering and engineering technology. It fulfills that vision by developing the highest standard of personal integrity and character, promoting academic excellence, supporting personal achievement, and maintaining the bond of sisterhood. Our sisterhood was founded for women in a rigorous academic program - engineering - making academic excellence and professional success in an already formidable and male-dominated field even harder. Our sisterhood focuses on providing assistance and encouragement to all sisters as they accomplish their academic and career goals. The aid from sisters with similar majors and classes is priceless.",
+    "contact_name": "Edie Solomon",
+    "contact_position": "Vice President of Finance",
+    "contact_email": "egs89@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    381
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2925.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 240.0,
+          "description": "We hold 6 recruitment events at the beginning of the semester which are open to any Rutgers students. We book rooms with the student centers and require a projector for our meetings to show the presentations and a microphone for the recruitment chair to use while speaking.Projector cost: $25 * 6 = $150Microphone cost: $15 * 6 = $90"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 30.0,
+          "description": "We purchase name tags for both members and potential new members to wear at the beginning of each event. We go through 2, 100 packs of name tags on average by the end of recruitment.pack of name tags: $15 * 2 = $30"
+        },
+        {
+          "category": "advertising",
+          "amount": 195.0,
+          "description": "We utilize Canva pro to make flyers, brochures, and pamphlets and use staples to print the brochuresCanva pro for one month is $15250 prints at Staples is $180"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 960.0,
+          "description": "We offer 8 boxes of pizza at all 6 recruitment events for attendeesGerlandas pizza is about $160 for 8 pies which we need for all 6 events"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1500.0,
+          "description": "We create fun Recruitment T-shirts each semester that any attendee can grab as they walk in and wear to all of our recruitment events, the back of the T shirt has the schedule of recruitment, social media handles, and contact info.We use SwagbyConsolidus where the T-shirt costs $15/unit and we order 100 shirts for attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 381,
+        "submission_id": 89820630,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Dream Day STEM Outreach Initiative",
+      "total_requested": 1070.0,
+      "details": {
+        "description": "The Dream Day program, part of the DreamGirls Initiative started by Phi Sigma Rho in 2025, is a community outreach program designed to inspire middle school students to pursue careers in STEM. These day-long events feature interactive workshops where participants engage in hands-on activities led by female STEM role models from corporate and university groups. By focusing on actual career paths, such as software development, chemical engineering, or physical therapy, Dream Day helps young students connect their current interests to meaningful future professions. This program aligns with Phi Sigma Rho's mission by extending the sorority's core pillars of scholarship and encouragement beyond its own membership to the next generation of innovators. It fulfills the mission of fostering a nurturing environment for growth by empowering sisters to act as mentors and role models, thereby strengthening their own leadership skills while making a tangible difference in their local communities. Furthermore, the program’s emphasis on showcasing female professionals directly supports the Phi Sigma Rho Foundation's goal of promoting social responsibility and providing educational and leadership opportunities for the betterment of women and non-binary people in technical fields.",
+        "dates": "December 1st, 2026",
+        "attendance": "50",
+        "past_attendance": "Other chapters at different universities have held the event, but this is the first year our Rutgers Chapter will be hosting it",
+        "location": "Richard Weeks Hall of Engineering - Rutgers Busch Campus",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 220.0,
+          "description": "Pizza: 10 pies $20 eachSoda: 5, 2 liter bottles $4 each"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "The theme is outerspace and the event will require table clothes and backgrounds to match the theme and make kid friendly. We will also require many different items for the STEM activities and clean up supplies, we will also be sending a take home STEM activity"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 350.0,
+          "description": "Ebone Bell-CAMPUSPEAK: $350"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 381,
+        "submission_id": 89820630,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Phi Sigma Rho National Leadership Conference",
+      "total_requested": 2612.0,
+      "details": {
+        "installments": "No, stand alone",
+        "location": "2026 Location is San Diego, California",
+        "description": "The purpose of the Phi Sigma Rho National Leadership Conference is to provide a structured environment for leadership development, organizational governance, and the strengthening of lifelong sisterhood. These events serve as a central hub where members participate in legislative sessions to shape the sorority’s future, engage in professional workshops to sharpen their career readiness, and celebrate collective achievements through national awards. By bringing together collegiate and alumnae members from across the country, the conference ensures that the organization remains unified and forward-thinking in its operations.This purpose directly advances the sorority’s mission to support women and non-binary people in technical fields by operationalizing the core values of friendship, scholarship, and encouragement. By offering specialized leadership training and technical networking, the conference provides the \"encouragement\" and \"scholarship\" necessary for members to excel in rigorous STEM environments. Furthermore, the gathering fosters the \"friendship\" pillar by bridging the gap between local chapters and the national community, creating a robust professional and personal support system that extends far beyond the university setting.",
+        "attendance": 2,
+        "dates": "07/17/2026-07/18/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 858.0,
+          "description": "Last years flight cost for 2025 conference was $429 per ticket"
+        },
+        {
+          "category": "lodging",
+          "amount": 754.0,
+          "description": "The price of one hotel room at the conference location from 2025 was $754"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1000.0,
+          "description": "The cost of one registration ticket is $500 from 2025 conference and we have 2 members attending"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 381,
+        "submission_id": 89820630,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "776",
+    "name": "Students for Environmental Action",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "Students for Environmental Action (SEA) is a student organization founded upon promoting awareness of environmental issues, present at Rutgers and globally, and action that can be taken by students to educate themselves further and create positive environmental change within the Rutgers community. SEA recognizes that minority communities are disproportionately impacted by climate change and unequally burdened with exposures to environmental hazards. In recognizing how systems of oppression have detrimental impacts on all life forms, SEA broadens environmental action and awareness to address systematic barriers. Our organization prioritizes the inclusivity and intersectionality of environmental activism and provides all students with opportunities to organize in collective action for environmental change.",
+    "contact_name": "Lindsey Wiessner",
+    "contact_position": "Treasurer",
+    "contact_email": "law270@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    297
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2867.48,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 1600.0,
+          "description": "Office supplies including pens, markers, cardstock paper, rulers, pasta paint markers, canvases, construction paper, and other miscellaneous office items. Our art campaign, ArtSEA, uses art supplies to create art that promotes environmental action. Since these supplies are used every week, we go through a lot of office supplies in a short amount of time. Other campaigns also use these supplies from time to time for smaller projects during meetings."
+        },
+        {
+          "category": "advertising",
+          "amount": 267.48,
+          "description": "We create fliers that are printed to advertise certain general meetings, specifically including our first and final meetings of the semester. We approximate this to cost about $30 total for the semester. Our yearly subscription cost for Canva Premium, which is used to create fliers and advertisements, costs about $120 per year. This subscription is paid for entirely during the fall semester. Our Mailchimp subscription, which we use to send weekly meeting reminders, costs approximately $117.48 per semester."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "We will be giving out promotional shirts to our members. We approximate about $20 per shirt for about 50 shirts of varying sizes, equaling a total of $1000."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 297,
+        "submission_id": 89611271,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "capital",
+      "name": "Compost Maintenance",
+      "total_requested": 100.0,
+      "details": {
+        "project description": "SEA will be purchasing materials to help maintain a compost bin that was built Fall 2025. This compost bin,  which the SEAfood Campaign maintains, has a goal of reducing food waste on campus, by allowing students to have a place to easily bring compostable items. For yearly maintenance, we are requesting funding for wood, screws, and replacement tools, which will be used to refurbish any damage experienced by the compost bin over the past two semesters.",
+        "active member count": "20",
+        "stage (new build, iteration, maintenance, etc.)": "Maintenance",
+        "expected outcome (competition, prototype, research, etc)": "research and use by student body",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 50.0,
+          "description": "We will be purchasing plywood and nails, which we will use to reinforce and refurbish any damaged parts of the compost bin."
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 25.0,
+          "description": "New hammers and shovels will be purchased to replace any that are broken."
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 25.0,
+          "description": "We will be purchasing safety vests, to ensure that students around construction areas are aware of the ongoing construction."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Cook Student Center Wetlands Restoration",
+      "total_requested": 2775.0,
+      "details": {
+        "description": "During this event, SEA will be partnering with Rutgers Land Management for a wetlands restoration planting outside of the Cook Student Center, an area that commonly floods. This initiative will help create a flourishing ecosystem around the Cook Student Center, where SEA holds its meetings, while also helping to decrease flooding on campus. SEA's stormwater management campaign (SEAstorms) will be purchasing the tools, plants, and food for this planting event, which we expect about 45 students to attend. We have already coordinated with Land Management, meaning that we do not anticipate any issues progressing towards this event. We are planning to have this event on October 10th, allowing us to have a solid amount of preparation time, while also making sure it will be warm enough to plant outside. This program will have a clear benefit for the Rutgers Community as a whole, leading to a more cohesive wetlands ecosystem and a decreased risk of flooding. Without SABO funding, it will be very difficult for us to progress with this initiative successfully.",
+        "dates": "10/10/2026",
+        "attendance": "45",
+        "location": "Cook Student Center green space",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 25.0,
+          "description": "We will be creating and printing posters to advertise this event, which we will be placing across campus. We expect the creation of posters to cost about $25."
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "We plan to order pizza, drinks, and snacks for about 50 students and attendees, which is likely to cost around $250."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2500.0,
+          "description": "For this event, we will need a variety of special supplies. We will need supplies that are required for land surveying, which will be essential for planning the planting on the area. We will also need shovels, gloves, trowels, rakes, watering cans, wheelbarrows, and other tools to allow us to plant. Finally, we will need to purchase native wetlands seedlings, which will then be planted on the day of the event. We expect to spend about $500 on surveying equipment, $750 on tools, and $1250 on native plants. Because it can be difficult for seedlings to survive winter conditions, it is always best to plant about double the amount that are necessary for a functioning ecosystem, which is why this cost is high."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 297,
+        "submission_id": 89611271,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "First Meeting of the Semester",
+      "total_requested": 975.0,
+      "details": {
+        "event description": "As our first meeting of the semester, we will be holding an event, where old and new SEA members can get to know each other and learn about the club. We will be catering food for attendees and buying stickers that will be given to potential members. This event is important to help SEA members to get to know each other, and is a fun way to kick off the new year.",
+        "location": "Cook Student Center, George H. Cook Room",
+        "admission fee": "0",
+        "attendance": "65"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 25.0,
+          "description": "We will be creating posters and fliers to promote our first meeting of the semester. We anticipate printing costs and poster materials to cost about $25."
+        },
+        {
+          "category": "Food",
+          "amount": 900.0,
+          "description": "We will be catering Panera sandwiches and drinks, as well as buying snacks for approximately 65 students. We expect this to cost about $900 total."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "In order for students to feel welcome at their first SEA meeting, we will be purchasing sustainably sourced sticker packs, so that all attendees will be able to go home with a few complementary stickers. We will buy about 150 stickers, and expect this to cost about $50."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Halloween Meeting",
+      "total_requested": 700.0,
+      "details": {
+        "event description": "During the first Monday after Halloween, we always have a Halloween meeting, where we socialize and destress. Because we mainly focus on campaign progress in our normal weekly meetings, it is important to have a social Halloween meeting to make sure that all members can have time to destress and get to know each other more informally.",
+        "location": "Cook Student Center; George H. Cook Room",
+        "admission fee": "0",
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 650.0,
+          "description": "We will be catering Panera sandwiches and drinks, as well as buying snacks for approximately 40 students. We expect this to cost about $650 total."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "We will be purchasing paints and small canvases, so that we can paint during this social meeting. We approximate that the canvases and paints combined will cost about $50."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Last Meeting of Semester",
+      "total_requested": 650.0,
+      "details": {
+        "event description": "For the last meeting of the semester, SEA always has an end of semester party, with complementary food and fun activities. Since this meeting is so close to finals, it is important for members to celebrate and destress during this meeting.",
+        "location": "Cook Student Center; George H. Cook Room",
+        "admission fee": 0,
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 650.0,
+          "description": "We will be catering Panera sandwiches and drinks, as well as buying snacks for approximately 40 students. We expect this to cost about $650 total."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Sustainable Transportation Fair",
+      "total_requested": 762.0,
+      "details": {
+        "event description": "SEA's annual Sustainable Transportation Fair, led by our SEAt campaign, includes tabling by related clubs and organizations, as well as an expert panel. Last year, we had many high-profile panelists, including Shawn LaTourette, the Department of Environmental Protection Commissioner at that time. This event is essential to give students a forum to discuss and learn more about sustainable transportation in New Jersey, and on the Rutgers New Brunswick campus, specifically.",
+        "location": "Cook Student Center, George H. Cook Room",
+        "admission fee": 0,
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 87.0,
+          "description": "Becuase we have speakers at this event, we will need a projector. In the George H. Cook Room, the addition of a projector system to a room rental is about $87."
+        },
+        {
+          "category": "Advertising",
+          "amount": 25.0,
+          "description": "We will be creating posters and fliers, which wil be placed across campus to advertise this event."
+        },
+        {
+          "category": "Food",
+          "amount": 650.0,
+          "description": "We will be catering Panera sandwiches and drinks, as well as buying snacks for approximately 40 students. We expect this to cost about $650 total."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "STANDALONE 4"
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Animal Education Program",
+      "total_requested": 1130.0,
+      "details": {
+        "event description": "We will be hosting an education program led by members of the Wild Exotics Animal Refuge. In this event, Wild Exotics Animal Refuge will bring about 4-5 reptiles (potentially including turtles, snakes, and lizards), and teach the attendees about the behaviors and ecosystems of these animals. This will be the second time that we hold this event, and we think that it is very important, as it allows SEA members to connect directly with animals and the environment. We will also have the ability to provide support to a nonprofit that is doing great environmental work!",
+        "location": "Blake Hall, Room 131",
+        "admission fee": 0,
+        "attendance": "25"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "We will be purchasing pizza, beverages, and snacks for event attendees. For 25 expected attendees, we expect to spend about $200 on food."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 30.0,
+          "description": "Because this event includes live animals, we will need to purchase reusable tableclothes, paper towels, and cleaning supplies. This will ensure that we are able to clean up the room entirely after the event concludes. We expect these supplies to cost about $30."
+        },
+        {
+          "category": "Contract: Other",
+          "amount": 900.0,
+          "description": "The cost of this contracted program during Fall 2025 was $900. Since we are looking to have this event again with the same contractors, we can expect a consistent price."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "STANDALONE 5"
+      },
+      "sequence": 8
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Involvement Fair Tabling",
+      "total_requested": 300.0,
+      "details": {
+        "event description": "The Involvement Fair at the beginning of every fall semester gives SEA a chance to advertise itself to students who might have an interest in becoming members. SEA will be tabling at this event for its entirety, and we plan to provide interested students with small succulent plants.",
+        "location": "Involvement Fair Assigned Tabling Location (College Avenue Campus)",
+        "admission fee": 0,
+        "attendance": 250
+      },
+      "line_items": [
+        {
+          "category": "Supplies/Duplications",
+          "amount": 300.0,
+          "description": "With the approximated cost of $1 per succulent plant, we estimate that it will cost about $250 to purchase 250 plants. This will allow us to provide succulents to all students that attend our table. We will also be creating a poster, where we will need a large trifold board, paint markers, glue, cardstock paper, and paint. We estimate that construction of this board will cost about $50, for a total of $300 in supplies for this event."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "STANDALONE 6"
+      },
+      "sequence": 9
+    },
+    {
+      "request_type": "standalone event",
+      "name": "SEBS Party at the Puddle Tabling",
+      "total_requested": 100.0,
+      "details": {
+        "event description": "The SEBS Party at the Puddle is an event meant to educate students about the different SEBS opportunities that are available to students. This event allows for clubs and departments to advertise, and SEA will be tabling at this event. We will be giving away small succulent plants to interested attendees who we speak with at this event.",
+        "location": "Passion Puddle (Cook Campus)",
+        "admission fee": 0,
+        "attendance": 100
+      },
+      "line_items": [
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "We will be purchasing small succulents, which we expect to cost about $1 each. Since we expect to have about 100 students visit our table, we will purchase 100 succulents, for a total cost of $100."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "STANDALONE 7"
+      },
+      "sequence": 10
+    },
+    {
+      "request_type": "series event",
+      "name": "Cleanup Program Series",
+      "total_requested": 1150.0,
+      "details": {
+        "event description": "During this program series, SEA will be running 5 cleanups at Buccleuch Park in New Brunswick. These cleanups are led by our RU Recycling campaign, which focuses on cleaning up and recycling trash around the Rutgers New Brunswick campus. Cleanups generally last about 2 hours each, with retrieval of about 10 garbage bags full of trash at least. Cleanup events are important to ensure that SEA can help to reduce waste in parks near campus, and allow for new uses of many retrieved items.",
+        "Number of installments": "5",
+        "location": "Buccleuch Park, New Brunswick",
+        "admission fee": "0",
+        "attendance": "25",
+        "Dates": "09/20/2026; 10/18/2026; 11/01/2026; 11/15/2026; 12/06/2026"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 1000.0,
+          "description": "At each of the five program installments, we will be purchasing pizza, beverages, and snacks for approximately 25 people, meaning that each installment will cost about $200 for food. This means that food would cost about $1000 over the five installments."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 150.0,
+          "description": "For each of the five installments, we will be purchasing about $20 worth of large garbage bags, which we will use to collect trash. This will equal to about $100 across the semester. The remaining $50 will be used throughout the semester to replenish broken safety vests and trash grabbers that are likely to break with use."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 11
+    },
+    {
+      "request_type": "trip",
+      "name": "Climate Film Festival",
+      "total_requested": 1785.19,
+      "details": {
+        "installments": "No",
+        "location": "New York City",
+        "description": "During this trip, SEA students attend the annual New York City Climate Film Festival, which plays a variety of films that advance students' education on environmental topics. Because of our club commitment to improving the environmental conditions at Rutgers and our focus on environmental justice in New Brunswick, the films at this festival specifically help to educate our club members. This festival also includes educational panels and networking opportunities for students within SEA.",
+        "attendance": "25",
+        "dates": "09/26/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 750.0,
+          "description": "Students will be taking an NJ Transit round trip between New Brunswick Station and New York Penn Station in New York City. Round trip tickets are approximately $30 each, equaling to $750 for 25 students."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 285.19,
+          "description": "Student admission tickets for the Climate Film Festival are $10 each, totaling $250 for 25 students. There is also a $35.19 group registration fee, totaling $285.19."
+        },
+        {
+          "category": "food",
+          "amount": 750.0,
+          "description": "Students will receive $30 each for food, as allowed for out of state club trips. For 25 students, that would equal $750."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 297,
+        "submission_id": 89611271,
+        "request_slot": 1
+      },
+      "sequence": 12
+    },
+    {
+      "request_type": "trip",
+      "name": "Rutgers University Marine Field Station Trip",
+      "total_requested": 3545.28,
+      "details": {
+        "installments": "No",
+        "location": "Rutgers University Marine Field Station, Tuckerton, NJ",
+        "description": "On this trip, approximately 30 SEA members will travel to the Rutgers University Marine Field Station to learn about coastal conservation and to assist with sample collection. Students will participate in a boat tour, a tour of facilities, and leisure time to explore the station on their own. This trip will help SEA members to learn more about the impact of climate change and other environmental issues on marine animals and ecosystems. This education is essential for students who are part of an environmental advocacy organization. This will also strengthen ties between RUMFS and SEA.",
+        "attendance": "30",
+        "dates": "10/03/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 945.28,
+          "description": "The Rutgers University Marine Field Station in Tuckerton is 84.4 miles from Rutgers New Brunswick Campus, meaning that drivers would travel 168.8 miles round trip. Since we will be carpooling and there will be 30 attendees on this trip, we expect about 8 drivers. Based on the 2025 IRS rate of 70 cents per mile, each driver will be reimbursed $118.16, meaning that reimbursement would cost $945.28 for all 8 drivers."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 2000.0,
+          "description": "Based on the cost of admission as a group for this trip last semester ($1700 for the boat and facility tour with ~$300 charge for boat fuel) we can anticipate a $2000 admission fee for this trip."
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Students will have $20 each to purchase lunch for this trip, as it is an in-state trip. Since there will be 30 club members attending, this will equal to about $600 total."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 297,
+        "submission_id": 89611271,
+        "request_slot": 2
+      },
+      "sequence": 13
+    },
+    {
+      "request_type": "trip",
+      "name": "New York City Thrift Trip",
+      "total_requested": 1500.0,
+      "details": {
+        "Description of Trip": "On this trip, approximately 25 SEA members travel to New York City to go to various thrift stores. This event helps students to connect with the SEA mission of reducing waste in their everyday life, by allowing them to shop for second hand clothing. By having the transportation and food fees covered for this trip, SEA members on this trip will have reduced economic barriers that generally exist when traveling to thrift in New York City.",
+        "Number of installments (1 if it is not a series)": "1",
+        "Location": "New York City",
+        "Date(s)": "2026-11-21 00:00:00",
+        "Attendance": "25"
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 750.0,
+          "description": "Students will travel via train by purchasing an NJ Transit round trip ticket from New Brunswick Station to New York Penn Station. Each round trip ticket is expected to cost approximately $30, totaling $750 for 25 students."
+        },
+        {
+          "category": "Food",
+          "amount": 750.0,
+          "description": "Students on this trip will receive $30 for food reimbursements, as this is an out of state trip. For 25 students, that will total about $750."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 14
+    },
+    {
+      "request_type": "trip",
+      "name": "Grow It Green Morristown Farm Trip",
+      "total_requested": 946.08,
+      "details": {
+        "Description of Trip": "The Grow It Green Morristown Farm Trip is a trip series where about 15 students will travel to the Grow It Green Farm in Morristown, NJ, to volunteer as farmhands. We will have two installments of this trip throughout the fall semester. Participation in this trip will allow for SEA students to assist an environmental organization that is focused on sustainable food production, a goal that is directly related to our sustainable food campaign. SEA members will also be able to network and make connections in the green agriculture field.",
+        "Number of installments (1 if it is not a series)": 2,
+        "Location": "Grow It Green Morristown, NJ",
+        "Date(s)": "10/09/2026; 11/06/2026",
+        "Attendance": 15
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 346.08,
+          "description": "Grow It Green Morristown is about 30.9 miles from Rutgers New Brunswick, meaning that a round trip would be about 61.8 miles. We can expect that about 4 cars will be traveling to and from the farm, since we will be carpooling for this trip. Based on the 2025 IRS rate of 70 cents per mile, each driver will be reimbursed $43.26 per installment. This means that we will need to reimburse about $173.04 per installment, and $346.08 total."
+        },
+        {
+          "category": "Food",
+          "amount": 600.0,
+          "description": "Students on both installments of this trip will be purchasing $20 worth of food each, since this is an in-state trip. This equals to about $300 per trip, totaling to $600."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "TRIP 2"
+      },
+      "sequence": 15
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "FutureFEST Conference",
+      "total_requested": 427.12,
+      "details": {
+        "Description of Competition/Conference": "The New Jersey FutureFEST Conference is held by the New Jersey Environmental Justice Alliance at Kean University. During this conference, attendees hear from speakers and attend panels by youth leaders in the field of environmental justice. Attending this conference is essential to members of our organization, as it helps us to gain knowledge about environmental justice initiatives across New Jersey.",
+        "Location": "Kean University, NJ",
+        "Date(s)": "2026-09-19 00:00:00",
+        "Attendance": 15
+      },
+      "line_items": [
+        {
+          "category": "Transportation **Per Trip if Series",
+          "amount": 127.12,
+          "description": "Kean University is about 22.7 miles away from Rutgers University, meaning that cars will be traveling 45.4 miles for a round trip. We approximate that there will be four cars traveling to and from the event, since we will be carpooling. Based on the 2025 IRS rate of 70 cents per mile, each driver will be reimbursed $31.78, meaning that a total of $127.12 will be needed for driver reimbursements."
+        },
+        {
+          "category": "Food **Per Trip if Series",
+          "amount": 300.0,
+          "description": "Because this is an in-state trip, students will receive a $20 lunch reimbursement. This will equal a total of about $300 for 15 students."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 297,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 16
+    }
+  ]
+}

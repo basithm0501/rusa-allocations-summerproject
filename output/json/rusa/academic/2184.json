@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2184",
+    "name": "Classics",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of the Classics Graduate Student Association is to encourage the social, cultural, and academic interests of our graduate students. Our lecture series aims to include a vast array of topics that still pertain to the niche interests within our small community. Our other events provide broad and inclusive community building that create an open and respectful atmosphere for our members. We want new and returning students to feel welcomed, which we achieve by advocating and operating in the interests of our students’ health and well-being. We will not permit acts of sexism, racism, agism, ablism, or xenophobia at any Classics Graduate Association event. Moreover, we hope to enrich our own understandings of each other by respecting each other’s boundaries and differences, while also providing a space of exploration and learning. The Classics Graduate Student Association recognizes how crucial it is for everyone to feel welcomed and safe in one’s community.",
+    "contact_name": "Kate Hildreth",
+    "contact_position": "Co-President and Treasurer",
+    "contact_email": "koh6@classics.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    94
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "Rutgers Classics GSA Speaker Series",
+      "total_requested": 3000.0,
+      "details": {
+        "description": "The goal of the Classics GSA speaker series is for Rutgers Classics to engage with the broader intellectual community, network, and develop professionally. The speaker series provides an opportunity for graduate students to learn from current scholars, hear about their research, and get to know them on a more personal level. This allows for students to seek advice from both more junior and more senior faculty in the field, including but not limited to, advice about publishing, job searches, and fellowships. This also provides a space for Rutgers University faculty to interact with students and outside researchers in a scholarly setting, and model proper conference etiquette for both graduate students and undergraduate students, who may be interested in future careers in Classics.",
+        "installments": "6",
+        "dates": "TBD",
+        "attendance": "100+ (10-20 per event, 6 events total)",
+        "location": "AB 6190",
+        "admission_fee": "$0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "Going to dinner with graduate students and speaker"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "TBD -- we will elect a new president and treasurer in May, who will start to plan the speaker series in June. We typically invite 2-3 speakers in the fall, and 3-4 in the spring. This means that invites for fall speakers will go out in June or July."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 94,
+        "submission_id": 88558017,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

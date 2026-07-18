@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1412",
+    "name": "Hebrew Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Calling all Israeli-American students at Rutgers and any other students who love Israel or want to learn more about its culture! This is a group for any students to come together and meet Israeli-American students on campus, and students who are connected to Israel. If you are looking to get people together to experience Israeli culture, catch a movie, go out for coffee, go dancing, or whatever it may be, this is the place to do it! Just like in Israel!",
+    "contact_name": "Mia Heyman",
+    "contact_position": "Treasurer",
+    "contact_email": "mh1617@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    366
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 9450.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2500.0,
+          "description": "Room reservations for various gatherings, to plan events or hold them."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "Printer ink, printer paper, staples, as well as poster printing, etc."
+        },
+        {
+          "category": "advertising",
+          "amount": 700.0,
+          "description": "Targum, Instagram, and Facebook advertisements"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 5000.0,
+          "description": "Kosher food tends to be more expensive. The funding will also go to student board meetings as well."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "Promotional Rutgers t-shirts, Hebrew Club water bottles, and hats."
+        },
+        {
+          "category": "duplications",
+          "amount": 150.0,
+          "description": "Duplication and printing costs"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 100.0,
+          "description": "Phone charges for reaching out to students"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 366,
+        "submission_id": 89746854,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mimouna",
+      "total_requested": 3400.0,
+      "details": {
+        "location": "College Ave Student Center or Rutgers Hillel",
+        "admission fee": "0",
+        "attendance": "60"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 2000.0,
+          "description": "Room reservation and equipment"
+        },
+        {
+          "category": "Advertising",
+          "amount": 400.0,
+          "description": "Targum, Instagram, and Facebook advertisements"
+        },
+        {
+          "category": "Food",
+          "amount": 500.0,
+          "description": "Kosher food tends to be more expensive. The funding will also go to student board meetings as well."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 200.0,
+          "description": "Decorations, printer ink, printer paper, staples, as well as poster printing, etc. Contract: Film Rights/Royalties Contract: Speaker fee Contract: Accompanist Contract: DJ Contract: Live Music/performance"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 366,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Hebrew Club Speaker Series",
+      "total_requested": 18500.0,
+      "details": {
+        "description": "Bringing in speakers to talk about their experience and engage our members in various on-campus and international events (such as International Women's Day or Jewish Holidays).",
+        "installments": 7,
+        "dates": "9/8/26, 9/22/26, 10/6/26, 10/20/26, 11/3/26, 11/17/26, 12/1/26",
+        "attendance": "50 (per event)",
+        "location": "College Ave Student Center or Rutgers Hillel",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 5000.0,
+          "description": "Expenses include room reservations, set up, and clean up."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Targum, Instagram, and Facebook Advertisements."
+        },
+        {
+          "category": "food",
+          "amount": 10000.0,
+          "description": "Kosher food tends to be more expensive with additional delivery and transportation costs."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 900.0,
+          "description": "Informational Packets, Art supplies, Flyers, Posters, Photocopying, Printing, etc."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2100.0,
+          "description": "We don't know the exact number of people, but it would probably be around 300 per event, so 2100 total."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 366,
+        "submission_id": 89746854,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Hebrew Club Speaker Series",
+      "total_requested": 18500.0,
+      "details": {
+        "event description": "Bringing in speakers to talk about their experience and engage our members in various on-campus and international events (such as International Women's Day or Jewish Holidays).",
+        "Number of installments": "7",
+        "location": "College Ave Student Center or Rutgers Hillel",
+        "admission fee": "0",
+        "attendance": "300",
+        "Dates": "9/8/26, 9/22/26, 10/6/26, 10/20/26, 11/3/26, 11/17/26, 12/1/26"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 5000.0,
+          "description": "Expenses include room reservations, set up, and clean up."
+        },
+        {
+          "category": "Advertising",
+          "amount": 500.0,
+          "description": "Targum, Instagram, and Facebook Advertisements."
+        },
+        {
+          "category": "Food",
+          "amount": 10000.0,
+          "description": "Kosher food tends to be more expensive with additional delivery and transportation costs."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 900.0,
+          "description": "Informational Packets, Art supplies, Flyers, Posters, Photocopying, Printing, etc."
+        },
+        {
+          "category": "Contracts",
+          "amount": 2100.0,
+          "description": "We don't know the exact number of people, but it would probably be around 300 per event, so 2100 total."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 366,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 4
+    }
+  ]
+}

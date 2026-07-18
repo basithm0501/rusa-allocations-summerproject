@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "108",
+    "name": "Formula Racing (Rutgers)",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The purpose of this organization is to provide members with hands-on opportunities to deepen their understanding of the engineering profession through the design, development, and competition of a Formula SAE vehicle. The organization also seeks to connect students with industry by hosting professional engineers, organizing visits to engineering and research facilities, and engaging in SAE activities at the local and national level. Additionally, it aims to support student-driven engineering projects and foster a collaborative, inclusive environment that promotes strong relationships among students, faculty, and the broader engineering community.",
+    "contact_name": "Sofia Parente",
+    "contact_position": "President",
+    "contact_email": "rutgerssae@gmail.com"
+  },
+  "source_rows": [
+    7
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 520.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 20.0,
+          "description": "whiteboard markers, printer paper, whiteboard cleaner"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Sponsor tees for sponsors, alumni, and faculty/ staff (~50 tshirts)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 7,
+        "submission_id": 88269338,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "capital",
+      "name": "Formula SAE Vehicle",
+      "total_requested": 93086.17,
+      "details": {
+        "project description": "Building a formula style vehicle for the 2027 Formula SAE Competition",
+        "active member count": "300",
+        "stage (new build, iteration, maintenance, etc.)": "new build",
+        "expected outcome (competition, prototype, research, etc)": "competition"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 77771.21,
+          "description": "See \"Equipment and Material Details\" tab"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 1664.97,
+          "description": "See \"Tools and Machinery Details\" tab"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 13649.99,
+          "description": "See \"Safety and Complianace Details\" tab"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 7,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Formula SAE Electric Competition",
+      "total_requested": 2900.0,
+      "details": {
+        "installments": "No",
+        "location": "Brooklyn, Michigan",
+        "description": "The Formula SAE competition, organized by SAE International, challenges student teams to design, build, and compete with a formula-style race car while being evaluated on both dynamic performance and static engineering events. This competition is highly relevant to Rutgers Formula Racing’s mission, as it provides members with hands-on, real-world engineering experience that goes beyond the classroom. Students apply technical concepts in areas such as design, analysis, and manufacturing while also developing critical skills in teamwork, leadership, and project management. Additionally, the competition offers opportunities to connect with industry professionals and gain exposure to engineering careers, making it a direct extension of RFR’s goal to prepare members for success in the engineering field through practical, experiential learning.The dates listed below are the approx dates of the 2027 competition as it has not yet been announced",
+        "attendance": "35",
+        "dates": "6/15/2027 - 6/19/2027"
+      },
+      "line_items": [
+        {
+          "category": "registration_fees",
+          "amount": 2900.0,
+          "description": "Purely requesting registration fee funding as registration and payment for the competition occurs in October every year. Last year the price was $2900."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 7,
+        "submission_id": 88269338,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

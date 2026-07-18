@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1877",
+    "name": "Alzheimer's Buddies",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "As a chapter of National Alzheimer’s Buddies, Rutgers Alzheimer’s Buddies aims to further National Alzheimer’s Buddies’ mission of alleviating the social and emotional challenges that stem from Alzheimer’s by building strong relationships between college students and Alzheimer’s patients. Normally, volunteers will visit their buddies to participate in fun activities or simply talk about their week, allowing them to learn about the person beneath the disease and make the most of the present. The volunteers also write letters to the family of their buddy, highlighting the positive aspects of the week, suggesting activities families can do together, and helping reconnect family members with their loved ones. Rutgers volunteers will benefit from developing new and unique friendships, learning about the importance of human connection and living in the moment, and increasing their awareness about Alzheimer’s disease.",
+    "contact_name": "Angelina Mathew",
+    "contact_position": "Treasurer",
+    "contact_email": "am3477@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    276
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 450.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Letter paper, envelopes, pens, posterboard, markers, and postage stamps for the letters written at the end of the semester."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "Pizza and prepackaged snacks (chips, cookies, etc.) for about 120 members"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 276,
+        "submission_id": 89578945,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Weekly Visits to Assisted living Facility",
+      "total_requested": 5628.0,
+      "details": {
+        "installments": "12 weeks x 30 groups per week (3-5 members per group)",
+        "location": "Maplewood at Princeton, 1 Hospital Dr Plainsboro, NJ 08536 United States",
+        "description": "Weekly visits to the nursing home are essential for Rutgers Alzheimer’s Buddies because the mission can only succeed if members actively engage with Alzheimer’s patients. These consistent interactions foster trust and connection, helping to alleviate loneliness and create meaningful relationships. Our club's mission to alleviate the social and emotional challenges associated with Alzheimer’s disease would not be fulfilled without these weekly trips to Maplewood.",
+        "attendance": "3-5 students per group (30 GROUPS PER WEEK, 120 CLUBS MEMBERS FOR 2026-2027 year)",
+        "dates": "9/14/26 - 11/30/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 5628.0,
+          "description": "35 miles (round trip) x $(0.67) x 12 weeks x 5 x 4 groups per day"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 276,
+        "submission_id": 89578945,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2090",
+    "name": "RU OK?",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "Our goal is to raise awareness of mental health in the STEM and engineering community and beyond and create a safe and supportive space for students.",
+    "contact_name": "Mira Varadachari",
+    "contact_position": "President",
+    "contact_email": "mrv74@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    238
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Pet Therapy",
+      "total_requested": 1231.97,
+      "details": {
+        "description": "As finals approaches, we collaborate with the organization RUSEPRC (Rutgers Seeing Eye Puppy Raising Club), where they bring in therapy dogs for students to pet and play with.",
+        "dates": "12/08/2026",
+        "attendance": "15-20",
+        "location": "Paul Roberson Cultural Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1231.97,
+          "description": "In this event, we will give students Dunkin' hot chocolate and munchkins."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 238,
+        "submission_id": 89456857,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pet Therapy",
+      "total_requested": 1231.97,
+      "details": {
+        "event description": "We will bring therapy dogs for students to pet and play with when finals season arrives",
+        "location": "Paul Roberson Cultural Center (PRCC), Busch Campus",
+        "admission fee": "0",
+        "attendance": "60"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 1231.97,
+          "description": "Dunkin' Box of Joe $44.97, 50 Dunkin' Munchkin Boxes $1187"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 0.0,
+          "description": "Contract: Film Rights/Royalties Contract: Speaker fee Contract: Accompanist Contract: DJ Contract: Live Music/performance Contract: Other"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 238,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Destress Events",
+      "total_requested": 17610.81,
+      "details": {
+        "description": "In destress events, we have events focused on mental health and give students activities to allow them to unwind and relieve any physical or mental stress. These events range from community service to promoting wellness through the Rutgers community.",
+        "installments": "7",
+        "dates": "9/15/2026, 9/29/2026, 10/13/2026, 10/27/2026, 11/10/2026, 11/24/2026, 12/8/2026",
+        "attendance": "15-20 people",
+        "location": "Busch, College Avenue",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 16094.0,
+          "description": "We intend to provide Gerlanda's Pizza, Boba, Insomnia Cookies, and Panera Cookies."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1516.81,
+          "description": "For our destress events, we need Mason Jars, Fairy Lights, Construction Paper, packs of stress balls, Crayola Markers, ribbons, gem stickers, pens, and rolls of brown wrapping paper."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "There is no fee for NJAAP or HOPE"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 238,
+        "submission_id": 89456857,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Destress Event",
+      "total_requested": 17610.81,
+      "details": {
+        "event description": "Students take the time to unwind and relieve any physical and mental stress from activities",
+        "Number of installments": "7",
+        "location": "Biomedical Engineering Building, Busch Campus",
+        "admission fee": "0",
+        "attendance": "20",
+        "Dates": "9/15/2026, 9/29/2026, 10/13/2026, 10/27/2026, 11/10/2026, 11/24/2026, 12/8/2026"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 16094.01,
+          "description": "Bobas $12600, Gerlanda's Pizza (50 cheeese pizza pies each $18.25, 50 pepperoni pizza pies each $21.25, 50 onion and peppers pizzas each $21.25), 2 12-pack Insomia cookies $42, Panera 50 12-pack Petite Chocolate Chipper Cookies ($414.50)"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 1516.81,
+          "description": "Mason Jars ($53.98), Fairy Lights ($11.97), 25 stacks of construction paper ($49.25), 8 packs of stress balls ($129.12), 30 packs of Crayola Markers ($224.70), 50 packs of ribbons ($399.50), 22 sheet gem stickers ($8.99), 20 rolls of brown wrapping paper ($139.80), pens ($499.50)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 238,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 4
+    }
+  ]
+}

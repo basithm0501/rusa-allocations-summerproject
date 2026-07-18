@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1934",
+    "name": "Blueprint",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to educate and provide opportunities to students with a passion for product and pro bono consulting as well as to provide a community for students that share these passions to learn and network within. Blueprint is a student-led incubator of product managers, engineers, designers, and marketers, who are passionate about building better products. Our goal is to promote innovation and creativity by fostering a student community at Rutgers involved in every aspect of product creation—from the initial conception of an idea to the product’s final launch. We provide education, resources, and opportunities to learn more about how product managers, designers, and engineers create everyday products to make our lives easier. We strive to create a space for those passionate about products through education track workshops, tech talks with industry professionals and companies, tech consulting projects, career development and alumni networking opportunities, and other special events.",
+    "contact_name": "Susie Elizabeth Champakara",
+    "contact_position": "Treasurer",
+    "contact_email": "susiechampakara@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    40
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 361.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 261.0,
+          "description": "3 Events (Bloomberg Information Session/Networking Event, Johnson & Johnson Information Session/Networking Event, Blueprint Mixer): Livingston Student Center, Theater for 50 - Livingston Equipment Meeting Room Workshop Package 2 = $116.00 Less 25% ($29.00) = $87.00. $87.00 * 3 Events = $261"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "Candy packets or small snacks such as chips"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 40,
+        "submission_id": 88294056,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Blueprint Fellowship Program",
+      "total_requested": 2199.0,
+      "details": {
+        "description": "Blueprint will host an Education Fellowship each semester to educate the greater student community and teach members about fundamentals about product. a. Blueprint will organize workshops each week where general members can learn more about product management, product design, product engineering, and product marketing. b. Our courses are designed to be highly interactive and give each fellow the valuable time they need to connect and grow with the course material. During each class, fellows can expect to spend a portion of the time learning new material and another portion of the class, putting their newly acquired skills into action with peers in a team setting. This second half of the class is what we call the project portion, designed to give fellows valuable materials to add to their resume/portfolio. i. This Product Management track sits at the center of design, business, and engineering. Fellows will learn to develop an entrepreneurial mindset while learning to champion customers throughout product lifecycle by empathizing with users, understanding what problems are worth solving, and defining how to measure value. Skills taught include but are not limited to market and user research, feature ideation, roadmap planning, Agile/Scrum methodologies, resource allocations, etc. ii. The Product Design track will cover the fundamentals of product design, from the very beginning of brainstorming and UX research to prototyping UIs and outputting a final product. Students will understand how to conduct user research, create compelling visual designs, and develop a working prototype. They will be introduced to different roles within design, case studies, learning about human-centered design thinking, ethical, accessible, and inclusive design, and the overall processes. iii. The Product Engineering track is meant to teach students the fundamentals of bringing a product to life, from simply an idea to a fully functional product. Fellows will learn standard web development tactics, Git, and how to build a portfolio & gain experience. Members of the track will learn in a beginner-friendly environment. iv. The Product Marketing track is will teach students about the role of product marketing in the product life cycle, from conducting consumer research to preparing a launch plan and post-launch content. Throughout the course, members will work through case studies to learn modern marketing concepts, and then apply them in group projects culminating in the presentation of each group’s comprehensive marketing strategy. c. These workshops will consist of a series of tutorials complemented with exercises to perform during the workshop and at home. These exercises give members the opportunity to practice using methods and tools, learn about building products from ideation to execution, and utilize their creativity. By the end of workshop series, students will ample experience, items and project work to add to portfolio, website, GitHub, and resume, interview preparation, and relevant skills. d. Members of the track should expect a beginner-friendly environment, where we will move at the pace in which the cohort requires. e. This series is intended to teach and prepare students who are interested in working on consulting projects.",
+        "installments": 7,
+        "dates": "1. Software Engineering (Front-End) - 10/17/26, 10/26/26, 10/31/26, 11/14/26, 11/21/26, 11/28/26, 12/5/26, 12/12/26. 2. Software Engineering (Back-End) - 10/16/26, 10/23/26, 10/30/26, 11/13/26, 11/20/26, 11/27/26, 12/4/26, 12/11/26. 3. Product Marketing Management - 10/17/26, 10/26/26, 10/31/26, 11/14/26, 11/21/26, 11/28/26, 12/5/26, 12/12/26. 4. Product Management - 10/5/26, 10/12/26, 10/19/26, 10/26/26, 11/9/26, 11/16/26, 11/30/26, 12/7/26 5. UI/UX - 10/5/26, 10/12/26, 10/19/26, 10/26/26, 11/9/26, 11/16/26, 11/30/26, 12/7/26. 5. AI - 10/16/26, 10/23/26, 10/30/26, 11/13/26, 11/20/26, 11/27/26, 12/4/26, 12/11/26.",
+        "attendance": "6 tracks (SWE Front End, SWE Back End, Product Management, Product Marketing, UI/UX Design, AI) and 25 per track = 750 Total Participants",
+        "past_attendance": "750",
+        "location": "1.Busch Student Center - BSC 116 A, BSC Center Hall, BSC 122 B, BSC 120 AB, etc. 2.Livingston Student Center - LSC 202 C, LSC 201 C, etc. 3.Douglass Student Center - DSC Meeting Room, etc. 4.College Avenue Student Center - CASC 411 B , The Hatchery, etc.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 870.0,
+          "description": "At least two of the weekly meetings for each track are to be held in a student center room. One Room Per Track = 5 rooms * 2 weeks = 10 LSC Room Theater for 50 Livingston Equipment: Meeting Room Workshop Package 2 $116.00 Less 25% ($29.00) $87.00 Total = $87*10 = $870"
+        },
+        {
+          "category": "food",
+          "amount": 1329.0,
+          "description": "Giddy's Pizza: Number of Diners: 125 (5 tracks, 25 students per track), each Giddy's 18 pizza is $23, estimated 12 pizzas needed over course of meetings - $23*20 = $460. Additionally, end-of-fellowship events will utilize Boba Tea Time; each tea is around $6.95 as per website, $6.95 * anticipated 125 people = 868.75. $460 + $868.75 = $1329"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 40,
+        "submission_id": 88294056,
+        "request_slot": 3
+      },
+      "sequence": 2
+    }
+  ]
+}

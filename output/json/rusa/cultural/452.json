@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "452",
+    "name": "Asian Student Council",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Asian Student Council (ASC) was established to unite and foster collaboration among all Asian student organizations in Rutgers University. As a governing body, ASC is comprised of student representatives from various student organizations all striving towards one mission: to organize a unified body that represents each Asian organization and its members. Members of ASC aim to serve the Rutgers community by serving as a mechanism where organizations can collaborate, share strategies, and share information. Each organization has voting rights within the Council, where they are represented by their respective executive board members and chosen committee members. ASC's vision is to excel as a dynamic presence in the Rutgers community, shaping and enriching the college experience of all Rutgers students. All are welcome and encouraged to participate.",
+    "contact_name": "Christie Pan",
+    "contact_position": "Treasurer",
+    "contact_email": "cp1154@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    128
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 6494.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Cost of LSC coffeehouse for four meetings, along with any additional costs for sound equipment/tech"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 220.0,
+          "description": "We plan to purchase tape, pens, pencils, markers, highlighters, and paper to use for our general e-board meetings and for any events that require introspective activities."
+        },
+        {
+          "category": "advertising",
+          "amount": 3750.0,
+          "description": "ASC wants to purchase advertisements in the Daily Targum to advertise its advocacy initiatives and raise awareness and support across the APIDA community. These initiatives include advocating for an Asian American Studies Major and Academic Department, the Asian American Studies minor, the importance of uniting as an Asian community, advocating for inclusivity of Asian cultures, as well as locating a permanent building for the Asian American Cultural Center (AACC). According to the Daily Targum Media Kit, you can buy a full Targum site for $3,300 for a month. We would promote our Asian American studies minor during the month leading up to registration for their majors/minors. We believe that purchasing advertisements in the Targum will be critical for raising awareness for these issues among both APIDA and non-APIDA students. In addition we would like social media posts at $90/post. With a preference of one to two posts a month, thus equaling around $450."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2024.0,
+          "description": "The Asian Student Council intends to have provide food for its general weekly meetings. We plan to provide food for 2 of these meetings a month. This food will be used to help incentivize further collaboration and communication between members in the APIDA community and for discussions over topics concerning the community. ASC intends to order Gerlanda's twice a month during these weeks and order 7 pizza pies ($24 * 7 = $168 * 8 = $1344) and refreshments for its members. Additionally, ASC will be purchasing Asian-themed snacks and drinks for our members to enjoy during our meetings. We expect to spend about $85 for every other meeting for 4 months, for a total of 8 meetings. This will total approximately $680 for the semester."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 128,
+        "submission_id": 88851913,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "APIDA Fall Banquet",
+      "total_requested": 9825.0,
+      "details": {
+        "description": "An Asian Pacific Islander Desi American (APIDA)-centric event focusing on the support and amplification of the Asian American community at Rutgers. We were thinking about a concert aimed at the Asian American community and the greater APIDA community in the tri-state area. With the rising anti-Asian sentiment, it's important to talk about the hate and spread awareness. We plan to have a small headliner alongside the rest of the cultural organizations. During this event, we will celebrate another successful semester of collaboration by inviting our chartered organizations, approximately 14 to 18 organizations, and their members to this event. This event will entail lots of cultural food, cultural games, student performances, photo booths, and boba and other drinks for our attendees.",
+        "dates": "12/4/2026",
+        "attendance": "450",
+        "location": "Livingston Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "In addition to reserving the room, ASC will also need to pay for the student center to set up for the cultural performances. This includes a stage, sound equipment, theatre lighting, tables for sitting, and tables for catering."
+        },
+        {
+          "category": "advertising",
+          "amount": 1200.0,
+          "description": "ASC would like to purchase ads from the Daily Targum to promote this event. ASC would advertise this event in the Daily Targum during the 23 weeks leading up to the event. For 5 posts per week for 3 weeks, the cost is $1200"
+        },
+        {
+          "category": "food",
+          "amount": 5950.0,
+          "description": "We would plan to cater for 450 people and diversify the food options as much as possible to be inclusive of the various APIDA cuisines. We would order vegan/vegetarian, halal, and kosher options for students in addition to catering other food from Rutgers-approved vendors or specialty-catering vendors. Specifically, this would include Szechwan Ichiban, Noodle Gourmet, and Rutgers Dining Services (in the event that the approved or specialty lists of caterers are missing a cuisine/dish). As a result of purchasing food from many different caterers, we estimate the average cost per person for food will be $12 per person and $5400 total. We also plan to order other snacks and drinks for our attendees. We plan that this will cost approximately $550 for the event. Thus, we are requesting $5950."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 575.0,
+          "description": "ASC would like to purchase centerpieces for each table that are related to the food and performances presented during the showcase. These would be in the forms of high-quality pictures in frames of the APIDA student organizations at Rutgers, flowers or other greenery specific to cultures, and pre-packaged snacks specific to cultures."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "DJ - $1500"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 128,
+        "submission_id": 88851913,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "APIDA Speaker Series",
+      "total_requested": 12570.0,
+      "details": {
+        "description": "The goal of this series is to create a safe space for students to learn more about critical issues that the APIDA community is facing. These events would take place once per month in the Fall 2026 Semester (Sep - Dec 2026 = 4 total). The events would be in the form of informational panels with 3-4 speakers per topic. Each event will explore a different topic from different backgrounds (psychology, history, etc.) and how the topic impacts APIDA individuals. As of now, the topics are: - mental health stigmas in APIDA culture and tradition - APIDA issues in higher education - APIDA stereotypes in careers - and APIDA representation in the pop culture. We hope to also highlight experts at Rutgers who are staff, administrators, alumni, etc., with individual or professional experience in these areas. A speaker series like this would increase the normalization and awareness of these topics among APIDA students and provide a space for non-APIDA students to learn how to become allies to the APIDA community regarding these issues.",
+        "installments": "4",
+        "dates": "9/21/2026, 10/19/2026, 11/16/2026, 12/7/2026",
+        "attendance": "750",
+        "location": "Asian American Cultural Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 320.0,
+          "description": "We intend to purchase single ads from the Targum for each event over the semester. Every single ad includes 1 post that is shown for 1 week ($80). We would need 4 (4 x $80 = $320)."
+        },
+        {
+          "category": "food",
+          "amount": 5850.0,
+          "description": "Asian-centered food and drinks for our esteemed guests, staff, colleagues, and professionals. We expect to provide food for each of these speaker series events. We plan to also order boba for our attendees to enjoy during the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "We would buy balloons and other supplies/decorations to decorate the AACC for the event."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 6000.0,
+          "description": "Viet Nguyen - $1500 - refugees and the dual identity of immigrants. We have tentatively confirmed for Viet Nguyen to speak on 10/19/2026. We are working on securing the other speakers for this program. We expect that each speaker will charge about $1500. Since we have 4 speakers, we project we will need $6000 for speaker fees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 128,
+        "submission_id": 88851913,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

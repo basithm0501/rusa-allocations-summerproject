@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "264",
+    "name": "Pakistani Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this cultural Association is to inform all interested persons of the culture and traditions of Pakistani culture, to further the knowledge of interested persons of the history of Pakistan, and to serve all Rutgers University Students, Faculty and Staff, including International Students, in achieving the above stated goals. Upon attendance at an event and honest completion of the GetInvolved, or equivalent Rutgers system, a person is a member of the organization of PSA. The organization of PSA will consist of the internal board and general members. The internal board will be led by the Executive Board. The Secondary Board will be given specific discretion to operate in their designated roles as outlined in Article IV. Candidates for the Executive and Secondary Board must be chosen from within the internal board and voted on by said board. Members of the internal, secondary and executive boards shall be undergraduate students affiliated with any college at Rutgers University-New Brunswick.",
+    "contact_name": "Saif Nabi",
+    "contact_position": "Treasurer",
+    "contact_email": "sn858@scarrletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    142
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 12400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "Cost of room bookings for the semester, for BOTH events and meetings. For events, a typical room booking amasses $500 at Trayes Hall with all costs included, and we anticipate having two or three events there next semester. As for meetings, these rooms require speakers, projectors, and microphones, and from past experiences we are aware that a Rutgers employee needs to set these up."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 1000.0,
+          "description": "Clipboards (for sign-ups/attendance sheets), Label makers & label tape, Name tag stickers/badge holders, Laminating sheets/lamination pouches, cable ties (for event setup) *these have all been purchased throughout previous years and PERRs can be provided as proof"
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "Fliers, itinerary printouts, and professional videographers and photographers (for social media)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 5000.0,
+          "description": "Our general and executive boards total approximately 40 people, which is in addition to the 300 people that are general members. Food is required for weekly meetings that occur at 9pm (after all classes and regular school hours), when dining halls are closed and as such, we become obliged to provide food to our members."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "At one of our events, we typically give free t-shirts to attendees so that everyone meets the dress code and is \"uniform.\" These are printed through Consolidus."
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "Canva pro and Capcut pro subscriptions, which are used throughout the year - will be reimbursed through SABO."
+        },
+        {
+          "category": "duplications",
+          "amount": 500.0,
+          "description": "Laminated copies of events and meetings, poster and A4 decorations, and custom table-covers used for tabling at our ticket sales"
+        },
+        {
+          "category": "uniforms",
+          "amount": 1000.0,
+          "description": "PSA merchandise which is worn by executive board members during events -  we perform during Paktober Fest, RU Reppin on the Runway, and RU diverse (merch will be purchased through Consolidus)"
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "Given that we lack on-campus storage space, much of our storage is kept in totes or other storage compartments of the sort from Home Depot etc.This is very important and we NEED these to keep our materials and decor."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 142,
+        "submission_id": 88940637,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Paknic",
+      "total_requested": 16700.0,
+      "details": {
+        "description": "Join us for Paknic, a vibrant evening celebrating community and culture! Attendees will enjoy a cozy night filled with delicious chaiand a variety of traditional foods, all while participating in exciting games, creative activities, and social fun. The evening will alsofeature a special talk by our guest speaker, who will share insights and stories that connect to our heritage and experiences\"Don’t miss out on this warm and memorable night of connection, culture, and celebration\"*this event was traditionally indoors and in the winter, but we are now moving it to the early fall, replacing \"General Body Meeting\" and planning to host at Deiner park. Given that it's outdoors, we can expect higher attendance and capacity too.",
+        "dates": "9/23/2026",
+        "attendance": "300",
+        "location": "Deiner Park, College Avenue",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "tarps, speakers, microphone, disposable lighting, prayer mats, BBQ/grill Rental"
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "Last year for this event we created a plexi board and a glass board for this event for advertising. We also need money to create custom fliers, posters, and banners which will be used both before and during the event."
+        },
+        {
+          "category": "food",
+          "amount": 10000.0,
+          "description": "Last year we were charged roughly $3,000 for food for 226 people. We are expecting more than 300 people this year as last year's event was during the winter (as stated above). Given inflation and the tendency of meat suppliers to charge a premium on Halal meat, we ask for approximately $5,000 on food this year. Desserts may cost an additional $2000, and we are seeking to get a vendor approved for this."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 4000.0,
+          "description": "A SABO Cash advance is usually required for this event to cover: disposable items such as cups, plates, cutlery, garbage bags, table covers, aluminum foil, plastic wrap, burners/sternos, coffee cups, straws, balloons, confetti , Glow sticks etc.We'd also like to include some more Pakistani-tailored decor, such as charpais and traditional floral backgrounds.We have expense sheets from previous years that we can provide as evidence to attest to the above costs."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 10000.0,
+          "description": "Photobooth: $1,000, Henna Station: $200 per hour that will be contracted for 4 hours, DJ: $800,Performers: $600: performers with audio equipment and will also be utilized throughout the event (we estimate this will cost us roughly $5,000 due to the specialized equipment required)And, an Islamic Religious speaker that in the past tends to cost around $1000"
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "For videographer and photographer for the event. We have all of our big events videographed and photographed. The video gets uploaded onto our instagram and tiktok page as a promotion for the event for next year and to showcase the event itself, and the photographs are uploaded on our GetInvolved page where attendees and students can view and cherish the photos for theirmemories. Pictures are also uploaded to Instagram."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 142,
+        "submission_id": 88940637,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Paktober (will be rebranded as Winter Formal)",
+      "total_requested": 43000.0,
+      "details": {
+        "description": "*Next year, the event will be rebranded as \"Winter Formal\" - same concept but a different date and seasonWe will embark on a journey that showcases Pakistani culture through the sights/decor, sounds, and flavors of Pakistan. There will be vibrant traditional attire to melodious strains of music with performances of regional dances showcasing the unique heritage of Pakistan. There will also be traditional food which will expose students to the flavors of Pakistan. Overall fellow attendees will strike up conversations, dance, eat, and form connections that transcend borders and showcase Pakistani culture in the process.",
+        "dates": "12/2/2026",
+        "attendance": "400",
+        "location": "Trayes Hall, Douglass Student Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Room booking itself costs $500 with all setup details included, but speakers, tables, chairs, and a stage is required"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Last time for this event we created a plexi board and a glass board for this event for advertising. We also need money to create custom fliers, posters, and banners which will be used both before and during the event."
+        },
+        {
+          "category": "food",
+          "amount": 7000.0,
+          "description": "For an event this size we are typically charged roughly $3,500 for food for 300 people Regular water and drinks (Coke, Sprite, etc.) will be between $500-$1,000 Dessert Vendor: $2,500*previous food invoices can be provided as proof"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 5000.0,
+          "description": "We need to contract a decorator to set up the stage and we will also need her to decorate the rest of the hall making it look like an actual Pakistani event. This will cost us roughly $3,000. We will need $500-$1,000 for disposable items such as cups, plates, cutlery, garbage bags, table covers, aluminum foil, plastic wrap, burners/sternos, straws, balloons, confetti , Glow sticks, etc... Wewill also need to purchase props for the event such as dancing sticks, supplies to make our entrance which will also cost around$500-$1,000 due to their specialized nature*once again, previous invoices can be provided as proof"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 19000.0,
+          "description": "Performer: A local or foreign artist (with a US agency) with a fee of $10,000, Henna Station: $200 per hour for 5 hours - $1,000, DJ for music for the event with a fee of $5,000, Decorator: $2,000, Photobooth: $1,000"
+        },
+        {
+          "category": "other",
+          "amount": 900.0,
+          "description": "For videographer and photographer for the event. We have all of our big events videographed and photographed. The video getsuploaded onto our instagram and tiktok page as a promotion for the event for next year and to show othe event itself, and thephotographs are uploaded on our getinvolved page where attendees and students can view and cherish the photos for theirmemories. A select few photos are posted on instagram and getinvolved."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 142,
+        "submission_id": 88940637,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

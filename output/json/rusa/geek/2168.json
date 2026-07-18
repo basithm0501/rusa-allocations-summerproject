@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2168",
+    "name": "Rubik's Cube Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We aim to bring an inclusive and supportive community for people with interest in learning how to solve Rubik’s cubes and enhancing their skills with various other types of puzzles to learn what it is like to become competitive. We also plan to organize competitions at Rutgers University. The purpose of the Rubik’s Club is to bring an inclusive and supportivecommunity for people with interest in learning how to solve Rubik’s cubes andenhancing their skills with various other types of cubes. Our primary objectivesinclude:1. Foster a Love for Puzzles: We aim to promote interest, learning, andenthusiasm for various types of puzzles/speedcubes, with a particularfocus on the 3x3 Rubik's Cube.2. To Develop Problem-Solving Skills: We seek to enhance our members'critical thinking and problem-solving abilities through the explorationof speedcubes, logical challenges, and methods of solving3. To Promote Camaraderie: We are committed to creating a welcomingenvironment that fosters friendships and connections among studentswho share a common interest in speedcubing.4. To Serve Rutgers University and its Students: The Club is dedicated tocontributing positively to the Rutgers University community byorganizing events, workshops, and activities that engage and benefitstudents",
+    "contact_name": "Maxwell Chan",
+    "contact_position": "President",
+    "contact_email": "mmc404@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    167
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "Rutgers Rubik's Cube Competitions",
+      "total_requested": 600.0,
+      "details": {
+        "description": "A Rubik's Cube competition is a structured event where speedcubers gather to solve puzzles—primarily the 3x3x3 cube—against a clock, usually regulated by the World Cube Association (WCA). Competitors are grouped to perform timed solves, often averaging five attempts, and results are recorded in a global database, according to this WCA competition guide.",
+        "installments": "3",
+        "dates": "Once a Month (TBD)",
+        "attendance": "200",
+        "location": "Busch Student Center Multipurpose Room",
+        "admission_fee": "$25"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Room rental: $600"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 167,
+        "submission_id": 89046416,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

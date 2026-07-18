@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2116",
+    "name": "Genetic Counseling Interest Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is to provide a space for students to explore the career of genetic counseling, gain exposure to the different specialties within the field, connect with students of similar interests, and meet current genetic counselors. GCIC will provide Rutgers students exposure to the practices of genetic counselors as well as tips to get into the field after graduation from Rutgers.",
+    "contact_name": "Priya Mistry",
+    "contact_position": "Treasurer",
+    "contact_email": "pmm228@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    161
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 475.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Access to projectors for presentations."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Supplies for advertising events at tabling events (involvement fair, Rutgers day, etc.)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "Catered meetings by Gerlanda's or Qdoba. Additional prepackaged snack foods for events like Halloween celebration."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 25.0,
+          "description": "small give away items for promotional events like candy or toys."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 161,
+        "submission_id": 89040961,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

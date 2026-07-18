@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1061",
+    "name": "Bhakti - The Higher Taste",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Bhakti - The Higher Taste is a shared spiritual space and community built on trust, respect, and compassion. It explores the universal principles of yoga practice in general, and bhakti yoga - the yoga of loving service - in particular. Through this journey, students connect with their spiritual side, expand their horizons, and rediscover their inner relationships while applying timeless Gita wisdom to modern life. The higher taste of bhakti not only inspires positive thinking and the strength to overcome negative habits but also nurtures mental wellness. By cultivating mindfulness, gratitude, and inner peace, Bhakti fosters an inclusive environment where anyone can share their thoughts, experiences, and reflections openly. In this way, spiritual growth becomes a collective journey that uplifts both the heart and the mind.",
+    "contact_name": "Sashank Penugonda",
+    "contact_position": "Treasurer",
+    "contact_email": "sp2652@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    400
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 9542.75,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2112.0,
+          "description": "While the room rental is free, we need to cover the lectern, data projector, andmicrophone expenses, which total approximately $176. These fees are standard for aroom equipped with these facilities. Our club aims to accommodate an averageattendance of 45 people per meeting for the upcoming semester based on our RSVPsand personnel forms on GetInvolved. With almost all 12 meetings planned, we'll need$2,112 to cover equipment costs for all meetings. Securing this funding is essential asRutgers' policy prevents us from bringing our own equipment, and music andaudiovisuals are crucial to enhancing the quality of our events."
+        },
+        {
+          "category": "advertising",
+          "amount": 1500.0,
+          "description": "This semester, we plan to hang multiple banners. Hanging a banner once costs $275. Aswe plan to change the banner 3 times, we'll need to make two banners, each costing $225.The total cost for both banners is 3 * ($275 + $225) = $1,000. The $275 is the cost of theIPO to hang the banner, and the $225 is the price of each 8 by 12 banner purchased fromConsolidus."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 3250.0,
+          "description": "At our typical club meeting, we have around 50 attendees. To provide catering fromGovinda's restaurant, we need an estimated budget of approximately $250 per meeting,with 13 meetings held each year. Food has become an essential and expected part ofour meetings, something we've been providing for many years. This service is crucial toour club's mission, and we are committed to continuing to serve the Rutgerscommunity. Importantly, the food we provide is not limited to club members; it isavailable to everyone, including non-club members who attend our meetings. The per-plate cost for the food is $5. We believe that this inclusive approach to food servicehelps foster a sense of community and welcomes all individuals to our club gatherings."
+        },
+        {
+          "category": "software_website",
+          "amount": 290.0,
+          "description": "We have Canva to make event flyers and weekly meeting flyers, which costs us around$210 with tax for the whole year, and Google storage to keep our event pictures andimportant working files for our club, which is about $80 a year for about 100 GB with tax."
+        },
+        {
+          "category": "duplications",
+          "amount": 237.0,
+          "description": "21 dollars for one set of brochure papers. We need 700 brochures for the involvementfair and other events, along with 50 dollars for printing costs at Rutgers."
+        },
+        {
+          "category": "other",
+          "amount": 2153.75,
+          "description": "The audio equipment requirements include room rental microphones and stands, withJBL microphones priced at $105 each (total: $105), microphone stands costing $60 for apair (total: $60), and Klipsch Reference Premiere RP-600M speakers priced at $800 as we do have a musical aspect to our meetings. For biodegradable tableware, the list includes plates costing $395, spoons and forks pricedat $60 each for 500 units, napkins costing $30 for 1000 units, and bowls priced at $360for 500 units. Unfortunately, this requirement was unmet last semester, so we kindlyrequest your support to fulfill this essential need. All cutlery is sourced fromgreenproducts.com, where prices can be verified. Additionally, supplies for recurringevents include costs for a painting night at $115, a tie-dye shirt night at $94.75, and abracelet night at $134, excluding food prices, which are detailed in the food section. Thissupport is vital for the success of these activities as our club continues to have growing attendance."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 400,
+        "submission_id": 89844712,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Swami Speaks",
+      "total_requested": 8116.0,
+      "details": {
+        "description": "This upcoming program presents a unique opportunity to delve into the profound topicof purpose with S.B. Keshav Swami, a world-renowned spiritual mentor from the UK.Swami is celebrated for his profound insights into universal spirituality and has givenimpactful lectures and talks at prestigious universities, major corporations, and othernotable venues worldwide. Swami will lead an interactive dialogue designed to inspireand awaken your sense of purpose, offering wisdom that can illuminate your pathtoward a more meaningful existence. Our previous event was a tremendous success,attracting nearly 150 attendees from a wide variety of demographics, reflecting theevent's broad appeal and inclusivity. Additionally, the entire event was recorded andposted on YouTube, allowing many more individuals to benefit from Swami's insightfuldiscussions. Whether you're seeking direction, looking to deepen your spiritual journey,or simply curious about the concept of purpose, this event is for everyone. Don’t missthis enriching experience that could help you uncover how purpose can truly be theultimate alarm clock for your life. Here is the Youtube link:https://www.youtube.com/watch?v=LC-hXdkISCY&t=293s",
+        "dates": "10/15/2026",
+        "attendance": "250",
+        "location": "College Ave MPR"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3344.0,
+          "description": "844 dollars estimated for room fees = 644 dollars (Invoice) + 200 dollars (cleaning fees)2500 dollars for Bergen Audio, previously invoiced for audio."
+        },
+        {
+          "category": "advertising",
+          "amount": 972.0,
+          "description": "172 dollars for banner, 250 dollars for IPO to hang the banner, 200 dollars to print 600flyers and buy staples flyer paper, 350 dollars for geofenced Social Media ads."
+        },
+        {
+          "category": "food",
+          "amount": 3000.0,
+          "description": "Govinda's catering has been around 2400 dollars for our previous semesters however, ithas gone up with an estimate of 400-500 dollars with our projected increased attendance as well as increased costs from the caterer themselves"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Tableclothes, dim lights, plants."
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "25 Multicolored t-shirts at 20 dollars per shirt as per our previous consolidus quotes."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 400,
+        "submission_id": 89844712,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

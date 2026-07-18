@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1774",
+    "name": "Young Life",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the Chapter is to participate in the Young Life mission of introducing adolescents to Jesus Christ and helping them grow in their Christian faith.  This Chapter achieves this purpose by offering a fun, accepting community for college students to be a part of while exploring or deepening their own Christian faith, providing opportunities for college students to engage in Young Life ministry to local middle school and high school students, and offering activities like weekly club meetings, small group Bible studies, and community service opportunities in an effort to positively impact the campus and surrounding community.",
+    "contact_name": "Luke Waltermire",
+    "contact_position": "Area Director, Young Life in the Brunswicks",
+    "contact_email": "youngliferutgers@gmail.com",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    378
+  ],
+  "requests": [
+    {
+      "request_type": "competition/conference",
+      "name": "Young Life College National Summit",
+      "total_requested": 679.0,
+      "details": {
+        "installments": "No",
+        "location": "Nashville, TN (Loews Vanderbilt Hotel)",
+        "description": "The Young Life College summit is a national opportunity for student leaders involved in Young Life to interact with others serving in the same mission around the country, meet with staff at different schools that Young Life College might be at, and learn best practices of how to better work at and accomplish our mission of connecting individuals to Jesus Christ and help them grow in their faith. There will be seminars for specifics related to our organization, as well as leadership growth opportunities and connections to job opportunities within the organization of Young Life.This opportunity will better equip our student leadership team and enable us to do better outreach and mentoring on campus.",
+        "attendance": "1",
+        "dates": "11/11/2026-11/13/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 300.0,
+          "description": "Approximate price of round trip flight for Organization president to attend"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 379.0,
+          "description": "Registration fee for student price of Young Life College summit. Housing and F&B are included in registration cost."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 378,
+        "submission_id": 89807504,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Young Life College Summit",
+      "total_requested": 679.0,
+      "details": {
+        "Description of Competition/Conference": "The Young Life College summit is a national opportunity for student leaders involved in Young Life to interact with others serving in the same mission around the country, meet with staff at different schools that Young Life College might be at, and learn best practices of how to better work at and accomplish our mission of connecting individuals to Jesus Christ and help them grow in their faith. There will be seminars for specifics related to our organization, as well as leadership growth opportunities and connections to job opportunities within the organization of Young Life.",
+        "Location": "Nashville, TN (Loews Hotel)",
+        "Date(s)": "11/11/2026-11/13/2026",
+        "Attendance": 1
+      },
+      "line_items": [
+        {
+          "category": "Transportation **Per Trip if Series",
+          "amount": 300.0,
+          "description": "Approximate flight cost"
+        },
+        {
+          "category": "Registration Fees",
+          "amount": 379.0,
+          "description": "Registration fee includes lodging and F&B"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 378,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 2
+    }
+  ]
+}

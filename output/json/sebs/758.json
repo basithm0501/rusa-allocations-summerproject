@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "758",
+    "name": "Rutgers Student Chapter of ASLA",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The purpose of the organization is to 1) educate and inform the student body and the University about our field of study,  2) provide a space for landscape architecture students and students in related majors to assist each other and learn from each other, and 3) provide students with professional development opportunities.",
+    "contact_name": "Arlenny Campoverde",
+    "contact_position": "Treasurer",
+    "contact_email": "acc320@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    209
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "The Rutgers Student Chapter of ASLA",
+      "total_requested": 300.0,
+      "details": {
+        "description": "The purpose of the organization is to 1) educate and inform the student body and the University about our field of study, 2) provide a space for landscape architecture students and students in related majors to assist each other and learn from each other, and 3) provide students with professional development opportunities.",
+        "dates": "September 26th, 2026",
+        "attendance": "300",
+        "past_attendance": "300",
+        "location": "Highland Park, NJ",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "$200 for renting a U-Haul for one day to transport a structure from and to campus."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "getINVOLVED and Instagram for event."
+        },
+        {
+          "category": "food",
+          "amount": 0.0,
+          "description": "none"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Decorations and supplies for structure"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "none"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "none"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 209,
+        "submission_id": 89252758,
+        "request_slot": 3
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Parking Day",
+      "total_requested": 300.0,
+      "details": {
+        "event description": "The Rutgers Student Chapter of ASLA will be celebrating the national holiday event that celebrates the reuse of exisitng urban spaces into social reunion environments.",
+        "location": "Highland Park, NJ",
+        "admission fee": "0",
+        "attendance": "300"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 200.0,
+          "description": "$200 for renting a U-Haul for one day to transport a structure from and to campus."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "Decorations and supplies for structure"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 209,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "The Rutgers Student Chapter of ASLA",
+      "total_requested": 2385.98,
+      "details": {
+        "description": "The purpose of the organization is to 1) educate and inform the student body and the University about our field of study, 2) provide a space for landscape architecture students and students in related majors to assist each other and learn from each other, and 3) provide students with professional development opportunities.",
+        "installments": 7,
+        "dates": "09/10/2026, 09/24/2026, 10/08/2026, 10/22/2026, 11/05/2026, 11/19/2026, 12/03/2026",
+        "attendance": "50",
+        "location": "Blake Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "getINVOLVED and Instagram for meeting times, meeting locations and purpose of meeting."
+        },
+        {
+          "category": "food",
+          "amount": 2100.0,
+          "description": "The Rutgers Student Chapter of ASLA will provide food for each meeting averaging $300 per meeting. The total amount of money for food for all 7 meetings is $2100."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 285.98,
+          "description": "The Rutgers Student Chapter of ASLA will host 3 meetings that require purchasing supplies including, pumpkins, paint brushes for the Painting Pumpkins meetings and gingerbread houses for the Gingerbread Landscapes meeting. The total amount for all supplies is $285.98"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "none"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 209,
+        "submission_id": 89252758,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Bi- weekly club meetings",
+      "total_requested": 2385.98,
+      "details": {
+        "event description": "The purpose of the organization is to 1) educate and inform the student body and the University about our field of study, 2) provide a space for landscape architecture students and students with professional development opportunities.",
+        "Number of installments": "7",
+        "location": "Blake Hall",
+        "admission fee": "0",
+        "attendance": "50",
+        "Dates": "09/10/2026, 09/24/2026, 10/08/2026, 10/22/2026, 11/05/2026, 11/19/2026, 12/03/2026"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 0.0,
+          "description": "getINVOLVED and Instagram for meeting times, meeting locations and purpose of"
+        },
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "meeting. The Rutgers Student Chapter of ASLA will provide food for each meeting"
+        },
+        {
+          "category": "Food",
+          "amount": 2100.0,
+          "description": "averaging $300 per meeting. The total amount of money for food for all 7 meetings is $2100. The Rutgers Student Chapter of ASLA will host 3 meetings that require purchasing supplies including, pumpkins, paint brushes for the Painting Pumpkins meetings and gingerbread houses for the Gingerbread Landscapes meeting. The total"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 285.98,
+          "description": "amount for supplies will be $285.98"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 209,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "National Conference of ASLA",
+      "total_requested": 14785.16,
+      "details": {
+        "installments": "No",
+        "location": "Los Angeles, CA",
+        "description": "The National ASLA Conference will happen in Los Angeles, CA on September 16th to September 18th. The National ASLA Conference will offer sessions, professional development, networking opportunities, and a world-class EXPO featuring over 300 vendors with the goal to learn, connect, share knowledge, gain inspiration and bring value to the practice.",
+        "attendance": "12",
+        "dates": "09/16 - 18/ 2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 6351.92,
+          "description": "The Student Chapter of NJASLA will be traveling by flight, train and ride share to the conference and back on September 15th and 19th, 2026 to Los Angeles, CA. The 12 students will travel on train round- trip from New Brunswick train station to Newark Airport Station for $486 and round-trip from Newark Airport Station to Newark North Terminal for $44.40. The students will travel through JetBlue Airways on flight B61573 on Tuesday, September 15th from Newark International airport (EWR) to Los Angeles International airport (LAX) at 7:15am with time of arrival at 10:13am and for flight return, the students will travel through JetBlue Airways on flight B62074 on Saturday, September 19th from Los Angeles International Airport (LAX) to Newark International airport (EWR) at 6:00am with time of arrival at 2:25pm for a total cost of $5481.60. The 12 students will travel using ride share in 2 cars from Los Angeles International Airport to Hotel Figueroa for $169.96 and from Hotel Figueroa to Los Angeles International Airport in 2 cars for $169.96. The total amount for all transportation is $6351.92."
+        },
+        {
+          "category": "parking",
+          "amount": 0.0,
+          "description": "No Parking Needed"
+        },
+        {
+          "category": "food",
+          "amount": 1800.0,
+          "description": "The Student Chapter of NJASLA will be staying in Los Angeles from Tuesday, September 15th to Saturday, September 19th and will be provided with $30 of food per day for attendees. The total amount for food for all 4 days is $1800."
+        },
+        {
+          "category": "lodging",
+          "amount": 5433.24,
+          "description": "The Student Chapter of NJASLA will be staying in Hotel Figueroa in Los Angeles, CA from Tuesday, September 15th to Saturday, September 19th for 4 nights in 3 rooms for a total of $5433.24."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1200.0,
+          "description": "The Student Chapter of NJASLA will be attending the National ASLA conference in Los Angeles, CA from September 16th to September 18th. The registration fee for each student is $100. The total amount for the registration fees for the 12 students is $1200."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "none"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 209,
+        "submission_id": 89252758,
+        "request_slot": 1
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "National ASLA Conference",
+      "total_requested": 14785.16,
+      "details": {
+        "Description of Competition/Conference": "The National ASLA Conference will happen in Los Angeles, CA on September 16th to September 18th. The National ASLA Conference will offer sessions, professional development, networking opportunities, and a world-class EXPO featuring over 300 vendors with the goal to learn, connect, share knowledge, gain inspiration and bring value to the practice.",
+        "Location": "Los Angeles, CA",
+        "Date(s)": "09/ 16-18/ 2026",
+        "Attendance": 12
+      },
+      "line_items": [
+        {
+          "category": "Transportation **Per Trip if Series",
+          "amount": 6351.92,
+          "description": "The Student Chapter of NJASLA will be traveling by flight, train and ride share to the conference and back on September 15th and 19th, 2026 to Los Angeles, CA. The 12 students will travel on train round- trip from New Brunswick train station to Newark Airport Station for $486 and round-trip from Newark Airport Station to Newark North Terminal for $44.40. The students will travel through JetBlue Airways on flight B61573 on Tuesday, September 15th from Newark International airport (EWR) to Los Angeles International airport (LAX) at 7:15am with time of arrival at 10:13am and for flight return, the students will travel through JetBlue Airways on flight B62074 on Saturday, September 19th from Los Angeles International Airport (LAX) to Newark International airport (EWR) at 6:00am with time of arrival at 2:25pm for a total cost of $5481.60. The 12 students will travel using ride share in 2 cars from Los Angeles International Airport to Hotel Figueroa for $169.96 and from Hotel Figueroa to Los Angeles International Airport in 2 cars for $169.96. The total amount for all transportation is $6351.92."
+        },
+        {
+          "category": "Parking **Per Trip if Series",
+          "amount": 0.0,
+          "description": "The Student Chapter of NJASLA will be staying in Los Angeles from Tuesday,"
+        },
+        {
+          "category": "Food **Per Trip if Series",
+          "amount": 1800.0,
+          "description": "September 15th to Saturday, September 19th and will be provided with $30 of food per day for attendees. The total amount for food for all 4 days is $1800. The Student Chapter of NJASLA will be staying in Hotel Figueroa in Los Angeles, CA from Tuesday, September 15th to Saturday, September 19th for 4 nights in 3"
+        },
+        {
+          "category": "Lodging",
+          "amount": 5433.24,
+          "description": "rooms for a total of $5433.24. The Student Chapter of NJASLA will be attending the National ASLA conference in Los Angeles, CA from September 16th to September 18th. The registration fee for"
+        },
+        {
+          "category": "Registration Fees",
+          "amount": 1200.0,
+          "description": "each student is $100. The total amount for the registration fees for the 12 students is $1200."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 209,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 6
+    }
+  ]
+}

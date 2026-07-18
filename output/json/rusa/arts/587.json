@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "587",
+    "name": "Bhangra",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The objective of Rutgers Bhangra is to spread knowledge and educate individuals about forms of Punjabi folk dance to the Rutgers community, other collegiate institutions, and surrounding communities. The Rutgers University Bhangra Team is a group of enthusiastic students who pride themselves in keeping the roots of bhangra alive while putting on entertaining performances highlighting Punjabi culture.",
+    "contact_name": "Anisha Senapati",
+    "contact_position": "Treasurer",
+    "contact_email": "anishasenapati2005@gmail.com",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    347
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 8400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "Merchandise"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "Medical Kit:Funds will be used to maintain a fully stocked medical kit for the dance team, including items such as bandages, athletic tape, ice packs, and basic first aid supplies. This ensures quick response to minor injuries during practices and performances, helping keep team members safe and able to continue participating.Speaker:Funding for a portable speaker will support music playback during practices, rehearsals, and performances. A reliable speaker is essential for maintaining consistent training conditions and ensuring clear, high-quality sound for choreography and team coordination.Funding for props will support the purchase and maintenance of performance materials used to enhance choreography and visual presentation. These items contribute to the overall creativity and professionalism of routines, helping the team deliver engaging and cohesive performances."
+        },
+        {
+          "category": "advertising",
+          "amount": 3500.0,
+          "description": "Photoshoot + Merchandise : Need team pictures for competition and photographer charges $300 and merchandise for around 30 teammates is roughly 3,200"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "Funding will support the purchase and import of traditional costumes sourced from Punjab, ensuring authenticity and cultural accuracy in performances. These costumes enhance the team’s visual impact while allowing members to represent and celebrate cultural heritage with high-quality, purpose-made attire."
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "We store our props and costume in a unit"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 347,
+        "submission_id": 89737503,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Bhangra in the Burgh, Boston Bhangra Competition, Big D Bhangra Competition",
+      "total_requested": 4960.0,
+      "details": {
+        "description": "Funding will support travel to major collegiate bhangra competitions including Bhangra in the Burgh, Boston Bhangra Competition, and Big D Bhangra Competition, which are nationally recognized events that bring together top teams from across the country. These competitions provide valuable opportunities for the team to showcase choreography, compete at a high level, and gain exposure within the broader bhangra circuit, which has grown globally as part of Punjabi cultural expression.Participation also allows members to engage with diverse teams, build community connections, and refine performance quality through judging feedback. Additionally, traveling to these competitions strengthens team cohesion and offers meaningful cultural representation on prominent stages. Overall, these events play a critical role in the team’s development, visibility, and competitive success.",
+        "installments": "3",
+        "dates": "11/01/2026, 11/05/2026 , 11/08/2026",
+        "attendance": "28",
+        "location": "Dallas TX, Boston, Pittsburgh",
+        "admission_fee": "300"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "Hotel fees- Funding will support hotel accommodations for team members during out-of-state competitions, ensuring safe and reliable lodging throughout travel. Costs typically include multiple rooms over several nights to accommodate the full team, depending on location and competition schedule. Securing appropriate housing allows the team to remain well-rested, organized, and prepared to perform at a high level."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Funding will support meals for team members during travel to competitions, covering essential food expenses throughout the duration of each trip. Providing reliable access to meals ensures dancers maintain energy, health, and performance readiness during long travel days and competition schedules. This support helps reduce out-of-pocket costs for members and promotes overall team well-being."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 600.0,
+          "description": "Funding will support airline baggage fees associated with transporting team props to competitions, as many items must be checked due to size and cannot be carried on. Most U.S. airlines charge approximately $35–$45 for the first checked bag, with additional fees for extra, overweight, or bulky items, which can significantly increase travel costs for performance equipment."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 760.0,
+          "description": "Funding will support hiring a DJ or music editor to create custom competition mixes tailored to the team’s choreography. High-quality mixes are essential for seamless transitions, precise timing, and overall performance impact. This ensures the team can compete with professionally produced music that enhances synchronization and audience engagement."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 347,
+        "submission_id": 89737503,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Boston Bhangra",
+      "total_requested": 4650.0,
+      "details": {
+        "installments": "yes - 1",
+        "location": "Boston",
+        "description": "Funding will support participation in the Boston Bhangra Competition and Big D Bhangra Competition, both of which are highly regarded events within the competitive bhangra circuit. These competitions attract top collegiate teams from across the country, providing valuable opportunities to perform, receive professional judging feedback, and gain national exposure. Attending these events also fosters cultural exchange and strengthens the team’s presence within the broader bhangra community.",
+        "attendance": 25,
+        "dates": "11/15/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 4000.0,
+          "description": "Team is buying plane tickets"
+        },
+        {
+          "category": "parking",
+          "amount": 0.0,
+          "description": "no drivers"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Funding will support meals for team members during travel to competitions, covering essential food expenses throughout the duration of each trip. Providing reliable access to meals ensures dancers maintain energy, health, and performance readiness during long travel days and competition schedules. This support helps reduce out-of-pocket costs for members and promotes overall team well-being."
+        },
+        {
+          "category": "lodging",
+          "amount": 4000.0,
+          "description": "Funding will support hotel accommodations for team members during out-of-state competitions, ensuring safe and reliable lodging throughout travel. Costs typically include multiple rooms over several nights to accommodate the full team, depending on location and competition schedule. Securing appropriate housing allows the team to remain well-rested, organized, and prepared to perform at a high level."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 350.0,
+          "description": "Funding will support competition registration fees required for entry into major bhangra competitions. These fees are necessary to secure the team’s participation and cover event organization, judging, and production costs. Providing support for registration ensures the team can compete without placing additional financial burden on individual members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 347,
+        "submission_id": 89737503,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Big D Bhangra competiton",
+      "total_requested": 8150.0,
+      "details": {
+        "installments": "yes - 1",
+        "location": "Dallas TX",
+        "description": "Funding will support participation in the Boston Bhangra Competition and Big D Bhangra Competition, both of which are highly regarded events within the competitive bhangra circuit. These competitions attract top collegiate teams from across the country, providing valuable opportunities to perform, receive professional judging feedback, and gain national exposure. Attending these events also fosters cultural exchange and strengthens the team’s presence within the broader bhangra community.",
+        "attendance": 25,
+        "dates": "11/01/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 4000.0,
+          "description": "Funding will support transportation costs for team travel to Texas, including flights and local transit required to attend the Big D Bhangra Competition. As this is a long-distance, out-of-state trip, airfare represents a significant portion of overall expenses. Providing support for transportation ensures all team members can attend and participate without excessive financial burden."
+        },
+        {
+          "category": "parking",
+          "amount": 0.0,
+          "description": "NO drivers"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Funding will support meals for team members during travel to competitions, covering essential food expenses throughout the duration of each trip. Providing reliable access to meals ensures dancers maintain energy, health, and performance readiness during long travel days and competition schedules. This support helps reduce out-of-pocket costs for members and promotes overall team well-being."
+        },
+        {
+          "category": "lodging",
+          "amount": 3500.0,
+          "description": "Funding will support hotel accommodations for team members during out-of-state competitions, ensuring safe and reliable lodging throughout travel. Costs typically include multiple rooms over several nights to accommodate the full team, depending on location and competition schedule. Securing appropriate housing allows the team to remain well-rested, organized, and prepared to perform at a high level."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 350.0,
+          "description": "Funding will support competition registration fees required for entry into major bhangra competitions. These fees are necessary to secure the team’s participation and cover event organization, judging, and production costs. Providing support for registration ensures the team can compete without placing additional financial burden on individual members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 347,
+        "submission_id": 89737503,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

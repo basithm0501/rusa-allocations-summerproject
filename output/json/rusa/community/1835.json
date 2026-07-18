@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1835",
+    "name": "Petey Greene",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Since 2008, the Petey Greene Program (PGP) has recruited volunteers—primarily college students—to support the academic goals of incarcerated and formerly incarcerated people. In that time, we’ve learned how to tutor incarcerated people well. We’ve learned that being an expert in geometry or sentence clause structure is important, but not nearly as vital as our tutors showing up—in-person, inside prison walls—week after week, working through lessons together with students. Everyone who has succeeded academically has enjoyed this type of personal support at some point in their life; this is PGP’s central value proposition.",
+    "contact_name": "Nivedita Ilangovan",
+    "contact_position": "Treasurer",
+    "contact_email": "ni165@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    58
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1615.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Tri-fold, stickers, glue, pens, paper, markers, scissors, and envelopes to be used during the Fall semester for various events, including the tabling during the Fall Involvement Fair and our annual prison letter-writing & correspondence event."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "Pizza, drinks, and snacks. $1500/6 events = $250/event. $250/30 attendees = $8.33 per person."
+        },
+        {
+          "category": "software_website",
+          "amount": 65.0,
+          "description": "Payment for Mailchimp subscription (5 months x $13/month = $65) to send email reminders out to members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 58,
+        "submission_id": 88375533,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Movie screening event",
+      "total_requested": 400.0,
+      "details": {
+        "description": "We will screen a movie (suggested by the National Petey Green Organization) that shows some aspect of a problem facing incarcerated people (e.g., finding employment, the prison-industrial complex, prison isolation). We will also invite guest speakers from the Petey Greene program (including the regional manager) to speak to our members about the program, how to get involved, and their experiences with tutoring in carceral settings. This event has two goals: 1) help members get more information about the program mission and how to get involved and 2) educate volunteers and the public on injustices in the carceral system.",
+        "dates": "10/8/26",
+        "attendance": "30",
+        "location": "CASC 109",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "Panera catering and drinks for our attendees during the event. $400/30 attendees = $13.30/attendee."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 58,
+        "submission_id": 88375533,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

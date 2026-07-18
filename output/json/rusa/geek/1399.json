@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1399",
+    "name": "Roll For Initiative: The Rutgers Dungeons & Dragons Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To grant students who play Dungeons & Dragons and other tabletop roleplaying games a place to meet one another, to share resources such as maps, rulebooks, and figurines, and to organize games with fellow club members.",
+    "contact_name": "Lynn McCaw",
+    "contact_position": "President",
+    "contact_email": "llm154@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    90
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 610.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "Permanent physical items that will be free to use for all attendees and members of the club, and enhance the gameplay experience of tabletop roleplaying games like Dungeons & Dragons: 5th Edition, primarily including rule expansions and accessories to make playing in-person better."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 80.0,
+          "description": "Giveaways for across the semester, including the Involvement Fair at the start of the academic year. Anybody can sign up to be eligible to enter the giveaway."
+        },
+        {
+          "category": "software_website",
+          "amount": 130.0,
+          "description": "Several new digital sourcebooks available for permanent license on dndbeyond.com that any member of the club can access for free."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 90,
+        "submission_id": 88539435,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

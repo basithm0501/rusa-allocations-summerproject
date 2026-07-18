@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1108",
+    "name": "Bioethics Society and Journal",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to raise general awareness of issues in bioethics within the Rutgers community by method of discussion and publication. Although the beliefs and opinions regarding bioethical issues of this group are not unanimous, we are united by our ardent belief that the student population at Rutgers should be made aware of the implications of biological research, medicine, and other topics of bioethical controversy.",
+    "contact_name": "Yuchi Zhang",
+    "contact_position": "Treasurer",
+    "contact_email": "yz1196@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    173
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "Gerlanda's, a Rutgers-approved vendor"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 173,
+        "submission_id": 89061609,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "publication",
+      "name": "2026 Bioethics Journal, Volume XVII",
+      "total_requested": 2782.5,
+      "details": {
+        "description": "In order to advance the knowledge and discourse surrounding Bioethics, the Bioethics Society prints copies of its journal publication: A yearly journal to be spread among the general Rutgers student population. In this case, we look to print our 2026 (Spring) and future 2027 (Spring) editions with the funds provided. Link below: https://sites.rutgers.edu/bioethics-society/journal/",
+        "publication_type": "Journal",
+        "magazine_journal_number_of_issues": 2,
+        "magazine_journal_copies_per_issue": 150,
+        "magazine_journal_pages_per_issue": 11400,
+        "magazine_journal_cost_per_page": 0.122039474,
+        "magazine_journal_cost_per_issue": 1391.25
+      },
+      "line_items": [
+        {
+          "category": "magazine_journal_printing",
+          "amount": 2782.5
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 173,
+        "submission_id": 89061609,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

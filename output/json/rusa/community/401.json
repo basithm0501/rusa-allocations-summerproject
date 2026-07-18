@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "401",
+    "name": "Circle K International",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Developing college and university students into a global network of responsible citizens and leaders with a lifelong commitment to service. To be the leading global community-service organization on college and university campuses that enriches the world one member, one child and one community at a time.",
+    "contact_name": "Veertegh Minhas",
+    "contact_position": "Treasurer",
+    "contact_email": "vsm39@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    185
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2670.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "Speaker, overhead projector, and computer for presentations"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Tape, stapler, markers, coloring pencils, and scissors"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers/social media advertisements for meetings and events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 700.0,
+          "description": "Food and drink for pizza at service meetings every month or two."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "Circle K shirts for club members and giveaways for recruitment events."
+        },
+        {
+          "category": "software_website",
+          "amount": 20.0,
+          "description": "Annual Rutgers Circle K Weebly subscription."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 185,
+        "submission_id": 89148438,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Large Scale Project Fundraising Event",
+      "total_requested": 1600.0,
+      "details": {
+        "description": "This event raises funds for Brick x Brick to support sustainable infrastructure projects in Côte d'Ivoire. By fundraising, Circle K expands its impact beyond direct service, fostering awareness and lasting social change. All proceeds go toward construction efforts that improve living conditions and empower communities.",
+        "dates": "10/17/2026",
+        "attendance": "60",
+        "location": "Douglass Student Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Pizza from Gerlandas, refreshments, snacks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 800.0,
+          "description": "Materials Needed for fall LSP - Social materials: Pumpkins - Paint - Carving SuppliesService Project Materials"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 185,
+        "submission_id": 89148438,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Insight - Leadership Conference",
+      "total_requested": 2850.0,
+      "details": {
+        "installments": "No, it is a one trip conference.",
+        "location": "Camp Lebanon: 79 Blossom Hill Rd, Lebanon, NJ 08833",
+        "description": "Insight is a district-level conference that strengthens leadership, service, and fellowship, aligning with Circle K International’s mission. Through workshops, networking, and service projects, members gain skills to enhance their impact on their clubs, campuses, and communities. This event fosters personal growth, collaboration, and professional development, empowering attendees to become more effective leaders and changemakers.",
+        "attendance": "15",
+        "dates": "11/01/2026 - 11/03/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 300.0,
+          "description": "For gas reimbursement, higher for cost of gas increase"
+        },
+        {
+          "category": "parking",
+          "amount": 0.0,
+          "description": "Included in registration."
+        },
+        {
+          "category": "food",
+          "amount": 0.0,
+          "description": "Included in registration."
+        },
+        {
+          "category": "lodging",
+          "amount": 0.0,
+          "description": "Included in registration."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 2550.0,
+          "description": "Registration increased to $170 per person. For 15 people, this would result in a total of $2,550."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 185,
+        "submission_id": 89148438,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

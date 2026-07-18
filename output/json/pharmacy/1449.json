@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1449",
+    "name": "Industry Pharmacists Organization",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "IPhO Student Chapters are dedicated to enhancing student pharmacists’ understanding of the pharmaceutical industry by: 1) Raising awareness of the roles that industry pharmacists play in drug development, appropriate medication use, and other aspects of industry 2) Creating opportunities for student pharmacists to connect with industry pharmacists 3) Providing opportunities to participate in industry-focused scholarly activity 4) Collaborating with IPhO National to create and distribute industry-focused resources and materials that are targeted to student pharmacists 5) Working with IPhO National and local pharmacy school faculty/administration to promote access to industry-focused internship and other experiential opportunities",
+    "contact_name": "Evelyn Liang",
+    "contact_position": "President",
+    "contact_email": "ekl50@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    214
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1050.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Poster making supplies (construction paper, markers, writing supplies, poster boards), Tech supplies (adaptors to projectors); additional supplies required for fundraisers"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Meeting brochures for panel events"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 450.0,
+          "description": "Each event on average hosts 70 students. Range of attendance varies between 150-40 students where we provide food. - see event requests for more accurate request per event"
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "Wix website $17 per month for lowest membership cost"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 214,
+        "submission_id": 89264564,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers IPhO General Interest Meeting",
+      "total_requested": 500.0,
+      "details": {
+        "description": "Introduction for all students, the basics of the organization, what we have to offer and how to get involved. Feature initiatives including professional development programs, speaker events, internship and fellowship mentorship opportunities, fundraisers, the chapter’s VIP Case Competition team, and community service projects. Following the GIM presentation, a Meet and Greet time to allow students to engage with the leadership team, ask questions, and network.",
+        "dates": "9/14/26",
+        "attendance": "180",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 500.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 214,
+        "submission_id": 89264564,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Internship Panel",
+      "total_requested": 300.0,
+      "details": {
+        "description": "Invite student leaders who have had industry experience join general members in discussion on tips for internship applications. Event is followed by Q&A and networking session. Purpose is to expose students to new approaches to applications and gives insights on working as an intern.",
+        "dates": "10/08/2026",
+        "attendance": "50",
+        "past_attendance": "Attendees included students in professional and undergraduate years",
+        "location": "EMSOP",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Projected amount required for student and speaker participants for food, sodas/water bottles"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Plates, napkins, utensils, and other decoration required"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "none"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 214,
+        "submission_id": 89264564,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Industry Panel Series",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "Industry professionals who graduated a PharmD program are invited to speak about their career experiences in a varying number of functional areas to any students who are interested in joining the pharmaceutical industry. Events are hosted multiple times a semester with differing topics to accommodate student interest. These professionals are full time employees at varying pharmaceutical companies to provide insight to students after a workday. Overall goal is to allow students to gain information on functional areas for future careers.",
+        "installments": 4,
+        "dates": "9/22/2026 ; 10/8/2026 ; 10/29/2026 ; 11/10/2026",
+        "attendance": "160",
+        "location": "EMSOP",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Total amount projected for 160 students in the event series, including plates, utensils, napkins, water, etc."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Required for speaker gifts (pens, notebooks, etc.); expecting around 5 different speakers per event"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "none"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 214,
+        "submission_id": 89264564,
+        "request_slot": 2
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "series event",
+      "name": "VIP Case Competition Meetings",
+      "total_requested": 500.0,
+      "details": {
+        "event description": "This is a national competition allowing students to be exposed to industry functional areas. This is an annual event that lasts both semesters starting with the case competition general interest meeting open to all students - this request is for the first semester only. Our goal is to complete a well rounded, professional case competition including a series of team meetings, and an in-person midpoint  presentation before the midway submission.",
+        "Number of installments": "5",
+        "location": "EMSOP",
+        "admission fee": "0",
+        "attendance": "80",
+        "Dates": "9/21/2026 ; 10/05/2026; 10/19/2026; 11/2; 11/16"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 500.0,
+          "description": "Total amount projected for 80 students in the event series, including plates, utensils, napkins, water, etc"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 214,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "series event",
+      "name": "Internship Mentorship Program",
+      "total_requested": 450.0,
+      "details": {
+        "event description": "Multievent initiative where upperclassmen mentors and underclassmen mentees can network and speak about internship tips in a casual setting ; Our organization attempts to organize 1:1 pairings for mentors and mentees - these series give opportunities for, and not limited to, pairs to meet",
+        "Number of installments": 3,
+        "location": "EMSOP",
+        "admission fee": 0,
+        "attendance": 150,
+        "Dates": "10/2 ; 10/23 ; 11/20"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 400.0,
+          "description": "Total amount projected for 150 students accross 3 events"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "Table clothes for networking events along with other decorations"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 214,
+        "request_slot": "SERIES 2"
+      },
+      "sequence": 6
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2081",
+    "name": "RU Origins",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Spiritual But Not Religious (SBNR) club The mission of Origins is to o!er students a platform for exploring, studying, and comprehending Vedic Science —an ancient repository of universal principles that are both rational and scientifically sound. Through this endeavor, members can cultivate perspective, refine decision-making skills, nurture curiosity, and foster harmonious relationships. The overarching vision of this organization is to witness students become focused, foster faith, embody ethics & values, and master the art of resilience in the face of adversity. Origins seeks to empower students with a scientific lens through which to explore spirituality, leading them to recognize the significance of a spiritual existence and the journey toward genuine happiness. The club is dedicated to o!ering spiritual insights as remedies for worldly challenges. Operating as a non-sectarian entity, we transcend religious, cultural, and traditional boundaries, appealing to individuals from diverse backgrounds. Spirituality, an intrinsic facet of existence, o\"en remains in the shadows of discourse.At Origins, we aspire to ignite a curiosity about uncovering one's genuine spiritual essence, a pursuit that begets purpose, tranquility, and joy in life. Our commitment to spirituality is mirrored in our engagement with practices such as meditation, community service, and heartening conversations. Our intent is to cultivate a positive atmosphere for students, fostering an enriched comprehension of spirituality.We amalgamate modern scientific insights, drawing from disciplines like psychology and cognitive science, with the timeless wisdom of ancient Eastern philosophy, particularly the Vedic Literature. This convergence is exceptionally pertinent to our contemporary world. Our support extends to activities that cultivate a benevolent ethos within each individual – encompassing community outreach, reflective dialogues, and the pursuit of authentic contentment in both professional and personal spheres.",
+    "contact_name": "Maahi Patel",
+    "contact_position": "Treasurer",
+    "contact_email": "mdp219@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    399
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 7555.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1305.0
+        },
+        {
+          "category": "office_supplies",
+          "amount": 2000.0,
+          "description": "We organize events such as sip & clay, a!irmation jars, etc. for our weekly events for which we order all the supplies from amazon or Walmart."
+        },
+        {
+          "category": "advertising",
+          "amount": 600.0,
+          "description": "For instagram post boosts and putting up flyers/advertisements on screens in student centers."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 3000.0,
+          "description": "Food for our weekly meetings comes from IHF which is $8 per box and we have 25 boxes for every event."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "For some of the weekly events, we're planning to have game nights where we'll giveaway prizes to winner(s)."
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "We're planning on getting Rutgers merch for the eboard (sweatshirts or hoodie) from consolidus with our organization logo. It cost around us 400 for merch previously."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 399,
+        "submission_id": 89843743,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Chaplain speaker events",
+      "total_requested": 2309.0,
+      "details": {
+        "description": "Every alternate week, we host speaker events featuring a visiting chaplain who leads insightful discussions on a range of thought-provoking spiritual and philosophical topics. Each session also includes group chanting to promote mindfulness and inner peace. Topics include managing emotions through Handling Negativity and Tackling Loneliness, exploring spiritual questions in Consciousness: A Myth? and Creationism & Intelligent Design, and addressing societal issues such as gender in Are Men & Women Equal? We also dive into ancient wisdom with sessions like Karma: A Vedic Perspective and Yoga Ladder, while challenging modern views in discussions like Self-Independence: A Myth. Other intriguing themes include the afterlife in Of Hell & Ghosts, personal spirituality in God & I, and the broader purpose of life in The Ultimate Duty. These events are open to all and provide a welcoming space for reflection, learning, and community.",
+        "installments": 7,
+        "dates": "09/18/2026 , 10/02/2026 , 10/16/2026 , 10/30/2026 , 11/13/2026 , 12/04/2026 , 12/18/2026",
+        "attendance": "25",
+        "past_attendance": "15-20",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 609.0,
+          "description": "Chaplains often use mics or use slides for the discussion."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Instagram post boosts and flyers/advertisement on screens in student centers"
+        },
+        {
+          "category": "food",
+          "amount": 1400.0,
+          "description": "Food for the event comes from IHF which is $8 per box and we ask for 25 boxes each event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "We'll need to order decor/supplies/posters for above mentioned events from amazon."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "'-"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 399,
+        "submission_id": 89843743,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Gita Nagari",
+      "total_requested": 460.0,
+      "details": {
+        "installments": "No",
+        "location": "534 Gita Nagari Rd Port Royal, PA 17082",
+        "description": "We promote spirituality and gita nagari is the perfect place to relax and connect and recharge your soul.",
+        "attendance": "15",
+        "dates": "10/17/2026"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Instagram post boosts and flyers/advertisements on screens in student centers."
+        },
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 100.0,
+          "description": "Gita nagari is 195 miles away from here, there are tolls on the way as well and we're planning on driving there."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 150.0,
+          "description": "We paid $120 last time we took a trip there for 10 people, if we get the budget we would like to add more people for the trip."
+        },
+        {
+          "category": "food",
+          "amount": 60.0,
+          "description": "Gita nagari provides meal for $6 per person."
+        },
+        {
+          "category": "lodging",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "'-"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 399,
+        "submission_id": 89843743,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

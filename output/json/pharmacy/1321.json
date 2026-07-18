@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1321",
+    "name": "American College of Clinical Pharmacy (Rutgers EMSOP)",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "The EMSOP SCCP shall adopt the purposes of the American College of Clinical Pharmacy. In addition, EMSOP SCCP shall have the following mission:To orient students to the practice of clinical pharmacy by:Providing information to students about careers and opportunities within the field of clinical pharmacy.Promoting dedication to excellence in patient care, research, and education.Encouraging skill development necessary to function within an interdisciplinary team.Advocating the role of clinical pharmacists within healthcare.Encouraging participation in the American College of Clinical Pharmacy at the national level and/or the local/regional chapters.",
+    "contact_name": "Akshaya Shivaparan",
+    "contact_position": "President",
+    "contact_email": "as3700@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    305
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 900.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Decorations for different events and E-Board meetings , room decor, HDMI cable, poster board for Involvement fair, markers."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 850.0,
+          "description": "Various for meetings to keep up organization engagement, utensils, napkins, drinks, plates, cups for food for events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 305,
+        "submission_id": 89615326,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Midyear Sneek Peak",
+      "total_requested": 170.0,
+      "details": {
+        "description": "Panel event with different residents and fellows speaking about applications, interviews and Midyear proram details. Panel like questions, networking session at end for students to get familiar with the process and know what to expect before National Midyear conference.",
+        "dates": "12/1/25",
+        "attendance": "30",
+        "location": "EMSOP 249",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "Pizza, utensils, napkins, plates, cups, drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 20.0,
+          "description": "Winter Decor for event"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 305,
+        "submission_id": 89615326,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "ACCP Fall General Interest Meeting",
+      "total_requested": 500.0,
+      "details": {
+        "description": "General interest meeting to increase interest in the clinical pharmacy club at EMSOP. Introduce E-Board members, plans for the semester, our committees, and what clinical pharmacy is. Networking with members after.",
+        "dates": "9/24/25",
+        "attendance": "86",
+        "location": "Emsop 247",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Food and drinks, utensils, plates, cups"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 305,
+        "submission_id": 89615326,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pause for Cause",
+      "total_requested": 50.0,
+      "details": {
+        "description": "Patient outreach event where ACCP members tableled at ShopRite. Engaging with patients and informing them about medications knowledge and best practices. Medications were for common cold and flu. Made pamphlets to share with family and friends.",
+        "dates": "11/4/15",
+        "attendance": "N/A - public event, no attendance taken",
+        "location": "ShopRite South Plainfield",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Pamphlets, prize wheel, stickers, markers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 305,
+        "submission_id": 89615326,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

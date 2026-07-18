@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1804",
+    "name": "Space Technology Association",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The purpose of the organization is to support students from various departments in Rutgers University by teaching technical and personal skills relative to the aerospace field. Furthermore, the organization should provide unique opportunities to apply engineering principles to all stages of the mission lifecycle. Thereby, the organization's ultimate goal is to encourage students' involvement in projects, the space industry, and advanced career opportunities.",
+    "contact_name": "Alexander Petrov",
+    "contact_position": "Treasurer",
+    "contact_email": "amp651@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    298
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 350.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Will need this money for 3D printer filaments, as different materials cost anywhere from $15-$50 per roll of filament depending on how much we use.  This money will also be used for purchases of tools such as metal files for smoothening surfaces, table clamps, drills and drill bits, and more."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Will be used for updating designs on hoodies, t-shirts, pens and such, as our club is looking to update our logos for the general club as well as its sub-teams."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 298,
+        "submission_id": 89611449,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "STAR Party",
+      "total_requested": 360.0,
+      "details": {
+        "description": "This event is a promotional event that is focused on educating students on space observation, and promoting the contributing clubs(STAR, RAS, SPS, AIAA) in hopes of attracting more students to each of the missions of the participating clubs.",
+        "dates": "10/30/26",
+        "attendance": "144 guests",
+        "location": "Passion Puddle(Cook and Douglass)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 280.0,
+          "description": "We will purchase several pizza pies, last fall we have purchased 13."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 80.0,
+          "description": "Must supply napkins, utensils, cups, plates, alongside garbage bags for cleanup."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 298,
+        "submission_id": 89611449,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "University Nanosatellite Program's Critical Design Review Prep",
+      "total_requested": 268.0,
+      "details": {
+        "description": "The Critical Design Review of UNP is considered one of the most important stages of the CubeSat team's cycle. In this part of the CubeSat mission, the satellite design will need to be finalized and approved by UNP representatives in order to move on to the Flight Selection Review, a following event that will occur in January 2027. These prep sessions will prep CubeSat sub-teams where each of the sub-teams present their work to an audience in order to simulate the CDR, where representatives from UNP will analyze and decide on the feasibility of the project. For these prep sessions, general club are welcome to come in order to learn about the work of the teams as well as learn public speaking skills. Pizza will also be provided for these events.",
+        "installments": 3,
+        "dates": "09/28/26, 10/19/26, 11/09/26",
+        "attendance": "20",
+        "past_attendance": "was not hosted before",
+        "location": "SERC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Money for pizza catering for all three events."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 18.0,
+          "description": "napkins and paper plates for all three events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 298,
+        "submission_id": 89611449,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "SEDS Space Vision Conference",
+      "total_requested": 5790.0,
+      "details": {
+        "installments": "No",
+        "location": "Tempe, Arizona (Arizona State University), next to Phoenix",
+        "description": "SEDS, our club's parent organization, is hosting a conference with three different events going on. There will be guest speakers who will hold seminars on the space industry, with some talks & lectures about particular technologies that are incredibly relevant to our club's mission. There will also be a career fair where our members will get to network with top space companies (i.e. Astrolab, Blue Origin, VAST, etc.) in search of internships and full time jobs. Alongside this, there will be opportunities for our members to connect with top research labs around the country who are working on cutting edge technologies. We will provide forms for all the sub-teams within our club to fill out, and depending on who is available, we will be able to find out who can attend.",
+        "attendance": "7",
+        "dates": "11/05/26-11/07/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 250.0,
+          "description": "Uber needed for travel from airport to hotel, as well as for getting food, and from getting to and from conference from hotel. This will cost roughly $250."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Will need food from local restaurants either near the conference or near the hotel depending on group's location. This should be roughly $250-300 for the whole trip."
+        },
+        {
+          "category": "lodging",
+          "amount": 900.0,
+          "description": "Will need a hotel on or near conference location, more specifically two hotel rooms. This should roughly cost $900."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 840.0,
+          "description": "The entrance fee per person is estimated to be $120 plus tax, using last year's cost as reference."
+        },
+        {
+          "category": "other",
+          "amount": 3500.0,
+          "description": "Will need round trip tickets to Phoenix. Tickets per person will cost roughly $500 per person judging from ticket prices for this coming November."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 298,
+        "submission_id": 89611449,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

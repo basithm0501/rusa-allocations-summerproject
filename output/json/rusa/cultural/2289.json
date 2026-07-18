@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2289",
+    "name": "Rutgers University Latino Medical Student Association Pre-Health Latino Undergraduate Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To address the health needs of the Latino community;To promote quality healthcare in the Latino Communities, and act as liaisons with healthcare providers throughout the Northeast;To create an environment for academic and social support for Latino students interested in the health professions;To support educational programs for recruitment of Latino High School and College students into the health professions;To establish an integrated communication system between undergraduates, medical students, and healthcare professionals throughout the Northeast;To develop a network of communication among Latino medical students in the northeastern United States;To provide support for Latino medical students in areas of academic success, retention, research, and clinical opportunities;To maintain political awareness among members and take an active role in legislation affecting Latino healthcare; andTo support other underserved minority groups with their healthcare and social concerns.",
+    "contact_name": "Andrea Manuela Lopez",
+    "contact_position": "President",
+    "contact_email": "aml515@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    42
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Contact tables, usage of speakers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "'-Catering for events-Having small snacks and refreshments-Food makes people want to come to events, and we have seen bigger turnout for this"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "'-https://www.pensxpress.com/collections/all- Give away pens to promote the club, this can be done at the Involvement Fair"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 42,
+        "submission_id": 88308906,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Club general meetings (Service events, educational events, awareness, cultural nights)",
+      "total_requested": 1900.0,
+      "details": {
+        "description": "Service events: We have done letters of love, dental care packages, and we will do these next month: ribbons for AIDS, know your rights cards.Educational Events: We talk about classes needed for pre-med, majors, how to get clinical experiences, shadowing, volunteering, research Awareness: Being latino in pre-health, stress during school, awareness to minority groups in healthcareCultural nights: collab with events such as Salsa club, we had diabetes awareness night combined with importance of staying active followed by a quick salsa class. We had the Rutgers PA students come in and talk about their academic careers.",
+        "installments": "7",
+        "dates": "11/13/2025, 11/20/2025, 1/29/2026, 2/12/2026, 3/12/2026, 3/26/2026, 4/9/2026",
+        "attendance": "(RUSALSA has attendance for the event on 11/13), 20, 11, 22, 18",
+        "location": "The event with RUSALSA was at the upper gym in College Avenue, the rest of these were at CLAC, and while it is nice and free for us, the room is definitely smaller, which is why we would like to book bigger rooms which costs money",
+        "admission_fee": "$0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Bookings for bigger rooms"
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "Meals for each event, attract more peopleLight snacks and small catering"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Decorations for the DKA event we will be having 3/30, needed supplied for letters of love event, dental care packages"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 42,
+        "submission_id": 88308906,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "The Latino Medical Student Association Regional Conference",
+      "total_requested": 2150.0,
+      "details": {
+        "installments": "No",
+        "location": "For 2026, it was in Buffalo, NY. But we could not attend because we had no funding.",
+        "description": "Connect with Latino medical students and professionals in the Northeast regionHave opening remarks by keynote speakers Exhibition fairs Research symposium",
+        "attendance": 10,
+        "dates": "I am not sure when it will be for 2027, but this year, it was March 6-8"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 600.0,
+          "description": "'-May need vehicle rental or train rides for all members-Uber rides"
+        },
+        {
+          "category": "parking",
+          "amount": 100.0,
+          "description": "For vehicle rental"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "So students can have a budget of at least $40 a day for food"
+        },
+        {
+          "category": "lodging",
+          "amount": 2000.0,
+          "description": "'-Shared hotel rooms (by gender)"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 650.0,
+          "description": "Registration fee is $65 per pre-med student"
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "If the registration goes up, for various forms of transportation if needed"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 42,
+        "submission_id": 88308906,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1742",
+    "name": "Pokemon Trainers Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Pokemon Trainers Club aims to not only empower students to engage with their hobbies, but also form meaningful connections with other students on campus, and hone their skills at their hobbies to complete at regional, national, and world championship levels. Our student organization provides opportunities for students to socialize and share their love of Pokemon at our casual meetings that take place every Tuesday. Then, serious players can complete against each other at our competitive practice sessions that take place every Friday night. Additionally, our organization hosts a discord server ( an in-club online social network) where members can share their experience and develop new strategies.Every semester, we also plan and organize trips for our members, including the Pokemon NYC trip where members are able to play games together such as Pokemon Go, as well as visit museums to spark their inspiration, and learn more about the history and origins of many of the existing Pokemon. We also sponsor  trips to official competitions that aid our members in securing invites to the world championships.Every semester, we aim to provide our members with exciting new meeting ideas, and encourage members to strive even higher. I hope that you will be able to help achieve our vision.",
+    "contact_name": "William Sawyer",
+    "contact_position": "Treasurer",
+    "contact_email": "wjs144@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    344
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Room fees for events such as the pokemon TCG night as well as various pokemon TCG van VGC tournaments on campus."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 850.0,
+          "description": "Office supplies include Perler beads for creative events, supplies necessary for pokemon themed events such as art buttonnight, Pokemon Trading Card Game tournaments, Video Game tournaments, and more. Pokemon Club plans to buyproducts such as Pokemon Games to be used for this semester and the following for all to use."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 750.0,
+          "description": "Pokemon club plans to buy food and drinks for every meeting for members. We would spend most Money on nightssuch as movie night, trade night, and more."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 344,
+        "submission_id": 89735550,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Trading Card Game Night",
+      "total_requested": 3600.0,
+      "details": {
+        "description": "The pokemon club will be purchasing pokemon trading card packs for members to open and use to trade and battle during our meeting.Our goal is to provide members with specific resources related to the card game so members will be able to particpate and socialize. As this is our biggest event of the semester, we will also be providing Boba tea.",
+        "dates": "12/09/26",
+        "attendance": "50",
+        "location": "Scott Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "For a comfortable space for members to battle and play, We are requesting a room be rented for TCG night, as the space that is provided in the classrooms are not enough fro the scale of the event that we want to create. Last teamster we had nearly 40 people attend, and we are planning on increasing that number this next semester."
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "$12 Per person for 50 people for Boba plus snack"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2800.0,
+          "description": "To get enough trading cards and make sure each member has enough cards to properly make a deck to play the trading card game, the club aims to get each member 10 packs each. This can be done by purchasing 12 booster boxes, priced at $200 each, that contain 36 packs per box. With 14 boxes, we can guarantee each member can have 10 packs. 14 boxes * 36 packs = 504 packs."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 344,
+        "submission_id": 89735550,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Pokemon NYC Trip",
+      "total_requested": 3250.0,
+      "details": {
+        "installments": "No",
+        "location": "New York City",
+        "description": "The goal of the New York City Pokemon Club trip is to foster community within the club and travel and explorethrough New York City. We will play games such as Pokemon Go, which involves real life exploration and allows clubmembers to enjoy and experience playing in a city environment. We also visit museums, where we study historical artpieces and other artifacts that some Pokemon are based off of.",
+        "attendance": "35",
+        "dates": "11/22/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1500.0,
+          "description": "$40 per person for round trip NJ transit from New Brunswick to New York Penn Station for 35 people. $10 per personfor subway use in NYC from New York Penn to the Metropolitan Museum of Art for 35 people"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 1225.0,
+          "description": "$35 per person for 35 people - American Museum of Natural History"
+        },
+        {
+          "category": "food",
+          "amount": 525.0,
+          "description": "$15 dollars per person for lunch and dinner for 35 people."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 344,
+        "submission_id": 89735550,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Pokemon 2026 Baltimore Regional Championships",
+      "total_requested": 4820.0,
+      "details": {
+        "installments": "No",
+        "location": "Baltimore Convention Center - 1 W Pratt St. Baltimore, Maryland, 21201",
+        "description": "This 4-day event empowers members to compete at a Major Regional tournament level. Other alternatives such as competing at local tournaments do not offer the same level of competitiveness and opportunities for growth. Additionally, attending Major regional events allows for our members to earn Championship Points to qualify for the Pokemon World Championships. Members will be competing in tournaments for the Pokemon Trading Card Game, Video Game, and GO Circuits as well as fun side events alongside their peers.",
+        "attendance": 6,
+        "dates": "09/18/2026-09/21/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 900.0,
+          "description": "$150 per person for a round-trip AMTRAK train from New Brunswick to Baltimore"
+        },
+        {
+          "category": "food",
+          "amount": 720.0,
+          "description": "$30 per person per day for 4 days."
+        },
+        {
+          "category": "lodging",
+          "amount": 2700.0,
+          "description": "3-star Hotel accommodations for members on the trip. 150 per member per night for 3 nights in the hotel"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 500.0,
+          "description": "$80 per person for registration, plus booking fees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 344,
+        "submission_id": 89735550,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

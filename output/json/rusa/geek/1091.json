@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1091",
+    "name": "Unplugged: The Board Gaming Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of “Unplugged” is to participate in the social act of board gaming. Board gaming fosters and improves social interaction, problem solving, and critical thinking skills. Unplugged recognizes that, compared to other forms of entertainment, board games in recent times have fallen into disfavor amongst the general public. As such, we strive to foster an undeservedly forgotten activity that everyone can enjoy. Unplugged intends to bring students from many different backgrounds together to participate in an activity that can be tailored to suit any taste.",
+    "contact_name": "Morgan Weinstein",
+    "contact_position": "President",
+    "contact_email": "mew217@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    349
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 703.2,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "2 27 gallon boxes for game storage (at 8.86 a pc) 3 replacement board games at $27 each"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 249.0,
+          "description": "6 Cheese pizzas at 19.25 a pie and 6 pepperoni at 22.25 each from Gerlando's for an estimate of 50 attendees for our first general meeting."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 354.2,
+          "description": "35 promotional T shirts (3 color full front chest logo  (RU-137816) Tultex - Unisex Fine Jersey Tee) to be given out at first meeting"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 349,
+        "submission_id": 89737603,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Murder Mystery",
+      "total_requested": 34.25,
+      "details": {
+        "description": "This immersive social deduction event is designed specifically for tabletop enthusiasts. Participants will transition from players to personas, utilizing logic, negotiation, and resource management to solve a scripted homicide within a controlled environment.",
+        "dates": "October 23 2026",
+        "attendance": "45",
+        "location": "Busch Student Center \"The Cove\"",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "no costs incurred"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "All advertising will be done via online methods/ word of mouth"
+        },
+        {
+          "category": "food",
+          "amount": 0.0,
+          "description": "S/A"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 34.25,
+          "description": "9.88 1 role of duct tape 9.25\" 25 6x9 cardbaord corrugated pads inserts filler sheets\" 12.99 (Permanent Markers, Shuttle Art 30 Colors Fine Point Assorted Colors Permanent Marker Set,) 2.13 taxes (costs taken from Walmart's website) These will be used to make props"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 349,
+        "submission_id": 89737603,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Nerd Night",
+      "total_requested": 349.0,
+      "details": {
+        "description": "This is a collaborative event where Unplugged works with the Chess and Dungeons and Dragons club and aims to foster a community of positive engagement between students with similar interests. To achieve this, the three clubs set up in the international lounge, and allow for students to drop by and enjoy unplugged activities with their peers over pizza and refreshments provided by the clubs.",
+        "dates": "December 4, 2026",
+        "attendance": "50",
+        "location": "Busch Student Center International  Lounge",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Setup/ cleaning fees"
+        },
+        {
+          "category": "food",
+          "amount": 249.0,
+          "description": "6 cheese pizzas at 19.25 each and 5 pepperoni at 22.25 each from Gerlando's"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 349,
+        "submission_id": 89737603,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2252",
+    "name": "RU Arudhi",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RU Arudhi is a vibrant and passionate cultural club committed to the celebration, preservation, and promotion of the timeless Indian classical dance form, Bharatanatyam. Through immersive instruction, dynamic workshops, and collaborative performances, RU Arudhi fosters a deep appreciation for this sacred art form on campus. The club serves as a nurturing space for both advanced dancers and beginners, creating a supportive community where students can explore the rich pedagogy, intricate technique, and the spiritual essence of Bharatanatyam. RU Arudhi doesn’t cater to one specific race, ethnicity, or gender orientation, we are actually trying to do the opposite. Our goal is to expand dance terminology past eurocentric practices and into the diverse world we know today, exposing our students and community first-hand to what it means to be a Bharatanatyam dancer. RU Arudhi remains dedicated to inspiring and uniting students with a shared love of Bharatanatyam.",
+    "contact_name": "Heny Shah",
+    "contact_position": "Treasurer",
+    "contact_email": "hs1173@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    184
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "projector, rent a big hall for last event of the year (need a bigger room than last semester, more seats)"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "poster for involvement fair, room info directions"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "flyers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "snacks, refreshments, meals"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 300.0,
+          "description": "shirts to game winners, giveaway prizes"
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "canva pro for the semester,  editing software to remix music and formations (Formi)"
+        },
+        {
+          "category": "uniforms",
+          "amount": 3000.0,
+          "description": "traditional Bharatanatyam dance costume rentals"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 184,
+        "submission_id": 89148294,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "General Interest Meeting F26",
+      "total_requested": 200.0,
+      "details": {
+        "description": "Arudhi’s Fall GIM is an introductory meeting for students to learn about the club, its leadership team, and the different Bharatanatyam classes offered throughout the semester. The event will also explain the organization’s mission to teach the community about Bharatanatyam and provide students with opportunities to learn this classical dance form.",
+        "dates": "09/15/2026",
+        "attendance": "40",
+        "location": "Busch Student Center 122AB",
+        "admission_fee": "0.00"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "projector"
+        },
+        {
+          "category": "food",
+          "amount": 100.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 184,
+        "submission_id": 89148294,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Arudhi Showcase",
+      "total_requested": 3500.0,
+      "details": {
+        "description": "The Arudhi Showcase is an end-of-semester performance where members from the club’s different class levels present the pieces and techniques they have learned throughout the semester. The event gives family and friends an opportunity to see what Arudhi members have been working on, and it also features performances from other clubs. Overall, it is a dance-centered event that highlights the dedication, growth, and talent within Arudhi and the broader dance community.",
+        "dates": "11/06/2026",
+        "attendance": "300",
+        "past_attendance": "greater than expected, students, parents, faculty",
+        "location": "Douglass Student Center (Trayes Hall)",
+        "admission_fee": "0.00"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "speakers, mic, projector, stage"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 600.0,
+          "description": "decor, lighting"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 900.0,
+          "description": "DJ for live music"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 184,
+        "submission_id": 89148294,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Workshops",
+      "total_requested": 750.0,
+      "details": {
+        "description": "These series of workshops will be led by our dance coordinators, who will teach easy-to-learn choreography for people of all experience levels in Bharatanatyam. It will be a series of fun and engaging activities where members of Arudhi can spend time together while learning choreography to a popular song.",
+        "installments": 5,
+        "dates": "09/29/2026, 10/08/2026, 10/20/2026, 11/19/2026",
+        "attendance": "135",
+        "location": "Lion's Den CASC 115",
+        "admission_fee": "0.00"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0
+        },
+        {
+          "category": "food",
+          "amount": 600.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 184,
+        "submission_id": 89148294,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1538",
+    "name": "TEDx Club (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "TEDxRutgers is a nonprofit student organization dedicated to empowering individuals through ideas. It holds the only license at Rutgers University to host TEDx events and conferences. Founded in 2011 by students, it aims to foster an environment for spreading ideas, with live speakers and TED Talk videos, serving as a means to inspire deep discussions and connections between individuals with various backgrounds. It also hopes to challenge the Rutgers community to think critically and be motivated to make a positive impact on our world.",
+    "contact_name": "Rudra Patel",
+    "contact_position": "Treasurer",
+    "contact_email": "rsp193@scarletmail.rutgers.edu",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    228
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1514.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Room rentals for in person general meetings"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Advertising costs consist of flyers, tabling, posters, banners, yard signs, and social media advertisements to gain exposure for our club. Social media advertisements are priced based on engagement. Historically, this expense has come out to $250 for two months of Facebook and Instagram advertisements but since we no longer use Facebook the amount has lessened by a small amount."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 534.0,
+          "description": "Not many general meetings held with minimal food (ex. chips, water, pizza). Per meeting cost for food historically was $178 per meeting so this will account for 3 meeting, if we use this average. Here is the food for general meetings history in more detail:3 budgeted all-team meetings.Cost per meeting:Pizza: 8*$16Drinks: $25Napkins/utensils/Plates/Tax: $25Total per meeting: $178$178*3=$534"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 570.0,
+          "description": "At all of our events/tablings, we like to give out little items for people to remember us by: these would include pens (300 at $1.25 each totaling $375) and stickers (300 at $0.65 each totaling $195). All costs and quantities have been historically observed."
+        },
+        {
+          "category": "software_website",
+          "amount": 60.0,
+          "description": "The maintenance of the TEDxRutgers.com website through GoDaddy and DigitalOcean costs $50 per semester historically but recently, costs have increased recently so I've adjusted the requested cost for this change."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 228,
+        "submission_id": 89353706,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "2026 TEDxRutgers SpeechCraft",
+      "total_requested": 1150.0,
+      "details": {
+        "description": "The annual TEDxRutgers SpeechCraft event allows undergraduate Rutgers students to compete for two coveted spots as speakers at our main event in the spring, the TEDxRutgers Conference. Students will submit preliminary video submissions of their TEDx talk ideas, and those chosen to move to the next round will be invited to perform in person in front of an audience. SpeechCraft engages students from all different disciplines while also giving them a chance to learn about fields they never thought they would be interested in. It serves as a platform for students to share ideas that they are passionate about or inspire them with the public.",
+        "dates": "10/16/2026 (estimate)",
+        "attendance": "100",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Previous year's room charge totaled to $225 with the addition of $25 for sound equipment"
+        },
+        {
+          "category": "advertising",
+          "amount": 250.0,
+          "description": "Since SpeechCraft is the competition where our very own Rutgers students compete for a chance at speaking at our iconic annual TEDxRutgers conference, we'd like to spend $250 on getting the word out to as many students as possible. This cost would cover social media advertisements (Instagram) as well as flyer printouts."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "We previously got Moe's catering for 2024 Speechcraft which amounted to $342 but this year we're hoping to get pizza instead. Below is more details on this:Pizza: 25*$16Drinks: $50Napkins/Plates/Utensils/Tax: $50"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "For us to provide our audience and student speakers with the proper atmosphere, we are requesting $150 for stage decorations that fit the yearly theme (TBD). For example, 2019's SpeechCraft theme was Darkroom, and we used various lights, cameras, and polaroid pictures to decorate the space."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 228,
+        "submission_id": 89353706,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

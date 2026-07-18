@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1030",
+    "name": "Rutgers Cell Biology & Neuroscience",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers CBN Society serves as a forum for social and intellectual interactions among students interested in neuroscience and related scientific fields. We aim to spread interest in neuroscience/cell biology through interactive events that share the mind-blowing advances and applications of neuroscience to students, faculty, and the general community. The Cell Biology and Neuroscience Society is a student-run organization with the following core goals: 1. Bridge the gap between research and treatment by fostering collaboration between future neuroscientists and future doctors via discussion panels. 2. Organize journal clubs to discuss the newest neuroscience ideas. 3. Invite guest speakers to provide information about MD and Ph.D. programs and discuss some research/ clinical experiences they have had prior to applying to these programs. 4. Provide scientific and medical outreach for Rutgers undergraduate students by hosting yearly medical school tours to the New Jersey Medical School. 5. Equip Rutgers students with various necessary skills and knowledge regarding their future careers.",
+    "contact_name": "Abhirami Siju",
+    "contact_position": "President",
+    "contact_email": "as4300@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    272
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2305.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1050.0,
+          "description": "$175 per projection rental x 6 projection rentals"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 145.0,
+          "description": "Tri-fold display board: $20 Multiple-color construction papers: $20 Watercolor markers: $25/set Scissors, Glues: $20 Ribbons: $10 Extra decorations (clips, letters, wires, etc): $30 Posters for collaborative events: $20"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Printed Posters: $50"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1060.0,
+          "description": "6 pizza pies x $22 = $132 20 bottled waters x $2 = $40 20 12 oz. canned soda x $2 = $40 Total per meeting = $212 x 5 meetings"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 272,
+        "submission_id": 89569703,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "CBN Society Journal Clubs",
+      "total_requested": 2220.0,
+      "details": {
+        "description": "In CBN Society journal clubs, we discuss the coolest and newest neuroscience research that has recently been published. It is a great opportunity for all CBN students and students from other majors interested in the brain to broaden their knowledge of neuroscience, meet new people in the major, and get tips and informal advice from upperclassmen.",
+        "installments": "6",
+        "dates": "Select Thursday of every month (09/10/2026, 9/24/2026, 10/8/2026, 10/22/2026, 11/19/2026, 12/3/2026)",
+        "attendance": "240 (40 per Journal Club)",
+        "location": "Busch Student Center Room 174, Busch Student Center Room 116BC, Busch Student Center Room 174, Busch Student Center Room 120AB, Busch Student Center Room 174",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 720.0,
+          "description": "During each journal club, we project data from an exciting new publication of neuroscience research on a projector screen so that we can all discuss and debate the recent findings. Therefore we require a projector and speakers for each journal club meetings. From our previous room bookings at Livingston Student Center, the cost of projector and speaker equipment is about $120 per event, times 6 events gives us $720 in total cost."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "Based on our past journal clubs, the estimated cost for food catering from food architects for each event is approximately $200 per event, based on our normal attendance of ~40 people"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 272,
+        "submission_id": 89569703,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "CBN Society Journal Clubs",
+      "total_requested": 2220.0,
+      "details": {
+        "event description": "In CBN Society journal clubs, we discuss the coolest and newest neuroscience research that has recently been published. It is a great opportunity for their knowledge of neuroscience, meet new people in the major, and get tips and informal advice from upperclassmen.",
+        "Number of installments": "6",
+        "location": "Busch Student Center Room 174, Busch Student Center Room 116BC, Busch Student Center Room 174, Busch Student Center Room 120AB, Busch Student Center Room 174",
+        "admission fee": "0",
+        "attendance": "30",
+        "Dates": "Select Thursday of every month (09/10/2026, 9/24/2026, 10/8/2026, 10/22/2026, 11/19/2026, 12/3/2026)"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 720.0,
+          "description": "During each journal club, we project data from an exciting new publication of neuroscience research on a projector screen so that we can all discuss and debate the recent findings. Therefore we require a projector and speakers for each journal club meetings. From our previous room bookings at Livingston Student Center, the cost of projector and speaker equipment is about $120 per event, times 6 events gives us $720 in total cost."
+        },
+        {
+          "category": "Food",
+          "amount": 1500.0,
+          "description": "Based on our past journal clubs, the estimated cost for food catering from food architects for each event is approximately $200 per event based on our normal attendance of ~40 people"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 272,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "NJMS Med School Open House Trip",
+      "total_requested": 1200.0,
+      "details": {
+        "installments": "No",
+        "location": "Rutgers New Jersey Medical School (NJMS) in Newark, NJ",
+        "description": "Each year CBN Society hosts a Med school open house trip to New Jersey Medical School (NJMS) in Newark, NJ. We are the only student organization at Rutgers to host a similar event and we typically have about 50 people in attendance each spring when we host this event. The Cell Biology and Neuroscience Major at Rutgers has a large number of pre-med students so this trip is especially informative to people considering attending medical school and it is often the first time students see the inside scoop on the med school application process, meet with the Dean of Admissions and current students at NJMS. This trip is open to all Rutgers majors and thus is broadly beneficial to students considering applying to medical school.",
+        "attendance": "40",
+        "dates": "02/19/2027"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1200.0,
+          "description": "$200 x 1 hour for a bus 6 hours x $200= $1200"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "lodging",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 272,
+        "submission_id": 89569703,
+        "request_slot": 2
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "trip",
+      "name": "NJMS Med School Open House Trip",
+      "total_requested": 1200.0,
+      "details": {
+        "Description of Trip": "Each year CBN Society hosts a Med school open house trip to New Jersey Medical School (NJMS) in Newark, NJ. We are the only student organization at Rutgers to host a similar event and we typically have about 50 people Neuroscience Major at Rutgers has a large number of pre-med students so this trip is especially informative to people considering attending medical school and it is often the first time students see the inside scoop on the med school application process, meet with the Dean of Admissions and current students at NJMS. This trip is open to all Rutgers majors and thus is broadly beneficial to students considering applying to medical school.",
+        "Location": "Rutgers New Jersey Medical School (NJMS) in Newark, NJ",
+        "Date(s)": "02/19/2027",
+        "Attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "$200 x 1 hour for a bus"
+        },
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 12006.0,
+          "description": "hours x $200 = $1200"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 272,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 5
+    }
+  ]
+}

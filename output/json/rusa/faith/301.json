@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "301",
+    "name": "Jewish Student Union",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is to serve the Rutgers community by offering a wide variety of campus based cultural activities, promotions, and public guides and newsletters dedicated to the cultural, educational, and social needs of the students at Rutgers. This includes but not limited; publishing a guide and monthly newsletter, providing information on Jewish opportunities and activities to the Rutgers community, creating a forum for the exchange of ideas and opinions through encounter groups and speakers, opening lines of communication among faculty, staff, students and the community and informing them of Jewish cultural events and seminars.",
+    "contact_name": "Jared Singer",
+    "contact_position": "Treasurer",
+    "contact_email": "jcs454@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    140
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4175.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 850.0,
+          "description": "Markers, poster board, colorful construction paper, Israel volunteer cards, paper clips, post-its, pens, address labels, copy paper, puff paint, tape, packaging tape, double stick tape"
+        },
+        {
+          "category": "advertising",
+          "amount": 650.0,
+          "description": "Fliers, posters, banners, buttons, stickers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "14 weeks of meetings with kosher falafel, pizza, snacks, and drinks"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 350.0,
+          "description": "Pins, pens, highlighters, cups"
+        },
+        {
+          "category": "software_website",
+          "amount": 250.0,
+          "description": "Constant contact and Hebrew keyboard subscriptions"
+        },
+        {
+          "category": "duplications",
+          "amount": 425.0,
+          "description": "Meetings, programs, fliers, welcome books, sign-in cards"
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "Battery operated memorial candles"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 140,
+        "submission_id": 88921987,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Multi-Cultural Tie-Dye Harmony Festival",
+      "total_requested": 3875.0,
+      "details": {
+        "description": "To invite students to participate in a campus-wide multicultural diversity tie-dye festival with speakers, music, and cultural food",
+        "dates": "October 20, 2026",
+        "attendance": "300",
+        "location": "SAC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 175.0,
+          "description": "PA equipment rental"
+        },
+        {
+          "category": "advertising",
+          "amount": 850.0,
+          "description": "Banner and poster"
+        },
+        {
+          "category": "food",
+          "amount": 1300.0,
+          "description": "Falafel, pita, Israeli salad, french fries, shawarma, pickles, hummus, drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 350.0,
+          "description": "Tie-dye materials, t-shirts, bowls, non-latex gloves"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 900.0,
+          "description": "Lt. Col. Jesse Arnstein, USAF; DJ: Jeff Wilks"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 140,
+        "submission_id": 88921987,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "publication",
+      "name": "Rutgers University Jewish Student Union Community Guide and Directory",
+      "total_requested": 16075.0,
+      "details": {
+        "description": "The purpose of this publication is to serve the community by publishing guides dedicated to the cultural, educational, and social needs of the students at Rutgers, including publishing a guide and newsletter (The Rutgers Jewish Community Student Guide and Newsletter) for Rutgers community, creating a forum for the exchange of ideas and opinions researched and written by Rutgers students, and distributed throughout the campus.",
+        "publication_type": "Magazine",
+        "magazine_journal_number_of_issues": 4,
+        "magazine_journal_copies_per_issue": 2000,
+        "magazine_journal_pages_per_issue": 8,
+        "magazine_journal_cost_per_page": 0.25,
+        "magazine_journal_cost_per_issue": 4000
+      },
+      "line_items": [
+        {
+          "category": "magazine_journal_printing",
+          "amount": 16000.0
+        },
+        {
+          "category": "magazine_journal_delivery",
+          "amount": 75.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 140,
+        "submission_id": 88921987,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

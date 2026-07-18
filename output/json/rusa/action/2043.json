@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2043",
+    "name": "Climate Reality RU",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of Climate Reality RU is to engage its members in the climate movement through leadership and professional development events as well as grassroots advocacy meetings to strengthen their climate leadership skills and connect them in a strong network of international activists to initiate meaningful climate action.",
+    "contact_name": "Katie Marra",
+    "contact_position": "President",
+    "contact_email": "kjm349@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    406
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Halloween Clean Up",
+      "total_requested": 175.0,
+      "details": {
+        "description": "Remove any litter or garbage on College Avenue campus after Halloween.",
+        "dates": "11/01/2026",
+        "attendance": "20",
+        "location": "College Aveune",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Cost for garbage bags, gloves, and trash picks."
+        },
+        {
+          "category": "food",
+          "amount": 75.0,
+          "description": "Drinks like water and other Coke products as well as small chip bags and granola bars."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 406,
+        "submission_id": 89848864,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Sign Painting",
+      "total_requested": 175.0,
+      "details": {
+        "description": "Paint signs for upcoming climate demonstrations.",
+        "dates": "11/22/2026",
+        "attendance": "20",
+        "location": "Passion Puddle",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Paint, paint brushes, cups, plates, napkins, and cardboard."
+        },
+        {
+          "category": "food",
+          "amount": 75.0,
+          "description": "Waters, cookies, granola bars, and chips"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 406,
+        "submission_id": 89848864,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

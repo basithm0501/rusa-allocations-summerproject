@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "407",
+    "name": "OrphanSporks (The)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To perform a unique yet cohesive mixture of popular music in an a cappella singing style both on and o! campus, to provide musical entertainment for university events such as fundraisers, cultural festivals, meetings, assemblies, and orientations, to promote an attitude of friendship and camaraderie through the practice and performance of music as well as through shared musical interests, to set and achieve annual goals for the group, to work in rehearsals towards musical and performance excellence, to showcase repertoire and musical ability of the group in concerts at least once per semester, and also to represent the University at competitions, when deemed appropriate by thegroup.",
+    "contact_name": "Gabrielle Domingo",
+    "contact_position": "Treasurer",
+    "contact_email": "gkd22@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    328
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 480.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 30.0,
+          "description": "$30 - printing money for sheet music"
+        },
+        {
+          "category": "software_website",
+          "amount": 150.0,
+          "description": "Towards Discord Nitro, which aids in the distribution of information and news to general members as well as Flat, a software used to arrange all of our music for the event."
+        },
+        {
+          "category": "duplications",
+          "amount": 150.0,
+          "description": "75 colored programs for Spring Concert"
+        },
+        {
+          "category": "uniforms",
+          "amount": 150.0,
+          "description": "$100 - shirts for 17 members, $50 - iron on decals"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 328,
+        "submission_id": 89703958,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "4GY Halloween Concert",
+      "total_requested": 2475.0,
+      "details": {
+        "description": "4GY is the only concert throughout the whole academic year where all four of Rutgers' a cappella groups perform. It is a tradition of unity as well as a showcase to highlight each group's unique sounds and the talents of new members who have joined in the fall. It is a fun, Halloween-themed even where both performers and the audience get to dress up in costume. This year, the Orphan Sporks have the pleasure of hosting it!",
+        "dates": "TBD(week of or before Halloween)",
+        "attendance": "250",
+        "location": "TBD",
+        "admission_fee": "6 for Rutgers students, 8 for non Rutgers students"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2250.0,
+          "description": "2250 (DJ: David Rabizadeh; we have been working with him for a while, he always provides a quote, the cost has been around this much for a bit now. He provides sound services for our concert, and it also includes equipment rental.)"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "For professional flyers for the concert as well as inviting groups."
+        },
+        {
+          "category": "food",
+          "amount": 125.0,
+          "description": "towards pizza and water for both rutgers and visiting acappella groups"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "towards decoration of concert hall to create a more authentic Halloween experience"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "DJ: David Rabizadeh"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 328,
+        "submission_id": 89703958,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

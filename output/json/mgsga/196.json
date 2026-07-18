@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "196",
+    "name": "American Choral Directors Association (Rutgers)",
+    "governing_council": "Mason Gross Student Government Association",
+    "governing_council_folder": "mgsga",
+    "mission": "The purposes of this organization shall be those as set forth in the NationalConstitution of the American Choral Directors Association, and are stated as● To foster and promote choral singing which will provide artistic and spirited experiences for the participants.● To foster and promote the finest types of choral music to make these experiences possible.● To foster and encourage rehearsal procedures conducive to attaining the highest level possible in musicianship and artistic performance.● To foster and promote the choral music within our community.● To foster and promote the intelligent understanding of choral music as an important medium of artistic expression.● To cooperate with all organizations dedicated to the development of musical culture in America.● To disseminate professional news and information about choral music.",
+    "contact_name": "Ryan Kalin",
+    "contact_position": "Secretary",
+    "contact_email": "rjk244@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    196
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "General Meeting",
+      "total_requested": 125.0,
+      "details": {
+        "description": "Meet with the general membership to disseminate information and keep up engagement.",
+        "dates": "9/24/26",
+        "attendance": "15",
+        "location": "Marryott Music Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 5.0,
+          "description": "Printing flyers to post around campus"
+        },
+        {
+          "category": "food",
+          "amount": 120.0,
+          "description": "Ordering Pizza from Gerlandas"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 196,
+        "submission_id": 89191484,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Professional Development: LGBT Conscious Teaching in the Classroom",
+      "total_requested": 320.0,
+      "details": {
+        "description": "The goal of this program is to offer a rich and interesting professional development that is available outside of the curriculum Rutgers offers. This program will supplement and support our education as future choral music educators.",
+        "dates": "10/15/26",
+        "attendance": "20",
+        "location": "Art History",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 120.0,
+          "description": "Order from Gerlandas"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 200.0,
+          "description": "Nick McBride - TCNJ Guest Lecturer ($200)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 196,
+        "submission_id": 89191484,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Choral Music Reading Night",
+      "total_requested": 220.0,
+      "details": {
+        "description": "The goal of this program",
+        "dates": "11/17/26",
+        "attendance": "25",
+        "past_attendance": "20",
+        "location": "Marryott Music Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 120.0,
+          "description": "Order from Gerlandas"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Purchasing copies of music"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 196,
+        "submission_id": 89191484,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

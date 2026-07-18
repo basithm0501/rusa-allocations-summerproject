@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1298",
+    "name": "Theta Tau",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The purpose of Theta Tau is to develop and maintain a high standard of professional interest among its members, and to unite them in a strong bond of fraternal fellowship.",
+    "contact_name": "Arpan Sheth",
+    "contact_position": "Treasurer",
+    "contact_email": "aas511@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    248
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "Theta Tau Open Rush",
+      "total_requested": 1050.0,
+      "details": {
+        "description": "Recruitment events open to all Rutgers students looking to learn more about the fraternity and its members and potentially join.",
+        "installments": 3,
+        "dates": "09/01/2026, 09/02/2026, 09/03/2026,",
+        "attendance": "400",
+        "location": "Busch Student Center (Cove), Busch Student Center (MPR), Busch Student Center (International Lounge)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "This will include the cost for the speaker and projector setup at The Cove, and the table arrangements in both the Multipurpose Room and the International Lounge."
+        },
+        {
+          "category": "food",
+          "amount": 450.0,
+          "description": "Cost of food for all 3 events. Catered pizza from Gerlanda's Bakery, along with other snacks provided by us."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "This includes decorations such as beach/Hawaiian-themed balloons, name tags, curtains, table skirts, luau leis, and painting supplies for the painting activity during the events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 248,
+        "submission_id": 89489124,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Company Information Sessions in Collaboration with Theta Tau",
+      "total_requested": 520.0,
+      "details": {
+        "event description": "Company information sessions open to all Rutgers student where they get a chance to learn about the company and how their recruitment works, along with networking with company recruiters and industry professionals",
+        "Number of installments": "4",
+        "location": "Richard Weeks Hall Concepts Labs",
+        "admission fee": "0",
+        "attendance": "50",
+        "Dates": "9/14/2026, 09/23/2026, 10/1/2026, 10/9/2026"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 520.0,
+          "description": "Catering Gerlanda's Pizza for attendees"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 248,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "National Convention and Grand Chapter",
+      "total_requested": 3134.0,
+      "details": {
+        "installments": "No",
+        "location": "Milwaukee, Wisconsin",
+        "description": "The official gathering of the Grand Chapter to conduct national business, where elections and legislation take place.",
+        "attendance": "2",
+        "dates": "07/23/2026-07/26/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1200.0,
+          "description": "Entails the flight from Newark International Airport to Milwaukee Mitchell International Airport, along with Uber fares from the airport to the hotel/conference center (SpringHill Suites by Marriott Milwaukee Downtown)."
+        },
+        {
+          "category": "lodging",
+          "amount": 1200.0,
+          "description": "1 room with 2 queen beds for 4 nights (7/23/2026 - 7/27/2026)"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 734.0,
+          "description": "$350 registration free + 17 transaction fee"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 248,
+        "submission_id": 89489124,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

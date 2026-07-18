@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "386",
+    "name": "Rutgers South Asian Performing Artists",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RU SAPA strives to celebrate and elevate South Asian culture through innovative fusion dance, while representing Rutgers University on a national stage. As a nationally ranked team competing in the Desi Dance Network circuit, our goal is to perform at the highest level and earn a place at LEGENDS, where the top teams in the country compete. Through our work, we are committed to artistic excellence, teamwork, and cultural storytelling that connects communities and inspires audiences beyond Rutgers.",
+    "contact_name": "Niharika Maharna",
+    "contact_position": "Senior Advisor",
+    "contact_email": "nm1234@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    38
+  ],
+  "requests": [
+    {
+      "request_type": "competition/conference",
+      "name": "Jhalak Dance Competition",
+      "total_requested": 15950.0,
+      "details": {
+        "installments": "1",
+        "location": "Athens, Georgia and Austin, Texas",
+        "description": "RU SAPA competes in the Desi Dance Network (DDN) circuit, a national series of collegiate South Asian fusion dance competitions that bring together top teams from across the country. These competitions provide a platform for teams to showcase original choreography, storytelling, and cultural expression at a highly competitive level. Our goal in attending these competitions is to represent Rutgers University on a national stage while continuously pushing our artistic and performance standards.Competing is directly aligned with our mission to celebrate and elevate South Asian culture through dance. Each performance allows us to share meaningful cultural narratives with diverse audiences, build community across universities, and grow as performers and leaders. Additionally, these competitions culminate in qualification for LEGENDS, where the top teams in the nation compete. Attending competitions gives us the opportunity to work toward this goal, gain national recognition, and bring visibility and pride to Rutgers through our achievements.",
+        "attendance": "15",
+        "dates": "10/1/2026 - 12/22/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 7500.0,
+          "description": "Austin, Texas Flight Cost - $300x15 dancers = $4500    Athens,Georgia Flight Cost - $200x15 dancers = $3000"
+        },
+        {
+          "category": "food",
+          "amount": 1350.0,
+          "description": "15 dancers, $15 a day for food, 2 competitions, 3 days per competition = $1350"
+        },
+        {
+          "category": "lodging",
+          "amount": 2000.0,
+          "description": "Austin, Texas $100 per night, 2 nights, 5 rooms = $1000  Athens, Georgia $100 per night, 2 nights, 5 rooms = $1000"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 3000.0,
+          "description": "15 dancers, $100 registration fee per dancer per competition, 2 competitions = $3000"
+        },
+        {
+          "category": "other",
+          "amount": 2100.0,
+          "description": "15 performers with costumes - $20 shirt, $20 striped shirt,  $20 sweatpants, $15 masks, $15 prop, $50 jersey = 2100"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 38,
+        "submission_id": 88291299,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1203",
+    "name": "Adventist Christian Fellowship",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Adventist Christian Fellowship (ACF) is a Bible based ministry seeking to provide anenvironment for students to experience Christian fellowship, explore faith, and ultimately, toencounter Jesus Christ. ACF desires to encourage students to mature in their faith, minister tothe needs of the Rutgers community, and be involved in the mission of the Three Angels’Message.",
+    "contact_name": "Gwyneth Gherzan",
+    "contact_position": "President",
+    "contact_email": "gwyneth.gherzan@rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    168
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 330.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 330.0,
+          "description": "$22 * 15 meetings = $330"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 168,
+        "submission_id": 89049230,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "ACF Conference",
+      "total_requested": 991.0,
+      "details": {
+        "description": "Conference with other ACF chapters from neighboring universities (eg Princeton, NYU, Colombia). Guest speaker will be invited to present a seminar.",
+        "dates": "October 23-24",
+        "attendance": "40",
+        "location": "On-campus meeting room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food",
+          "amount": 191.0,
+          "description": "Pizza: $22 * 8 pies = $176Drinks: $5 * 3 bottles = $15"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 800.0,
+          "description": "Daniel Jeon - guest pastor: $800 (includes flight & lodging accommodations)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 168,
+        "submission_id": 89049230,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "ACF Conference",
+      "total_requested": 991.0,
+      "details": {
+        "event description": "Host conference with other ACF chapters",
+        "location": "On-campus meeting room",
+        "admission fee": "0",
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 191.0,
+          "description": "$176 pizza, $15 drinks"
+        },
+        {
+          "category": "Contract: Speaker fee",
+          "amount": 800.0,
+          "description": "Guest speaker fee"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 168,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "ACF Conference",
+      "total_requested": 313.0,
+      "details": {
+        "Description of Trip": "Meeting with other ACF chapters",
+        "Number of installments (1 if it is not a series)": "1",
+        "Location": "NYU",
+        "Date(s)": "2026-12-04 00:00:00",
+        "Attendance": "10"
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 313.0,
+          "description": "31.30*10"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 168,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "ACF Conference",
+      "total_requested": 313.0,
+      "details": {
+        "installments": "1",
+        "location": "New York University - NYC, New York",
+        "description": "ACF vespers meeting with other chapters.",
+        "attendance": 10,
+        "dates": "12/04/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 313.0,
+          "description": "$31.30 * 10 round-trip NJ transit tickets"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 168,
+        "submission_id": 89049230,
+        "request_slot": 2
+      },
+      "sequence": 5
+    }
+  ]
+}

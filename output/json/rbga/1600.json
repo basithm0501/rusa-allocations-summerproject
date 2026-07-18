@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1600",
+    "name": "RU Valuating",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "The purpose of the organization is to prepare students iwith both the necessary technical skills and soft skills required for a future career in Finance or on Wall Street. We encourage learning about various quantitative stock valuation methods and give members the ability to apply them through their research, exposing them to the principles behind and application of equity analysis. It exists to provide a hub of learning for those interested in stock valuation, aiding those who wish to enhance their quantitative skills.",
+    "contact_name": "Purav Mohanty",
+    "contact_position": "President",
+    "contact_email": "ruvaluating@gmail.com"
+  },
+  "source_rows": [
+    327
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2060.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1600.0,
+          "description": "200 per room for 8 meetings in a semester"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "125 for 2 select general meetings"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "150 for involvement fair giveaways"
+        },
+        {
+          "category": "software_website",
+          "amount": 60.0,
+          "description": "Canva Pro subscription for marketing"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 327,
+        "submission_id": 89703453,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

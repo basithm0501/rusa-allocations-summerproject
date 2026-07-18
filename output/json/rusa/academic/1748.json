@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1748",
+    "name": "Public Speaking Organization",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is to refine student public speaking skills by helping them develop critical thinking, writing, researching and speaking skills through effective communication, argumentation, persuasion, debate and leadership. Members will be able to engage in the following competitive intercollegiate speech and debate events.",
+    "contact_name": "Nathan Benson",
+    "contact_position": "Treasurer",
+    "contact_email": "njb166@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    43
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 300.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Materials for competitions and items for weekly presentations. In the past this included official SNAFU black books, posters, and other aids for presentations."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "Promotional giveaways needed for involvement fair, admitted student days, Commchella, BeComm, Rutgers Day, and promotions of RPSO at SNAFU."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 43,
+        "submission_id": 88309434,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Public Speaking Showcase",
+      "total_requested": 200.0,
+      "details": {
+        "description": "At the end of the semester, we will host an event where each competitor presents the pieces that they spoke in competitions at a meeting. This shows non-competing members what competitions are like, shows competitors things they can improve on, and serves as a way we can increase membership for the upcoming semester due to us showing what the club does over the course of a semester.",
+        "dates": "TBD, will be our last meeting of the semester and within the week prior to reading days.",
+        "attendance": "20",
+        "past_attendance": "competition team members, general members, prospective members, friends of presenters",
+        "location": "TBD, likely Murray Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Food will be catered for all attendees which is likely to be pizza or sandwiches."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 43,
+        "submission_id": 88309434,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Online Forensics Tournaments",
+      "total_requested": 500.0,
+      "details": {
+        "description": "These forensics competitions offer our members with a more formal and advanced option to enhance their public speaking skills in addition to our general meeting activities. Through preparation for and participation in various speech events, competitors will gain valuable experience and learn effective communication, argumentation, persuasion, debate, and leadership skills. These tournaments will take place either in a live online meeting format, on a platform such as Zoom, or in an asynchronous format, which will consist of recorded video submissions from competitors. Specific online tournaments include (but are not limited to): OATS, MAFL, NEAT, Lucky, ASC, District QualifiersWe plan to attend two online tournaments during the Fall 2026 semester, but due to limited information, it isn't clear which ones we will end up competing in.",
+        "installments": "2",
+        "dates": "Dates have not yet been released for Fall 2026",
+        "attendance": "5",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "Base tournament fees + registration fees per competitor"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 43,
+        "submission_id": 88309434,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "In-person Forensics Tournament",
+      "total_requested": 960.0,
+      "details": {
+        "installments": "1",
+        "location": "Universities in the North Atlantic Region, in our conference",
+        "description": "These forensics competitions offer our members with a more formal and advanced option to enhance their public speaking skills in addition to our general meeting activities. Through preparation for and participation in various speech events, competitors will gain valuable experience and learn effective communication, argumentation, persuasion, debate, and leadership skills. Opposed to our online forensics tournaments, this in-person tournament will involve travel to a host university to compete against competitors from other collegiate forensics teams in front of a live audience of judges and spectators. This experience will also allow members of our competition team to bond more closely with each other which will strengthen the team as well as create a more supportive organizational culture.Specific in-person tournaments include (but are not limited to): SNAFU, Pennsylvania Forensics AssociationWe plan to attend one in-person tournament during the Fall 2026 semester, but due to limited information, it isn't clear which one we will end up competing in.",
+        "attendance": 5,
+        "dates": "Dates have not yet been released for Fall 2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 30.0,
+          "description": "Gas costs for round-trip travel to and from competition location by personal vehicle."
+        },
+        {
+          "category": "parking",
+          "amount": 30.0,
+          "description": "Parking costs at the competition venue."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "We estimate $30 per day per student and competitions can be 1-2 nights."
+        },
+        {
+          "category": "lodging",
+          "amount": 400.0,
+          "description": "Depending on the length and distance of the competition, an overnight stay at a hotel may be necessary. Multiple rooms may be needed depending on the gender of competitors."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 350.0,
+          "description": "300 dollars to register for the forensics league. 10 dollars per person per category."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 43,
+        "submission_id": 88309434,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

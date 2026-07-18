@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "468",
+    "name": "United Black Council",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this umbrella organization is to represent minorities with afocus on African, African-American and Afro-Caribbean studentorganizations of the Rutgers-New Brunswick campus. And to strengthenand unite the student organizations that represent the aforementionedcommunities. The United Black Council will serve as a liaison betweenthe greater Rutgers community and administration, which will allow theUBC to serve as a strong representative of said communities.",
+    "contact_name": "Motunrayo Akinrefon",
+    "contact_position": "Treasurer",
+    "contact_email": "ubcrutgers@gmail.com",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    441
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1450.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 750.0,
+          "description": "Student Center fees, speakers, computer, room fees, clean-up fees"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Construction paper, pencils"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Printing flyers, Instagram ads"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 150.0,
+          "description": "Catering for guests (ex. Qdoba $450 for 50 guests)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "Merchandise (t-shirts, tote bags, pens)"
+        },
+        {
+          "category": "software_website",
+          "amount": 50.0,
+          "description": "Canva Pro software"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 441,
+        "submission_id": 89860565,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Community Conversation",
+      "total_requested": 1450.0,
+      "details": {
+        "description": "An opportunity for students to discuss their grievances with administration and structure their statements as a prelude to the Town Hall.",
+        "dates": "09/08/2026",
+        "attendance": "50",
+        "location": "Paul Robeson Cultural Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 750.0
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0
+        },
+        {
+          "category": "food",
+          "amount": 50.0
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 450.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 441,
+        "submission_id": 89860565,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

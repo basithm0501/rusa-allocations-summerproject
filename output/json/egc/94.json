@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "94",
+    "name": "American Society of Mechanical Engineers (Rutgers)",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The Rutgers University Chapter of the American Society of Mechanical Engineers is committed to promoting an encouraging atmosphere for its mechanical engineering students to achieve success in academics, professionalism, and community contribution. Working together, undertaking projects, making contacts with the industrial sector, and interacting with professors helps ASME students excel in their future careers as well as leaders.",
+    "contact_name": "Eitan Weinberg",
+    "contact_position": "Treasurer 2025-2026",
+    "contact_email": "elw94@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    245
+  ],
+  "requests": [
+    {
+      "request_type": "capital",
+      "name": "ASME E-HPVC Competition",
+      "total_requested": 5050.0,
+      "details": {
+        "project description": "ASME's e-Human Powered Vehicle Challenge (e-HPVC), is an engineering design and innovation competition that gives students the opportunity to network and apply engineering principles through the design, fabrication, and racing of human powered vehicles. - More info provided below",
+        "active member count": "25",
+        "stage (new build, iteration, maintenance, etc.)": "New Build / Iteration",
+        "expected outcome (competition, prototype, research, etc)": "To take our completed build and compete in the ASME national run E-HPVC competition.",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 2500.0,
+          "description": "Raw materials to be turned into the actual vehicle"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 1000.0,
+          "description": "Machining tools, drills, drivers, cutting tools, Proper storage for tools and PPE to be used while operating tools, 3d Printer filament"
+        },
+        {
+          "category": "safety & compliance",
+          "amount": 800.0,
+          "description": "Seatbelts, reflectors, restraints,horn,lights,fuse,battery disconnect"
+        },
+        {
+          "category": "maintenance & repairs",
+          "amount": 500.0,
+          "description": "Ongoing repairs of our vehicle such as lubrication, braking, insufficient hardware, replacement parts due to wear and testing"
+        },
+        {
+          "category": "external services",
+          "amount": 250.0,
+          "description": "Outside machining such as clear shell to put over our \"bike\" to see threough and act as a windshielf"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 245,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "ASME Fall 2026 Kickoff",
+      "total_requested": 450.0,
+      "details": {
+        "description": "Our fall kickoff event will be an event to welcome all of our new club members to ASME, whether or not they are freshmen or upperclassmen.  We will present what our club does, the board structure and how new students can get involved.  We will show off our previous work and what we have done and talk about our upcoming events for the semester.",
+        "dates": "9/10/2026",
+        "attendance": "65",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Rent a room in the BSC with a projector, sound"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Ordering pizza and drinks, plates and cups to give out to prospective club members"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 245,
+        "submission_id": 89485155,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Guest Speaker Event",
+      "total_requested": 200.0,
+      "details": {
+        "description": "ASME will hold our annual Guest speaker event, where we bring in a professional from the MechE industry, in order to help our members connect with our industry.  The point of this meeting is to hear the first-hand experience and to hear tips for how to break in, resumes, interview tips, and more.",
+        "dates": "10/1/2026",
+        "attendance": "35",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Rent a Room in the BSC, rent a projector and screen and sound equipment"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Pizza"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "N/a"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 245,
+        "submission_id": 89485155,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "CAD Comp",
+      "total_requested": 100.0,
+      "details": {
+        "description": "ASME will be hosting our Annual CAD competition where we will challenge our club members to test their engineering and CAD skills.  They will need to adhere to a strict prompt and follow a grading rubric in order to try and compete to be the winner of the competition!",
+        "dates": "10/29/2026",
+        "attendance": "35",
+        "past_attendance": "35",
+        "location": "Old Engineering Building Room DSV Lab 125",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Gift cards for winners.  First place gets $50, 2nd and 3rd place will get $25"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 245,
+        "submission_id": 89485155,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Makerspace night!",
+      "total_requested": 60.0,
+      "details": {
+        "event description": "This is our annual event where we bring our club members to the makerspace to learn about a tool, how it works, how it can be used and every member goes home with a keepsake from the tool they learned.  In the past this event has been a collaboration either with the makerspace but hopefully with RUMakers in the future.  In the past we have taught our members how to use the laser cutter.",
+        "location": "Rutgers Makerspace",
+        "admission fee": "0",
+        "attendance": "35"
+      },
+      "line_items": [
+        {
+          "category": "Supplies/Duplications",
+          "amount": 60.0,
+          "description": "Plywood and plexiglass to cut out to make items for club members."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 245,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Movie night Destressor",
+      "total_requested": 645.0,
+      "details": {
+        "event description": "This event will take place around finals or midterms and will be a chance for members of ASME to destress and take a break from studying.  We will provide food and drinks and a good time while watching a movie.",
+        "location": "Busch Student center",
+        "admission fee": "0",
+        "attendance": "2026-04-05 00:00:00"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 100.0,
+          "description": "Screen, Projector, Sound equipment"
+        },
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "Pizza, drinks,snacks"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 245,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "series event",
+      "name": "Bi-Weekly E-HPVC Team Meeting",
+      "total_requested": 150.0,
+      "details": {
+        "event description": "Every other week the members of our E-HPVC team will meet in our room C-111 to work on our vehicle for the competition in the spring.  These meetings will consist of each subteam getting up to speed with one another, planning, designing, building and ensuring we will be ready to compete.",
+        "Number of installments": "7",
+        "location": "Old Engineering building room c-111",
+        "admission fee": "0",
+        "attendance": "20",
+        "Dates": "9/17,10/15,10/29,11/12/,11/19,12/10"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 100.0,
+          "description": "Light refreshments and drinks to fuel the build work!"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "This will account for parts we will need to buy on the fly when we encounter problems in the build and cannot wait.  These will be for emergency fixes and are unforseen costs in our build."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 245,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 7
+    }
+  ]
+}

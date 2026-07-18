@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "762",
+    "name": "Meteorology Club",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The mission of the Rutgers University Meteorology Club is to incorporate students into a group that serves as a chapter of the American Meteorological Society and National Weather Association, and is meant to apply the knowledge learned within the club and major to serve the School of Environmental and Biological Sciences and Cook Community.",
+    "contact_name": "Gabriella Dias",
+    "contact_position": "President",
+    "contact_email": "gnd29@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    250
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "Monthly General Meeting",
+      "total_requested": 800.0,
+      "details": {
+        "description": "The Meteorology Club meets once a month with various different opportunities available to club members during the course of the semester through monthly meetings. Meetings are meant to be a social and networking event for club members every month.",
+        "installments": 4,
+        "dates": "9/20/26, 10/1/26, 11/1/26, 12/1/26",
+        "attendance": "20",
+        "past_attendance": "Yes, typically ranging from 12-20",
+        "location": "Environmental and Natural Sciences Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Pizza and soda for each club meeting"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 250,
+        "submission_id": 89491178,
+        "request_slot": 3
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Mount Washington Observatory Tour",
+      "total_requested": 4170.0,
+      "details": {
+        "installments": "No",
+        "location": "Mount Washington, New Hampshire",
+        "description": "The Meteorology Club tours the weather observatory at the summit of Mount Washington every year. The Mount Washington Observatory offers meteorology tours and education. The trip is intended to broaden the network of club members and learn more about meteorology and weather observing through the observatory.",
+        "attendance": "8",
+        "dates": "10/8/26 - 10/10/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1150.0,
+          "description": "Gas money calculated at the federal reimbursement rate of $0.67 for 2 cars: $0.67 x 2 cars x 2 ways x 429 miles = $1149.72"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 300.0,
+          "description": "Fees for observatory tour"
+        },
+        {
+          "category": "food",
+          "amount": 720.0
+        },
+        {
+          "category": "lodging",
+          "amount": 2000.0,
+          "description": "Lodging estimate for 8 people separated into 2 rooms"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 250,
+        "submission_id": 89491178,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "American Meteorological Society Conference",
+      "total_requested": 8750.0,
+      "details": {
+        "installments": "No",
+        "location": "Denver, CO",
+        "description": "The American Meteorological Society (AMS) Conference is held every year, and it is the largest meteorology conference held. Research is presented and work opportunities are available during the conference. The Meteorology Club has went to the AMS Conference for the past several years as it benefits club members in networking, job seeking, and research.",
+        "attendance": "15",
+        "dates": "January 7 - January 14, 2027"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 0.0,
+          "description": "The Meteorology Department helps fund some of the conference, which they funded airline expenses for the 2026 Conference."
+        },
+        {
+          "category": "food",
+          "amount": 3150.0,
+          "description": "$30/day x 15 people x 7 days = $3150"
+        },
+        {
+          "category": "lodging",
+          "amount": 5600.0,
+          "description": "Approximate hotel room costs for last year's conference, where 3 rooms were booked."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 0.0,
+          "description": "The Meteorology Department helps fund some of the conference, which they funded registration expenses for the 2026 Conference."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 250,
+        "submission_id": 89491178,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

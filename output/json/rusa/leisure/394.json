@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "394",
+    "name": "Women’s Club Rugby",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The primary purpose of this Sport Club is to promote the sport amongst the student body in a recreational atmosphere while representing the club in national and regional competitions.",
+    "contact_name": "Rachel Costello",
+    "contact_position": "Treasurer (25-26), president (26-27)",
+    "contact_email": "rutgerswomensrugby@gmail.com",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    13
+  ],
+  "requests": [
+    {
+      "request_type": "competition/conference",
+      "name": "Beast Of The East Rugby Tournament",
+      "total_requested": 1800.0,
+      "details": {
+        "installments": "No",
+        "location": "Providence, Rhode Island",
+        "description": "Tournament description: “The biggest collegiate 7s and 15s tournament in the region, and the premier showcase of rugby talent outside of mainstream college pathways.”This is relevant to the mission of our group as this tournament allows our team members to be able to play rugby against women across the east coast. This provides our girls with an opportunity to meet other players outside of the tri-state, develop as players, and get experience and playing time. Our attendance to Beast of the East allows us to be able to represent Rutgers in a regional championship.",
+        "attendance": "6 (whole team attends)",
+        "dates": "04/17/2027-04/18/2027"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 100.0,
+          "description": "Gas and tolls for 4 hour drive (8hr total)"
+        },
+        {
+          "category": "lodging",
+          "amount": 1200.0,
+          "description": "Overnight stay at motel for all members required"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 500.0,
+          "description": "Cost of registration for competition"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 13,
+        "submission_id": 88269851,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

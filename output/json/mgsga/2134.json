@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2134",
+    "name": "Rainbow Symphony",
+    "governing_council": "Mason Gross Student Government Association",
+    "governing_council_folder": "mgsga",
+    "mission": "The purpose of this organization shall be to create an ensemble for musicians, regardless of sexuality or gender identity, that shall act as a safe community in which performers celebrate and explore their multifaceted identities, as well as highlight art created by the LGBTQ+ community.",
+    "contact_name": "Simon Kowerski",
+    "contact_position": "President",
+    "contact_email": "sk2790@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    274
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 280.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 45.0,
+          "description": "Office supplies to create promotional materials for recruitment events. Includes printing photos."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Facebook/instagram advertisements"
+        },
+        {
+          "category": "other",
+          "amount": 85.0,
+          "description": "Food for members volunteering at Involvement Fair."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 274,
+        "submission_id": 89572480,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Concert",
+      "total_requested": 1480.0,
+      "details": {
+        "description": "Concerts are events in which members will perform music learned and rehearsed over the course of the semester. Concerts will be open to a public audience. There will be at least one concert per semester.",
+        "dates": "11/22/2026",
+        "attendance": "80",
+        "location": "Nicholas Music Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "Costs associated with use of Nicholas Music Center including recording and livestreaming of our concert."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Instagram advetizing for the month leading up to our concert and flyers to be printed and displayed around campus."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 130.0,
+          "description": "100 copies of concert programs - $80Decorations for stage - $50"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 274,
+        "submission_id": 89572480,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Professional Development for Queer Musicians",
+      "total_requested": 500.0,
+      "details": {
+        "description": "Our professional development session will get speakers from around Mason Gross and the Office of Career Services to discuss careers in music and specfically how that can pertain to members of the LGBTQ community.",
+        "dates": "11/7/2026",
+        "attendance": "30",
+        "location": "Rehearsal Hall 104",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Instagram advetizing for the month leading up to our event and flyers to be printed and displayed around campus."
+        },
+        {
+          "category": "food",
+          "amount": 350.0,
+          "description": "Providing food and drinks for all members in attendance. Estimate based on the cost of pizza, snacks, and drinks from similarly sized events this organization has hosted in years past."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 274,
+        "submission_id": 89572480,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Rehearsals",
+      "total_requested": 1150.0,
+      "details": {
+        "description": "Rehearsals are events in which the members will work with chosen leaders from the organization, and the organization's faculty advisors, to learn a selected set of music to be performed at the end of semester concert.",
+        "installments": "7",
+        "dates": "09/06/2026, 09/20/2026, 10/04/2026, 10/18/2026, 11/01/2026, 11/08/2026 11/15/2026",
+        "attendance": "91",
+        "location": "Rehearsal Hall 104 (same for all events)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Our rehearsals are held during common meal times (late afternoon on Sundays) and we accomodate our members who have dietary restrictions requiring them to eat at specific times so they can still attend our rehearsals. Amount requested is for the entire series, not per event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 850.0,
+          "description": "Purchasing sheet music and scores to be rehearsed. Amount requested is for the entire series, not per event. Music is purchased one time at the start of the semester."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 274,
+        "submission_id": 89572480,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

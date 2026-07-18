@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "62",
+    "name": "Chinese Student Organization",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of CSO is to raise awareness and build identity by providing students with the opportunity to learn and socialize through common grounds with others who share the same Chinese / Asian American culture. CSO also aims to contribute to the larger Rutgers University community through events and performances that display various aspects of Chinese culture and the Chinese-American experience. The organization serves as a bridge for sharing experiences and fostering an environment for mutual benefit and exposure to diversity. Additionally, the organization seeks to unify and provide educational, political, and social opportunities for dialogue and identity-building with the diverse Chinese groups and other Asian minority groups. CSO also regularly organizes and takes part in various volunteer and service opportunities on and off campus.",
+    "contact_name": "Justin Szeto",
+    "contact_position": "Treasurer",
+    "contact_email": "jjs496@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    368
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4540.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2400.0,
+          "description": "We plan to have 8 GIMs next year, with each GIM costing us 300 in MPR equipment"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "Each GIM costs us around $50 worth of office supplies for various materials used to create decorations or for our general members."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1600.0,
+          "description": "We generally buy snacks to give out during our gims to general members, averaging to around 200 per gim"
+        },
+        {
+          "category": "software_website",
+          "amount": 140.0,
+          "description": "We have a yearly canva subscription costing $100 and we also buy space for google drive"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 368,
+        "submission_id": 89748070,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "CSO CAREs",
+      "total_requested": 20000.0,
+      "details": {
+        "description": "As one of the largest Asian-American organizations on campus, CSO proudly represents a diverse membership of over 500 students. We regularly host events celebrating the vibrant APIDA (Asian Pacific Islander Desi American) cultural landscape, including our signature Children's Annual Remembrance Event Showcase (C.A.R.E.S.), which consistently attracts around 400 attendees. C.A.R.E.S. is a special event featuring a headliner performance, student group showcases, exciting prize raffles, and delicious food catered by local businesses. Taking place early in the semester, C.A.R.E.S. serves as many students' first introduction to the APIDA community at Rutgers. CSO takes great pride in uplifting the Asian community on campus. With APIDA students representing the largest minority population at Rutgers, we believe CSO has an incredible platform and opportunity to reach this community. We would be honored tohave your support in making this event a success and creating a remarkable first impression for students engaging with APIDA culture and community.",
+        "dates": "Around November (TBA)",
+        "attendance": "450",
+        "location": "Livingston Student Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 4000.0,
+          "description": "This was a quote from K SOUND LLC detailing an audio-visual package totaling $5000 from last year's show. The breakdown includes $1,660 for audio equipment (mixing console, wireless microphones, speakers), $710 for lighting equipment, $1,500 for technical crew (two specialists working 12-hour shifts), and $300 for transportation."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We plan to spend 100 for boosting the Instagram post"
+        },
+        {
+          "category": "food",
+          "amount": 4000.0,
+          "description": "For our upcoming event, we're requesting a $4,000 food budget based on our previous experience. Our quote from last year shows we secured catering from Noodle Gourmet at $1,659.08 for Chinese cuisine, including General Tso's Bean Curd ($160), Chicken with Broccoli ($170), Beef Chow Fun ($141.50), and various fried rice and noodle dishes. However, the amount of food we had received was not enough, and we had received the food at a discounted price. we cannot count on receiving the same discount and want to buy more food, so we plan to allocate $2500 to food. Additionally, we plan to have boba this year as well, which could cost us around $1500."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "For our upcoming Halloween-themed event, we're requesting a decoration budget of $2,000 to create an immersive and engaging experience for all attendees. This budget will primarily be allocated toward providing themed costumes for our 20 E-board members at approximately $50 per costume, totaling $1,000. These costumes are for our E-board members will be stationed throughout the event, managing activities and representing our organization. The remaining $1,000 will be invested in comprehensive decorations including themed table settings ($180 for tablecloths, centerpieces, and tableware), wall and ceiling decorations such as spider webs, hanging skeletons, and artificial cobwebs ($250), specialized lighting including colored string lights, LED projectors, and blacklights ($320), photo booth props and a custom backdrop ($180), and entrance decorations featuring life-sized mannequins, tombstones, and atmospheric elements ($70). We've also budgeted for additional items such as props and interactive decorations($200) to create memorable moments throughout the venue."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 10000.0,
+          "description": "We are requesting $10,000 for our headliner, as last year we spent over $ 8,000 on him, including his contract, tech rider, and hotel fee. Our headliner is one of the biggest draws of our event and always attracts the most attendees. We want to make sure our headliner next year is as strong as it was this year."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 368,
+        "submission_id": 89748070,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Winter Wonderland",
+      "total_requested": 8300.0,
+      "details": {
+        "description": "The Chinese Student Organization (CSO) at Rutgers University invites all students to Winter Wonderland, our signature winter celebration that offers much needed relaxation during the end-of-semester stress. This collaborative creates an immersive winter landscape where Chinese cultural traditions blend with contemporary holiday themes through interactive craft stations, traditional games, performances, and culturally-inspired refreshments. Winter Wonderland creates opportunities for Chinese American students to connect with their heritage while introducing others to authentic aspects of Chinese culture, fostering cross-cultural dialogue that builds understanding and appreciation. By partnering with other APIDA organizations, we strengthen community bonds across diverse Asian identities, creating an inclusive environment where students can simultaneously learn about cultural traditions, forge meaningful connections, and find a supportive community.",
+        "dates": "TBD (Aways in Early December)",
+        "attendance": "350",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3500.0,
+          "description": "For room rental and equipment, we're requesting $3,500 to transform our venue into an authentic winter landscape. This includes comprehensive pipe and drape installations to section the space effectively, with lighting systems that will create the perfect winter ambiance to highlight performances and activities. These technical elements are essential for creating the festive atmosphere that makes Winter Wonderland a standout event on campus."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We spend $100 on boosting our instagram post"
+        },
+        {
+          "category": "food",
+          "amount": 3500.0,
+          "description": "For food and beverages, we're requesting $3500 to provide all attendees with high-quality refreshments that enhance the cultural experience. This budget allows us to offer a variety of winter-themed treats, hot drinks, cultural snacks, and boba that represent both seasonal and Asian culinary traditions. Each attendee will receive approximately $10 worth of refreshments, ensuring everyone can fully participate in this important aspect of cultural sharing. The food elements create natural social interaction opportunities and expose attendees to traditional flavors, directly supporting our mission of cultural exchange."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1200.0,
+          "description": "Our supplies, decorations, and duplications budget of $1,200 will cover extensive winter-themed decorations including hanging snowflakes, lanterns, light curtains, and table centerpieces that transform the venue. It also includes materials for interactive cultural craft activities where students can create traditional winter ornaments and keepsakes. Additionally, this covers printed materials that educate attendees about cultural traditions and provide information about participating organizations, enhancing the educational component of our event."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 368,
+        "submission_id": 89748070,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Welcome Back",
+      "total_requested": 6200.0,
+      "details": {
+        "description": "CSO Welcome Back is our essential first event that connects new and returning students through engaging activities designed to form meaningful relationships, including our signature big/little mentor pairings. This vibrant gathering creates an inclusive space where students explore Chinese and Asian American culture while building a supportive community that will sustain them throughout their academic journey, directly fulfilling CSO's mission to foster cultural identity, promote understanding, and create bridges between diverse student populations.",
+        "dates": "Early Fall (September)",
+        "attendance": "300",
+        "past_attendance": "300",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "We're allocating $600 for the basic MPR package including standard stage setup and professional microphone system, ensuring clear communication during introductions and mentor matching activities. The remaining $600 will be dedicated to essential crowd management infrastructure including portable room dividers, stanchions, and directional signage that help with crowd control, a major issue that we noticed from last year."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We use $100 to boost the instagram boost"
+        },
+        {
+          "category": "food",
+          "amount": 3500.0,
+          "description": "Our budget allocates $10 per expected attendee to provide: Regional Chinese snack sampler platters featuring small portions of dishes representing different provinces, each with educational cards explaining their cultural significance; Traditional and modern Chinese beverages including milk tea, herbal tea options, and other popular drinks that showcase beverage culture; and basic serving supplies. This food offering would cost us around $10 per attendee ($5 for snacks and $5 for drinks) totaling $3500."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1400.0,
+          "description": "Our allocation includes: crinted and custom-designed mentor/mentee matching materials ($400) like profile cards, compatibility questionnaires, and relationship-building activities; comprehensive welcome packets ($350) containing information about CSO's mission, calendar of events, cultural information, and getting involved; Interactive cultural activity supplies ($300) for stations where students can engage with elements of Chinese culture like basic character writing, paper cutting, and traditional games; and cultural decorations ($350) totalling 1400"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 368,
+        "submission_id": 89748070,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

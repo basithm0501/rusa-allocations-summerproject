@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "58",
+    "name": "Cantonese Club (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Cantonese Club (RCC) is a social and cultural organization focused on sharing the Cantonese culture with the entire Rutgers community. Although RCC concentrates on Cantonese culture, its e-board and members alike are composed of students from all backgrounds. There are no barriers to anyone who is interested in exploring, promoting, and celebrating the rich Cantonese culture. RCC is committed to creating an environment where its members can interact, have fun, and help each other to become one big family.The club shall prioritize fostering social cohesion and celebrating cultural diversity, abstaining from engaging in or promoting any political agendas or discussions. Our focus shall remain solely on building a welcoming and inclusive environment centered around social and cultural values.",
+    "contact_name": "Caitlyn Sie",
+    "contact_position": "Secretary",
+    "contact_email": "cs1816@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    169
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 926.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 696.0,
+          "description": "Meeting room package for the projector and sound. Expected to be used regularly biweekly for our GIMs (approx 6)."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 80.0,
+          "description": "whiteboard markers and eraserstape construction paperposter boardpensglue"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 150.0,
+          "description": "To regularly provide/share cultural asian snacks at biweekly GIMschips/crackerssweets/candyprepackaged drinks"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 169,
+        "submission_id": 89049458,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Winter Solstice",
+      "total_requested": 6400.0,
+      "details": {
+        "description": "Founded in 2006, Winter Solstice is an RCC tradition that brings Rutgers students to celebrate Cantonese culture. Dinner will be served to guests while the RCC e-board introduces the event and hosts challenges for them to participate on stage. The event will feature performances from Rutgers dance ensemblesand a raffle",
+        "dates": "12/4/26",
+        "attendance": "150",
+        "location": "Busch MPR",
+        "admission_fee": "6"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Cost for MPR rental + presentation package"
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "Specialty catering for cultural food:vegetable egg rollegg rolllarge roast porkroast duck wholesoy sauce chickenpepper steakchicken w/ broccolitomato eggshanghai lo meinstir fried bok choyvegetable lo meinvegetable fried ricewhite rice"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "room decor (streamers, lanterns, lights, baloons, garland, etc)tableclothsupplies for table decorations (wrappers, beads, etc.)supplies for photobooth"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3000.0,
+          "description": "Johnny Huynh-Live Music: 2000KsoundLLC-Other: Sound/Audio Company: 1000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 169,
+        "submission_id": 89049458,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Lantern Decorating",
+      "total_requested": 560.0,
+      "details": {
+        "description": "Event designed for low stress. Attendees will be introduced to the cultural significance, learn about it, and walk away with a fun souvenir.",
+        "dates": "10/27",
+        "attendance": "60",
+        "location": "LSC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Projector charge and table set up fee"
+        },
+        {
+          "category": "food",
+          "amount": 60.0,
+          "description": "cultural snacks, crackers, drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "lantern kitsfairy lights/small ledsstickerstassels"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 169,
+        "submission_id": 89049458,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

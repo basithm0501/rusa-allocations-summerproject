@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "6",
+    "name": "Latin American Womxn's Organization (LAWO)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "“Create a coalition and support system for the advancement and empowerment of Latin American womxn; to enhance the richness and diversity of Latin American women; and establish networks with ally organizations.”",
+    "contact_name": "DANIELLA MENDEZ",
+    "contact_position": "President",
+    "contact_email": "dam483@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    296
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1340.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 275.0,
+          "description": "Funding will support reservable campus spaces for select large-scale cultural programs (e.g., Hispanic Heritage Month events). While we prioritize free spaces, certain events require larger, better-equipped venues to accommodate growing attendance and ensure accessibility. As our membership continues to expand, previously used spaces such as CLAC are no longer sufficient for our General Board Meetings. We're requesting increased funding to secure venues that will allow us to host inclusive, high-quality programming."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Funding will cover general supplies such as markers, name tags, decorations, and materials for interactive activities. These resources support engaging, hands-on programming during meetings."
+        },
+        {
+          "category": "advertising",
+          "amount": 25.0,
+          "description": "Funding will be used minimally for flyers and outreach materials to promote meetings and events. Our organization primarily uses existing campus printing resources and social media to reduce costs."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 675.0,
+          "description": "unding will provide food for weekly general body meetings, which serves as a key driver of attendance and community-building. Providing culturally relevant food helps create an inclusive, welcoming space that encourages consistent student engagement."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "Funding will support small promotional items (e.g., stickers, buttons, tote bags, and other merch) that are distributed freely to attendees. These items increase visibility, strengthen organizational identity, and support member retention."
+        },
+        {
+          "category": "software_website",
+          "amount": 15.0,
+          "description": "Funding will cover short-term access to design software (e.g., Canva Pro subcription) used to create professional promotional and educational materials for events and outreach."
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "Funding will support printing of educational materials, handouts, and discussion resources distributed during meetings. These materials enhance our programming by reinforcing learning, advocacy, and informed dialogue rooted in our mission."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "Not applicable"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "Not applicable"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "Not applicable, CLAC provides storage."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 296,
+        "submission_id": 89610550,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Reinas Runway: Breast Cancer Awareness Fashion Showcase",
+      "total_requested": 3800.0,
+      "details": {
+        "description": "Reinas Runway is a large-scale awareness showcase focused on breast cancer disparities in Latine communities. The program will begin with a brief educational segment highlighting risk factors, barriers to screening, and the importance of early detection, particularly for underserved populations. This will be followed by a runway-style showcase featuring students, survivors, and allies, with each segment incorporating key facts, stories, and themes of resilience and empowerment. Interactive components, including resource distribution and opportunities for advocacy, will reinforce learning and encourage continued engagement. This program aims to educate, empower, and foster community while uplifting womxn impacted by breast cancer.",
+        "dates": "Tuesday, October 13, 2026",
+        "attendance": "120-180",
+        "location": "Trayes Hall",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Funding will support a large indoor venue that allows for a runway walkway, audience seating, and designated areas for check-in and resource tables. Basic equipment such as microphones and speakers will be used for narration during the showcase and for the opening educational presentation."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Funding will support event promotion through flyers and outreach materials. Additional efforts will include digital promotion and collaboration with campus partners to maximize attendance and engagement."
+        },
+        {
+          "category": "food",
+          "amount": 900.0,
+          "description": "Funding will provide light refreshments (e.g., finger foods, snacks, and drinks) for attendees. Food will be available throughout the event to encourage attendance, support a longer program format, and create a welcoming environment for guests."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 850.0,
+          "description": "Funding will support materials needed to transform the space into a runway-style showcase, including decorations, table setups, and signage. This category will also cover printed educational handouts distributed at resource tables, as well as supplies for event elements such as the photobooth and awareness displays."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "Funding will support contracted individuals who are essential to the structure and execution of the program. This includes a DJ to manage music and audio transitions throughout the runway showcase, ensuring smooth pacing between segments and maintaining audience engagement. Funding will also support a host or facilitator who will guide the program, introduce each segment, and present key breast cancer awareness information in between walks, reinforcing the educational component of the event.Additionally, funds will be used to support live performers (e.g., spoken word artists, cultural performers, or guest contributors) whose pieces will align with themes of survivorship, awareness, and resilience in Latine communities. These contracted roles are critical to creating a cohesive, production-style program that integrates education, storytelling, and engagement, rather than functioning as a purely social event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 296,
+        "submission_id": 89610550,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

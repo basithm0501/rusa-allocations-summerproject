@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "295",
+    "name": "Association of Philippine Students",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To unite students within the Rutgers community by establishing solidarity on the basis of a common heritage or an interest in Filipino heritage and to build and support a community through subgroups, programs, and informational dialogue for our diverse members.",
+    "contact_name": "Nicholas Ong",
+    "contact_position": "Treasurer",
+    "contact_email": "ndo15@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    288
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 450.0,
+          "description": "For occasional use of MPRS for RAPS general body meetings"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Basic supplies such as name tags and markers, masking tape, etc., for RAPS general body, e-board planning, and organization management"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Light refreshments and snacks provided at general body meetings to encourage attendance and community engagement. All food will be purchased from Rutgers-approved vendors and/or Rutgers-approved"
+        },
+        {
+          "category": "software_website",
+          "amount": 350.0,
+          "description": "Annual domain and hosting fee for rapsawesome.org, used to share RAPS events, announcements, pictures, and cultural resources with the Rutgers community."
+        },
+        {
+          "category": "uniforms",
+          "amount": 200.0,
+          "description": "Traditional Filipino performance attire for RAPS Cultural Dance Troupe members for cultural showcase."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 288,
+        "submission_id": 89603084,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Halo-Haloween",
+      "total_requested": 9000.0,
+      "details": {
+        "description": "Halo-Haloween is one of the Rutgers Association of Philippine Students' (RAPS) largest annual events during the fall semester, bringing together a diverse audience for a large-scale cultural and entertainment experience. The event features a combination of student-led performances, including dance, music, and themed showcases, alongside Halloween-inspired programming that encourages creativity and participation from attendees. The event highlights talent from both RAPS and other Rutgers organizations, fostering inter-organizational collaboration and strengthening community engagement across campus. In addition to student performances, Halo-Haloween includes a headliner performer to enhance the audience experience, increase attendance, and provide professional-level entertainment. As one of RAPS' main complex events, Halo-Haloween provides an inclusive and engaging environment that promotes student involvement and cultural expression.",
+        "dates": "10/24/26",
+        "attendance": "500",
+        "location": "Douglass Student Center - Trayes Hall",
+        "admission_fee": "10/15"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "Reservation of Douglass Student Center - Trayes Hall (~$500), along with professional lighting and production setup (~$2,500) to support performances, enhance stage visibility, and improve overall event production quality for a large-scale audience."
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Flyers, social media promotion, and banner design for event outreach."
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "Light refreshments for attendees, performers, and volunteers purchased from Rutgers-approved vendors to support engagement and event participation."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Themed decorations, props, and materials used to enhance the Halloween atmosphere and support even setup and programming."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 4500.0,
+          "description": "Joshua Varcas - DJ ($1,500): Provides professional music mixing and sound coordination to maintain event flow and audience engagement.Headliner - Live Music Performance ($3,000): Contracted Filipino or Asian artist to perform after the cultural showcase, highlighting Asian representation in the arts and connecting with students through live music. Artist TBD upon outreach and availability (previous headliners include Siopaolo, Breezee, FIG, Hongjoin, and Grentperez)."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Miscellaneous logistical expenses including transportation of props and materials, and minor storage costs for event equipment."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 288,
+        "submission_id": 89603084,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Fiesta",
+      "total_requested": 1800.0,
+      "details": {
+        "description": "Fall Fiesta serves as the Rutgers Association of Philippine Students' primary introductory event for the fall semester. The program is designed to welcome new and returning members, introduce the organization's mission and upcoming initiatives, and foster a sense of community among students interested in Filipino culture. The event will feature interactive activities, student performances, and presentations from our subgroups to encourage involvement. As an early-semester program, Fall Fiesta plays a key role in recruitment, retention, and building momentum for larger events throughout the semester.",
+        "dates": "09/23/26",
+        "attendance": "250",
+        "location": "College Ave Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "The event will be hosted outdoors on Morrell Street near the College Ave Student Center. Basic equipment needs, tables, and setup materials are necessary to facilitate programming in an outdoor environment."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Flyers, social media promotion, and digital outreach to increase awareness and attendance."
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Light refreshments and snacks purchased from Rutgers-approved vendors to encourage attendance, retention, and engagement."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 450.0,
+          "description": "Event decorations and materials used to create an engaging and welcoming environment for attendees, including themed decor, table setup items, printed materials, and supplies for interactive activities that support programming and participant engagement."
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "Miscellaneous expenses such as transportation of supplies and small operational needs that may arise during the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 288,
+        "submission_id": 89603084,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

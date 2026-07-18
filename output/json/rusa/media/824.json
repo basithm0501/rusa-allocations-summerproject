@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "824",
+    "name": "90.3 The Core",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of RLC is to provide students with access to the airwaves and to train them in the operationof a radio station and its equipment. RLC provides musical and other forms of entertainment andinformation to Livingston Campus students.We, the radio station of Livingston Campus at Rutgers University, extend the mission statement of thecollege to the airwaves as we work with our partners at Piscataway High School, delivering outstandingalternative programming that is responsive to the diverse needs of our listening community. Manyvoices, one station!",
+    "contact_name": "Danielle Lohrman",
+    "contact_position": "General Manager",
+    "contact_email": "generalmanager@thecore.fm",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    197
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 22100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "We typically book spaces for general meetings. These spaces are usually at least $100, and we host at least eight of these meetings during the year. We need funds for these spaces since our number of DJs is around 175, we require large rooms to accomodate those who attend in person."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 1000.0,
+          "description": "We have several items in our office that require funds, such as our printer, which DJs use to print on-air tests for our trainees, written exams, flyers for events, and our station clock (a schedule for when announcements should be aired) which is printed weekly. We need funds to supply ink and paper for the printer, as we are consistently printing large packets. We also have a riso machine, which we need to get supplies for to operate, like RISO ink. We also need maintenence supplies, like wet wipes for electronics, dusters, paper towels, surface cleaner, sanitizer, and face masks. To ensure the longest lifespan for our equipment and studio, we maintain a clean environment to prevent avoidable damages. Electronic supplies include replacements for monitors, mice, keyboards, and mouse pads, for five different computer stations with multiple monitors in our studio and office that DJs use everyday."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "We need funds to print out color flyers to advertise our club interest meetings. We also print flyers that spread general awareness about the station and how to access the station to attract new students and boost listenership that we post around campus in the local community."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "We currently have around 175 DJs, so we need larger amounts of food for our in person meetings. We host at least nine in-person general meetings a year, along with two general interest meetings where we outreach to new members and two meetings for contract signing for our newly trained DJs. We have ordered Gerlanda's for most of these meetings, but also buy other snacks and drinks."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 800.0,
+          "description": "In order to promote the brand of the station and generate interest, we have several free items which we give away. These include buttons, button making supplies, stickers, shirts, pens, chip clips, phone wallets, and keychains. These are especially important during the recruitment events, like the Involvement Fair, and community events, like Rutgers Day. This also includes our tabling events across campuses."
+        },
+        {
+          "category": "software_website",
+          "amount": 12000.0,
+          "description": "There are several software and website costs that we require. There is a mandatory contract to cover the costs of maintaining our transmitter facility and remaining FCC compliant. We also have a WideOrbit Automation Support Contract, which is the software that our DJs use to play music and announcements. This software is used by professional radio stations. This support contract provides us with upgrades and support for the software. We also have an annual domain registration fee from dotFM for our website www.thecore.fm, which is needed to maintain our website name and where we stream online. We also have a web hosting cost, which is necessary forrunning the website online, and uses the Ionos hosting service. We also have our Burli Support Contract, and Burli has tools for writing scripts, creating rundowns, and managing wire data, e-mail, assignments, contacts, and much more, and it is all on standard Windows desktop PCs. We also use Groove Worx for production, and we use this software to help create better pre-record announcements such as our community and concert calendars to share information with our local community. There is also the NACC Music Journal Subscription, which is vital to the music department, which provides us with all the communication with music promoters, and gives us access to the newest music and music related news.  This gives us access to submit weekly charts that helps us gain recognition within the broader radio community which in turn helps us build relationships with promoters who provide us with music."
+        },
+        {
+          "category": "duplications",
+          "amount": 250.0,
+          "description": "As a station with a focus on music and DIY culture, we create zines which highlight art from our DJs, and we hand them out for free at our events. In order to print the zines, we require enough money to print enough copies and print them in color, and of professional quality."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 600.0,
+          "description": "We have a phone in our station's live air studio, from which we take calls and requests from our station's listeners. This is an important element of some DJs' radio shows. There are monthly phone charges."
+        },
+        {
+          "category": "other",
+          "amount": 5000.0,
+          "description": "Equipment & Travel Costs: As a radio station, we are offered opportunities to cover concerts and conduct interviews with artists throughout the year, many of which would be of interest to the Rutgers community. Travel to interviews should be reimbursed by the station. This will take personal burden off of students and allow for the station to produce higher quality content as a media outlet. Purchasing necessary equipment to conduct high quality interviews (like wireless microphones, cameras, and tripods) to produce professional-level content makes for an effective learning experience, and is also calculated into this cost."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 197,
+        "submission_id": 89192615,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Corefest",
+      "total_requested": 28650.0,
+      "details": {
+        "description": "This is our biggest event of the year. This event is for the Rutgers community and the local New Brunswick/Piscataway area, but is open to the public as well. The goal of the event is for the local community to experience live music by highlighting local bands, and larger headlining bands, which have typically been from the tri-state area. This will ultimately bring attention to the diverse local music scene, our radio station, and the Rutgers community by creating a supportive space for artists to share their talents with our target audience as a radio station and student organization. We host local vendors from around the area and students from Mason Gross as well to show off and sell their creative work to the community, and provide attendees with all kinds of art in addition to musical performances. 2027 would be our 14th Corefest!",
+        "dates": "Saturday, March 6th, 2027",
+        "attendance": "350",
+        "location": "Douglass Student Center, Trayes Hall",
+        "admission_fee": "Rutgers Student: $10 General Admission: $20"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 5150.0,
+          "description": "This includes the room rental cost based off our last two years holding the event in Trayes Hall, and our equipment contract with Bold Productions, the company we use for sound and lighting services."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Our advertising costs include getting free items to give out before Corefest and during the event. This includes flyers, buttons, button making supplies, stickers, keychains, zines, and other advertising items."
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "We purchase several meals and beverages for 4 bands, with at least five people each, as well as snacks, meals, and beverages for 50+ of our volunteers who volunteer for the event for 8 hours."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Corefest is our biggest event, and in order to make the event look nice and fill up the space in Trayes Hall, we require a lot of decorations and supplies, including tablecloths for vendors, floor lighting, balloons, extension cables, and more."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 20500.0,
+          "description": "At the beginning of the year, we determine the bands who will be playing at Corefest, so names cannot be provided at the moment. The breakdown for the contracts for the bands are as follows: Headlining band - $12,000, Subheadlining band - $5000, Smaller/Local Band - $3000,  Smaller/Local Band - $500"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 197,
+        "submission_id": 89192615,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "90.3 The Core Coffeehouses and Celebrations for College Radio",
+      "total_requested": 4300.0,
+      "details": {
+        "description": "We bring together the Rutgers student community and local community in appreciation of college radio, local music, the arts, and various holidays. We have multiple coffeehouses and vendor fairs that showcase the talents of our community, drawing in our audience as a student organization and independent, community radio station with live music. These events are important in engaging with our community and recruiting new DJs to help our station and our outreach grow.",
+        "installments": 5,
+        "dates": "TBD",
+        "attendance": "500",
+        "past_attendance": "50-100 for each event",
+        "location": "Livingston Student Center, Cook Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "We need to rent rooms from the student center that can hold the expected capacity for each event, with room for growth following community engagement. These also require sound/visual equipment with the student center."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "We need allocations to print zines posters, stickers, and provide other promotional giveaways for attendees to take home from events."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "We would like to supply our attendees with coffee and sweets in order to have more people show up to the event. As a coffeehouse event, other than live music performance, attendees expect to have snacks and drinks to enjoy during the music."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1500.0,
+          "description": "We need to decorations to tailor our events towards specific themes for each coffeehouse, making them all a unique, fun experience for all those in attendance."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 300.0,
+          "description": "For one of the first events, Spooky Sounds, it is a coffeehouse, but sometimes we also get contracted live acts. $75 for four acts."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 197,
+        "submission_id": 89192615,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Intercollegiate Broadcasting System Conference",
+      "total_requested": 4150.0,
+      "details": {
+        "installments": "No",
+        "location": "New York City",
+        "description": "The Intercollegiate Broadcasting System Conference is an annual conference for college radio in which we attend panels to learn how to improve our station's functions, programming, and overall operations. In the past year we even hosted our own panel (titled DIY Station Operations) where other stations from across the country came to hear about Rutgers and our station. In addition to attending the panels, we attend an awards ceremony. In the past few years, we've been nominated for awards, including Best College Radio Station (international), Best Social Media Campaign, Best Station ID, Best Community Outreach Event (for our Vendor Fair) and won Best Station Blog (international) and Best Community Outreach Event (international). In the past, we have won even more awards. The conference brings together our own members during the trip in a professional setting, where we meet students in our field from other schools, and learn from industry professionals in radio.",
+        "attendance": 15,
+        "dates": "TBD - 2 days"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 500.0,
+          "description": "We take the NJ Transit train from New Brunswick to NYC, round trip."
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Considering that this is a multi-day conference spanning several hours, we provide our DJs adequate food for two days to ensure everybody is fully nourished so that they can take full advantage of the conference."
+        },
+        {
+          "category": "lodging",
+          "amount": 1000.0,
+          "description": "Every year the conference takes place in Times Square Sheraton Hotel.  This allows for station bonding, and mingling with other stations, and saves us on travel costs to and from the conference. With the rise in DJs at the station and attendance this year, as well as hotel costs in NYC, more needs to be allocated in this department."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 2050.0,
+          "description": "The cost of registering for the conference and being a member is $2050, which allows us to be nominated and bring home awards that recognize out station's excellence."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 197,
+        "submission_id": 89192615,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

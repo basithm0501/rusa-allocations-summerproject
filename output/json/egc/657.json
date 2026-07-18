@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "657",
+    "name": "Engineers Without Borders",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "Engineers Without Borders USA supports community-driven development programs worldwide through the design and implementation of sustainable engineering projects, while fostering responsible leadership.  The Rutgers student chapter aims to participate in projects and research that will not only create positive change within these communities but will also widen students’ perspectives on local and international issues and promote cultural understandings.",
+    "contact_name": "Helena Chan",
+    "contact_position": "President (2026-2027)",
+    "contact_email": "ewb.rutgers.president@gmail.com"
+  },
+  "source_rows": [
+    281
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1150.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Associated costs to facilitate and secure event (banquet-type) resources (lectern, A/V equipment, stage, etc.).  Associated costs to secure tabling in student centers to facilitate awareness of EWB and mission."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 250.0,
+          "description": "Educational workshop resources to facilitate interactive, hands-on engagement with new students, prospective students, and SOE-facilitated outreach and educational engagement programs."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Gerlanda's pizza from Busch Student Center for general chapter and outreach events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 281,
+        "submission_id": 89586530,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Camden Community Project Implementation",
+      "total_requested": 4050.0,
+      "details": {
+        "installments": "3",
+        "location": "Camden, NJ - Lanning Square Neighborhood",
+        "description": "Engage with community members regarding pertinent needs in the community in the context of addressing food insecurity.  Provide space for community development, youth education, and knowledge about humanitarian engineering directives. Facilitate growth experiences for members with an accessible avenue of hands-on work directly tied to the project process illustrated in non-traveling meetings.",
+        "attendance": "20-30",
+        "dates": "11/5/2026, 11/22/2026 (Projected, variable in accordance with community needs and availability)"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1600.0,
+          "description": "Gas expenditures for travel to and from trip location (in accordance with SABO treasurer guidelines regarding reimbursable gas expenditures) to ensure travel is not a barrier to entry and continue to offer accessible engagement with community engineering.  Additionally, rental cost for U-Haul, necessary for transporting project-related materials and tools."
+        },
+        {
+          "category": "food",
+          "amount": 1250.0,
+          "description": "Ample food and beverage provided to attending members to ensure physical well-being and travel accessibility during implementation trips."
+        },
+        {
+          "category": "other",
+          "amount": 1200.0,
+          "description": "Materials and equipment required to meet the needs of community-based projects and successfully implement the range of structures and/or systems needed."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 281,
+        "submission_id": 89586530,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

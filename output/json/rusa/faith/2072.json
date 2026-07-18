@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2072",
+    "name": "Canterbury House: The Episcopal Church at Rutgers",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students with a strong interest inthe Episcopal/Anglican Church, and related programs offered by the Canterbury House, by providing aforum for students to engage in worship, to discuss, celebrate, debate, and socialize around the faith,liturgy, and traditions of the Episcopal Church.",
+    "contact_name": "Angelina Douris",
+    "contact_position": "Treasurer",
+    "contact_email": "and170@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    446
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 150.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "For Dinner after weekly Sunday Services"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 50.0,
+          "description": "For pens/stickers/buttons/other small give-aways at Involvement Fair"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 446,
+        "submission_id": 89862462,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

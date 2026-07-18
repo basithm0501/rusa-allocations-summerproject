@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1795",
+    "name": "Spanish Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We are a diverse, inclusive, and dynamic community of students committed to improving our conversational Spanish skills. We participate in conversational workshops, cultural celebrations, and volunteering opportunities here at Rutgers and in the larger New Brunswick community.",
+    "contact_name": "Erin Foley",
+    "contact_position": "Treasurer",
+    "contact_email": "eaf155@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    261
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 605.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 75.0,
+          "description": "Pens, pencils, colored pencils, markers, paper, mini whiteboards, markers, and canvases for learning activities."
+        },
+        {
+          "category": "advertising",
+          "amount": 30.0,
+          "description": "Fliers for events in Spanish club & classes available in the Spanish-Portuguese department."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Pizza, chips, salsa, authentic food from different Spanish-speaking cultures, depending on the month & meeting (ex: tacos, empanadas, tamales, tres leches, churros, etc.), drinks (ex: sodas)."
+        },
+        {
+          "category": "software_website",
+          "amount": 75.0,
+          "description": "Website domain name registration fee, social media production (Canva subscription & Instagram promotions)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 261,
+        "submission_id": 89549427,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Noche de Película",
+      "total_requested": 285.0,
+      "details": {
+        "description": "Watch a movie from the streaming platform, Vix, which offers Spanish content at all levels. The movie will help teach Spanish comprehension and give members insight into the cultural norms depicted in the chosen movie. It will also assist them in listening to different accents from Spanish-speaking regions & the colloquial language used in the country where the movie is set.",
+        "dates": "10/21/26",
+        "attendance": "30",
+        "location": "CASC - Rm 411A",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 10.0,
+          "description": "Flyers printed & posted"
+        },
+        {
+          "category": "food",
+          "amount": 75.0,
+          "description": "Popcorn - 20Pizza - 35Soda - 10Candy - 10"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Projector (to teach auditory comprehension in Spanish) Vix subscription (streaming platform for all levels of Spanish-language content, to teach Spanish comprehension & culture)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 261,
+        "submission_id": 89549427,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Clase de Cocina",
+      "total_requested": 180.0,
+      "details": {
+        "description": "Each student makes their own guacamole and salsa, with their own family recipes or those provided by Spanish Club. Students will learn vocabulary terms for common food and utensil items used in the kitchen and everyday conversations. Students will also learn different recipes for two basic staples in the kitchens of Spanish-speaking regions all around the world.",
+        "dates": "9/23/26",
+        "attendance": "35",
+        "location": "CASC Rm 411A",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 10.0,
+          "description": "Flyers printed & posted"
+        },
+        {
+          "category": "food",
+          "amount": 105.0,
+          "description": "Chips - 15Guacamole: avocados, onions, seasonings - 50Salsa: tomatoes, onions, seasonings - 40"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 75.0,
+          "description": "Avocado slicer & pit remover - 15Mortar & pestle sets - 40Bowls & utensils - 20"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 261,
+        "submission_id": 89549427,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Talk-O Night",
+      "total_requested": 185.0,
+      "details": {
+        "description": "In collaboration with the Spanish & Portuguese Department, along with other clubs that co-sponsor, students will have the opportunity to have an academic conversation about the political environment, after election day, while enjoying tacos.",
+        "dates": "11/4/2026",
+        "attendance": "35",
+        "location": "CASC Rm 411A",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 10.0,
+          "description": "Fliers (to promote attendance)"
+        },
+        {
+          "category": "food",
+          "amount": 175.0,
+          "description": "Tacos will be catered from an authentic Mexican restaurant."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 261,
+        "submission_id": 89549427,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

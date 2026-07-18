@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1274",
+    "name": "Sisters With Values",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is to augment femininity through sisterhood and empowerment. We will achieve this by engaging in community service projects, self empowerment discussions, beauty hygiene, and body awareness workshops, all while providing a safe space for the community of Black Women.",
+    "contact_name": "Roshelly Diaz",
+    "contact_position": "Vice President",
+    "contact_email": "rmd240@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    428
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Lipgloss and Linkedin",
+      "total_requested": 300.0,
+      "details": {
+        "description": "The purpose of this event is to get our general body familiar with the platform LinkedIn and to also have a fun twist of creating their own lipgloss to take home.",
+        "dates": "October 2nd, 2026",
+        "attendance": "30",
+        "location": "Tillet Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "Lipgloss tupes, colors, glitters, and ingredients"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 428,
+        "submission_id": 89855534,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Bows & Besties",
+      "total_requested": 200.0,
+      "details": {
+        "description": "The purpose of program is to provide a welcoming environment where participants can design their own custom hair bows while engaging in meaningful social interaction and networking with peers.",
+        "dates": "October 14th, 2026",
+        "attendance": "40",
+        "location": "Tillet Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 428,
+        "submission_id": 89855534,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Baddie Bootcamp",
+      "total_requested": 250.0,
+      "details": {
+        "description": "Baddie Bootcamp is an empowerment event focused on building confidence, self-growth, and wellness among Rutgers students. The program will include activities such as journaling, self-reflection, and discussion that encourage participants to step into their power in a supportive environment.",
+        "dates": "October 27th, 2026",
+        "attendance": "30",
+        "past_attendance": "30",
+        "location": "Tillet Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 250.0,
+          "description": "Makeup products, notebooks/ pencils, workout gear, planners , tote bags"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 428,
+        "submission_id": 89855534,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

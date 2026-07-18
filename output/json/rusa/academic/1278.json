@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1278",
+    "name": "National Black Law Students Association: Pre-Law Division",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of The National Black Law Student Association-Pre-Law Division is to promote and encourage black excellence and diversity within the legal community and on the Rutgers campus. Additionally, this organizations seeks to increase the number of culturally-responsible Black and minority attorneys who excel academically, succeed professionally, and positively impact the community. In doing so NBLSA is providing minority students the opportunity to adhere to their career goals with academic assistance and law school preparation.",
+    "contact_name": "Ashley Kankam",
+    "contact_position": "President",
+    "contact_email": "ru.nblsa@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    114
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "We will be inviting speakers to campus and would use the money to order supplies from the student centers."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 150.0,
+          "description": "We will be ordering posters, paper, scissors, pencils, markers among other supplies."
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "We are planning on making crewnecks and imprinted pens with our club's logo on them."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "We typically buy food for meetings and believe that this will cover our costs for the semester."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 250.0,
+          "description": "We also want to create t-shirts with our logo on it to give to people who are interested in our club during meetings and other events."
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "We will be creating a website for our organization and wold use these funds to pay for the domain fees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 114,
+        "submission_id": 88684621,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Law School Tour",
+      "total_requested": 1200.0,
+      "details": {
+        "installments": "No",
+        "location": "Philadelphia, PA",
+        "description": "The goal of this Law School tour trip is to expose pre-law students to the law school experience and campus life. Getting to hear from admissions directors, students, and exploring campus is a great way to start allowing pre-law students to imaging what law school would be like and see if it is the right fit for them. This is a great way to promote academic excellence and diversity in the legal field from our pre-law community.",
+        "attendance": "20-25",
+        "dates": "10/23/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 900.0,
+          "description": "We would be paying for about 20 students train tickets to one of the philly area law schools."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "We would like to give everyone some money to buy food in the area as well."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 114,
+        "submission_id": 88684621,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "United Nations Trip",
+      "total_requested": 1000.0,
+      "details": {
+        "installments": "No",
+        "location": "New York City, New York",
+        "description": "The goal of this trip to the United Nations would be to expose pre-law students to a different area of work where they could enter into the law field, the international space. Having the experience of touring and speaking with a member of the United Nations is both eye-opening and exciting for those who want to get into the international law space but do not know where to begin. We would providing students with the opportunity to both being achieving certain career goals they already have or exposing them to new goals they may now aim for.",
+        "attendance": "20",
+        "dates": "09/25/2026"
+      },
+      "line_items": [
+        {
+          "category": "admission_registration_fees",
+          "amount": 700.0,
+          "description": "We would need to pay for the tour and the briefing with a UN representative, this money would go towards paying those fees."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "We would like to give everyone some money to be able to buy food in the area as well."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 114,
+        "submission_id": 88684621,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "The National Black Pre-Law Conference",
+      "total_requested": 5300.0,
+      "details": {
+        "installments": "No",
+        "location": "Boston, Massachusetts",
+        "description": "As aspiring attorneys, attending the national black pre-law conference is a great way to connect with fellow pre-law students, law school students, and attorneys all in one place. This conference is a great resource as it also allows us to meet with law school representatives and expand our knowledge of the legal field. It promotes our mission of being able to encourage and promote black excellence in the legal field through our attendance to this trip",
+        "attendance": 10,
+        "dates": "11/12/2026, 11/13/2026, 11/14/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 2000.0,
+          "description": "We will be traveling to Boston with public trasportation (train)"
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "We will be buying our own food during our three days at the conference."
+        },
+        {
+          "category": "lodging",
+          "amount": 2500.0,
+          "description": "We will be sharing hotel rooms and would stay for about 2 nights."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 114,
+        "submission_id": 88684621,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

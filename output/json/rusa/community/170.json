@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "170",
+    "name": "Big Buddy",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our purpose is to provide social, moral, and academic guidance to the students at the Lincoln Elementary School in New Brunswick, New Jersey. By acting as positive role models, the “big buddies” develop supportive relationships with their “little buddies” through in-school volunteer time, and extracurricular events. The “big buddies” main goal is to enrich the knowledge of all the children in the classroom by assisting them in the various classroom activities that occur.",
+    "contact_name": "Vismitha Naik",
+    "contact_position": "Treasurer",
+    "contact_email": "naikvismitha@gmail.com",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    338
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 250.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "'-creating goodie bags for staff at the Lincoln elementary -group meeting activities related to education to promote rapport with members and eboard"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Pizza + refreshments from Gerlandas (meetings are held at the busch student center)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 338,
+        "submission_id": 89727976,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

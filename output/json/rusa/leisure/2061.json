@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2061",
+    "name": "The Comic Book Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The goal of this organization is to provide a safe and fun space for fans of comic books (DC, Marvel,and etc.) and their adjacent media, and to bring together people with these similar interests and help form newrelationships and a better sense of community for students attending Rutgers University. We believe ourorganization is unique and necessary as there are currently no clubs at Rutgers that cover the above mentionedmaterials, and we intend for this club to be independent from any existing organization.",
+    "contact_name": "Liam Lugay",
+    "contact_position": "Treasurer",
+    "contact_email": "lml278@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    116
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 70.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 20.0,
+          "description": "This money will be used to make posters/fliers that will advertise our club during the Involvement Fair. Poster board, art supplies, and snacks to give out will be purchased"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 50.0,
+          "description": "This money will be used to purchased bagged chips as snacks during meetings."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 116,
+        "submission_id": 88704361,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Trivia night",
+      "total_requested": 310.0,
+      "details": {
+        "description": "Do you think you know all there is to know about DC, Marvel, adjacent media? Do you know nothing about comic books but want to learn? Do you just love a good competition? Join us for comic book trivia night! Food, great company, and a good time guaranteed!",
+        "dates": "November 6, 2026",
+        "attendance": "10",
+        "location": "Rutgers Cap N Skull room in College Ave Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Money will be used to rent the TV and sound system in the Cap N Skull room."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Advertising done through social media and GroupMe"
+        },
+        {
+          "category": "food",
+          "amount": 140.0,
+          "description": "100 will be used on purchasing food, 20 will be spent on drinks, 20 will be spent on plates and napkins."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 20.0,
+          "description": "20 will be used on decorations"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 116,
+        "submission_id": 88704361,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Comic Book Game Night",
+      "total_requested": 340.0,
+      "details": {
+        "description": "Do you love video games? Do you love comic books? Well we have the perfect night for you! Join us for the Rutgers Comic Book Club Game Night! Food and games will be provided. Only thing you need to bring is your competitive spirit!",
+        "dates": "October 16, 2026",
+        "attendance": "10",
+        "location": "Rutgers Cap N Skull Room in the College Ave Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Money will be used to rent out the TV and sound system in the Cap N Skull Room"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Advertising will be done through social media and GroupMe"
+        },
+        {
+          "category": "food",
+          "amount": 120.0,
+          "description": "100 will be spent on food, 20 will be spent on drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 70.0,
+          "description": "60 will be spent on acquiring board games, 10 will be spent on plates, cups, and napkins"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 116,
+        "submission_id": 88704361,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

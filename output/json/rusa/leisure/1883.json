@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1883",
+    "name": "Stitch for Life",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Stitch for Life is a non-profit organization that seeks to combine fiber art with giving back to the community. We are open to novice and expert artists alike, cultivating an environment of learning, relaxation, and positivity. At the end of every semester, our creations will be donated to a charity voted on by our members. Come join us for our crochet and knitting workshops! Our Club’s History:We started from humble beginnings in the A-L lounge of New Gibbons. At the time, we were just a bunch of crochet fanatics with an insatiable desire to help the community. That year, in spring 2016, we donated 67 beanies to the Children’s Specialized Hospital in New Brunswick. The following year, we doubled in size and donated 55 baby blankets to Robert Wood Johnson hospital in New Brunswick. Stitch for Life aspires to continue providing creative individuals a safe and relaxing space to practice and work on their crafts while giving back to the New Brunswick community.",
+    "contact_name": "Anjali Darji",
+    "contact_position": "Treasurer",
+    "contact_email": "Anjali.darji@rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    429
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 7000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "Room and chairs"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 3000.0,
+          "description": "Yarn, hooks, needles, etc."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "Boba and Panera"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 429,
+        "submission_id": 89856523,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Beginner’s Notions",
+      "total_requested": 1200.0,
+      "details": {
+        "description": "The goal is to educate on the basics of fiber arts. Crafts will include granny squares, scrunchies, bolero, amigurumi, and more. We will have instructors helping with these projects.",
+        "installments": "7",
+        "dates": "9/15/2026,9/22/2026, 10/20/2026,10/27/2026,11/10/2026,11/17/2026,12/1/2026",
+        "attendance": "30",
+        "location": "General meets location TBA",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Rook and chairs"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Yarn, hooks, needles, patterns, sets, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 429,
+        "submission_id": 89856523,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Hat Donations",
+      "total_requested": 800.0,
+      "details": {
+        "description": "Make hats and donate them to local charities and foundations.",
+        "installments": 2,
+        "dates": "11/3/2026,9/29/2026",
+        "attendance": "30",
+        "location": "General meeting room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 600.0,
+          "description": "Yarn, knitting machine, hooks, stitch markers"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 429,
+        "submission_id": 89856523,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Yarn Crawl",
+      "total_requested": 800.0,
+      "details": {
+        "installments": "No",
+        "location": "Brooklyn General, Cleo’s",
+        "description": "Help club members access fiber and learn more about the craft. This is a very important event for fiber people.",
+        "attendance": 15,
+        "dates": "10/17:2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 800.0,
+          "description": "This is for train and subway fare."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 429,
+        "submission_id": 89856523,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

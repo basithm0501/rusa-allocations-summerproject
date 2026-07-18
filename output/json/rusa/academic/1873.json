@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1873",
+    "name": "Global Surgery Student Alliance (GSSA)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to act as a forum for students with a strong interest in Global Surgery, to network, discuss, advocate for and participate in research and educational opportunities within the growing field of Global Surgery. Through our alliances with the national Global Surgery Student Association and with leading surgeons at the Robert Wood Johnson Medical School, we seek to promote awareness for sustainable and accessible surgical care worldwide by educating, inspiring, and uniting Rutgers students through various engagement and mentorship opportunities in Global Surgery. Global Surgery is unique in comparison to other fields of medicine in that it has recently gained the interest of the World Bank and the World Health Organization, who have highlighted the socioeconomic and health burden that many low resource settings experience in conjunction with the lack of access to high quality surgical care. Because of the unique cost and burden involved in facilitating surgery, Global Surgery has developed into an inter-professional healthcare field that is focused on developing interdisciplinary strategies to expand access to surgical care worldwide and providing innovative solutions to address the challenges inthe field. In association with Global Surgery professionals across numerous national universities, Rutgers surgical professionals at the Robert Wood Johnson University Medical School are actively tackling the unique challenges presented in Global Surgery through the improvement and monitoring of six core universal indicators of surgical care. [1] Building on their efforts, our student organization aims to educate and empower the future generation of global surgeons by providing a platform that will awareness of global surgery opportunities among undergraduate students, and also by bringing together a diverse group of students from various disciplines, including public health, policy, economics among others, at the early stages of undergraduate, graduate, and medical education/training.",
+    "contact_name": "Kush Patel",
+    "contact_position": "Treasurer",
+    "contact_email": "gssarutgers@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    384
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1625.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 650.0,
+          "description": "Costs for reserving large classrooms and event spaces with audiovisual equipment to host speaker panels, workshops, and collaborative events with medical professionals. This includes microphones, projectors, and seating arrangements needed to accommodate larger student audiences."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Small items to promote awareness and increase student engagement at events, tabling, and interest meetings. This includes candy (individually wrapped, distributed to all students), pens, stickers, etc... with the organization’s branding. These items are effective in drawing attention, starting conversations, and encouraging students to sign up for our GroupMe and mailing list."
+        },
+        {
+          "category": "advertising",
+          "amount": 25.0,
+          "description": "Flyers, posters, and handouts to advertise meetings and distribute information at events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "Light refreshments for large-scale General Meetings. Our most recent General Meeting  had a large turnout of  students in attendance, and we anticipate similar or higher turnout for future meetings. Food will typically consist of pizza and beverages from Garlanda’s, which is a popular and accessible vendor for student organizations. Providing food creates a welcoming environment, encourages participation, and supports student engagement."
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 250.0,
+          "description": "Miscellaneous approved organizational maintenance and materials for large-scale programming such as guest speaker travel accommodations (if allowable), event supplies, or collaboration with campus partners."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 384,
+        "submission_id": 89823996,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Speaker Series",
+      "total_requested": 1300.0,
+      "details": {
+        "description": "The Speaker Series will be a recurring program hosted by the Global Surgery Student Association that brings together students, medical professionals, and faculty for panels, workshops, and mentorship opportunities. Each session will highlight topics such as medical school preparation, mentorship in the surgical field, global health challenges, and skills development workshops (e.g., suturing, public speaking, or leadership skills). The goal of the series is to provide undergraduate students with direct access to practicing surgeons and medical students from Robert Wood Johnson Medical School, while also creating a platform for interdisciplinary discussion across fields such as medicine, public health, economics, and policy. The Speaker Series is designed to engage 75–120 students per event.",
+        "installments": "3",
+        "dates": "09/2026, 10/2026, 11/2026",
+        "attendance": "300",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Large classrooms and event spaces with audiovisual equipment (projectors, microphones, screens) for panels, networking events, and workshops."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Flyers, posters, and digital ads to promote the Speaker Series events, ensuring strong turnout and outreach to a diverse range of students."
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Pizza and beverages from Gerlanda’s for approximately 100 students per event, creating a welcoming environment and encouraging participation. Including pizza, platters, and drinks."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Candy, pens, stickers, and buttons distributed to all students at events and meetings to boost engagement and recruitment. This includes suturing kits and practice pads for suture clinics, markers, poster boards, and name cards for workshops and panels, as well as tablecloths and simple display decorations to create a professional and welcoming event environment."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 384,
+        "submission_id": 89823996,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

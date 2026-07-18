@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "500",
+    "name": "Musician's Guild AKA Band Union",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Musician’s Guild is a community dedicated to supporting students with a strong passion for music performance, whether or not they are officially affiliated with the Mason Gross School of the Arts.Join our Discord!If you’re looking to form a band, our Band Union can help connect you with potential bandmates. In addition, we assist bands by booking rehearsal spaces and securing performance venues. Each semester, we aim to organize at least two to three performances on campus, providing musicians with opportunities to showcase their talents.Our organization serves as a hub for musicians to connect, collaborate, and grow. We strive to provide rehearsal facilities, musical resources, and performance opportunities whenever possible. Through organized events, we highlight the musical talents of our members and foster a vibrant artistic community.Unlike traditional student organizations, the Rutgers Musician’s Guild does not hold frequent general interest meetings, as we primarily function through individual bands. Each band operates independently with its own practice schedule. General meetings are typically held only in preparation for major performances",
+    "contact_name": "Abbie Chu",
+    "contact_position": "President",
+    "contact_email": "bandunion.rutgers@gmail.com",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    390
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Fall Performance",
+      "total_requested": 270.0,
+      "details": {
+        "description": "Musician's Guild is consist by multiple individual student bands. Each semester we are planning to host three to four stage performances where we provide opportunity for each of these student bands to go on stage. This program will be the first performance in the 2026 fall semester.",
+        "dates": "Sep 27, 2026",
+        "attendance": "40",
+        "location": "LSC Coffee house",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 70.0,
+          "description": "We reserve classrooms from Rutgers, but we do need a small portion of budget to support our equipment. We will need new extension cords and power suppliers, which will cost for around $70"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "We will be providing pizza and beverages for the students and audiences. Most of the Food and Beverages come from Gerlandas. It will cost around $200 to serve the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 390,
+        "submission_id": 89831118,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Halloween Performance",
+      "total_requested": 270.0,
+      "details": {
+        "description": "Musician's Guild is consist by multiple individual student bands. Each semester we are planning to host three to four stage performances where we provide opportunity for each of these student bands to go on stage. This program will be the second program in fall 2026, held on Halloween.",
+        "dates": "Oct 31, 2026",
+        "attendance": "60",
+        "location": "Morrell Street, College Avenue Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "We will be providing pizza and beverages for the students and audiences. Most of the Food and Beverages come from Gerlandas. It will cost around $200 to serve the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 70.0,
+          "description": "We will need budget for Halloween decoration of our event. Besides, the event also require us to have new power supplies to support our performance on the street. It will cost around $70."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 390,
+        "submission_id": 89831118,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Thanksgiving performance",
+      "total_requested": 200.0,
+      "details": {
+        "description": "Musician's Guild is consist by multiple individual student bands. Each semester we are planning to host three to four stage performances where we provide opportunity for each of these student bands to go on stage. This program will be the third performance in the 2026 fall semester, held on the last school day before of Thanksgiving recess.",
+        "dates": "Nov 25, 2026",
+        "attendance": "40",
+        "past_attendance": "40",
+        "location": "LSC Collaboration Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "We will be providing pizza and beverages for the students and audiences. Most of the Food and Beverages come from Gerlandas. It will cost around $200 to serve the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 390,
+        "submission_id": 89831118,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

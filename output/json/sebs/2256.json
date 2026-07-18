@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2256",
+    "name": "Birdwatching Association (Rutgers University)",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The Rutgers University Birdwatching Association welcomes people of all experience levels to engage in a birding community. We aim to inspire individuals of all backgrounds to enjoy and appreciate wild birds. We strive to host birding and educational events to promote interest and safe practices in birdwatching throughout New Jersey. We also work to improve on-campus habitats for bird species local to New Jersey. We value environmental appreciation, education, and community outreach regarding wild birds in New Jersey.",
+    "contact_name": "Jillian Tencza",
+    "contact_position": "Treasurer",
+    "contact_email": "jet219@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    358
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 360.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 107.0,
+          "description": "Markers, scissors, paper, first aid kit, bug spray, sunscreen"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 103.0
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "3 pairs of binoculars"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 358,
+        "submission_id": 89740867,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Birdwatching of NJ",
+      "total_requested": 735.2,
+      "details": {
+        "installments": "2",
+        "location": "Barnegat Bay, Edwin B. Forsythe National Wildlife Refuge",
+        "description": "These trips aim to provide a safe and educational environment for members interested in birdwatching and outdoor natural spaces. Members will be educated on local fauna and ecologically-friendly ways of interacting with the environment, as well as proper safety habits and gear.",
+        "attendance": "12",
+        "dates": "11/15/2026, 12/13/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 375.2,
+          "description": "Barnegat Bay - 106 miles round trip, $0.70 per mile reimbursement rateEdwin B. Forsythe National Wildlife Refuge - 162 miles round trip, $0.70 per mile reimbursement rate"
+        },
+        {
+          "category": "food",
+          "amount": 360.0,
+          "description": "$15 for each of the 12 members, 2 trips"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 358,
+        "submission_id": 89740867,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "721",
+    "name": "SEBS Pre-Medical/Pre-Dental Society",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The purpose of the organization shall be three-fold. 1. Information: The organization shall provide members with information regarding the pre-medical/pre-dental curriculum, admission requirements for medical/dental schools, and career specialties through events such as medical/dental student panels and application workshops. 2. Exposure: The organization shall offer opportunities for members to develop skills required in medicine and dentistry through events such as suture clinics and manual dexterity workshops. Members will also gain exposure to providing health related services to the community through hands on service-based events.3. Socialization: The organization shall provide a welcoming social atmosphere in which members can openly discuss shared interests and concerns to form interpersonal relationships with motivated individuals on a similar path, reinforced by events such as mentor-mentee workshops.",
+    "contact_name": "Isabella Ivankovic",
+    "contact_position": "President",
+    "contact_email": "ili3@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    21
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 5474.05,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "Materials for General Membership MeetingsRoom Reservations are 100% off as Registered Student Organization → NO COSTStudent Center Equipment Rental for General Meetings (General Meeting Room Package, Including Projector)($175 * 4) = $700"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 109.47,
+          "description": "Office Supplies (For Tabling at Involvement Fair, Admitted Student Day, etc.)Materials for Posterboard(s)Photo Prints (to update board with events of previous year): $0.39/standard 4x6 print at Walgreens * 50 = 19.50Custom Foam Board + Display Stand (for smaller tabling events, where poster board is too large): $18.99 for 12 x 18 custom inch board and $10 for 6” display stand = $28.99 (Amazon)Tape, Stickers, Cardstock, etc. typically runs $40 per year semester in total expenditures8.5 x 11 Sign Holders: $7.99 for pack of 2 (Amazon)Items Bins (to store pens + buttons on table): 12.99 for 2 pack of blue mini foldable bins (Amazon)"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "AdvertisingPosters for 4 GGMs$0.25/color flyer print * 50 per meeting * 4 meetings = $50"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2600.0,
+          "description": "Food for General Membership MeetingsCatering for General Meetings (Catering for GMMs typically rotates between Gerlandas, Ichiban, and Panera, with a historical expenditure of ~$650 for typical attendance numbers of 40-60 individuals per meeting)($650 * 4) = $2600"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1470.58,
+          "description": "Promotional Supplies for Tabling/Advertising (Involvement Fair, Admitted Student Day, etc.)Promotional Giveaway Materials  (Most Materials through Consolidus)Name + Logo Branded Option Pens: $0.90/pen for 300 pcs + $21.00 setup = $291 for 300 ct. Branded Syringe-Themed Pens: $0.90/pen for 250 pcs + $59.00 setup = $284 for 250 ct.Name + Logo Branded Pins: $1.08/pin for 100 pcs (1.25” size) = $108 for 100 ct. Mascot Costume (Syringe-Needle Themed, Amazon): $38 for 1 ct., used for Involvement FairCandy: $40/5 lb pack * 2 = $80 for 2 ct. Promotional Club-Branded Merchandise (THROUGH CONSOLIDUS) Will include a variety of crewnecks, sweatshirts, and tshirts, typically given to new Executive Board members for tabling events and club members during giveaways24 Stanley/Stella Unisex Tee: $9.64/shirt for 24 pcs = $231.3610 Champion Blend Crewnecks: $18.43/item at individual rate = $184.3012 Threadfest Fleece Pullover Hoodie: $21.16/item at 6 piece rate = $253.92"
+        },
+        {
+          "category": "software_website",
+          "amount": 450.0,
+          "description": "SoftwareMail Chimp Subscription for Emails/Mailing List: $60/month for 6 months = $360Canva Premium (for PR Chair): $15/month for 6 months = $90"
+        },
+        {
+          "category": "other",
+          "amount": 94.0,
+          "description": "OtherStorage Squad Fee for TWO 24x18x15 Boxes (Club Material Storage): $94"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 21,
+        "submission_id": 88271756,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Medical Student Panel",
+      "total_requested": 2845.49,
+      "details": {
+        "description": "A medical student panel featuring Rutgers Robert Wood Johnson Medical School (RWJMS) students, which our club has historically hosted each fall, would provide an invaluable opportunity for members of the Rutgers Pre-Medical Pre-Dental Society to gain insight from individuals who have successfully navigated the exact path our members are currently pursuing. As current medical students, RWJMS panelists can offer firsthand perspectives on the application process, coursework, clinical experiences, and challenges of medical school, making their advice both relevant and highly applicable. Their connection to Rutgers also makes their journeys especially relatable, helping our members better understand how to leverage campus resources, build competitive applications, and prepare for the transition to medical school. Additionally, the panel fosters mentorship, allowing students to ask questions in an open and supportive environment, build connections, and gain realistic expectations about their future careers. This event directly supports our club’s mission of guiding and empowering pre-health students by providing accessible, experience-based knowledge and inspiration.",
+        "dates": "11/2/2026",
+        "attendance": "50",
+        "location": "BSC 122 ABC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 225.0,
+          "description": "BSC Meeting Package (projector, HDMI cord, speakers) = $175 (same package as those used for GMMs)Additional Microphone Fee (one for speakers + one for attendees) = $50 ($25 each)"
+        },
+        {
+          "category": "advertising",
+          "amount": 12.5,
+          "description": "50 color-print posters, $0.25 each"
+        },
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "Catering will be provided by Food Architects, whom historically we have provided a $2,000 budget (reflective in our invoices) for our larger events expected to host around 40-50 people. This budget covers hot-buffet style food, assorted deserts, and drinks for all our undergraduate and medical students in attendance (as well as delivery and setup costs)."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 7.99,
+          "description": "9 pcs Nurse Appreciation Week Decorations (medical-themed honeycomb centerpieces) = $7.99"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 600.0,
+          "description": "$100 in honorarium are provided to each medical student in attendance for their cooperation and time in light of their busy schedules. The exact individuals in attendance rotate each year based on medical student interest/selection by our RWJMS contact, and we typically host around 6-7 per annual panel."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 21,
+        "submission_id": 88271756,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Medical + Dental Hygiene Kit Philanthropy Event",
+      "total_requested": 1929.55,
+      "details": {
+        "description": "The Medical and Dental Hygiene Kit Philanthropy Event is a cornerstone initiative of the Rutgers Pre-Medical Pre-Dental Society because it directly integrates service, education, and community impact, three values that are central to both our organization and the healthcare professions. In previous years, our club has successfully assembled and donated over 300 dental hygiene kits to the Market Street Mission in Morristown, providing essential resources to underserved populations while giving our members a meaningful, hands-on volunteer experience. This event not only allows students to actively contribute to community health, but also reinforces the importance of service in pre-health pathways through an accompanying presentation. During the meeting, members learn about the role of volunteering in medical and dental school applications, expectations for service hours, schools that emphasize community engagement, and practical ways to get involved at Rutgers.Expanding the event this year to include medical hygiene kits reflects both the growing interest in this initiative and our commitment to inclusivity and impact. With larger attendance, offering both dental and medical kits allows more members to participate directly in the assembly process while broadening the scope of our outreach. This expansion strengthens our club’s ability to serve the community while ensuring that more students can engage in a collaborative, service-oriented experience. Overall, this event supports our mission by fostering a culture of compassion, increasing awareness of healthcare disparities, and equipping members with the knowledge and experiences needed to become well-rounded and socially responsible healthcare professionals.",
+        "dates": "9/14/2026",
+        "attendance": "50",
+        "past_attendance": "~50 individuals, as recorded by the sign-in sheet provided prior",
+        "location": "BSC 122 ABC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 175.0,
+          "description": "BSC Meeting Room Equipment Package ($175)"
+        },
+        {
+          "category": "advertising",
+          "amount": 12.5,
+          "description": "50 posters, printed in color at $0.25 each for a total of $12.50"
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Due to the nature of this event (many members standing/walking around as part of an assembly line), Panera catering is typically provided as an easier-to-transport and clean food option. Past invoices (including total food ordered, tip + delivery) reflect expenditures of around 800 for 40-50 attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 942.05,
+          "description": "Event Materials (Prices from Amazon): Large Cardboard Boxes (for transportation to MSM) = $26.90Gift BagsDental Themed Gift-Bags (300pcs): $20.99 for 300 ct.Medical Themed Gift-Bags (6 x 50pcs): 6 * $13.99 = $83.94 for 300 ct.Wire-Ties (600 pcs, white) = $4.99 for 600 ct. FOR 300 DENTAL KITS (Bulk items, individually wrapped for placement into kits)Toothbrushes (6 x 50pcs): 6 * $9.99 = $59.94Travel Toothpaste (6 x 50pcs): 6 * $13.49 = $80.94Travel Mouthwash (15 x 20pcs): 15 * $8.99 = $134.85Travel Dental Floss (300pcs pack): $9.99Travel Hygienic Wipes (5 x 60pcs): 5 * $18.97 = $94.85FOR 300 MEDICAL KITS  (Bulk items, individually wrapped for placement into kits)Travel Hygienic Wipes (5 x 60pcs): 5 * $18.97 = $94.85Travel Soap Bar (3 x 100pcs): 3 * $24.69 = $74.07Travel Antiperspirant Deodorant Wipes (6 x 50pcs): 6 * $8.99 = $53.94Alcohol Prep Pads (3 x 100pcs): 3 * $4.34 = $13.02Bandages (3 x 200pcs): 3 * $9.99 = $29.97Gauze Pads (6 x 100pcs): 6 * $6.99 = $41.94Gauze Tape (13 x 24pcs): 13 * $8.99 = $116.87"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 21,
+        "submission_id": 88271756,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Dexterity Event",
+      "total_requested": 1480.0,
+      "details": {
+        "event description": "An interactive event where students participate in a pumpkin carving activity designed to promote fine motor skills, creativity, and spirit. Attendees will work individually and in small groups to carve pumpkins with provided tools, with a focus on precision and technique. These are required skills for Pre-Med and Pre-Dent students and give them a view into dexterity. Busch Student Center (The",
+        "location": "Cove)",
+        "admission fee": "Free Based on past years, 50",
+        "attendance": "students."
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 175.0,
+          "description": "Student Center Room Reservation and Set Up."
+        },
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "Online Food and beverages for all"
+        },
+        {
+          "category": "Food",
+          "amount": 500.0,
+          "description": "attendees."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 805.0,
+          "description": "50 pumpkins $10 each + 15 carving kits $10 each + 1 box of 100 disposable gloves $25 + 10 table covers $3 each + Cleaning Supplies $20 Markers and Stencils for Design $50 + Miscellanous Supply Buffer $25. Contract: Film Rights/Royalties N/A N/A Contract: Speaker fee N/A N/A Contract: Accompanist N/A N/A Contract: DJ N/A N/A Contract: Live Music/performance N/A N/A Contract: Other N/A N/A Other: N/A N/A"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 21,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Pre-Health Conference at UC Davis",
+      "total_requested": 12143.0,
+      "details": {
+        "installments": "NO",
+        "location": "University of California, Davis, CA",
+        "description": "The Pre-Health Conference directly aligns with the mission of the Rutgers Pre-Medical Pre-Dental Society, which is to support and prepare students pursuing careers in healthcare by providing access to resources, mentorship, and professional development opportunities. This conference offers a unique, centralized setting where our members can engage directly with admissions deans, financial aid officers, and representatives from a wide range of health professional programs—opportunities that are otherwise difficult to access on our campus alone. By attending, our members will gain firsthand insight into the expectations and pathways for various health professions, allowing them to make more informed academic and career decisions. Additionally, the knowledge, resources, and connections gained from this experience can be brought back and shared with the broader Rutgers pre-health community through workshops and events hosted by our organization. Supporting our attendance at this conference would therefore not only benefit the individual attendees, but also strengthen the impact and outreach of our society as a whole.",
+        "attendance": "15",
+        "dates": "TBD"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 8250.0,
+          "description": "**Conference has historically been held around the 3rd week of October, although the exact dates for Fall 2026 are yet to be announced (see https://prehealthconference.ucdavis.edu/). Items here regarding travel are listed assuming an Oct. 17th date (conference is also typically held on a Saturday)Planned FlightsAirline: Alaska AirlinesRoute: New York (JFK) → Sacramento International Airport (SMF)Departure: Friday, October 16, 202610:00 AM → 4:17 PM (1 stop in Portland, PDX)Return: Sunday, October 18, 20267:38 PM → 6:36 AM (+1) (1 stop in San Diego, SAN)Ticket Type: Main Cabin (includes seat selection + flexibility, and food for long flight)Round trip flight for 1 person = $50215 attendees × $502 = $7,530Estimated Cost of Ubers(All transportation via Uber/Lyft, split across groups assuming 4 people max per car, so 4 rides per trip total)Rutgers → JFK: ~$160Sacramento International Airport → Hotel: ~$140Hotel ↔ UC Davis Conference (roundtrip): ~$120Hotel → Sacramento Airport: ~$140JFK → Rutgers (return): ~$160Total Uber Cost = $720"
+        },
+        {
+          "category": "parking",
+          "amount": 0.0,
+          "description": "No cars will be taken on trip/nor is a rental planned"
+        },
+        {
+          "category": "food",
+          "amount": 1350.0,
+          "description": "$30 per person per day is allowed to be covered under current travel rules3 days of travel15 attendees × $30 × 3 days = $1,350"
+        },
+        {
+          "category": "lodging",
+          "amount": 1928.0,
+          "description": "**Conference has historically been held around the 3rd week of October, although the exact dates for Fall 2026 are yet to be announced (see https://prehealthconference.ucdavis.edu/). Items here regarding travel are listed assuming an Oct. 17th date (conference is also typically held on a Saturday)Hotel: Hilton Garden Inn Davis DowntownAddress: 110 F St, Davis, CA 95616, USARoom Type: 2 Queen Beds (Sleeps up to 4 per room)Number of Rooms: 4 rooms (15 attendees total)Cost per Room per Night: $241 (non-refundable rate, excluding tax)Length of Stay: 2 nights (Oct 16–Oct 18)4 rooms × $241 × 2 nights = $1,928"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 615.0,
+          "description": "Listed rated of $570 for group registration of non-UC Davis students of at least 15, +$45 processing fee"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 21,
+        "submission_id": 88271756,
+        "request_slot": 1
+      },
+      "sequence": 5
+    }
+  ]
+}

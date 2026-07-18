@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2084",
+    "name": "RUEgyptian",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to promote cultural exchange and unity through the appreciation of Egypt's rich heritage. The organization shall provide opportunities for members to celebrate Egyptian culture through events, music, cuisine, and related activities. Furthermore, the organization shall facilitate professional networking and mentorship to support members in establishing connections with working professionals and advancing their career prospects.",
+    "contact_name": "Youssef Hassan",
+    "contact_position": "Treasurer",
+    "contact_email": "yh943@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    152
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Fall 2026 KICKOFF",
+      "total_requested": 1350.0,
+      "details": {
+        "description": "Come join us for a night of trivia and games where we will have food, snacks, and music where all are welcome.",
+        "dates": "10th of September",
+        "attendance": "100",
+        "location": "BSC MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Speaker and Projector"
+        },
+        {
+          "category": "food",
+          "amount": 900.0,
+          "description": "Catering - 600 Snacks - 150Beverages - 150"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Cultural decorations"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 152,
+        "submission_id": 88978079,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Arts & Craft Night",
+      "total_requested": 750.0,
+      "details": {
+        "description": "Come join us for a night of arts and crafts  where you can create your own tote bags, draw on canvases, and make your own bracelets snacks. We will have snacks and music where all are welcome.",
+        "dates": "October 1st",
+        "attendance": "65",
+        "location": "BSC COVE",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Snacks -150 Beverages - 150"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 450.0,
+          "description": "Canvases: 100Tote bags: 100 Beads: 100Art supplies (Glue, tape, scissors, markers): 150"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 152,
+        "submission_id": 88978079,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Halloween event",
+      "total_requested": 1150.0,
+      "details": {
+        "description": "Come join us for REC's first Halloween night! Snacks, games, and prizes will be available!",
+        "dates": "October 29th",
+        "attendance": "70",
+        "location": "BSC COVE",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Speaker"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "Pizza- 450Beverages- 150 Desserts - 100"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Halloween decor for tables and walls"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Materials for games"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 152,
+        "submission_id": 88978079,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

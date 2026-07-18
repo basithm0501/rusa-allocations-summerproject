@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1444",
+    "name": "Figure Skating Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is for students to begin or continue their figure skating careers as intercollegiate competitors. RUFSC encourages skaters of all levels, from beginners to highly advanced athletes, to learn and improve their skills in a positive environment.",
+    "contact_name": "Sophie Lubis",
+    "contact_position": "Treasurer",
+    "contact_email": "srl167@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    179
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 24450.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 21100.0,
+          "description": "Next year, our club will be paying $19500 total for both semester's ice skating rink rental for our practices. We would be paying $750 for 3 hours a week. 2 of those hours are for our intermediate/competition levels, while the other hour of practice would be hosted for our beginner plus team. This is a large increase from this year due to us moving rinks and having a new contract. We also pay $1600 to rent a banquet room for our end-of-year banquet hosted at the Rutgers Inn."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "We spend $500 total, which is split for both semester, to be used for our team bonding events that we host, such as game night, art night, etc."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "We allocate $100 total, 50 per semester, for snacks that we bring to our team bonding events."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 250.0,
+          "description": "We spend $250 for supplies and merch that will be given away for free at our table for the Involvement Fair."
+        },
+        {
+          "category": "other",
+          "amount": 2500.0,
+          "description": "We spend about $2000 on team gifts, which goes towards our competition team. We also spend $500 paying a professional sports photographer for our Media Day photos."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 179,
+        "submission_id": 89101893,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Spring Showcase",
+      "total_requested": 2000.0,
+      "details": {
+        "event description": "The RU Figure Skating Club hosts an annual showcase for skaters to perform their programs.",
+        "location": "Bridgewater Sports Arena",
+        "admission fee": "$20 per person",
+        "attendance": "150 people"
+      },
+      "line_items": [
+        {
+          "category": "Other",
+          "amount": 2000.0,
+          "description": "Ice Rink Rental"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 179,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "MIT Figure Skating Classic",
+      "total_requested": 5495.0,
+      "details": {
+        "installments": "No",
+        "location": "Cambridge, MA",
+        "description": "At a team competition, we compete against 30 other universities based off of points. Each athlete competes against other skaters in their category, which are often separated into different groups due to there being many skaters. An athlete can choose to compete in a maximum of 5 events, with each category and level having requirements to be able to compete in it. Each skater earns points for their university based on how they place in their level. The more points a university has, the higher they are on the leaderboard.",
+        "attendance": "16 athletes",
+        "dates": "01/30/27 to 02/01/27"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 265.0,
+          "description": "We reimburse gas for our carpool drivers, which total up to $265 for 3 cars."
+        },
+        {
+          "category": "parking",
+          "amount": 600.0,
+          "description": "Unless the hotel provides free parking, we pay $600 total for parking for all of our cars."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Every competition we have a team dinner for the competition athletes and coaches, which total up to $500."
+        },
+        {
+          "category": "lodging",
+          "amount": 3200.0,
+          "description": "Hotel room costs vary per competition, but we typically spend $3200 for 5 rooms for 2 nights."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 480.0,
+          "description": "Each competition, we have to submit around $480 in league fees to enter each skater into the competition."
+        },
+        {
+          "category": "other",
+          "amount": 450.0,
+          "description": "We pay our head coach $300 and our assistant coach $150 each competition."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 179,
+        "submission_id": 89101893,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "North East Intercollegiate Classic",
+      "total_requested": 4895.0,
+      "details": {
+        "installments": "No",
+        "location": "Utica, NY",
+        "description": "At a team competition, we compete against 30 other universities based off of points. Each athlete competes against other skaters in their category, which are often separated into different groups due to there being many skaters. An athlete can choose to compete in a maximum of 5 events, with each category and level having requirements to be able to compete in it. Each skater earns points for their university based on how they place in their level. The more points a university has, the higher they are on the leaderboard.",
+        "attendance": 16,
+        "dates": "03/13/27 to 03/15/27"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 265.0,
+          "description": "We reimburse gas for our carpool drivers, which total up to $265 for 3 cars."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Every competition we have a team dinner for the competition athletes and coaches, which total up to $500."
+        },
+        {
+          "category": "lodging",
+          "amount": 3200.0,
+          "description": "Hotel room costs vary per competition, but we typically spend $3200 for 5 rooms for 2 nights."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 480.0,
+          "description": "Each competition, we have to submit around $480 in league fees to enter each skater into the competition."
+        },
+        {
+          "category": "other",
+          "amount": 450.0,
+          "description": "We pay our head coach $300 and our assistant coach $150 each competition."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 179,
+        "submission_id": 89101893,
+        "request_slot": 2
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "To be announced if this were to happen.",
+      "total_requested": 28380.0,
+      "details": {
+        "installments": "No",
+        "location": "East Brunswick, NJ",
+        "description": "This competition is specifically for if the RU Figure Skating Club wins the upcoming bid for being able to host a competition. At a team competition, we compete against 30 other universities based off of points. Each athlete competes against other skaters in their category, which are often separated into different groups due to there being many skaters. An athlete can choose to compete in a maximum of 5 events, with each category and level having requirements to be able to compete in it. Each skater earns points for their university based on how they place in their level. The more points a university has, the higher they are on the leaderboard.",
+        "attendance": 16,
+        "dates": "TBA, depending on whether the bid is won or not."
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "Every competition we have a team dinner for the competition athletes and coaches, which total up to $500. We would also need to cater food for the referees, judges and runners for the competition, which would total up to $1000."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 480.0,
+          "description": "Each competition, we have to submit around $480 in league fees to enter each skater into the competition."
+        },
+        {
+          "category": "other",
+          "amount": 26400.0,
+          "description": "Since we would be hosting this competition, we would need to rent out both rinks at the East Brunswick Ice Arena. Renting out one rink would be 600 per hour, which means for one day, renting out both rinks would $14400, and $12000 for the next day."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 179,
+        "submission_id": 89101893,
+        "request_slot": 3
+      },
+      "sequence": 5
+    }
+  ]
+}

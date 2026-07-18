@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1125",
+    "name": "Natya",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to:1)Foster an environment to promote Classical Indian dance, which with all of its individual intricacies, will cater to a vast portion of the student population at Rutgers.2)Hold dance workshops, lectures and guest artists to enrich interested Classical Dance students as well as the South Asian Community at Rutgers University.3)Provide an outlet for Rutgers University students to display their classical talents. 4)Participate in shows and competitions all around the nation in order to perform the practiced Classical Dance talents representing Rutgers University.",
+    "contact_name": "Ananya Shankar",
+    "contact_position": "Treasurer",
+    "contact_email": "av839@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    326
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 18635.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 5995.0,
+          "description": "'- one, high quality speaker that can produce crisp sound that we can train our dancers to follow (rhythm and sync highly graded by judges) $350-  glass candles (required by conferences) and ribbons to mark our stage dimensions $45- room rental for rehearsals $500 x 8 practices/sem= $4000 for fall semester- Natya apparel to be freely purchased by any student on campus= estimated 40 orders of quarter zips x $40 each= 1600"
+        },
+        {
+          "category": "advertising",
+          "amount": 350.0,
+          "description": "'- Targum ad for supporting Natya's competitive journey to recruit new members to audition (300 per month for banner ad)- promotional materials to service students attending our booth at the Rutgers club involvement fair ($50)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1680.0,
+          "description": "'- catering for each rehearsal free for Rutgers students and families to attend $210 per rehearsal x 8 rehearsals=1680"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 720.0,
+          "description": "'- free custom tshirts AND pens will be provided first come first serve at our involvement fair booth (30 shirts x $20  per shirt= 600, 100 pens= 90 + shipping and tax= 120)"
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "godaddy quote on runatya domain= 100 plus yearly subscription= 200 for the upcoming yearadobe software for team forms to register for national conferences= 22 per month= 264"
+        },
+        {
+          "category": "duplications",
+          "amount": 240.0,
+          "description": "brochures for showcase= 150 brochures x 40 for every 25 brochures= 240"
+        },
+        {
+          "category": "uniforms",
+          "amount": 9450.0,
+          "description": "'- 14 traditional silk Bharatnatyam costumes (dhoti and thalappu style) handcrafted, tailored, and shipped from Tamil Nadu, India           14 silk sarees from India= $200 for saree x 14 = 2800 to purchase, $150 per costume to tailor x 14= 2100, 150 for shipping- 14 full sets of temple jewelry from Tamil Nadu (250 per person x 14 members= 3500)- team uniforms to represent Rutgers at each conference mixer event $75 per uniform x  14 = 1050"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 326,
+        "submission_id": 89697765,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Natya Fall 2026 Open Practice Showcase",
+      "total_requested": 9450.0,
+      "details": {
+        "installments": "No",
+        "location": "TBD (possibly Katie Murphy Amphitheater NYC)",
+        "description": "To promote Natya's efforts to represent both the rich cultural heritage of Indian classical dance and Rutgers pride, we are organizing a showcase of our piece (theme TBD) for Rutgers students and families to watch. This event will take place at an undecided theater off-campus and feature a glimpse into our style, practice, story, promotion of the charitable cause we are donating to, etc.",
+        "attendance": "150",
+        "dates": "TBD"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 5000.0,
+          "description": "nearby parking garage rates $30 per person (2 hours) (est 1/3 audience will drive) 50 x 30= 1500nj transit tickets round trip $35 per person (est 2/3 will arrive by train based on previous events) 100 x 35= 3500"
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Targum ad promotion (300 per month, one month of promotion)"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 4000.0,
+          "description": "Hall rental costs 4000 for 2 hours Katie Murphy"
+        },
+        {
+          "category": "food",
+          "amount": 0.0,
+          "description": "Not allowed in the theater"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 326,
+        "submission_id": 89697765,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Origins Premier Championship",
+      "total_requested": 9000.0,
+      "details": {
+        "installments": "Yes, 3",
+        "location": "TBD",
+        "description": "The dance competition registration fees for the Origins series competitions  are due in Fall 2026. The actual series competition trips will take place in the following semester. As a competitive Indian Classical dance team, this series competition will provide Rutgers students an outlet to perform the artform and represent Rutgers on a national stage.",
+        "attendance": "14",
+        "dates": "TBD"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 600.0,
+          "description": "Daily Targum ad, 2 months (300 per month)"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 8400.0,
+          "description": "The expected registration fees for 14 members for 3 competitions is 200 per person x 14 x 3= 8400."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 326,
+        "submission_id": 89697765,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

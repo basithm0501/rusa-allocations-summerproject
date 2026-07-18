@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2080",
+    "name": "Refugee Health Connection",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to create a community of students aiming toempower refugees, (im)migrants, and limited english proficiency individuals to navigate the U.Shealthcare system, recognize their own health care needs, and to simplify patient-provider healthcommunication. We also aim to encourage discourse and discussion about the refugee crisis andcurrent issues refugees face in the resettlement process among members to ensure awareness,outreach, and education",
+    "contact_name": "Aashi  Rana",
+    "contact_position": "Treasurer",
+    "contact_email": "amr645@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    271
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1614.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 780.0,
+          "description": "For an estimated eight meetings during the semester, the costs for projector and screen rental are = ($130 * 0.75) * 8 meetings = $780"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 250.0,
+          "description": "Our club would like to host meetings in which we will create flyers to spread awareness about a variety of health-related topics. General members will use office supplies tocreate these flyers. The supplies we may purchase may include pens, pencils, markers, construction paper, paint, paintbrushes, glue, and scissors."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 584.0,
+          "description": "Our organization would like to request an additional $584 for food for general meetings. The estimated expenses are as follows: Gerlanda's Pizza (18.25/plain pie) * (4 permeeting) * (8 meetings with food) = $584. As many organizations experience, there is often a greater turnout in meetings when there is free food available for our members. Thisis extremely important for our organization because the more people who are at our meetings correlate with more sign-ups for events, increasing the pool of people who wouldlike to volunteer for presentations at refugee/immigrant agencies."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 271,
+        "submission_id": 89567587,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "I-Rise Presentations",
+      "total_requested": 360.0,
+      "details": {
+        "installments": "yes, 6",
+        "location": "19 S 2nd Ave, Highland Park, NJ 08904",
+        "description": "We will present to refugees and immigrants health related presentations on topics such as Human Body, Nutrition, First Aid, and Doctors Appointments. We would like thesepresentations to be in person as we want to include hands on activities that will engage participants in the learning material.",
+        "attendance": "10",
+        "dates": "Not determined yet"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 360.0,
+          "description": "About $30 per trip from College Ave Student Center to Interfaith RISE Highland park location using Uber ($15 forward and $15 back). $30*6 = $180 for 1 car. We will likelyrequire 2 cars for each trip. $180*2 = $360"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 271,
+        "submission_id": 89567587,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

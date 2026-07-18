@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "746",
+    "name": "Art History Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students with a strong interest in Art History or art, by providing a forum for students to discuss, debate and socialize over their love for the field.",
+    "contact_name": "Rachel Piazza",
+    "contact_position": "President",
+    "contact_email": "rlp140@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    59,
+    422
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 40.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 20.0,
+          "description": "Craft supplies for arts and crafts"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 20.0,
+          "description": "Light refreshments for general meetings i.e. chips, cookies, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 59,
+        "submission_id": 88398161,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 70.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Craft supplies"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 20.0,
+          "description": "Snacks and light refreshments"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 422,
+        "submission_id": 89853463,
+        "request_slot": "OM"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Student Artist Gallery",
+      "total_requested": 350.0,
+      "details": {
+        "description": "To allow students of all majors to exhibit and present their artworks across a variety of media",
+        "dates": "04/15/2027",
+        "attendance": "30",
+        "location": "Voorhees Hall Undergraduate Student Lounge",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Catering for reception dinner"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "easels and other means of displaying art"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 422,
+        "submission_id": 89853463,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Met Museum Trip",
+      "total_requested": 200.0,
+      "details": {
+        "installments": "No",
+        "location": "Metropolitan Museum of Art",
+        "description": "To discuss art and provide museum opportunities to students who cannot travel independently",
+        "attendance": "20",
+        "dates": "12/12/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 200.0,
+          "description": "NJ Transit round trip tickets"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 422,
+        "submission_id": 89853463,
+        "request_slot": 1
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "trip",
+      "name": "MET Museum Trip",
+      "total_requested": 450.0,
+      "details": {
+        "installments": "No",
+        "location": "Metropolitan Museum of Art New York",
+        "description": "To explore a major metropolitan art museum and foster discussions on art/art history. Provide a trip to students who could otherwise not afford to travel on their own.",
+        "attendance": "20",
+        "dates": "12/12/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 450.0,
+          "description": "NJ Transit and subway tickets"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 59,
+        "submission_id": 88398161,
+        "request_slot": 2
+      },
+      "sequence": 5
+    }
+  ]
+}

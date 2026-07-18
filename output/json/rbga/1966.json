@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1966",
+    "name": "NABA",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "The purpose of the organization is to provide a network for black students with a strong interest in business. It seeks to bring together underrepresented black business students from the past, present, and future together to enrich and support each other.",
+    "contact_name": "Daniela Colquhoun",
+    "contact_position": "Treasurer",
+    "contact_email": "dmc596@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    206
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2460.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1690.0,
+          "description": "We hold general meetings every Thursday (9/3/26-12/5/26) in the Fall Semester, so we're expecting to hold 13 meetings in the semester. Our room charges are $130 per meeting to account for custodial setup costs($65) before the meeting and cleaning costs ($65) after in the RBS lounges. Total room costs 13 x $130 = $1690"
+        },
+        {
+          "category": "advertising",
+          "amount": 420.0,
+          "description": "Use of Canva Pro & Capcut Pro by our marketing chairs (2) to create fliers and promotional videos for our events. Annual subscription for Canva Pro: $120 x 2 = $240, Annual subscription for Capcut Pro: $90 x 2 = $180, total subsription fees = $420"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "Based on RBGA funding guidelines- $250 total each semester towards food at general meetings"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "Custom pens, business cards, stickers from Consolidous ~ $100"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 206,
+        "submission_id": 89246081,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Company Office Visit",
+      "total_requested": 391.0,
+      "details": {
+        "installments": "No",
+        "location": "TBA (Typically NYC)",
+        "description": "This event will provide students with an exclusive opportunity to visit (Company) corporate offices in NYC to explore careers in finance, accounting, and technology. The visit will include an informational session on the firm’s Corporate & Investment Bank, Finance, and other opportunities, followed by a panel discussion with professionals and Rutgers alumni.",
+        "attendance": "10",
+        "dates": "9/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 391.0,
+          "description": "Round trip NJTransit tickets from NB to NYC Penn (33.1) x 10 attendees = 331. Round trip subway ($6) x 10 attendees = 60. Total transportation cost is $391."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 206,
+        "submission_id": 89246081,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Company Office Visit",
+      "total_requested": 391.0,
+      "details": {
+        "installments": "No",
+        "location": "TBA (NYC)",
+        "description": "This event will provide students with an exclusive opportunity to visit (Company)'s corporate offices in NYC to explore careers in finance, accounting, and technology. The visit will include an informational session on the firm’s corporate accounting, tax, audit other opportunities, followed by a panel discussion with professionals and Rutgers alumni.",
+        "attendance": 10,
+        "dates": "10/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 391.0,
+          "description": "Round trip NJTransit tickets from NB to NYC Penn (33.1) x 10 attendees = 331. Round trip subway ($6) x 10 attendees = 60. Total transportation cost is $391."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 206,
+        "submission_id": 89246081,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "NABA Regional Conference",
+      "total_requested": 6350.0,
+      "details": {
+        "installments": "No",
+        "location": "TBA (most likely PA)",
+        "description": "A transformative journey to empower and inspire professionals to reach new heights in their careers and personal growth. Prepare for an immersive experience filled with enriching sessions, networking opportunities, and thought-provoking discussions.",
+        "attendance": "10",
+        "dates": "TBA (typically 3 day conference, in either Sep or Oct, only attending 1)"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1800.0,
+          "description": "Estimated average of $130 Amtrak train tickets to Pennsylvania x 10 = $1300 for train tickets. $500 for Uber/vehicle rental to lodging."
+        },
+        {
+          "category": "parking",
+          "amount": 200.0,
+          "description": "Approximation for total parking throughout the conference"
+        },
+        {
+          "category": "food",
+          "amount": 960.0,
+          "description": "Funding guidelines of $32 per person for food (10) people for 3 days = 32 x 10 x 3 = 960"
+        },
+        {
+          "category": "lodging",
+          "amount": 2400.0,
+          "description": "Estimated hotel cost during the length of the conference"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 990.0,
+          "description": "Based on last year's regional conference $99 early registration fee x 10 = $990"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 206,
+        "submission_id": 89246081,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

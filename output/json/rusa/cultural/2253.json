@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2253",
+    "name": "Being Black and Queer",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Being Black and Queer hopes to create a safe space for people who identify as both Black and LGBTQIA+ at Rutgers University in New Brunswick. We will be a pillar of education, breaking boundaries and stereotypes to better unite and amplify our community. By providing a diverse and inclusive community for Black LGBTQIA+ folks, Being Black and Queer will serve as a supportive environment for those who fear judgment and discrimination in their everyday lives. Creating comfortable spaces, connecting with peers of similar backgrounds, and allowing students to feel more at home are key values that we share.",
+    "contact_name": "Ezra Cheyenne (E.C.) Davis",
+    "contact_position": "Treasurer",
+    "contact_email": "ecd87@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    402
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3750.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Room Rentals not often acquired, but sometimes other orgs will ask for things like vending fees if necassary."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "BBQ Pins, Pens, Stickers, and table cloths."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Full Sized Posters"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 3000.0,
+          "description": "Last fall we spent about 2500 on food for general meetings. This was a little under what we wanted food wise so we're asking for a bit more this semester."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 300.0,
+          "description": "Looking to have promotional gear, and consolidous swag at events."
+        },
+        {
+          "category": "duplications",
+          "amount": 50.0,
+          "description": "Programs for Wrestling event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 402,
+        "submission_id": 89845360,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "BBQ Cookout",
+      "total_requested": 3800.0,
+      "details": {
+        "description": "Networking event at the beginning of the semester to gather students interested in our organization or E-board. We provide food, games, tables, and information booths, to make students feel welcome, and teach them more about us and their health.",
+        "dates": "September 25 2026",
+        "attendance": "150",
+        "location": "17 Bartlett St",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Rental for booths, games, and tabling."
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "Enough food to cater 150 people with."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "Decorations for tables, performer set-up"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 500.0,
+          "description": "250 - Undecided Perfomance250 - DJ, Likely DJ Danny as we've worked with him before."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 402,
+        "submission_id": 89845360,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "T-Boy Wrestling",
+      "total_requested": 2650.0,
+      "details": {
+        "description": "Queer based wrestling event promoting trans joy and friendly competition.",
+        "dates": "November 18th 2026",
+        "attendance": "150",
+        "location": "College Ave Gym",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Renting Room as well as equipment for Wrestling platform and audience space."
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "We spent about 100 on this event this year and about half the people didn't eat or have water, so we figure we should double it."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 750.0,
+          "description": "Wrestler Costumes, Wrestler props, staging and lighting."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 500.0,
+          "description": "'-Host 1- 250 -Host 2- 250 last sem we had one host, but we'd like them to have someone to interact with and commentate with so we have doubled."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 402,
+        "submission_id": 89845360,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1256",
+    "name": "Undergraduate Mathematics Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is to support and encourage the study of undergraduate mathematics by fostering professional growth, development, and interest in the mathematical sciences among the students of Rutgers University. This is achieved through organized social events, such as accessible math lectures given by Rutgers professors/graduate students, Q&A panels, and game nights, which are open to every Rutgers undergraduate.",
+    "contact_name": "Trisha Kothavale",
+    "contact_position": "Treasurer",
+    "contact_email": "tmk156@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    149
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "RUMA Math Mingle",
+      "total_requested": 2000.0,
+      "details": {
+        "description": "This is our semesterly math mingle event, which we host as a math major Q&A. This is an approximately 2 hour long event where math majors can socialize, get to know one another, and ask any questions/get advice on any concerns they may have with the math major. The goal of this event is to build a sense of camaraderie among the mathematics community at Rutgers. As the only mathematics club on campus, we host a large number of math majors at this event, including new prospective math majors who are freshmen, making this event vital to us being able to accomplish the mission statement in our constitution. We also have attendance from students who are physics/computer science/engineering majors that are considering minors in math. We also often have activities and games at these events, such as board games.",
+        "dates": "9/17/2026",
+        "attendance": "70",
+        "location": "Hill 705 (Busch campus)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Printing posters in color to advertise the event. We print about 100 posters and hang them up in various places around the Busch campus"
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "We order close to 25 pizzas and drinks from Gerlandas to accomodate everyone for the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 149,
+        "submission_id": 88955355,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "REU Q&A Panel",
+      "total_requested": 500.0,
+      "details": {
+        "event description": "A question and answer panel meant to give math majors the opportunity to learn more about undergraduate research and how to get involved. We have panelists that are professors, graduate students, and undergraduates involved in research, and this is open to everyone.",
+        "location": "Hill 705 (Busch Campus)",
+        "admission fee": "$0",
+        "attendance": "150 people"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 200.0,
+          "description": "Printing posters and making content for our Instagram account"
+        },
+        {
+          "category": "Food",
+          "amount": 300.0,
+          "description": "Ordering food and drinks (pizza and soda) from Gerlandas in the Busch student center"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 149,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "RUMA Lecture Series",
+      "total_requested": 2000.0,
+      "details": {
+        "description": "This program consists of a series of lectures given by professors and graduate students. While the content of these lectures is usually mathematics, we also frequently host professors and graduate students from related departments such as computer science, physics, or engineering to give talks. The goal of these talks is to introduce undergraduates to research-level topics in math that they may not otherwise encounter in their classes, and to promote undergraduates becoming involved in research. Typically, the talks last an hour and a half, with the first hour being the lecture, and the last half hour being reserved for questions.",
+        "installments": "7",
+        "dates": "9/15/2026, 9/30/2026, 10/12/2026, 10/29/2026, 11/2/2026, 11/9/2026, 11/16/2026",
+        "attendance": "150",
+        "location": "All installements taking place in Hill 705 (Busch campus)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Funding is needed to print posters in color for each talk. For a singular talk, we print about 50-60 posters and hang them up in various areas around the Busch campus."
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "We need to purchase pizzas and beverages from Gerlandas. This includes 5-6 pizzas per talk (they are not all the same price as some need to be gluten free due to allergy restrictions), and beverages, including water and sodas. On average, we spend close to $200 per event and all the food/beverages we order end up being finished by the end of the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 149,
+        "submission_id": 88955355,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "RUMA Undergraduate Seminar",
+      "total_requested": 400.0,
+      "details": {
+        "event description": "A seminar where undergraduates can give hour long talks and showcase the math they've learned through independent study projects/research.",
+        "Number of installments": "2",
+        "location": "Hill 705 (Busch campus)",
+        "admission fee": "$0",
+        "attendance": "100",
+        "Dates": "10/9/2026, 11/6/2026"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 200.0,
+          "description": "Printing posters and hanging them up in various areas on the Busch campus. Also making content for our Instagram account."
+        },
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "Pizza and soda from Gerlandas."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 149,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 4
+    }
+  ]
+}

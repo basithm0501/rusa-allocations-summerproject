@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1882",
+    "name": "Rhythm Games Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rhythm Games Club (RGC) provides a place to communicate, exchange ideas, and participate in a community where people can improve and share their interest in rhythm games.",
+    "contact_name": "Andrei Villacorte",
+    "contact_position": "President",
+    "contact_email": "rutgersrgc@gmail.com",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    122
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 250.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 170.0,
+          "description": "Once a month, we would like to have a \"Pizza Meeting\" where we buy 3 boxes of Gerlanda's cheese pizza for our members to enjoy. This would happen 3 times in the first semester."
+        },
+        {
+          "category": "other",
+          "amount": 80.0,
+          "description": "https://a.co/d/0j6abEK8For maintenance and repair of rhythm game controllers. These controllers cost hundreds of dollars, and we've had some for several years so they are starting to wear out. Having a tool kit belonging to the club dedicated to fixing these controllers is ideal, otherwise the burden is on the e-board or members to have the specific tools required."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 122,
+        "submission_id": 88793942,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Eight on the Break Arcade Visit",
+      "total_requested": 300.0,
+      "details": {
+        "installments": "Yes, 3",
+        "location": "340-346 North Ave, Dunellen, NJ 08812",
+        "description": "Our members take a trip to the local arcade \"Eight on the Break\" to experience an authentic arcade with Japanese rhythm games. This arcade is the only one in New Jersey where some of these games can be found.",
+        "attendance": "20",
+        "dates": "09/25/2026, 10/30/2026, 11/27/2026"
+      },
+      "line_items": [
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "The first 20 people to arrive at the arcade are given $5 to play rhythm games."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 122,
+        "submission_id": 88793942,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

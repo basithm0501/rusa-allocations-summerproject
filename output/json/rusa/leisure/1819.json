@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1819",
+    "name": "Creative Writing Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization is to provide a space for students with a strong interest in writing, regardless of major or skill level, to freely discuss ideas, receive feedback on their work, collaborate with fellow writers, and express themselves through creative writing.",
+    "contact_name": "Andrew Hawthorne",
+    "contact_position": "Treasurer",
+    "contact_email": "adh130@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    336
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 350.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "We often provide food at a few important meetings of the semester, namely the meeting before Halloween where we bring candy and snacks, and the last meeting of the semester, where we have pizza, soda, etc. We have upwards of 50 people at some of those big meetings, so we provide enough food for everyone to get at least some."
+        },
+        {
+          "category": "other",
+          "amount": 50.0,
+          "description": "We often use props and other meeting specific equipment. As an example, we bought pool noodles for one meeting so members could use them as props to act out each other's scenes. The specific costs have yet to be determined, as the schedule for next semester hasn't been decided, but some funds toward that purpose are helpful."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 336,
+        "submission_id": 89723006,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Public Reading Event",
+      "total_requested": 470.0,
+      "details": {
+        "description": "This is a new program we are trying, a single day event where members read out their writings for others to here. Similar to the Zine, this is a way for club members to celebrate their work with others. It also serves as a way to make our organization known to the Rutgers community. The costs include things like equipment to rent, plus refreshments to make the event fun. This year, we did an internal speaking event at one of our meetings to read Halloween-themed stories, and we plan to make that a separate event from our usual meetings. Using that as a reference, we expect 15 or so members to read, with upwards of 50 attending just to listen and hang out.Our attendance record is the google form where people signed up to speak at that earlier version of the event. About 6 or so people decided to participate during the event. We don't have attendance records to have the full expected head count, since we haven't done the event outside a regular club meeting before.",
+        "dates": "10/24",
+        "attendance": "50",
+        "location": "Voorhees Mall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "We need a space, sound equipment (mics & speakers), tables, potentially a stage. see event description for more details."
+        },
+        {
+          "category": "advertising",
+          "amount": 20.0,
+          "description": "We would print out flyers to distribute along campus to get attendees from outside the club to come."
+        },
+        {
+          "category": "food",
+          "amount": 50.0,
+          "description": "We will provide some refreshments and drinks (likely snacks and soda, hot chocolate and coffee if weather appropriate) to make the event welcoming and fun."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 336,
+        "submission_id": 89723006,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Public Speaking Event",
+      "total_requested": 470.0,
+      "details": {
+        "Number of installments": "1",
+        "location": "Vorhees Mall",
+        "admission fee": "0",
+        "attendance": "0",
+        "Dates": "October 24"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 400.0,
+          "description": "We need a space, sound equipment (mics & speakers), tables, potentially a stage. see event description for more details."
+        },
+        {
+          "category": "Advertising",
+          "amount": 20.0,
+          "description": "We would print out flyers to distribute along campus to get attendees from outside the club to come."
+        },
+        {
+          "category": "Food",
+          "amount": 50.0
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 336,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "publication",
+      "name": "The Creative Writing Club Zine",
+      "total_requested": 1680.0,
+      "details": {
+        "description": "The Zine is a semesterly publication we do to collect and publish our members' writings. The zine is usually split up between more serious entries in prose and poetry, then a section more silly stuff and club specific stuff to serve as a kind of club yearbook. As our mission is to help writers have a community to hone their craft, the Zine serves as an easy way for members to see their writing amount to something tangible and see their work in print. We distribute them for free to club members, including allowing some members to take multiple copies for friends and families. We also distribute them at the involvement fair and similar events so people can see what we do. The Zines often include fun extras, like stickers and buttons related to club memories.",
+        "publication_type": "Magazine",
+        "magazine_journal_number_of_issues": 1,
+        "magazine_journal_copies_per_issue": 200,
+        "magazine_journal_pages_per_issue": 120,
+        "magazine_journal_cost_per_page": 0.07,
+        "magazine_journal_cost_per_issue": 10.5
+      },
+      "line_items": [
+        {
+          "category": "magazine_journal_printing",
+          "amount": 1680.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 336,
+        "submission_id": 89723006,
+        "request_slot": 1
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "publication",
+      "name": "Creative Writing Club Zine",
+      "total_requested": 2001.0,
+      "details": {
+        "publication description": "The Zine is a semesterly publication we do to collect and publish our members' writings. The zine is usually split up between more serious entries in prose and poetry, then a section more silly stuff and club specific stuff to serve as a kind of club yearbook. As our mission is to help writers have a community to hone their craft, the Zine serves as an easy way for members to see their writing amount to something tangible and see their work in print. We distribute them for free to club members, including allowing some members to take multiple copies for friends and families. We also distribute them at the involvement fair and similar events so people can see what we do. The Zines often include fun extras, like stickers and buttons related to club memories.",
+        "publication type (newspaper, magazine, journal, etc.)": "Magazine"
+      },
+      "line_items": [
+        {
+          "category": "Number Of Issues",
+          "amount": 1.0
+        },
+        {
+          "category": "Number of Copies Per Issue",
+          "amount": 200.0
+        },
+        {
+          "category": "Number of Pages Per Issue",
+          "amount": 120.0
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 336,
+        "request_slot": "MEDIA 1"
+      },
+      "sequence": 5
+    }
+  ]
+}

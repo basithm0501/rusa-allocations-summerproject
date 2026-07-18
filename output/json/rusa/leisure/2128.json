@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2128",
+    "name": "Amateur Skiing and Snowboarding (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "At the Rutgers Amateur Ski and Snowboard Club, our mission is to create a vibrant and inclusive community for amateurs who are passionate about snowboarding and skiing. We aim to foster a fun, supportive environment that enables our members to hone their skills. Our primary goal is to serve Rutgers University and its students by providing opportunities for outdoor recreational activities during the winter months. Through our events and programs, we seek to promote physical well-being, mental refreshment, and a sense of adventure among our members. What sets us apart from other organizations is our emphasis on being a non-competitive club. Our focus is on enjoying the thrill of snowboarding and skiing without the pressure of competing. We believe in creating a relaxed and fun atmosphere where beginners and experienced riders alike can come together to learn, share knowledge, and grow as individuals. In line with our values, we hope to promote a sense of environmental responsibility and sustainability. We support eco-friendly practices and will actively engage in initiatives that protect the natural beauty of the snow-covered landscapes we enjoy.",
+    "contact_name": "Olivia Korab",
+    "contact_position": "Treasurer",
+    "contact_email": "ok155@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    166
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1226.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 780.0,
+          "description": "The cost to rent a conference room at Cook/Douglass campuses indoor space is $60 per hour. We plan to host 13 meetings next semester."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "These funds would go toward the purchase of pens, pencils, paper, and tape. These office supplies will be used at club meetings for trip signups."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 396.0,
+          "description": "These funds would go toward the purchase of food for club meetings. We plan to host a skiing themed movie nights with soda, popcorn and pizza. The cost of buying 2 pizza pies for a meeting is $44 and we would like to serve pizza at 9 club meetings."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 166,
+        "submission_id": 89046178,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Wilderness First Aid Training",
+      "total_requested": 1275.0,
+      "details": {
+        "description": "The Amateur Skiing and Snowboarding Club keeps safety a top priority on trips and ensures everyone's safety in the wilderness. Access to medical care is delayed, if not available, in certain remote locations. By ensuring that trip leaders are up to date with the latest industry-standard certifications, we are lowering the risk and ensuring that trips run as smoothly and safely as possible. Trip leaders of RASS who are not already certified in wilderness first aid will receive training from REI and NOLS in case of medical emergencies on trips. Our club would love to offer this training to our members because it would reduce liabilities associated with the dangers of skiing as well as aid members in developing their leadership and emergency response skills.",
+        "dates": "10/17/2026",
+        "attendance": "5",
+        "location": "Pyramid Mountain Natural Historic Area, Montville NJ",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "other",
+          "amount": 1275.0,
+          "description": "The wilderness first training costs $255 per person and we want to have 5 trip leaders certified."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 166,
+        "submission_id": 89046178,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Ski Trips",
+      "total_requested": 2850.0,
+      "details": {
+        "installments": "3",
+        "location": "Killington Ski Resort",
+        "description": "Rutgers Amateur Skiing and Snowboarding Club plans to host 3 ski trips in Vermont in the Fall semester. We plan to drive up North because the ski season begins sooner there, usually around mid- to late November. This will be a great opportunity for skiers and snowboarders to learn new techniques and to improve their skills. Vermont is known for its beautiful mountains and scenery. Hosting trips to Vermont would help our club to keep members engaged during the Fall semester and extend out ski season tremendously. This would benefit Amateur Ski and Snowboarding Club because nearby ski resorts do not open until mid-December, which is right around when winter break starts. Many club members have already expressed interest in skiing in Vermont and we would love to make this idea a reality!",
+        "attendance": "20 people",
+        "dates": "11/13/2026 - 11/15/2026, 11/20/2026 - 12/22/2026, 12/04/2026 - 12/06/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1200.0,
+          "description": "Amateur Ski and Snowboard Club aims to provide affordable skiing/snowboarding to club members, in order to make the winter sports more accessible. Killington, Vermont is 5 hours (291 miles) away from New Brunswick. If drivers use approximately 2 full tanks of gas to drive to Vermont and back, then $80 can be estimated per car. In order to bring 20 people per trip, we would need 5 cars. The estimated cost of gas for one Vermont trip is $400. To host 3 Vermont ski trips it would cost $1200 for transportation."
+        },
+        {
+          "category": "food",
+          "amount": 750.0,
+          "description": "Typically, groceries for a 2 night trip with 20 people costs $250 ($12.5 per person). If we do 3 overnight ski trips to Vermont then the food will cost $800 total."
+        },
+        {
+          "category": "lodging",
+          "amount": 900.0,
+          "description": "This funding would cover the cost of booking a hotel for each ski trip. If a hotel is approximately $150 a night and each weekend trip is two nights, then the cost comes out to $300. In order to host 3 Vermont ski trips it would cost $900 for lodging."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 166,
+        "submission_id": 89046178,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

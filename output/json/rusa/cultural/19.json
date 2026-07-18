@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "19",
+    "name": "Armenian Students Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to provide an opportunity for fellowship among Armenian students at Rutgers University. It is the duty of the organization to educate its members of their common Armenian ethnicity, including culture, history, traditions, and current issues as Armenian-Americans living in the United States of America.It is also the duty of the organization to raise awareness of the Armenian culture, traditions, and history among the Rutgers University community as well as outside communities. Typically, our meetings are held biweekly on Tuesday nights, and all are welcome to attend. Together, the organization's members discuss new ideas for fun events to hold during the academic year, such as Armenian cultural night, gyro night, and collaborations with other cultural clubs.Every year, our biggest event held in the fall semester is cultural night, where our organization's members, friends, families, and members of the Rutgers community celebrate the Armenian culture with food, dancing, and games. This event successfully brings students and members of the community together to celebrate the Armenian heritage as well as educate those who are not familiar with the culture.",
+    "contact_name": "Monika Petrosyan",
+    "contact_position": "Treasurer",
+    "contact_email": "mp2017@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    405
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Armenian Cultural Night",
+      "total_requested": 2200.0,
+      "details": {
+        "description": "A fundraising event for club members, family, and friends to bring the community together to promote Armenian traditions, history and the Rutgers Armenian Students Association around campus.",
+        "dates": "November 2026 DATE TBD",
+        "attendance": "70",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Room rental, microphone, speaker, projector, tables, chairs"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Social media promotion and flyers"
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "Catering from a middle eastern Rutgers approved caterer, Armenian heritage pre packaged drinks, water, sodas"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 250.0,
+          "description": "Armenian themed decorations, balloons, table cloths, center pieces, informative posters"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Raffle Prizes"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 405,
+        "submission_id": 89848863,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Gyro Night",
+      "total_requested": 650.0,
+      "details": {
+        "description": "Educational culinary experience for club members to learn more about Armenian cuisine.",
+        "dates": "October 2026 DATE TBH",
+        "attendance": "30",
+        "location": "Outdoor Location on Campus",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Gyro Machine/Vertical Broiler Rental"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Social Media Promotion and Flyers"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "Gyro, soda, water, tomatoes, onions, lettuce, pita, sacues, desserts, plates, napkins, cups"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Balloons, Streamers, Tablecloths"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 405,
+        "submission_id": 89848863,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Armenian Themed Movie Night",
+      "total_requested": 1230.0,
+      "details": {
+        "description": "We will be showing Armenian-themed movies at our meeting with snacks to give members a chance to get to know one another and educate members about Armenian culture and media. Since Armenian movies aren't shown in theaters, we want to give our club members a chance to see Armenian cinematic works.",
+        "installments": 4,
+        "dates": "09/22/2026, 10/05/2026, 10/20/2026, 11/09/2026",
+        "attendance": "100",
+        "past_attendance": "100",
+        "location": "CASC ROOM TBD",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 380.0,
+          "description": "Projector Rental, Wiring, Room, Speakers"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Social media promotion and posters"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "Pizza or Panera , Water, Sodas"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 400.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 405,
+        "submission_id": 89848863,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

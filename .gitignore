@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+~$*.xlsx
+*.xlsx.bak
+
+# Large regenerable Excel boards (not needed for Streamlit)
+output/final/
+output/supplemental_output.xlsx
+output/pool_split_explanation.pdf
+output/reports/
+
+# Keep for Streamlit Cloud:
+# - output/json/  (club aggregates the explorer loads)
+# - output/capsheet_json_mappings.json
+# - Capsheet Template.xlsx
+# - input_data/*

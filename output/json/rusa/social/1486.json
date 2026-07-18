@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1486",
+    "name": "Ashley Lauren Foundation",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of ALF Rutgers is to spread awareness of and to fundraise for pediatric cancer through an affiliationwith the Ashley Lauren Foundation, a non-profit charitable organization that serves to support the children andfamilies affected by pediatric cancer.",
+    "contact_name": "Zoe Angelie Tuazon",
+    "contact_position": "Treasurer",
+    "contact_email": "zft4@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    188
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 425.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "In additional to reserving a room, we would like to rent a speaker to play music during our general meetings. Wealso want to use mics so that it is easier to inform everyone details or instructions."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "For our general meetings, we create a variety of crafts, which will be donated to St. Peters Children's Hospital forpediatric cancer patients. We purposefully choose crafts that can be replicated multiples times in the span of 2hours, so that we can create as many items as we can for the pediatric patients. Therefore, we would like topurchase maintenance items such as sewing kits, scissors, glue, paint, paintbrushes, yarn, crochet hooks, etc.These items will be used throughout the semester to produce high quality crafts in large numbers. We also need to purchase table cloth, paper plates, and plastic cups for our meetings since we usually give food and organize slightly messy craft activities."
+        },
+        {
+          "category": "advertising",
+          "amount": 25.0,
+          "description": "We would like to print flyers in color to place around campus to advertise our general meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "We would like to purchase individually wrapped snacks and beverages for our attendees. Since our generalmeetings last 2 hours, we would like to provide food that is distributed throughout the meeting. Snacks willinclude chip variety packs or baked goods. As for beverages, we would like to purchase Coke, Diet Coke, Sprite,Water, and Juice Boxes."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 188,
+        "submission_id": 89153142,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Jewelry Workshop",
+      "total_requested": 475.0,
+      "details": {
+        "description": "At this event, the Ashley Lauren Foundation will be holding a workshop for Rutgers University students to createjewelry crafts. This will serve as ALF's first event of the school year to gather general interest. We will be donating our crafts to St. Peter's Children's Hospital in New Brunswick for pediatric cancer patients. We will be using funds to purchase beads, string, pliers, jump rings, and charms to create jewelry. We also plan to purchase pizza, individually wrapped snacks, and beverages, a speaker, and mics. We want to make bracelets, necklaces, and earrings in bulk to maximize donations made to the pediatric cancer patients at St. Peter's. Our goal for this event is to create an environment where students can de-stress while making heartfelt gifts to uplift the children at St. Peter's.",
+        "dates": "09/16/2026",
+        "attendance": "40",
+        "location": "Livingston Student Center Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "In addition to room rental, we would like to rent a speaker and mics to give clear instructions to students during the event."
+        },
+        {
+          "category": "advertising",
+          "amount": 25.0,
+          "description": "We will be distributing flyers printed in color around campus to advertise our event"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "We will be providing individually wrapped snacks and beverages to students throughout the event. Snacks will include chip variety packs, cookies, brownies, and crackers. Beverages will include Coke, Diet Coke, Sprite, water, and juice boxes. We also plan to purchase pizza for our members."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "For this event, we would like to decorate jewelry. This event will require purchasing beads, charms, string, jump rings, clasps, and craft tools. We will be purchasing these items in bulk so that general members will have enough to make jewelry to their liking, enough to keep one for themselves, and the rest for the patients at St. Peter's. We will also be purchasing tablecloths, plates, and cups for the food we will be serving the general members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 188,
+        "submission_id": 89153142,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Ashley Lauren Foundation Tote Bag Workshop",
+      "total_requested": 475.0,
+      "details": {
+        "description": "At this event, the Ashley Lauren Foundation will be holding a workshop for Rutgers University students to createpersonalized tote bags. We will be donating our crafts to St. Peter's Children's Hospital in New Brunswick forpediatric cancer patients. We will be using funds to purchase tote bags in bulk, miscellaneous items to decorate,individually wrapped snacks and beverages, a speaker, and mics. We want to make tote bags in bulk tomaximize donations made to the pediatric cancer patients at St. Peter's. Our goal for this event is to create anenvironment for students to de-stress while creating heartfelt gifts to uplift the children at St. Peter's.",
+        "dates": "10/21/2026",
+        "attendance": "40",
+        "location": "Livingston Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "In addition to room rental, we would like to rent a speaker and mics to give clear instructions to students during the event."
+        },
+        {
+          "category": "advertising",
+          "amount": 25.0,
+          "description": "We will distribute color-printed flyers around campus to advertise our event."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "We will be providing individually wrapped snacks and beverages to students throughout the event. Snacks will include chip variety packs, cookies, brownies, and crackers. Beverages will include Coke, Diet Coke, Sprite, water, and juice boxes. We will also order pizza from Gerlandas for our general members."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "For this event, we would like to decorate tote bags. This event will require purchasing tote bags and miscellaneous craft supplies, including a sewing kit, patches, keychains, paint, paintbrushes, felt, and fabric markers. We will be purchasing these items in bulk so that general members will have enough to make tote bags to their liking, as well as create multiple tote bags for pediatric cancer patients. We will also purchase tablecloths, paper plates, and plastic cups for the food that we will be serving our general members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 188,
+        "submission_id": 89153142,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Christmas Care Packages",
+      "total_requested": 475.0,
+      "details": {
+        "description": "At this event, the Ashley Lauren Foundation will be holding a workshop for Rutgers University students to create care packages for the upcoming holiday season. We will be donating our crafts to St. Peter's Children's Hospital in New Brunswick for pediatric cancer patients. We will be using funds to purchase canvas bags in bulk, miscellaneous items to decorate and fill the bags, pizza, individually wrapped snacks and beverages, a speaker, and mics. We would like to make the holiday care packages in bulk to maximize donations made to the pediatric cancer patients at St. Peter's. Our goal for this event is to create an environment where students can de-stress and make heartfelt gifts to uplift the children at St. Peter's.",
+        "dates": "11/18/2026",
+        "attendance": "40",
+        "location": "Livingston Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "In addition to room rental, we would like to rent a speaker and mics to give clear instructions to students during the event."
+        },
+        {
+          "category": "advertising",
+          "amount": 25.0,
+          "description": "We will distribute flyers printed in color around campus to advertise our event"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "We will be providing individually wrapped snacks and beverages to students throughout the event. Snacks will include chip variety packs, cookies, brownies, and crackers. Beverages will include Coke, Diet Coke, Sprite, water, and juice boxes. We will also order pizza from Gerlandas for our general members"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "For this event, we would like to make holiday care packages. We will purchase blank canvas bags to decorate. We will also provide paintbrushes, paint, patches, and charms for the members to personalize the items. Inside the care packages, we will give miscellaneous items such as lip balm, compact mirrors, face masks, small squishy toys, etc. We will be purchasing these items in bulk so that general members can make multiple crafts to donate to St. Peter's. We will also purchase tablecloths, paper plates, and plastic cups for the food that we will be serving our general members."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "none"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 188,
+        "submission_id": 89153142,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

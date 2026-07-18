@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "516",
+    "name": "Philosophy Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Section I.\tThe primary goal of the RUPC shall be to educate the members of the Rutgers community about the many areas of study within philosophy. Section II.\tTo educate and inform the community about the facets of philosophy by means of lectures, presentations, and various activities.Section III. \tTo provide guidance to students who seek to hone their philosophical ability.Section IV.\tTo build and maintain a community of undergraduate philosophy students at Rutgers University, and lead that community in fostering greater interaction and cooperation with other student organizations in philosophy as well as other academic disciplines.Section V.\tTo serve as an informational resource to students intending to engage in post-graduate study of philosophy as well as careers in academia.",
+    "contact_name": "Sean LeClair",
+    "contact_position": "President",
+    "contact_email": "spl99@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    165
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 900.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Weekly Reservation of Cap and Skull Room in CASC"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "For general meetings and involvement fair supplies"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "Pizza or other food for special events like lectures or professor talks for a couple meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 165,
+        "submission_id": 89046083,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Trip to the Metropolitan Museum of Art",
+      "total_requested": 900.0,
+      "details": {
+        "installments": "No",
+        "location": "1000 5th Ave, New York, NY 10028",
+        "description": "The trip will primarily educate and inform general members about the facets of philosophy as laid out in section II of the constitution, particularly in the areas of aesthetics and history, by touring the exhibitions of the Metropolitan Museum of Art. This fun trip will encourage members to engage with the club and philosophy as a whole through seeing the intersection between art, history, and philosophy first hand.",
+        "attendance": "12",
+        "dates": "Sometime towards the end of the semester, will depend on schedules and logistics"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 500.0,
+          "description": "$35 pp Round trip train tickets between New Brunswick and NYC as well as 6 dollar subway fare"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "For lunch and snacks $30 pp"
+        },
+        {
+          "category": "lodging",
+          "amount": 0.0,
+          "description": "Will not be overnight"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 165,
+        "submission_id": 89046083,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

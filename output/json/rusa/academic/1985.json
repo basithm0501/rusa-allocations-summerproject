@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1985",
+    "name": "RU Psyched",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be a.) to raise awareness among the student body about entheogenic substances regarding their properties, history, and therapeutic potential, and b.) to advocate for the legalization of psychedelic substances on both state and national levels. We aim to destigmatize and advance the field of psychedelic science by providing unbiased, science-based information and platforms for discussion. Discussions will give students a safe space to express their thoughts on psychedelic research, legalization, and neuropsychology as well as spirituality and philosophy.",
+    "contact_name": "Natalia Kalinowska",
+    "contact_position": "President",
+    "contact_email": "nk915@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    346
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 790.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 130.0,
+          "description": "for audio equipement for general meetings"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 70.0,
+          "description": "tape for flyering, poster board for involvement fair, invovlement fair table cloth"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "gerlandas pizza orders, ichiban, krispy pizza"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 90.0,
+          "description": "stickers, plushies, small toys,"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 346,
+        "submission_id": 89736094,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

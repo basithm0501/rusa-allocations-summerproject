@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1510",
+    "name": "Chi alpha Christian Fellowship",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Chi Alpha (XA) Christian Fellowship is a passionate and diverse community of Rutgers students who simply want their lives and college years to make a difference in the world. Our core values are:Jesus (Real Devotion)Friends (Real Community)Mission (Real Responsibility)",
+    "contact_name": "Fifi Latinwo",
+    "contact_position": "Treasurer",
+    "contact_email": "fsl22@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    376
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 21680.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 7000.0,
+          "description": "So we estimate booking the LSC Gathering Lounge for at least 7 times which costs $1700 and we have a key event with a special guest at Trayes Hall which cost $700. We plan to purchase a new musical equipment as our current equipment is defective and the estimated new cost is $5000."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "The total cost for Expo Markers, tabling supplies, flashcards, pens and white boards comes out to $200. We also plan to order 1500 business cards which cost about a $100."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Boosting social media posts to advertise events and flyers for key events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 10000.0,
+          "description": "We have an average of 80 members per gathering and we plan on providing food every meeting"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 3550.0,
+          "description": "Part of our new member package is a Chi Alpha note book and T shirt. We are running low on our old notebooks so we plan to order 280 notebooks which cost $1500. We plan to order stickers to giveaway to our students which costs $50. We have a 125 members affiliated with Chi Alpha, it costs $30 to make t shirt and we plan to make Tshirts not just for the incoming students but also to our current students which costs $2000 in total."
+        },
+        {
+          "category": "software_website",
+          "amount": 680.0,
+          "description": "The annual cost for the application used to run Chi Alpha programs are $480. Squarespace is the what we use for our website and it costs $200 per year."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 376,
+        "submission_id": 89804015,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Cliffe and Stuart Knechtle Q&A",
+      "total_requested": 12200.0,
+      "details": {
+        "description": "Mid September we plan to host an Q&A discussion with Cliffe and Stuart to talk about Jesus",
+        "dates": "Dates in discussion are September 14th and 15th or September 21st and 22nd",
+        "attendance": "1000",
+        "location": "Trayes Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "We will be paying for AV, seating, stage at Trayes Hall"
+        },
+        {
+          "category": "food",
+          "amount": 1600.0,
+          "description": "We have 20 people coming from Rutgers Chi Alpha and Cliffe and Stuart's team"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 10000.0,
+          "description": "The cost of RUPD security team for 3 days for Cliffe and Stuart as they are famous and they need protection considering the event that took place on the 10th of September 2025."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 376,
+        "submission_id": 89804015,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "End of the year meeting",
+      "total_requested": 2500.0,
+      "details": {
+        "description": "We will be meeting to discuss about our growth and events that took place over the past year, the event will be catered",
+        "dates": "December 7th",
+        "attendance": "100",
+        "past_attendance": "75",
+        "location": "East Brunswick",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Food for each person costs about $20"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "We will be ordering tablecloths, utensils, ornaments, photobooth, stickers, decorations to adorn the tables and backdrops"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 500.0,
+          "description": "We will be inviting Missionary Markela Quin to speak at our End of year meeting"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 376,
+        "submission_id": 89804015,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

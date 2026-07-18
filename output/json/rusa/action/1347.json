@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1347",
+    "name": "GlobeMed",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We are a Student-run non-profit organization focused on global health equity. We are partnered with Prevent Child Abuse New Jersey (PCANJ), an organization that promotes family wellness, positive parenting, and ensuring children have a healthy, nurturing environment. We are also partnered with Reach a Hand Uganda (RAHU). This organization focuses on providing sexual education and awareness to Youth in Uganda, as well as entrepreneurial skills workshops to individuals. We host a wide variety of events and fundraisers not only to support our cause, but also to educate Rutgers students about global health crises and the social and political inequities that exist in local and international communities.",
+    "contact_name": "Medha Singireddy",
+    "contact_position": "Treasurer",
+    "contact_email": "ms3606@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    154
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 150.0,
+          "description": "We use markers, poster boards, colored pencils, stamps, construction paper, table rentals and other art supplies for community-building activities during general meetings"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Printing out business cards as well as pamphlets for our fundraisers and donations database. Also, for printing out fliers to promote our events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 150.0,
+          "description": "Food for our Big/Little reveal and small candies and chocolates for regular meetings. We usually order treats or drinks from Rutgers-approved vendors"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "Prizes and awards for individuals are given out during general meetings to recognize specific individuals who have demonstrated passion and ability to work well with others and advance our organization's agenda."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 154,
+        "submission_id": 88996838,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Footsteps For Families: 5k Run and Walk",
+      "total_requested": 500.0,
+      "details": {
+        "description": "This 5K event is a community-focused run designed to promote health, fitness, and local engagement while raising funds for our local partner PCANJ (Prevent Child Abuse of New Jersey). Key cost categories include event materials such as race bibs, timing chips, and signage to ensure smooth organization and participant tracking. Custom event T-shirts are a major expense, as they are typically provided to all registered runners and serve as both a souvenir and promotional item. Decorations, including banners, balloons, and start/finish line displays.",
+        "dates": "September 26th, 2026",
+        "attendance": "75",
+        "location": "Buccleuch Park",
+        "admission_fee": "10 for Rutgers / 15 for Non-Rutgers"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flyers, banners, and other advertising material needed to get word out about the event"
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "Water bottles and small snacks to be given to the runners"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Decorations for the 5k such as banners. Moreover, medals, bibs, and other supplies are needed to identify runners."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 154,
+        "submission_id": 88996838,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Smashing Stigmas",
+      "total_requested": 200.0,
+      "details": {
+        "description": "The “Smashing Stigmas” event is a campus initiative planned for the third week of October that aims to raise awareness about mental health and challenge harmful stereotypes. During the event, participants will be invited to write down stigmas or negative beliefs related to mental health on pumpkins and then physically smash them as a symbolic act of breaking those stigmas. This includes the purchase of pumpkins for participants, as well as table decorations such as a banner, chalk, markers, etc.",
+        "dates": "October 30th, 2026",
+        "attendance": "100",
+        "location": "Morrell Street / College Ave Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Supplies for this event include pumpkins, tarps, baseball bats, markers, and other miscellaneous supplies. We will need a poster board and a table to showcase the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 154,
+        "submission_id": 88996838,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Ball for Better",
+      "total_requested": 550.0,
+      "details": {
+        "description": "The basketball tournament is an event we host in December. This event is a student basketball tournament designed to bring together students who are interested in playing basketball in a fun and competitive environment. Students will sign up and be placed into teams or small groups, and each group will compete against others in a bracket-style tournament. The tournament will take place in the College Avenue Gym, which will need to be reserved and rented for the duration of the event. Prize costs include gift cards for the winning team members. Additional expenses include event supplies such as basketballs, score sheets, whistles, and a scoreboard if needed. Funds will also be allocated for marketing materials like flyers and online promotion to encourage student participation. Refreshments such as water and light snacks will also be provided for players during the tournament.",
+        "dates": "December 3rd, 2026",
+        "attendance": "100",
+        "past_attendance": "100",
+        "location": "College Avenue Gym",
+        "admission_fee": "$10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "We will need to rent out College Avenue Gym and a sound system"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "We will need to advertise the event to the Rutgers population using flyers which we will have to print out and other materials"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "We will provide all the players in the basketball tournament with food and drinks from Rutgers approved vendors"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "We will decorate the gym for the basketball tournament in order to make it more welcoming and festive using banners, streamers, balloons, and tablecloths."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "We will need to purchase prizes for the tournament winners, such as gift cards or a gift basket."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 154,
+        "submission_id": 88996838,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

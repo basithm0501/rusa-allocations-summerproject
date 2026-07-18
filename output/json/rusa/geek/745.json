@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "745",
+    "name": "Anime and Japanese Entertainment Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of AJES is a club about exploring anime, Japanese culture, and any sort of entertainment; meanwhile, fostering a sociable and friendly atmosphere for all members while hosting weekly meetings.",
+    "contact_name": "Angel Robinson",
+    "contact_position": "President",
+    "contact_email": "agr86@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    130
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Sound system, ideally Busch center hall"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Trifolds for involvement fair and events, banners, more so artistic supplies to make decorations with instead of traditional office supplies (i.e. pens, sharpies, markers, paint, stencils, duck tape, cardboard, etc.)Tote bags for general meeting (tote bag painting)"
+        },
+        {
+          "category": "advertising",
+          "amount": 10.0,
+          "description": "Fliers, printing credits, other printable resources"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "General Japanese snack foods that we can get in the US: ramune, mochi, daifuku, taiyaki, dorayaki, edamame, hi-chew, unique kit-kats, pocky"
+        },
+        {
+          "category": "other",
+          "amount": 90.0,
+          "description": "Karaoke microphone set, a portable speaker, pins, stickers, table cloths, gloves"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 130,
+        "submission_id": 88856008,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "AJES Halloween Masquerade",
+      "total_requested": 1275.0,
+      "details": {
+        "description": "We've run this program for a few years now trying out different variations and the more successful versions had us renting out the Busch Multipurpose room.We hold an annual Halloween Social like many other clubs and we try to make every year a different theme. Last year was a \"Masquerade\" and we provided free masks toeveryone who came. We also hold a cosplay show in the style of \"Dress-to-Impress\" where participants will go on stage and either do a \"runway-walk\" or a little skit and theaudience votes on their favorites with a 1-10 weighted score. The top 3 get prizes usually in the form of a plushie, a figure, a poster, and usually a grand prize of a giantsquishmallow from Costco.We provide free food, drinks, and activities.Other clubs collaborate with us depending on their schedule and also provide an activity generally",
+        "dates": "10/20/26",
+        "attendance": "100",
+        "location": "Busch Student Center Multipurpose Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 450.0,
+          "description": "Busch multipurpose room, with large stage, banquet setup with more rectangle tables and chairs along the perimeter of the room, sound setup and microphones as well."
+        },
+        {
+          "category": "advertising",
+          "amount": 35.0,
+          "description": "Fliers, student center tv ad rental"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Gerlandas pizza: 8 slices per pie, ~100 people attending + 8 event organizers -> 2 slices per person at least = at least 25 pies -> split 3:2 in terms of topping:plain (plain is 18.25, 1 topping is 21.25)Drinks as well at least 1 case of water and coke products"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 120.0,
+          "description": "We will re-use the art supplies that we have, but table cloths for a lot of tables, a lot of reusable Halloween decorations ideally just two big inflatables instead of lots of small items"
+        },
+        {
+          "category": "other",
+          "amount": 70.0,
+          "description": "Raffle tickets, utensils, plates"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 130,
+        "submission_id": 88856008,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "AJES Halloween Bake Sale",
+      "total_requested": 180.0,
+      "details": {
+        "description": "AJES will sell a various selection of baked goods on both Cook/Doug and Busch the week of 10/23.",
+        "dates": "10/22/26-10/23/26",
+        "attendance": "60",
+        "location": "Busch Contact Table & Cook/Doug Contact Table",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 20.0,
+          "description": "$10 per contact table (Busch contact table & Cook/Doug contact table)"
+        },
+        {
+          "category": "advertising",
+          "amount": 10.0,
+          "description": "Fliers"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Brownie mix, eggs, cookie dough, flour, cupcake mix, vegetable oil, frosting, butter, etc."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Baking supplies, table cloths, decorations, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 130,
+        "submission_id": 88856008,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "DerpyCon",
+      "total_requested": 1474.0,
+      "details": {
+        "installments": "Yes, 1",
+        "location": "Hyatt Regency New Brunswick",
+        "description": "In the Fall we would like to bring the entire active in-person club to a local New Brunswick anime convention. Prices are usually less expensive than large cons and it offers as an introduction to convention culture. Panels about Japanese culture and entertainment are held and often cons are able to bring in people in the Anime industry like voiceactors, artists, and writers.AJES also hosts a popular panel at the Convention, last time our room overflowed and participants were kicked out for causing a fire hazard by blocking the exit.",
+        "attendance": 27,
+        "dates": "10/31/26"
+      },
+      "line_items": [
+        {
+          "category": "admission_registration_fees",
+          "amount": 1474.0,
+          "description": "27 2 day tickets for general members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 130,
+        "submission_id": 88856008,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

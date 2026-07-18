@@ -1,0 +1,12 @@
+{
+  "total_pool": 956000.0,
+  "om_pool": 296072.95,
+  "blend_weight": 0.75,
+  "board_shares": {
+    "event_programming": 0.508115,
+    "travel": 0.2597,
+    "capital": 0.212185,
+    "publications": 0.02
+  },
+  "_comment": "blend_weight: 0 = pure demand, 1 = pure board. OM locked. Capital targeted at $116k; remainder of that cut moved to events."
+}

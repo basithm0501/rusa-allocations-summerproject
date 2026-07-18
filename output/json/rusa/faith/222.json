@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "222",
+    "name": "Kol Halayla",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Kol Halayla, Rutgers' premier Jewish a cappella group, strives to add to Jewish culture through the power of song. Through a diverse repertoire, it should also place a strong emphasis on building strong bonds between members of the Jewish community at Rutgers, the general Rutgers community, and the community at large. Our mission is to bring enjoyment to audiences through our performances. Kol Halayla provides a positive atmosphere for its members to explore and perform a mix of traditional Jewish music, secular music and Israeli music in all its varieties.",
+    "contact_name": "Michelle Rozenfeld",
+    "contact_position": "President",
+    "contact_email": "michelle.rozenfeld@rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    263
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Fall Concert",
+      "total_requested": 200.0,
+      "details": {
+        "description": "To showcase all that we have learned throughout the semester and bring the community together for a final performance.",
+        "dates": "12/6/2026",
+        "attendance": "30",
+        "location": "Hillel House",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Packaged foods and ordered foods from Crunch Cafe"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 263,
+        "submission_id": 89552719,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

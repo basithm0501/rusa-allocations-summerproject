@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2045",
+    "name": "Incorruptible U at Rutgers University",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to educate the students of RutgersUniversity about the harm in using nicotine products, with a focus on e-cigarettes, vaping devices, and other tobacco products. Incorruptible Upromotes advocacy via events, presentations, and activities for students.These projects aim to bring awareness to some of the factors contributing tonicotine usage in the community, primarily targeting tactics of tobaccocompanies and peer pressure. Although, our mission o!en overlaps withenvironmental, social justice, and public health issues. Additionally,Incorruptible U strives to create a safe and judgment-free environment for thediscussion of tobacco use. We seek to allow everyone to share their opinionand experiences about nicotine use, so our group may better assist andeducate the Rutgers community. As an alternative to vaping, Incorruptible Uencourages the use of“natural highs” –which is simply a way for someone tofeel better without the use of substances. These natural highs may includehobbies, interests, or people an individual cares about. In short, ourorganization views encouraging students to pursue their passion as a methodof prevention. Note that Incorruptible U is an up-and-coming, but widespreadorganization, as students from across New Jersey work to launch and growtheir own Incorruptible U chapters in colleges. For reference, Incorruptible U isan o\"shoot of Incorruptible.Us, a statewide tobacco prevention groupcentered in high schools. Many students who seek to join Incorruptible U areIncorruptible.US alumni, although our organization is open to acceptingmembers from any background, regardless of experience!",
+    "contact_name": "Aditi Singh",
+    "contact_position": "Treasurer",
+    "contact_email": "ass266@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    312
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3150.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "For weekly meetings, we use projectors and the room."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "To make posters to advertise events."
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Online advertisements, posters, and trifolds."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 700.0,
+          "description": "To provide food at our general meetings which we have every week. Food isprovided for around 25 people at each meeting."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "Giveaways that are branded with our logo, such as merch and pens."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 312,
+        "submission_id": 89624590,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Student-Led Panel on Drug Prevention and Natural Highs",
+      "total_requested": 1600.0,
+      "details": {
+        "description": "Join us for an engaging and educational panel event, High on Life, whereStudents from diverse health and prevention backgrounds come together todiscuss drug prevention, with a special focus on the risks of vaping and thebenefits of pursuing natural highs. Our 4-5 panelists, each with uniqueinsights from fields like public health, addiction prevention, and mentalwellness, will share their experiences, knowledge, and practical strategies formaintaining a healthy, substance-free lifestyle. Through honest conversationand audience Q&A, this event aims to equip attendees with tools to makepositive choices, foster resilience, and embrace activities that promotegenuine well-being.",
+        "dates": "12/2/2026",
+        "attendance": "75",
+        "location": "Busch Student Center Room 120",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Need to book event location and get equipment such as projector, screen,speakers, and mics."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We will put up posters in all the student centers."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "We will provide catered food to all attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 312,
+        "submission_id": 89624590,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Craft Night: Natural Highs",
+      "total_requested": 1800.0,
+      "details": {
+        "description": "Join us for a fun and creative Craft Night: A Natural High, where students come together to relax, unwind, and express themselves through hands-on activities. This event highlights the power of creativity as a healthy alternative to substance use, showing how simple, enjoyable experiences can boost mood and reduce stress. Participants will have the chance to explore a variety of crafts—whether it’s painting, DIY projects, or personalized creations—while connecting with others in a supportive, positive environment. Through creativity, conversation, and community, this event encourages students to embrace natural highs, build resilience, and discover fulfilling ways to support their well-being.",
+        "dates": "10/28/2026",
+        "attendance": "100",
+        "location": "Busch Student Center Room 120",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Need to book event location and get equipment such as projector, screen,speakers, and mics."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We will put up posters in all the student centers."
+        },
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "We will provide catered food to all attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 312,
+        "submission_id": 89624590,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Natural High Panel",
+      "total_requested": 1600.0,
+      "details": {
+        "event description": "An engaging and educational panel event where students from diverse health and prevention backgrounds come together to discuss drug prevention, with a special focus on the risks of vaping and the benefits of pursuing natural highs. Our 4-5 panelists, each with unique insights from fields like public health, addiction prevention, and mental wellness, will share their experiences, knowledge, and practical strategies for maintaining a healthy, substance-free lifestyle. Through honest conversation and audience Q&A, this event aims to equip attendees with tools to make positive choices, foster resilience, and embrace activities that promote genuine well-being.",
+        "location": "Busch Student Center Room 120",
+        "admission fee": "0",
+        "attendance": "75"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 500.0,
+          "description": "Need to book event location and get equipment such as projector, screen, speakers, and mics. We will put up posters in all the student"
+        },
+        {
+          "category": "Advertising",
+          "amount": 100.0,
+          "description": "centers. We will provide catered food to all"
+        },
+        {
+          "category": "Food",
+          "amount": 1000.0,
+          "description": "attendees."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 0.0,
+          "description": "-"
+        },
+        {
+          "category": "Other",
+          "amount": 0.0,
+          "description": "-"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 312,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Craft Night: Natural Highs",
+      "total_requested": 1800.0,
+      "details": {
+        "event description": "fulfilling ways to support their well-being.",
+        "location": "Busch Student Center Room 120",
+        "admission fee": "0",
+        "attendance": "100"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 500.0,
+          "description": "Need to book event location and get equipment such as projector, screen, speakers, and mics. We will put up posters in all the student"
+        },
+        {
+          "category": "Advertising",
+          "amount": 100.0,
+          "description": "centers. We will provide catered food to all"
+        },
+        {
+          "category": "Food",
+          "amount": 1200.0,
+          "description": "attendees."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 0.0,
+          "description": "-"
+        },
+        {
+          "category": "Other",
+          "amount": 0.0,
+          "description": "-"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 312,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 5
+    }
+  ]
+}

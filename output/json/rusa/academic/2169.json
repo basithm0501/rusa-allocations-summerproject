@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2169",
+    "name": "Sociology Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "As the Rutgers University Sociology Club, we hope to provide a space for those studying orinterested in sociology to learn and discuss topics relating to the discipline. We want to develop aspace for students to engage in conversation that facilitates the exploration of diverseperspectives and fosters intellectual growth. We aim to serve Rutgers University and its studentsby promoting the development of connections within the field and as a space to learn aboutsociology classes and internships. We value the diversity of identities and perspectives oncampus and believe embracing this diversity is beneficial to creating well-rounded conversations.",
+    "contact_name": "Theresa DeAngelis",
+    "contact_position": "President",
+    "contact_email": "tad233@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    410
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "painting supplies including paint, brushes, canvas for sociology in art night; magazine and scissors for collaging for intersectionality night; construction paper and markers for card making for nursing homes; and others for meetings because we like to do an  activity after every presentation and every week"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 700.0,
+          "description": "we provide snacks every meeting to improve attendance ($300) and celebrate our final meeting with a catered dinner ($400)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 410,
+        "submission_id": 89849973,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Career Event - how to use your degree",
+      "total_requested": 600.0,
+      "details": {
+        "description": "Often in our major, we are told \"you can do anything with your degree,\" and while this is encouraging, it's also daunting. This event aims to ground students and help them find specific careers they can enter after college using their sociology degree. We bring in 3 alumni from Rutgers Sociology to talk about their career paths and how they ended up in their specific field.  We also have a presentation to give resume help, advice on networking, and opportunities for internships. For this event, the main expense is the catering because this incentivizes attendance and makes our longer event (1 to 2 hours) more worthwhile.",
+        "dates": "November 6th, 2026",
+        "attendance": "40 people",
+        "location": "Davison Hall 129",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "For catering from Rutgers!!"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 410,
+        "submission_id": 89849973,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Open House New York",
+      "total_requested": 1025.0,
+      "details": {
+        "installments": "no",
+        "location": "New York City",
+        "description": "To understand more about how urban planning and the systems of our cities affect our lives, we want to attend the 2026 Open House New York Festival, which opens up tours of buildings, infrastructure facilities, manufacturing workshops, and parks. This aims to help us understand how the built environment of New York City has exacerbated class divides and inequalities. Today, we're working to understand how we can fix these previously built structural inequalities, and this festival helps us.",
+        "attendance": "15",
+        "dates": "October 17th, 2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 650.0,
+          "description": "33.1x15 = $496.5 + subway fares to get around NYC and Brooklyn 15 x 9 (9 trips)"
+        },
+        {
+          "category": "food",
+          "amount": 375.0,
+          "description": "15 people x $25 per lunch"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 410,
+        "submission_id": 89849973,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

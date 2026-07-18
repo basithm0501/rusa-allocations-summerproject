@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "398",
+    "name": "SNPhA",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "We are an educational service association of pharmacy students concerned about the profession of pharmacy, healthcare issues, and the lack of minority representation in these related areas.  Purpose: Plan, organize, coordinate, and execute programs that improve the health, education, and social environments of the community.Mission: Serving the UnderservedSNPhA is subdivision of the umbrella organization National Pharmaceutical Association.",
+    "contact_name": "Vallari Shah",
+    "contact_position": "President-Elect",
+    "contact_email": "vs776@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    252
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Celebration of Lights",
+      "total_requested": 2895.0,
+      "details": {
+        "description": "Celebration of Lights is an event for all our members to come together to celebrate different cultures and raise money for several different organizations, including the Marisa Tufaro organization. With the help of our audience, we were able to celebrate with good food and performances, spend time with our friends, and raise money for a great cause. Our mission here at SNPhA is to serve the underserved, and I believe this event embodies exactly that. SNPhA is an organization made up of 12 amazing committees centered around patient care and giving back to our communities. We have done a wide range of events such as healthy eating tabling, mental health panels, trivia nights, and more. I am so grateful for our team here at SNPhA and hope you all consider joining if you haven't already. We are so grateful to be giving back to our community through our donation to Embrace Relief Foundation.",
+        "dates": "11/12/2026",
+        "attendance": "120",
+        "location": "EMSOP Atrium",
+        "admission_fee": "$9"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "EMSOP Charges $500 to move the items in the Atrium"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Instagram, Flyers, GroupMe"
+        },
+        {
+          "category": "food",
+          "amount": 1495.0,
+          "description": "Schezwan Ichiban: Signature Packs x 4, 1460 total (each are 365), plus 35 set up fee"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "Balloon Arch – $75, Purple Backdrop – $55, Backdrop (other display) – $20, Gold Tablecloths – $20, Fairy Lights (Yellow) – $15, Fairy Lights (Purple) – $15, Balloon Pump – $10, Tape – $5, String – $6, Clothespins – $5, Scissors – $4, Easel – $20, Acrylic Sign Stands – $15, Basket – $12, Purple Flowers (set 1) – $20, Purple Flowers (set 2) – $20, Fake Sunflowers – $10, Tissue Paper – $8, Props – $8, Mini Flag Decor – $7, Beaded Necklaces – $35, Socks – $12, Name Tags – $15,, Egyptian Flag – $7, Parchment Paper – $6, Calligraphy Pens – $10, Paracord – $5, Rangoli Stencils – $8, Colored Pencils – $6, Pumpkin Display – $13, Corn Seeds – $5, Climbing Bean Seeds – $5, Brown Envelope – $6, Tracing Paper – $6"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "other",
+          "amount": 800.0,
+          "description": "Donations for Embrace Relief (an example of the charity we donated to last year)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 252,
+        "submission_id": 89494505,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "SNPhA Mentorship Program",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "The Student National Pharmaceutical Association mentorship program connects younger pharmacy students with upperclassmen to provide guidance, support, and insight into navigating pharmacy school. In addition to one-on-one mentorship, the program hosts a series of professional development events, including resume workshops and interview skills sessions, to help students prepare for their future careers. Through these initiatives, mentees gain valuable advice on academics, time management, and professional growth, while mentors foster leadership, confidence, and a strong sense of community within the organization.",
+        "installments": 4,
+        "dates": "10/21/2026, 11/5/2026, 11/19/2026, 12/3/2026",
+        "attendance": "120",
+        "location": "EMSOP Classrooms",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "EMSOP classrooms are no charge"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Instagram, Groupme"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Gerlanda's: 10 pies for each event, 40 pies total ($1000)"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 252,
+        "submission_id": 89494505,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "SNPhA Career Panel Series",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "The SNPhA Career Panel Series is an initiative designed to expose pharmacy students to a wide range of career paths within the profession. This series features pharmacists from diverse backgrounds, including hospital, industry, research, and other specialized fields, who share insights into their career journeys, day-to-day responsibilities, and advice for professional growth. Through these panel discussions, students gain a deeper understanding of the many opportunities within pharmacy, build meaningful connections with professionals, and develop the knowledge and confidence needed to navigate their own career paths.",
+        "installments": 4,
+        "dates": "10/19/2026, 11/16/2026, 11/3/2026, 12/8/2026",
+        "attendance": "160",
+        "past_attendance": "Around 40 people attended each event and it consisted of students who were interested in hearing experiences from current pharmacist with different backgrounds in order to get a better understanding of what they would like to do in their future careers.",
+        "location": "EMSOP Classrooms for each event",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "EMSOP Classrooms have no charge"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Instagram, GroupMe"
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "Gerlanda's: 15 pies for each event, 60 pies total (1500)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 252,
+        "submission_id": 89494505,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

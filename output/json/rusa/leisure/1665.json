@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1665",
+    "name": "RU Curly",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose and aims of RU Curly are simply to encourage wearers of theirnatural hair to celebrate their curls, rather than be ashamed of them; to facilitate a space wherecurly students can discuss and reflect on their hair as it relates to their lived experience; toappreciate curls from all walks of life/ backgrounds; and to engage with students who may nothave curly hair, but who are interested and willing to engage in conversations about it. Beyondthat, we assist our fellow students throughout their hair journey by detailing the nuancedexperience that is a life with curls, i.e. determining hair type(s) and which products work best.RU Curly and its respective members will work to raise awareness about the intersecting issuesstudents who wear their natural hair face on college campuses and within society. Theorganization will place a heavy emphasis on empowering its members to not be defined by theirhair and offer university and public resources to aid with their natural hair journey on campusand beyond. While primarily focused on students on color, RU Curly encourages students fromall backgrounds to engage with the natural hair community on Rutgers University campus inorder to facilitate an inclusive and safe environment to foster diverse understanding.",
+    "contact_name": "Aaliyah Nelson",
+    "contact_position": "Treasurer",
+    "contact_email": "asn99@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    36
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 840.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 40.0,
+          "description": "Monthly fundraising contact table reservation"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 250.0,
+          "description": "We host many DIY events which might need plastic container or jars, office supplies, and craft materials."
+        },
+        {
+          "category": "advertising",
+          "amount": 30.0,
+          "description": "Since we are a newly brought back club is it necessary to promote all of our events which sometimes might include a videographer to film promotional videos"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Providing food for biweekly meetings including snacks, pizza (Gerlanda's), and drinks."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 100.0,
+          "description": "RU Curly logo tote bags for student prizes"
+        },
+        {
+          "category": "software_website",
+          "amount": 120.0,
+          "description": "Canva pro necessary for flyers, presentations, and advertising"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 36,
+        "submission_id": 88290757,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Curly Field Trip",
+      "total_requested": 2400.0,
+      "details": {
+        "description": "Curly Field Trip will be a trip to Carol's Daughters Headquarters in New York, NY. Carol's Daughters is a Black owned hair care company who creates accessible curly hair products. This trip will allow students to experience the process of formulating products catered to curly hair. With this trip we hope participants will be able feel empowered knowing that there are tools and resources available to supplement their natural hair journey.",
+        "dates": "October 9th, 2026",
+        "attendance": "30",
+        "location": "10 Hudson Yards, New York, NY 10001, United States",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Advertising will begin as early as this summer"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Group meal expenses in New York"
+        },
+        {
+          "category": "other",
+          "amount": 1700.0,
+          "description": "Bus rental to New York round trip"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 36,
+        "submission_id": 88290757,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

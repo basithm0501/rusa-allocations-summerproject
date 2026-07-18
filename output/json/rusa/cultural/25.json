@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "25",
+    "name": "Black Student Union",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to reach out to minority students, in order to give them an atmosphere in which they can express their concerns, grievances, and suggestions regarding problems in society-at-large.",
+    "contact_name": "Okeoma Ufondu",
+    "contact_position": "Treasurer",
+    "contact_email": "ou16@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    277
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2071.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 1035.0,
+          "description": "Supplies for general body meetings that include hands on activities like card making for local shelters, vision board making, mocktail nights for end of semester destress events"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1035.0,
+          "description": "Food thats provided like pizza in the beginning of the semster, snacks for certain informational meetings and coffee, hot chocolate for end of semester destressors"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 277,
+        "submission_id": 89581498,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Movie Knight",
+      "total_requested": 700.0,
+      "details": {
+        "description": "This welcome week program is a new BSU tradition started back in 2023. To kick off Black Welcome week, BSU hosts general body members + new students at the yard and presents a college-focused pop culture movie. Previous movies included \"Stomp the Yard\" and \"Love and Basketball\". The goal is to provide a space for African American and allied students to get educated on Black culture and learn about resources available at Rutgers.",
+        "dates": "TBD; first tuesday of the fall semester",
+        "attendance": "estimated 50-60, attendance was not formally recorded",
+        "location": "The Yard",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 700.0,
+          "description": "Fee for movie rental proved by The Yard @ Rutgers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 277,
+        "submission_id": 89581498,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

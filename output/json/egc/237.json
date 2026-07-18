@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "237",
+    "name": "American Institute of Chemical Engineers",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The objectives of this chapter shall be (1) to promote the professional development of its members through its programs and its relations with other Student Chapters and with the American Institute of Chemical Engineers (hereafter referred to as the “Institute”), and (2) to contribute to the development of chemical engineering at Rutgers University through activities involving faculty and student members.",
+    "contact_name": "Carly McCarthy",
+    "contact_position": "Treasurer",
+    "contact_email": "ccm155@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    256
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "We are requesting funding to support AIChE-branded merchandise such as t-shirts and sweatshirts, which serve as an effective way to advertise our organization across campus and at events. When members wear AIChE apparel, it increases visibility, promotes engagement, and helps attract new members. This support will allow us to strengthen our presence and represent AIChE in a unified and professional way."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "AIChE (American Institute of Chemical Engineers) co-hosts with OXE(Omega Chi Epsilon) weekly meetings with professors and students. We buy snacks and coffee for the event."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 3200.0,
+          "description": "AIChE gives away stickers and pins at general events and promotional outreach events. At larger events AIChE gives away more valuable items. The projected incoming Junior class is 100 and the projected incoming sophomore class is 75. Meaning more promotional items will be needed to be distributed to all members of AIChE."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 256,
+        "submission_id": 89499044,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Interns Present",
+      "total_requested": 900.0,
+      "details": {
+        "description": "Interns Present is an OXE (Omega Chi Epsilon) and AIChE (American Institute of Chemical Engineers) hosted event.  Interns Present is a great opportunity for chemical engineers to share their work experience to help perfect public speaking abilities while also helping younger chemical engineers learn more about the field. We invite alumni to judge the posters. However, the posters that we use for the presentations were previously covered by the department, and that will not be the case for this upcoming semester.",
+        "dates": "10/14/26",
+        "attendance": "35-40",
+        "location": "Richard Weeks Halls Second Floor Autrium",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "We provide dinner and beverages for our presenters, judges, and advisors who attend the OXE and AIChE Interns Present."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "We print posters for our presenters to present about their internships. Each poster costs $50 to print, as set by the school of engineering."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 256,
+        "submission_id": 89499044,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Holiday Networking",
+      "total_requested": 5400.0,
+      "details": {
+        "description": "The Holiday Networking event is the biggest departmental event of the fall semester. We are requesting allocations for food for this event. The goal of this event is to network with the faculty and alumni, and to announce who the next executive board of AIChE will be. It is a good opportunity for students to network and connect with the attending faculty and alumni. The department size has increased this year, and based on a similar event held in the Spring we are expecting over 100 attendees.",
+        "dates": "12/4/2026",
+        "attendance": "110",
+        "location": "RWH 2nd floor atrium",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 5000.0,
+          "description": "Catered food from Rutgers dining, drinks served were coffee and water. Additional plates, napkins, forks, and serving utensils will be needed."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "Decorations and supplies consist of having balloons and other decorations for the space. It also includes the supplies for activities like a gingerbread competitions, stuffed snowman making and snowflake making."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 256,
+        "submission_id": 89499044,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "What is ChemE Night",
+      "total_requested": 400.0,
+      "details": {
+        "description": "One of the biggest goals of the American Institute of Chemical Engineers is to provide prospective students with information on our major and the opportunities available to them if they pursue a degree in chemical engineering. We do this by providing an information session for freshmen students interested in choosing chemical engineering. We go over our curriculum, the kinds of jobs, internships, and research opportunities that we get, as well as provide time for informal meet and greet between prospective students and current students and faculty. We provide food to all attendees of this event",
+        "dates": "10/08/2026",
+        "attendance": "55",
+        "past_attendance": "45",
+        "location": "BSC Center Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 350.0,
+          "description": "Pizza to supply for the members in attendance, and we ordered sodas and waters to accompany the pizza"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "We decorated the hall with balloons and other decorations to make the space more welcoming."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 256,
+        "submission_id": 89499044,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Kickoff",
+      "total_requested": 350.0,
+      "details": {
+        "event description": "The semester kickoff is an opportunity for students to reconvene after a long break. This helps to break the ice and allow the entire department to reconnect.",
+        "location": "Engineering Bld. C-115",
+        "admission fee": "0",
+        "attendance": "60"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 350.0,
+          "description": "We will be supplying pizza and beverages for all attendees"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 256,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mentorship Program",
+      "total_requested": 200.0,
+      "details": {
+        "event description": "Mentors and Mentees sign up for the program and fill out information about their interests and professional goals. Upon pairing mentors and mentees together, we host an event where pairings are revealed and students do icebreakers and teambuilding activities.",
+        "location": "Engineering Bld. C-115",
+        "admission fee": "0",
+        "attendance": "30"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "We will be supplying pizza and beverages for all attendees"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 256,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Halloween Party",
+      "total_requested": 300.0,
+      "details": {
+        "event description": "The Halloween Party is a cohosted event with OXE for all chemical engineering students to come together and \"celebrate\" Halloween. It is a good event for students to make connections and lasting memories within the department.",
+        "location": "Old Engineering Building C-Wing Room C115",
+        "admission fee": 0,
+        "attendance": "45-50"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 250.0,
+          "description": "Pizza and drinks from Gerlandas."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "Halloween Decor and candy for the event."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 256,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Books and Boba: Study Jam",
+      "total_requested": 300.0,
+      "details": {
+        "event description": "The Study Jam is an opportunity for students to get together before finals and do some last minute review. The mix of underclassman and upperclassman attendees allows for younger students to gain insights into what the exams might be like. We always get bubble tea for this event and request alllocations to cover this cost",
+        "location": "Engineering Building C-115",
+        "admission fee": 0,
+        "attendance": "60"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 300.0,
+          "description": "We will be supplying boba for the attendees"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 256,
+        "request_slot": "STANDALONE 4"
+      },
+      "sequence": 8
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mentorship Program Network",
+      "total_requested": 200.0,
+      "details": {
+        "event description": "Right before Thanksgiving, we plan on hosting the Mentor Program Network to allow for Mentors and Mentees the chance to catch up before exams/projects and before the holidays. We request allocations to provide food and beverages for the networking/catch up.",
+        "location": "Engineering Bld. C-115",
+        "admission fee": 0,
+        "attendance": "30"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "We will be supplying pizza and beverages for all attendees"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 256,
+        "request_slot": "STANDALONE 5"
+      },
+      "sequence": 9
+    }
+  ]
+}

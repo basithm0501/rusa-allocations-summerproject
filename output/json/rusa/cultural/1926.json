@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1926",
+    "name": "Celebrating Latinx Arts and Works",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We are an organization aimed at uniting Latinx students with a special interest in art including but not limited to: fashion, photography, film, modeling, acting, dance, writing, etc. At its core, CLAW functions as a network amongst young up and coming artists pursuing careers in the art field. As a whole, CLAW is a movement made to awaken our inner creator within a safe space where we can uplift each other in fields previously limited to Latinx folks. CLAW aims to be a movement that connects fellow Latinx artists with one another to push for a collective artistic revolution. This movement is rooted in pride for our home countries and ancient histories that make us who we are today. We acknowledge our beauty that is oftentimes neglected by the masses. It is our mission to build towards this representation to reclaim our home.",
+    "contact_name": "Jane Teran",
+    "contact_position": "President",
+    "contact_email": "jt1248@rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    18
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 467.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 376.0,
+          "description": "Pointed Tip scissors (12 set) - $23Uni Posca Paint Marker set - $41.245 Sketching & Drawing Set - $26.2012 Pack 5 x 7 Canvases - $138 Sketch Pads - $48Color Water Pencils - $15Water color paint - $25Markers - $15Mixed Media Paper - $30Glue - $20Air dry Clay - $20Charcoal Pastels - $40Palettes - $15Palette knives - $10Masking tape - $10Decorative elements (glitter, sequins, gems, pompoms) - $15"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 91.0,
+          "description": "5 sets of glazed donuts - $202 Coca Cola 24 Packs - $32Classic Chip variety mix - $24Mix cookies - $15"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 18,
+        "submission_id": 88270738,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Luces de Nuestra Herencia",
+      "total_requested": 380.0,
+      "details": {
+        "description": "This event seeks to honor the diverse cultures, histories, and contributions of the Latine community at Rutgers University and beyond. The lighting of luminarias (paper lanterns) will serve as a symbolic gesture of unity, remembrance, and hope, illuminating the pathways of our shared heritage. The event will have a running slideshow presentation featuring Latine leaders, scholars, and activists, including Rutgers alumni. Participants will be invited to personalize their luminarias with messages of hope, remembrance, or cultural symbols. By hosting the event in the Center for Latino Arts and Culture (CLAC), dedicated time will be set aside in the program for CLAC representatives to speak directly with participants and share upcoming initiatives, services, and ways to get involved. The program will conclude with the lighting of luminarias outside the CLAC. In many Latinx cultures, luminarias are traditionally used during celebrations, and in this context, the Rutgers Latine community will light out luminarias to signal how our heritage guides our future.",
+        "dates": "September 15, 2026",
+        "attendance": "40",
+        "location": "Center for Latino Arts and Culture, 172 College Avenue",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 271.0,
+          "description": "½ Tray Mini-Empanadas:  30 units  - $36½ Tray Mini-Empanadas:  30 units  - $36½ Tray Mini Arepas: 25 units  - $50½  Tray Yuca fries  - $30Passion Fruit  1 Gal - $ 25Chicha  1 Gal $ 40½ Tray Cachapa Triagles 44 units  - $90"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 104.0,
+          "description": "Paper Bags\t$20Acrylic Paint\t$20.00Fake Candles\t$14Stencils \t$10Plates\t$10Cups\t$15Decor (Ribbons, streamers, table cloth)     $20"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 18,
+        "submission_id": 88270738,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Trip to the Museo del Barrio",
+      "total_requested": 962.0,
+      "details": {
+        "location": "Museo Del Barrio, 1230 5th Ave, New York, NY 10029",
+        "description": "This trip will immerse CLAW members in a cultural space dedicated to Caribbean and Latin American art, history, and identity. Visiting El Museo del Barrio offers students direct exposure to works by Latinx artists across mediums, allowing members to engage with visual storytelling that reflects migration, heritage, resistance, and creativity. The experience will serve as both inspiration and education, helping students see how Latinx artists have carved space for themselves in institutions that have historically excluded them.This visit also directly aligns with CLAW’s mission to unite Latinx students with an interest in art by connecting them to a living archive of Latinx artistic expression. The trip supports CLAW’s goal of uplifting Latinx artists and reclaiming representation through collective artistic growth.",
+        "attendance": "20",
+        "dates": "11/14/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 662.0,
+          "description": "20 NJ Transit Tickets, two way, New Brunswick to NY Penn StationCost per ticket: $33.10"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 100.0,
+          "description": "Museo Del Barrio Ticket per person: $5 (For University Students)"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "$10 dollar meal per person, lunch for the trip"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 18,
+        "submission_id": 88270738,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

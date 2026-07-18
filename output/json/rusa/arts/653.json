@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "653",
+    "name": "University Choir",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the University Choir is to be a social and artistic experience that provides education and student development through the preparation and performance of technical and distinguished choral music, and to stimulate appreciation for these works by its audience and students.",
+    "contact_name": "Katarina Latinovic",
+    "contact_position": "Treasurer",
+    "contact_email": "runiversitychoir@gmail.com",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    14
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 720.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Before our concert, our club members need vocal health supplies to assist with the more lengthy rehearsals leading up to the concert and in preparation for our concert. We would also use this money for pencils, folders, and tuners for sectionals during rehearsals, where students have to take notes on their music and practice with other members in their voice part. A portion of this money will also go toward our involvement fair supplies, including a table cloth, the poster board, and poster-making supplies."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "This will supply pizza, snacks, and drinks for the involvement fair, choral workshops (retreat and vocal confidence workshop), and the concert day. Our retreat and concert day rehearsals exceed four hours so we would like to supply dinner to our members, along with snacks and refreshments. For the involvement fair, we would like to hand out candy as a promotion to join our organization and sign up for auditions. For the vocal confidence workshop, we like to encourage participation by having dinner there, along with snacks and refreshments."
+        },
+        {
+          "category": "other",
+          "amount": 20.0,
+          "description": "We are asking for $20 to pay for involvement fair stickers. Our club engagement has decreased this last year so we would like to get more traction at the involvement fair by handing out free stickers to those interested in joining our organization. These incentives are crucial for promoting longevity in our program."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 14,
+        "submission_id": 88269970,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "University Choir Winter Concert",
+      "total_requested": 555.0,
+      "details": {
+        "description": "In our program's history, we always work toward an end-of-the-semester concert that takes place in Kirkpatrick Chapel. All members are required to attend. Our director is also there to conduct and present our music. Additionally, family and friends of choir members attend the concert to watch and support. The event itself typically lasts an hour and we typically have a 3 hour dress rehearsal beforehand.",
+        "dates": "12/13/2026",
+        "attendance": "150",
+        "location": "Kirkpatrick Chapel",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "This money will go towards the service cost to have stage lighting."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 305.0,
+          "description": "Samuel Willson (pianist): $100, Carlos Colon Vasquez (percussionist): $150, Anushka Dhariwal (photographer): $55"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 14,
+        "submission_id": 88269970,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

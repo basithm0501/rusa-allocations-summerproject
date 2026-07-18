@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2077",
+    "name": "Calisthenics Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "At Rutgers University Calisthenics Club, we care about building a positive community of bodyweight athletes dedicated to discovering their body's full potential. Our club conducts weekly practices, offers free workouts, and hosts exciting events. Whether you're a beginner or an experienced practitioner, we wholeheartedly welcome you to get stronger with us!",
+    "contact_name": "Gene Angeles",
+    "contact_position": "President",
+    "contact_email": "rutgerscalisthenics@gmail.com",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    353
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 205.0,
+          "description": "Room rental and audiovisual equipment rental cost, Livingston student center 202ABC meeting room workshop package 1 (175), 3 bake sale table reservations (30)"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 0.0,
+          "description": "none"
+        },
+        {
+          "category": "advertising",
+          "amount": 600.0,
+          "description": "Camera for Club event advertising, and poster boards/flyers around campus"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "20$(per pizza pie)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 800.0,
+          "description": "Water bottles, chalk, workout equipment( paralletes, resistance bands, weighted vests, push up board, pull-up bar, etc) merch(competitor merch, give away merch)"
+        },
+        {
+          "category": "software_website",
+          "amount": 35.0,
+          "description": "Cost to host and maintain calisthenics website (34.35) on hostgator"
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "Brochures/ booklets for intercollegiate competition."
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "none"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "none"
+        },
+        {
+          "category": "other",
+          "amount": 560.0,
+          "description": "Fithome gym (400), plus bag (70), plus shipping (90), equipment required for club activities, club cannot operate without thisequipment."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 353,
+        "submission_id": 89738457,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Super calisthenics extravaganza bonanza",
+      "total_requested": 1925.0,
+      "details": {
+        "description": "End of the semester/ end of the \"year,\" calisthenics event featuring food and a guest speaker.",
+        "dates": "12/04/26",
+        "attendance": "55",
+        "location": "Livingston student center room 202ABC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 175.0,
+          "description": "Livingston student center room 202ABC cost"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "none"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "QDOBA catering menu/ Sushi/ mix of approved vendors"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "none"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 750.0,
+          "description": "Gabo Saturno zoom speaker fee: $750"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 353,
+        "submission_id": 89738457,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Ferox gym trip",
+      "total_requested": 2968.0,
+      "details": {
+        "installments": "no",
+        "location": "Ferox Gym",
+        "description": "Ninja Warrior-type trip that focuses on the usage of fundamental calisthenics movements to overcome multiple obstacles.",
+        "attendance": "40",
+        "dates": "10/21/26"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 40.0,
+          "description": "posters and art for the event"
+        },
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1288.0,
+          "description": "40 $32.2 round trip train tickets"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 1680.0,
+          "description": "Facility reservation ferox gym"
+        },
+        {
+          "category": "food",
+          "amount": 40.0,
+          "description": "Water for the people coming"
+        },
+        {
+          "category": "lodging",
+          "amount": 0.0,
+          "description": "none"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 353,
+        "submission_id": 89738457,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

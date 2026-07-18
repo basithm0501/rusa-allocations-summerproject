@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "230",
+    "name": "Polish Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is to provide students of Polish background or nationality as well as any other Rutgers University students interested in Poland with a variety of cultural, religious, and educational experiences related to Poland; additionally, to promote Polish studies and Polish community at Rutgers University.",
+    "contact_name": "Nicole Mroczkowska",
+    "contact_position": "President",
+    "contact_email": "nnm57@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    280
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 805.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Wiglia Dinner room rental, projector, and speakers"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 75.0,
+          "description": "Crayons, makers, colored pencils, paint and paint brushes"
+        },
+        {
+          "category": "advertising",
+          "amount": 60.0,
+          "description": "Canva subscription for 4 months"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "Pizza, water, chips, snacks, candy, Christmas cookies, candy canes"
+        },
+        {
+          "category": "software_website",
+          "amount": 20.0,
+          "description": "Domain for website"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 280,
+        "submission_id": 89585209,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pulaski Day Parade",
+      "total_requested": 280.0,
+      "details": {
+        "description": "This is an event we attend every year with our members. We meet with Polish clubs from all over the country to walk down 5th avenue to celebrate our heritage and embrace our ancestral roots. By participating in the Pulaski Parade, we not only honor the memory of General Pulaski, but also pay tribute to the countless Polish-Americans who have contributed to the rich fabric of our nation. It is a time to celebrate our culture, our traditions, and our shared history.",
+        "dates": "October 5th",
+        "attendance": "40",
+        "location": "New York City, 5th Avenue",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 20.0,
+          "description": "Canva, flyers"
+        },
+        {
+          "category": "food",
+          "amount": 60.0,
+          "description": "Water, snacks, soda, chips"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Polish flags, colored beads, sunglasses, red and white makeup"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 280,
+        "submission_id": 89585209,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Christmas Dinner",
+      "total_requested": 900.0,
+      "details": {
+        "description": "The goal of this event it to have a dinner with everyone to show our Polish traditions during Christmas time. We have Kahoots, games and many other things planned during this time to show members and others about the Polish traditions.",
+        "dates": "December 2nd",
+        "attendance": "40",
+        "past_attendance": "We got a lot of members and friends to come to the event. We have it every year and everyone enjoys it a lot.",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "speakers, microphone, lectern, sound system, projector"
+        },
+        {
+          "category": "advertising",
+          "amount": 20.0,
+          "description": "Canva, flyers"
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "catering for 30-40 people, waters, desserts, cups, sodas"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 80.0,
+          "description": "photo backdrop, table centerpieces, ornaments, streamers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 280,
+        "submission_id": 89585209,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

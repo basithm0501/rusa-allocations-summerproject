@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1763",
+    "name": "The Wildlife Society, Rutgers Student Chapter",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The purpose of The Wildlife Society is to provide professional development and experience-based opportunities to students in the wildlife conservation and management field. This organization promotes excellence in wildlife stewardship through science and education.",
+    "contact_name": "Riley Wolk",
+    "contact_position": "President",
+    "contact_email": "rsw120@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    371
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "We use ENR-123 for free."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "$100 for four pizzas and delivery to ENR-123 for our September, October, November, and December Meetings$100x4= $400"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 371,
+        "submission_id": 89786943,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Lakota Wolf Preserve Visit",
+      "total_requested": 190.0,
+      "details": {
+        "installments": "1",
+        "location": "89 Mt Pleasant Rd, Columbia, NJ 07832",
+        "description": "As future conservation and wildlife professionals, this trip will be useful to better understand the conservation status of our country's wolves, as well as the history and policies affecting the species.   The tour is educational and informative, spanning information such as natural history, ecology, and conservation status of not only wolves but the other wildlife ambassadors housed on the property.",
+        "attendance": "10",
+        "dates": "11/14/2026"
+      },
+      "line_items": [
+        {
+          "category": "admission_registration_fees",
+          "amount": 190.0,
+          "description": "Admission is $19 per student, so $190 for a total of 10 students"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 371,
+        "submission_id": 89786943,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Sedge Island (Bay Ecology) Overnight Trip",
+      "total_requested": 1110.0,
+      "details": {
+        "installments": "1",
+        "location": "Sedge Island Natural Resource Education Center, within Island Beach State Park, Ocean County NJ",
+        "description": "The Sedge Bay Ecology Program is a fully immersive outdoor program that focuses on teaching studnts about coastal and estuariane ecology.  Activities include, bird watching, clamming, plant ID, kayaking,  seining and fish ID.  This is beneficial to future conservation and wildlife professionals because the activities are similar to the field work that estuary and wetlands scientsits conduct.  Info Directly From Sedge Island Website:The FacilityThe Sedge House has an enclosed porch, a common room, seven bunk rooms, a dining room, full kitchen, and wash up area. There is an outside rinse off shower and hose, but due to limited electric power participants do not shower while at Sedge. There is no heat or central air conditioning.The house is completely off-grid. Solar panels provide electricity, while propane fuels the stove, water heater and outside grill. Two Clivus Multrum composting toilet handle human waste, and a shallow well provides water to wash dishes and hands. Potable water is brought out to the island for groups.The kitchen has a stove, oven, refrigerator, all cooking utensils, flatware and dishes.A floating dock provides the perfect place to fish or bird watch as the sun rises. The north deck gives you a view of the surrounding area and is the best place to unwind as the sun sets over the bay only to welcome a moon lit sky full of stars. The bay in summer sparkles with bioluminescence.Note: There will be biting insects: greenhead flies, mosquitoes and gnats are common visitors.EquipmentOur 24-foot pontoon boat and 24-foot Carolina Skiff transport participants, gear and luggage to the island.Fourteen tandem kayaks and two single kayaks are used to get participants into the marsh. Life jackets and paddles are provided.Seine nets, an otter trawl, fishing rods and tackle, spotting scopes and clam rakes are also provided.The ProgramSedge Island Program Directors and Interns will provide participants with a hands-on immersive salt marsh education experience, exploring both the natural and cultural history of the area. Conservation is the underlying concept taught throughout the group’s time at Sedge. Program Directors will work with group leaders to tailor your time at Sedge so that it complements your group’s education goals.",
+        "attendance": 10,
+        "dates": "10/10/2026-10/11/2026"
+      },
+      "line_items": [
+        {
+          "category": "admission_registration_fees",
+          "amount": 750.0,
+          "description": "Registraion is $75/student for an overnight trip.  $75x10=$750"
+        },
+        {
+          "category": "food",
+          "amount": 360.0,
+          "description": "6 meals for 10 students and 2 NJ Fish and Wildlife Staff.At $5 per meal, 5x6x12 = $360"
+        },
+        {
+          "category": "lodging",
+          "amount": 0.0,
+          "description": "Cost included in registration."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 371,
+        "submission_id": 89786943,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

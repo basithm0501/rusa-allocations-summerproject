@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "320",
+    "name": "Deep Treble",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Deep Treble is Rutgers premier co-ed a cappella group. Both reflective and hopeful, we choose to embrace courage in the face of fear. We lean on one another throughout our performances as they do when they show up to rehearse, compete, tour, and perform. Founded in 1998, this group has evolved over the past 25 years from a singing group into a family. We pride ourselves on their strong alumni network, receiving all of our arrangements from group members and alumni, truly embodying our slogan of “Run Deep.”",
+    "contact_name": "Daniel Zhang",
+    "contact_position": "Treasurer",
+    "contact_email": "dsz21@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    153
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Equipment purchase, like lights and microphones (50$ each) for future performances."
+        },
+        {
+          "category": "uniforms",
+          "amount": 2000.0,
+          "description": "Next year, we will be competing at the International Championship of Collegiate Acapella, which requires a high degree of outfit cohesion. Additionally, merchandise is important to our organization to produce a cohesive look outside of competition and represent Rutgers."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 153,
+        "submission_id": 88996112,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Concert (4gy)",
+      "total_requested": 2800.0,
+      "details": {
+        "description": "Group concert with all 4 acapella groups on campus. Groups include Orphan Sporks, Shockwave, and Casual Harmony, as well as any other guests that accept our invitation. Showcases our group as well as other Rutgers groups and artists. This is the only concert in the fall to showcase what each acapella group has been working on.",
+        "dates": "10/24/26",
+        "attendance": "150",
+        "location": "Scott Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2500.0,
+          "description": "Sound system and mixing equipment rental, including microphones and mixing for each performer, performance, and group. Equipment rented from RDX Productions for ~2200. Additional costs come from lighting rentals."
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Gerlanda's Catering for performers over the whole day."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Each group comes dressed in costumes and themes of their choosing. This request is not for every group, just for Deep Treble's group costume. Additional Halloween decorations, like streamers and balloons, are included in this request."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 153,
+        "submission_id": 88996112,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Coffeehouse",
+      "total_requested": 300.0,
+      "details": {
+        "description": "Coffeehouse to show off the talents of each individual member, as opposed to the normal group songs. Each performer is given their own timeslot to perform as they like, whether it be with multiple people, just themselves, with instruments, or with backing tracks.",
+        "dates": "11/14/26",
+        "attendance": "50",
+        "past_attendance": "Attendance from friends/family of performers, as well as fans from social media. Around 50 people.",
+        "location": "Livingston Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Livingston Student Center Microphone Rental for ~$50 per microphone."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "Panera Bread Catering for refreshments like coffee, lemonade, water, as well as snacks like cookies and brownies."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Decorations on theme for the coffeehouse, depending on a decided theme in the fall."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 153,
+        "submission_id": 88996112,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "International Championship of Collegiate Acapella",
+      "total_requested": 900.0,
+      "details": {
+        "installments": "Yes, a maximum of 3",
+        "location": "First two legs are in New Jersey, third leg is in New York. Locations have not been announced.",
+        "description": "The International Championship of Collegiate Acapella (ICCA)'s goal is to display the best that collegiate acapella has to offer. This competition is internationally renowned and hugely important for all acapella groups here at Rutgers. This competition is the best venue to show off Deep Treble's work and performance, hosted by Varsity Vocals.",
+        "attendance": 15,
+        "dates": "To be announced this upcoming Fall, as dates and locations are decided after applicants apply."
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 300.0,
+          "description": "Driving round-trip to competition locations. Last year, the first leg was held at TCNJ, around 25 miles away. At 70c/mile, gas reimbursement will be around $150 for each leg. Assuming we make it to the second leg, an additional $150 is requested for gas reimbursement."
+        },
+        {
+          "category": "lodging",
+          "amount": 200.0,
+          "description": "In preparation for competition, Deep Treble takes a retreat where the main focus is to perfect competition choreography and sound. We take the retreat in order to find a space large enough to accommodate all members of the group."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 400.0,
+          "description": "Varsity Vocals charges a $400 application fee."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 153,
+        "submission_id": 88996112,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

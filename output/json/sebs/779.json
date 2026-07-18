@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "779",
+    "name": "Veterinary Science Club",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The RUVSC is here to provide students with information regarding all things in the veterinary field. This includes but is not limited to, individual veterinary schools, the application process, and general knowledge in the field of veterinary medicine. We invite veterinarians and school representatives to come speak to our students about what steps to take in order to be successful in their desired field. In addition to this, we also take our students to zoos, veterinary schools, and various other animal institutions.",
+    "contact_name": "Ariana Satruc",
+    "contact_position": "Treasurer",
+    "contact_email": "ans262@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    234
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "Renting a projector screen ($100 x 7 meetings = $700)."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Paper, poster boards, tape, markers, and pushpins for the upkeep of our club during meetings and proposed events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 900.0,
+          "description": "($300 x 3 meetings) = $900 for pizzas (catered by Gerlanda's) and beverages every other meeting of the semester."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 234,
+        "submission_id": 89416617,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Mixer",
+      "total_requested": 1675.0,
+      "details": {
+        "description": "Business casual networking event with professionals in the field of Animal Science. Veterinarians and members of animal organizations attend and answer student questions about career paths over dinner.",
+        "dates": "11/09/2026",
+        "attendance": "50",
+        "location": "Douglass Student Center, Trayes Hall B",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Room, sound, tables, seating, and setup charges."
+        },
+        {
+          "category": "food",
+          "amount": 1150.0,
+          "description": "Catering for 50 attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 125.0,
+          "description": "Table cloths, balloons, balloon weights, confetti, streamers, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 234,
+        "submission_id": 89416617,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Suture Lab",
+      "total_requested": 470.0,
+      "details": {
+        "description": "Practicing suture techniques on pigs' feet with trained professionals.",
+        "dates": "11/16/2026",
+        "attendance": "35",
+        "past_attendance": "55",
+        "location": "Bartlett Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 470.0,
+          "description": "Suture - $66.25 (including $10 for shipping), Scalpels - $91, Gloves - $25, Forceps - $58, Dissection trays - $75, pig's feet - $55 (tentative - depends on availability), Soap/Disinfectant - $13, Safety Glasses - $62.50."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 234,
+        "submission_id": 89416617,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "End of Semester Destressor",
+      "total_requested": 375.0,
+      "details": {
+        "location": "Bartlett Hall 123",
+        "admission fee": "0",
+        "attendance": "50"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 300.0,
+          "description": "Pizza from Gerlanda's and drinks"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 75.0,
+          "description": "Bowls, utensils, cleaning supplies, and games"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 234,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "trip",
+      "name": "Central Park Zoo",
+      "total_requested": 1495.55,
+      "details": {
+        "Description of Trip": "The goal of this program is to provide the students with exposure to exotic animal species. In addition to this, we are given a chance to view the “behind-the-scenes” of the zoo. We are given a tour of the hospital and the labs.",
+        "Number of installments (1 if it is not a series)": "1",
+        "Location": "Central Park Zoo (East 64th Street, New York, NY 10021)",
+        "Date(s)": "10/19/2026",
+        "Attendance": "25"
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 421.8,
+          "description": "Gas reimbursement - Mileage = 41 miles, 0.575/mile x 41 miles x 2 ways = $47.15, $47.15 x 4 cars = $188.60 for gas; Tollsmart - RU → Central Park Zoo: $25.15, Central Park Zoo → RU: $9.15, $25.15 + $9.15 = $34.30, $34.30 x 4 cars = $137.20 for tolls; Parking (Spot Hero) - $24 x 4 cars = $96"
+        },
+        {
+          "category": "Admission/Registration Fees",
+          "amount": 573.75,
+          "description": "Admission to Zoo ($22.95 for adults x 25 people= $573.75) Central Park Zoo ticket fees website: https://centralparkzoo.com/shop/ticket-options#:~:text=Adult%20(13%20&%20over),FREE"
+        },
+        {
+          "category": "Food",
+          "amount": 500.0,
+          "description": "Lunch ($20.00 * 25= 500$)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 234,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "trip",
+      "name": "Long Island Aquarium",
+      "total_requested": 1705.27,
+      "details": {
+        "Description of Trip": "The goal of this program is to provide the students with exposure to marine life, as well as, to learn about environmental preservation.",
+        "Number of installments (1 if it is not a series)": 1,
+        "Location": "Long Island Aquarium, 431 E Main St, Riverhead, NY 11901",
+        "Date(s)": "11/23/2026",
+        "Attendance": 15
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 615.27,
+          "description": "Gas reimbursement - Mileage = 117 miles, 0.575/mile x 117 miles x 2 ways = $134.55, $134.55 x 3 cars = $406.65 for gas; Tollsmart - RU →Aquarium: $36.77, Aquarium → RU: $20.77, $36.77 + $20.77 = $57.54, $57.54 x 3 cars = $172.62 for tolls; Parking - $12 x 3 cars = $36"
+        },
+        {
+          "category": "Admission/Registration Fees",
+          "amount": 790.0,
+          "description": "$52.50 x 15 people = $790.00 plus tax for admission fees https://www.longislandaquarium.com/tickets-aquatic-adventures/"
+        },
+        {
+          "category": "Food",
+          "amount": 300.0,
+          "description": "Lunch (20x15=300)"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 234,
+        "request_slot": "TRIP 2"
+      },
+      "sequence": 6
+    }
+  ]
+}

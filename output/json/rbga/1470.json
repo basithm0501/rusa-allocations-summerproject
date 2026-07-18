@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1470",
+    "name": "Venture Partners (Rutgers)",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "The purpose of the organization is to serve as a student-led venture capital community dedicated to fostering innovation and expanding access to the startup and investing ecosystem. Through structured general meetings, mentorship from industry professionals, and hands-on opportunities to source, evaluate, and support early-stage ventures, the organization aims to translate classroom theory into practical experience while cultivating the next generation of founders, venture investors, and innovation leaders.",
+    "contact_name": "Aden Almonte",
+    "contact_position": "Co-President",
+    "contact_email": "aden.almonte@rutgers.edu"
+  },
+  "source_rows": [
+    139
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4050.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 650.0,
+          "description": "We are requesting $650 in total, which reflects a custodial fee of $130 per food event in the RBS, across 5 scheduled events."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 2000.0,
+          "description": "We are requesting funds for both physical materials and digital tools to support our organization's operations and marketing efforts. Physical items include a tablecloth ($15) for tabling events such as the Involvement Fair, and a trifold ($10) for tabling and marketing events. Digital subscriptions include Canva ($18/month, $72 total) for marketing and design, Mailchimp ($45/month for 4 months, $180 total) for The Venture Times Newsletter and mailing lists, and Crunchbase ($428/month for 4 months, $1,712 total) for VIP sourcing efforts. The total requested for Office Supplies is around $2,000, inclusive of applicable NJ tax on physical goods."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "To promote and expand the reach of our VIP programming, we are requesting $100 for advertising purposes."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1300.0,
+          "description": "We are requesting $1,300 to cover food for five events throughout the semester. This includes the Welcome Back Event ($300) for pizza and drinks (thinking coffee), the Founder & VC Panel ($200) for pizza, the VCIC Competition ($400) for catering, the Energy-Tech Event ($200) for pizza, and the SOE-BioTech Event ($200) for pizza."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 139,
+        "submission_id": 88920488,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Rutgers Venture Partners x New York",
+      "total_requested": 5280.0,
+      "details": {
+        "installments": "3",
+        "location": "New York City",
+        "description": "A primary goal of these NYC visits is to support sourcing efforts for our Venture Investor Program (VIP), which connects students with hands-on investing experience. By meeting startup founders and potentially meeting with top VC firms, our members can build direct relationships with investors and founders who can serve as deal sources, mentors, and speakers for RVP. These face-to-face interactions are far more impactful than cold outreach and have historically been instrumental in growing our network and deal flow pipeline.",
+        "attendance": "20",
+        "dates": "N/A - We typically find the events a few weeks prior due to the organization of these events."
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1980.0,
+          "description": "Transportation costs are estimated at approximately $1,980, based on an average of $33 per round-trip visit for 20 participants across 3 visits."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 1500.0,
+          "description": "Admission costs are estimated at approximately $1,500, assuming a $25 per-student-per-visit rate for 20 students across 3 visits."
+        },
+        {
+          "category": "food",
+          "amount": 1800.0,
+          "description": "Food and beverage costs are estimated at approximately $1,800 to cover dinners following sourcing events. This assumes a cost of $30 per person for 20 attendees across 3 visits, totaling $1,800."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 139,
+        "submission_id": 88920488,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "TechCrunch Disrupt",
+      "total_requested": 21970.0,
+      "details": {
+        "installments": "No",
+        "location": "San Francisco",
+        "description": "TechCrunch Disrupt 2026 (October 13–15, San Francisco) is one of the world's premier startup and venture capital conferences, uniting 10,000+ founders, investors, and tech leaders. This directly aligns with Rutgers Venture Partners' mission to connect students with the venture ecosystem and develop the next generation of investors.Attending Disrupt will give RVP members direct access to top investors like Roelof Botha (Sequoia) and Vinod Khosla (Khosla Ventures), exposure to emerging startup trends, and networking opportunities that can translate into internships, deal flow, and industry relationships - bringing real-world venture experience back to the Rutgers community. If looking more into the future, hopefully this may bring about more sponsorships and more opportunities for Rutgers students holistically.",
+        "attendance": "15",
+        "dates": "10/12/26 - 10/15/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 10200.0,
+          "description": "Transportation costs are estimated at approximately $10,200 to support travel from New Brunswick, NJ, to San Francisco, CA, and back. This includes NJ Transit fares between New Brunswick and Newark Airport, at roughly $30 per person round-trip, totaling $450 for 15 attendees. Round-trip economy airfare from Newark (EWR) to San Francisco (SFO) is budgeted at approximately $600 per person, or $9,000 total, based on historical pricing for fall travel booked 3 to 4 weeks in advance. Additionally, local transportation within San Francisco, including rideshare services between the airport, hotel, and conference venue, is estimated at $750 total, assuming four passengers per car, four cars per trip, and moderate surge pricing during the conference period."
+        },
+        {
+          "category": "food",
+          "amount": 2700.0,
+          "description": "Food and beverage costs are estimated at approximately $2,700 to cover daily meals for 15 attendees over the 3-day conference period. This assumes an average of $60 per person per day, which reflects typical meal costs in San Francisco, resulting in a total of $2,700."
+        },
+        {
+          "category": "lodging",
+          "amount": 4200.0,
+          "description": "Lodging costs are estimated at approximately $4,200 for 3 nights of hotel accommodations in San Francisco. This assumes 4 rooms at an average rate of $350 per night, totaling $4,200, with 3 to 4 students per room."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 3220.0,
+          "description": "Registration fees are estimated at approximately $3,220 to cover conference access for all 15 attendees. Right now, it's showing $189 for students, but when we book later on, it will likely increase, so we built in a margin of safety to account for expected price changes."
+        },
+        {
+          "category": "other",
+          "amount": 1650.0,
+          "description": "Other costs are estimated at approximately $1,650 to account for baggage fees. Assuming travel on a budget airline such as Spirit Airlines, both carry-on and checked bags may incur additional charges. At an estimated $55 per bag per flight, this results in $55 × 15 passengers × 2 legs of travel, totaling $1,650."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 139,
+        "submission_id": 88920488,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

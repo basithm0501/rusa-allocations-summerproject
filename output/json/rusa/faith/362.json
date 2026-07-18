@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "362",
+    "name": "Indian Christian Fellowship",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To make students aware of the Indian Christian heritage and the positive contributions Indian Christians can make in a multi-ethnic society. Our goal is to provide a forum for Indian Christians of various cultural backgrounds and denominations, as well as the larger Rutgers community, to have fellowship while maintaining an atmosphere where people of all beliefs and backgrounds can come together and glorify God in all that we do.",
+    "contact_name": "Alexis Thoonkuzhy",
+    "contact_position": "Treasurer",
+    "contact_email": "amt368@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    430
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "Tablecloth, Staples, Tape, Paper, Glue, Poster boards, Art supplies, Construction paper, Pens, lights"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Facebook advertisements, instagram advertisements"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Gerlanda's Pizza"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 225.0,
+          "description": "Pens, Lanyards, and Phone Wallets"
+        },
+        {
+          "category": "duplications",
+          "amount": 75.0,
+          "description": "Flyer/pamphlet copying and printing"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 430,
+        "submission_id": 89856674,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Food Faith Fellowship",
+      "total_requested": 750.0,
+      "details": {
+        "description": "Food Faith Fellowship is designed to bring the Rutgers community together in a warm, welcoming environment where they can share a meal, grow in faith, and build meaningful connections. The goal of this event is to foster a sense of community by encouraging open conversations about faith while enjoying good food in fellowship with others. This gathering is also a great opportunity for new members to feel welcomed, make new friends, and find a supportive faith-based community at Rutgers.",
+        "dates": "09/25/2026",
+        "attendance": "50",
+        "location": "Deiner Park",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Deiner Park Rental"
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Gerlanda's Pizza, Soda, Water"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Games/Supplies/Flyers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 430,
+        "submission_id": 89856674,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Speaker Series",
+      "total_requested": 2450.0,
+      "details": {
+        "description": "To educate the fellowship on various topics regarding Christianity and provide a religious expert's perspective on different issues in daily life.",
+        "installments": "5",
+        "dates": "Fall Semester - multiple dates in 2026 (not decided yet, based on speaker availability)",
+        "attendance": "50",
+        "location": "Busch Student Center 174",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0
+        },
+        {
+          "category": "advertising",
+          "amount": 250.0,
+          "description": "Flyers to spread the word to the Rutgers community about important guest speakers"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Gerlanda's catered pizza for major meetings"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Plates, napkins, utensils, cups, etc."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 600.0,
+          "description": "Speaker fee: $600 (distributed equally among 5 speakers over the course of the semester) We plan on having multiple speakers such as different priests and other well-known people in the Indian Christian community."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 430,
+        "submission_id": 89856674,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2291",
+    "name": "Mycological Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The primary purpose of this club  promote ecological awareness, scientific curiosity, and community through the lens of fungal biology.",
+    "contact_name": "Stephen Akosah",
+    "contact_position": "Current Vice-President; President-Elect Fall 26-Spring 27",
+    "contact_email": "sa1957@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    350
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "to cover cost of renting room for events and cost of projector"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "tape, glue, stamps and field magnifying glasses"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "for stickers, flyers and posters"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "catering from Gerlanda's Pizza, Szechwan Ichiban, and Panera Bread"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 250.0,
+          "description": "promotional shirts and pens"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "to cover trips to herbariums, botanical gardens and hikes"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 350,
+        "submission_id": 89737823,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "William & Lynda Steere Herbarium",
+      "total_requested": 772.0,
+      "details": {
+        "installments": "no",
+        "location": "1575 Bronx Park Rd, Bronx, NY 10467",
+        "description": "Visit the largest herbarium in the Western Hemisphere and tour the exhibits of scholars from around the world who are documenting earth's biodiversity of plants and fungi while connecting with researchers.",
+        "attendance": "12",
+        "dates": "10/09/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 150.0,
+          "description": "parking and tolls for 3-4 personal calls to Bronx, NY"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 372.0,
+          "description": "$31 student ticket x 12 estimates attendees"
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "local catering (ex. Fatima's grill)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 350,
+        "submission_id": 89737823,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "New York Mycological Society's Magic Mushroom Weekend at the New York Botanical Garden",
+      "total_requested": 802.0,
+      "details": {
+        "installments": "no",
+        "location": "2900 Southern Blvd, Bronx, NY 10458",
+        "description": "Enjoy live music, crafts, tours, and myriad mushroom artists, artisans, and food vendors which connecting with  a local Mycological Society.",
+        "attendance": 12,
+        "dates": "09/14/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 150.0,
+          "description": "parking, gas and toll for 3-4 personal cars"
+        },
+        {
+          "category": "parking",
+          "amount": 30.0,
+          "description": "$10 per car"
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "local catering (ex. Fatima's grill"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 372.0,
+          "description": "$31 student  tickets x 12 expected attendance"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 350,
+        "submission_id": 89737823,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

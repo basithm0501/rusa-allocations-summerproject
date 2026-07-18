@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "748",
+    "name": "American Cancer Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "American Cancer Society at Rutgers University, formally Colleges Against Cancer, is a nationwide collaboration of college students, faculty, and staff dedicated to eliminating cancer by initiating and supporting programs of the American Cancer Society in college communities. The American Cancer Society's mission is to save lives, celebrate lives, and lead the fight in a world against cancer.",
+    "contact_name": "Adam Halperin",
+    "contact_position": "Treasurer",
+    "contact_email": "ajh306@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    159
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 7500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1700.0,
+          "description": "To rent our sound equipment, including mixer, speakers, subwoofers, pole mounts, monitors, and microphone will cost $1700. We based this money on our experience from previous semesters, where the sound equipment would cost upwards of $900 before delivery from outside vendors."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "Sharpies/pens for the posters that our general board will make will cost $80. Glitter for the posters that our general board will make will cost $20. We decorate posters and greeting cards for cancer patients. To make these we would need art supplies and canvases, and printing jobs. To make these we would need art supplies and canvases, and printing jobs, which will be estimated to $400."
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Will be used for printing jobs related to colored flyers for general meetings and interactive events, such as QR codes. Most of our executive board maxed out their Rutgers free prints per semester by printing colored flyers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1800.0,
+          "description": "This money will be used for food at our biweekly general meetings. We plan on getting pizza pies that are $17.50 each based on the number of members that come to each meeting, which is roughly 40 people per meeting."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 2000.0,
+          "description": "We plan on distributing merchandise to all of our club members. This will cost $2000 since we will ultimately spend $1600 on merchandise this year and have gained new members this semester. We also plan to actively recruit more members next semester to really grow our club. Merchandise will be worn at all American Cancer Society events and meetings."
+        },
+        {
+          "category": "duplications",
+          "amount": 700.0,
+          "description": "Will be used for printing jobs related to our fundraising events, such as QR codes and programs. We expect about 50 people at each of our events, with a total of three events this semester. Most of our executive board maxed out their Rutgers free prints persemester by printing colored flyers."
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "ACS hopes to acquire a storage unit for next year and are currently looking to reserve a space."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 159,
+        "submission_id": 89034657,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Standing Up to Childhood Cancer",
+      "total_requested": 6320.0,
+      "details": {
+        "description": "The toy drive is an event where the ACS Rutgers team collects and purchases toys to provide joy to the pediatric cancer patients that would otherwise not have the means to do so. Additionally, the club will also create posters and greeting cards to motivate the cancer patients to continue pushing forward. All of these items will be donated to the RWJ Oncology Unit. Materials include all art supplies for posters and additional advertisement, as well as supplies for the greeting cards.",
+        "dates": "12/08/2026",
+        "attendance": "65",
+        "location": "The Vue Lounge (110 Somerset Street, New Brunswick, NJ)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3900.0,
+          "description": "To rent the lounge at the Vue we would need a $500 deposit and $400 for 4-hour renting. The cost of a DJ and a speaker would be $500. A stage rented from an outside vendor called Content Party Rentals is $1500 (cheaper than Miller's Rental). We would rent 5 tables, 50 chairs, ground staff, generator, and microphone/podium from Rutgers IPO, which would cost $1000. These costs were calculated from how much we spent on our Relay for Life event with these exact companies."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "To ensure that information about our event is available to everyone on campus, we hope to advertise in the Daily Targum. We have done this in past years and the cost has been estimated based on that."
+        },
+        {
+          "category": "food",
+          "amount": 1520.0,
+          "description": "We plan on getting food from Gerlandas and Szechiwan Ichiban, which would cost $1500 to feed 90 people. This cost is based on how much we spent on this vendor to feed 30 people in our Relay for Life event. Additionally, cases of water will cost about $20 at Costco."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "The supplies and decor for this event will include handmade posters, drapes around the tents, printed pictures, balloons and a rented helium tank, which will cost up to $300."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3000.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 159,
+        "submission_id": 89034657,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "American Cancer Society Interest Meeting",
+      "total_requested": 3420.0,
+      "details": {
+        "description": "This is our first meeting of the semester. We explain what ACS does, order food, decorate using themed-decor, and play games. This draws attention to our mission, brings the community together, and acts as a fundraising opportunity.",
+        "installments": "1",
+        "dates": "09/10/2026",
+        "attendance": "90",
+        "location": "College Avenue Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "We need to rent chairs and tables to seat our attendants."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "To ensure that information about our event is available to everyone on campus, we hope to advertise in the Daily Targum. We have done this in past years and the cost has been estimated based on that."
+        },
+        {
+          "category": "food",
+          "amount": 1520.0,
+          "description": "We plan on getting food from Gerlanda's and Szechiwan Ichiban, which would cost $1500 to feed 90 people. This cost is based on how much we spent on this vendor to feed 30 people in our Relay for Life event. Additionally, cases of water will cost about $20 at Costco."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 800.0,
+          "description": "The supplies and decor for this event will include handmade posters, drapes around the tents, printed pictures, balloons and a rented helium tank, which will cost up to $800."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 159,
+        "submission_id": 89034657,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

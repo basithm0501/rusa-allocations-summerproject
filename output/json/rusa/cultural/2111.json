@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2111",
+    "name": "Colombian American Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of this organization shall be to act as a platform that enables students of Colombian background, and their friends, to collaborate and network with other students and professionals, through academic, cultural, social, and philanthropic activities that benefit Colombia, its members, and the Rutgers community.",
+    "contact_name": "Andres Garces",
+    "contact_position": "Treasurer",
+    "contact_email": "afg80@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    303
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 932.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Tape: $20Scissors: $10Markers: $20"
+        },
+        {
+          "category": "advertising",
+          "amount": 30.0,
+          "description": "Printing flyers: $15Posters: $15"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 792.0,
+          "description": "One tray of empanadas from Mereys: 72 x 6 =432 Drinks: 20 x 6 =120Cups/Plates/Napkins/Utensils: 40 x 6 =240"
+        },
+        {
+          "category": "other",
+          "amount": 60.0,
+          "description": "Decor like banners, streamers, ballons, etc.: 60"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 303,
+        "submission_id": 89613520,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Novena en Casa",
+      "total_requested": 736.0,
+      "details": {
+        "description": "The Novena is a program intended to celebrate the spirit of Colombian holiday traditions and to provide our members with a sense of home. We will host a traditional Colombian Novena, incorporating music, traditional dishes, and activities. This event brings together cultural celebration and the opportunity to practice special Colombian traditions, fostering unity and the feeling of home during the holiday season.",
+        "dates": "12/3/26",
+        "attendance": "65",
+        "location": "CASC- 108",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 125.0,
+          "description": "mic: $25 tv screen and projector: $100"
+        },
+        {
+          "category": "advertising",
+          "amount": 10.0,
+          "description": "Printing colored flyers: 5Printing pamphlets: 5"
+        },
+        {
+          "category": "food",
+          "amount": 338.0,
+          "description": "Tray of Empanadas from Merreys: $72 x 4 = 288Soda and Water = $20Napkins: $7Plastic Cups: $15Plates: $8"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 263.0,
+          "description": "Tinsel: 1.5 x 10 = $15Snowflake decor: $1.5 x 10 = 15Mini christmas trees: $1.5 x 10 = 15Nativity Set: $22Gingerbread cookie kits: $10 x 10 = 100Joseph Costume: $35Virgin Mary Costume: $26Cookie icing set: $25Table Cloth: $10"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 303,
+        "submission_id": 89613520,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Noche en Colombia",
+      "total_requested": 714.0,
+      "details": {
+        "description": "Noche en Colombia is an immersive cultural showcase that introduces the Rutgers community to Colombia's vibrant heritage through food, crafts, and traditional music. Participants will enjoy authentic Colombian staples while engaging in crafts and games and learning about the country's unique customs. The event is specifically structured to foster community building, providing a festive space for students of all backgrounds to connect and meet new people. By blending cultural education with social interaction, this event celebrates diversity while strengthening the bonds of our student body.",
+        "dates": "9/24/26",
+        "attendance": "60",
+        "location": "Livingston Lawn- Unlit Grass Field",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 214.0,
+          "description": "Livingston Lawn unlit grass field rental $107 x 2hrs"
+        },
+        {
+          "category": "advertising",
+          "amount": 10.0,
+          "description": "Printing colored flyers: 5Printing pamphlets: 5"
+        },
+        {
+          "category": "food",
+          "amount": 374.0,
+          "description": "Tray of Empanadas from Merrey’s: $72 x 2 = $144Tray of Mini Arepas from Merrey’s: $50 x 3 = $150Tray of cookies: $30Plastic Cups: $15Paper Plates: $8Napkins: $7Water and Soda: $20"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 116.0,
+          "description": "Bracelet Kit $14x2=$28Scissors $10Table Cloths $12Table Cloth Pins $8Volleyball Net $35 Plastic Tongs $10Trash Bags $4Wrist bands $9"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 303,
+        "submission_id": 89613520,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

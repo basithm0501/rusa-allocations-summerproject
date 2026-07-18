@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2163",
+    "name": "Perfect Pair",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Perfect Pair fosters one-on-one, intergenerational connections between older adults and college students, striving to build a sense of community and purpose for our pairs to combat loneliness and improve overall health and wellbeing.",
+    "contact_name": "Kamya Patel",
+    "contact_position": "Treasurer",
+    "contact_email": "kamya.patel128@gmail.com",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    436
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 320.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Room rental for beginning and end-of-semester general meetings ($50 x 2) including projector and table/chair setup."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 20.0,
+          "description": "Printing costs for pair match forms and informational flyers."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 150.0,
+          "description": "Gerlanda's Pizza ($18-20 per pie) and/or Panera catering, along with light refreshments and snacks."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 436,
+        "submission_id": 89858150,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pumpkin Painting / Fall Crafts Event",
+      "total_requested": 125.0,
+      "details": {
+        "description": "A pumpkin painting and fall-themed crafts event where members participate in creative activities and connect with one another.",
+        "dates": "10/27/26",
+        "attendance": "~15",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 50.0,
+          "description": "Chair/Table setup"
+        },
+        {
+          "category": "food",
+          "amount": 30.0,
+          "description": "Snacks and beverages such as apple cider, bottled water, pre-packaged Halloween-themed snacks (cupcakes, cookies, pretzels, candy)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 45.0,
+          "description": "Pumpkins (~$15), paint ($10), brushes ($5), and table decorations ($15)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 436,
+        "submission_id": 89858150,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Holiday Cards and Crafts Social",
+      "total_requested": 95.0,
+      "details": {
+        "description": "A holiday card-making event where members create thoughtful cards for senior residents and have the opportunity to socialize with other volunteers.",
+        "dates": "12/8/26",
+        "attendance": "10-12",
+        "past_attendance": "8-10",
+        "location": "College Ave Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 50.0,
+          "description": "Table/Chair setup"
+        },
+        {
+          "category": "food",
+          "amount": 15.0,
+          "description": "Light snacks and refreshments like chips packets and soda/juice"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 25.0,
+          "description": "Supplies including blank cards, envelopes, markers, colored pencils, stickers, and other decorative materials"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 436,
+        "submission_id": 89858150,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Volunteer visits to Resident Center",
+      "total_requested": 166.8,
+      "details": {
+        "installments": "6",
+        "location": "443 River Rd, Highland Park, NJ 08904 (Parker at Stonegate)",
+        "description": "To build meaningful connections between students and senior residents by spending time together through conversation, games, and engaging activities, creating a positive and supportive environment for both.",
+        "attendance": "4-8",
+        "dates": "9/24, 10/8, 10/22, 11/5, 11/19, 12/3"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 16.8,
+          "description": "Mileage reimbursement for travel to the resident center (~2 miles per trip, 6 trips, 1-2 cars, $0.70 per mile)."
+        },
+        {
+          "category": "food",
+          "amount": 50.0,
+          "description": "Snacks and beverages for resident center visits to to support shared activities and interaction between students and residents"
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Activity costs including decorations, games, puzzles, and craft supplies for resident center visits."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 436,
+        "submission_id": 89858150,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

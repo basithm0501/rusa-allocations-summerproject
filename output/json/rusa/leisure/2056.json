@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2056",
+    "name": "Coffee and Tea Association at Rutgers",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RCTA is a leisure club based on the shared interest in the diverse world of coffee and tea. Through fostering a community that celebrates the art, culture, and craftsmanship of these beverages, we aim to provide a platform for learning, sharing, and building connections among our scarlet knights. We are dedicated to creating an inclusive space where enthusiasts of all levels can explore, appreciate, and indulge in the rich flavors and traditions of coffee and tea, enhancing the university experience for all participants.",
+    "contact_name": "Samantha Szeto",
+    "contact_position": "Treasurer",
+    "contact_email": "ss4644@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    229
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Utensils, Tablecloths, Cups"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Variety of coffees, teas, prepackaged snacks, and bubble tea drinks for students to learn and experience different craftsmanships and cultures behind it."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 229,
+        "submission_id": 89392755,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Paint and Sip",
+      "total_requested": 350.0,
+      "details": {
+        "description": "To welcome new and current students interested in the world of coffee and tea while connecting them with an outsource to be creative through painting. To build a community that celebrates craftsmanship of these beverages and to give the opportunity to students to build deeper connections with their peers in a safe and welcoming environment.",
+        "dates": "9/25/26",
+        "attendance": "50",
+        "location": "CASC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 30.0,
+          "description": "Poster boards, markers, pens, setups at the involvement fair to promote events and the club"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Variety of coffee, teas, bubble teas"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Painting supplies like canvas, paintbrushes, cups, tablecloth, plates"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 229,
+        "submission_id": 89392755,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Halloween crafting & sip event",
+      "total_requested": 300.0,
+      "details": {
+        "description": "To strengthen the community in celebrating arts, cultures of halloween, and craftsmanships of beverages. Enthusiasts of all levels can explore, appreciate, and indulge in the rich flavors and traditions of coffee,tea, and boba, enhancing the university experience for all participants.",
+        "dates": "10/30/26",
+        "attendance": "50",
+        "location": "CASC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Coffee, tea, boba drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Halloween crafting kits, tablecloth, pencils, scissors"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 229,
+        "submission_id": 89392755,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Thanksgiving crafts and sip event",
+      "total_requested": 350.0,
+      "details": {
+        "description": "For enthusiasts of all levels can explore, appreciate, and indulge in the rich flavors and traditions of coffee and tea, enhancing the university experience for all participants while engaging in learning about focusing on gratitude, family reunions. To celebrate blessings of the past year with students crafting what they like to their friends and family",
+        "dates": "11/13/26",
+        "attendance": "50",
+        "past_attendance": "44",
+        "location": "CASC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Prepackaged snacks, coffee, tea, cookies, boba"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Gluesticks, thanksgiving craft kits, tablecloth, cups, napkins"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 229,
+        "submission_id": 89392755,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Christmas Ornament making & Destress for Finals Event",
+      "total_requested": 325.0,
+      "details": {
+        "event description": "To celebrate christmas and the cultures behind various coffees and teas",
+        "location": "CASC",
+        "admission fee": "0",
+        "attendance": "50"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 225.0,
+          "description": "Variety of different coffees and teas from different cultures"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "Christmas crafts supplies kits, tablecloth, utensils, napkins"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 229,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2141",
+    "name": "Rutgers University Food Hotline",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the Rutgers Food Hotline organization is to enhance the connectivity and accessibility of the Rutgers Food Pantry to students in need during non-operational hours. By creating and maintaining a hotline service that will be staffed by dedicated university volunteers, the club seeks to bridge the gap in availability for food-insecure students when the Food Pantry is closed.In partnership with the Rutgers Food Pantry, this organization will not only provide immediate assistance through the hotline but also coordinate and execute delivery services to student housing, thereby amplifying the reach of the Food Pantry. The Rutgers Food Hotline aims to foster a supportive community network that ensures that no student faces food insecurity alone, especially outside of conventional hours.Through collaboration, compassion, and action, the Rutgers Food Hotline organization will strive to be a vital lifeline for those in need within the Rutgers community, offering a unique solution that goes beyond awareness and activism, focusing on tangible support and direct engagement with the students it serves.",
+    "contact_name": "Alexander Xu",
+    "contact_position": "Treasurer",
+    "contact_email": "acx2@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    205
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1190.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 375.0,
+          "description": "75 per TV rental, 5 meetings total."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Covers the materials needed to make posters and other promotional displays, along with funding activities during meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 765.0,
+          "description": "Catering from Gerlanda's for first 3 meetings, about $150 each for 6 pies, drinks, delivery fee. Catering from Qdoba for final meeting of semester, which is ~315."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 205,
+        "submission_id": 89244604,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

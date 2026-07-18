@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2214",
+    "name": "Psychology Department Social/Health Area (Graduate Organization)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of the PDSHA is to further graduate student interests, graduate student and university relations, and to support the social, cultural, and academic enrichment of graduate students in the social/health area of the Department of Psychology. We are part of one of the largest graduate programs in the country, and we are by no means homogenous in any demographic. At the heart of our ‘beloved community’ are the students that we serve, each stemming from the larger society and representing a myriad of racial and ethnic groups, classes, ableness, ages, and orientations. We endeavor to create a community where all graduate students can feel welcome and truly seen by advocating and operating in an inclusive manner that is conscious of the cultural moment and current state of discourse in the United States. We will not permit acts of racism, ageism, ableism, or xenophobia at GSA sponsored events. Furthermore, we are committed to laboring toward deeper understandings of one another by respecting differences and creating spaces for exploration and elevation because we recognize that a crucial component of graduate student success is being able to express and show up as one’s full self.",
+    "contact_name": "Tory Benson",
+    "contact_position": "(Co-)President",
+    "contact_email": "tory.benson@rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    220
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Welcome Back Wellness Event",
+      "total_requested": 300.0,
+      "details": {
+        "description": "The goal of this event is to foster a strong community and sense of belonging for incoming/new graduate students and current graduate students.",
+        "dates": "09/17/2026",
+        "attendance": "20",
+        "location": "Tillett 102",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Catering for graduate students"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 220,
+        "submission_id": 89329224,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Spring Wellness Event",
+      "total_requested": 300.0,
+      "details": {
+        "description": "The goal of this event is to foster a strong community and sense of belonging for all graduate students and to provide a space to destress.",
+        "dates": "04/29/26",
+        "attendance": "20",
+        "past_attendance": "20",
+        "location": "Tillett 102",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Catering for graduate students"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 220,
+        "submission_id": 89329224,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Holiday Wellness Event 1",
+      "total_requested": 100.0,
+      "details": {
+        "event description": "The goal of this event is to foster a strong community and sense of belonging for all graduate students and to provide a space to destress.",
+        "location": "Tillett 102",
+        "admission fee": "0",
+        "attendance": "15"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "Snacks for graduate"
+        },
+        {
+          "category": "Food",
+          "amount": 50.0,
+          "description": "students Art/wellness supplies for"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "graduate students"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 220,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Holiday Wellness Event 2",
+      "total_requested": 100.0,
+      "details": {
+        "event description": "The goal of this event is to foster a strong community and sense of belonging for all graduate students and to provide a space to destress.",
+        "location": "Tillett 102",
+        "admission fee": "0",
+        "attendance": "15"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "Food for graduate"
+        },
+        {
+          "category": "Food",
+          "amount": 100.0,
+          "description": "students"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 220,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Game Night",
+      "total_requested": 50.0,
+      "details": {
+        "event description": "The goal of this event is to foster a strong community and sense of belonging for all graduate students and to provide a space to destress.",
+        "location": "Tillett 102",
+        "admission fee": 0,
+        "attendance": "15"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "Snacks for graduate"
+        },
+        {
+          "category": "Food",
+          "amount": 50.0,
+          "description": "students"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 220,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Spring Bonding Event",
+      "total_requested": 50.0,
+      "details": {
+        "event description": "The goal of this event is to foster a strong community and sense of belonging for all graduate students and to provide a space to destress.",
+        "location": "Tillett 102",
+        "admission fee": 0,
+        "attendance": "15"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "Snacks for graduate"
+        },
+        {
+          "category": "Food",
+          "amount": 50.0,
+          "description": "students"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 220,
+        "request_slot": "STANDALONE 4"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "series event",
+      "name": "Colloquium Speaker Series",
+      "total_requested": 3750.0,
+      "details": {
+        "description": "The goal of this program is to allow graduate students to connect with admired speakers in small group networking sessions, and to engage thoughtfully and meaningfully with their research. These events will also be catered to encourage attendance in order to boost community and belonging.",
+        "installments": "7",
+        "dates": "11/05/2026, 11/19/2026, 12/03/2026, 02/18/2027, 03/11/2027, 4/01/2027, 04/08/2027",
+        "attendance": "140 (~20 per event, example attached is attendance for 1 comparable event from this year)",
+        "location": "Tillett Hall 102 / Busch Psychology Building 105",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 1400.0,
+          "description": "Catering for speaker + graduate student lunches (in-person speakers x 4, 200 per event)Catering for graduate students during colloquium (virtual speakers x 3, 200 per event)"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2350.0,
+          "description": "1950 (250 for 3 virtual speakers, 300 for 4 in-person speakers), 400 (100 travel reimbursement for 4 speakers)We intend to hire 7 faculty in Social Psychology programs (or related programs) across the United States. The 7 speakers will be determined using current graduate students' preferences prior to the Fall semester beginning."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 220,
+        "submission_id": 89329224,
+        "request_slot": 1
+      },
+      "sequence": 7
+    }
+  ]
+}

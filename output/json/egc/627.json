@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "627",
+    "name": "Society of Manufacturing Engineers",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The Society of Manufacturing Engineers (SME) is a nonprofit multinational organization that provides leadership for the application, education, training, research, and development of manufacturing engineering. The “Rutgers Chapter”, provides leadership for engaging students in meetings, programs, events, networking, training, career development, professional development and communicating the ideas, purpose and objectives of the manufacturing umbrella and the professions it encompasses.The Rutgers Chapter executive board works closely with the ISE faculty advisor to guide the chapter.",
+    "contact_name": "John Russo",
+    "contact_position": "Internal Vice President",
+    "contact_email": "smerutgersu@gmail.com"
+  },
+  "source_rows": [
+    88
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2895.13,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 105.0,
+          "description": "Flyers Printing - $0.25 / page * 20 pages for events * 3 advertised events = $15Canva Premium - Required for designing high quality flyers befitting SME's standards, $18 a month, needed for August, September, October, November, December, $18 / month * 5 months = $90"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1417.13,
+          "description": "5 pizzas through Gerlanda's = $109.01* 13 general body events = $1417.13"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1373.0,
+          "description": "We are giving away officially branded SME merch to our members throughout the semester. We aim to have at least 25 items in inventory to make everyone in the org has a chance to get one. Polo Shirts cost an average of $42 (varying depending on size and color), so $42 / shirt * 25 shirts + $23 shipping = $1073Additionally, we provide our student members with memberships to SME Professional at no cost to the members, these cost $20 each, we aim to provide another 15 students in the fall semester with these memberships. $15 *20 = $300"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 88,
+        "submission_id": 88518229,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "ISE Connect",
+      "total_requested": 875.0,
+      "details": {
+        "description": "The event will focus providing students with valuable career growth opportunities. We will have multiple engineer representatives that specialize in the field of manufacturing such as Colgate-Palmolive and Procter & Gamble for students to network with and learn from. Additionally, event attendance will also encourage attendees to get involved with SME through our socials such as Instagram and LinkedIn. The event will be focused on and advertised primarily towards Industrial Engineering students, however it will be open to all majors especially other engineering majors and business school students.We have noticed it can be hard to convince certain members to come to smaller events such as resume workshops and other general body meetings, and we are aiming to \"lure\" these members back into engaging with SME S172 through this event.",
+        "dates": "October 15th, 2026",
+        "attendance": "125",
+        "location": "Busch Student Center - International Lounge",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 260.0,
+          "description": "Room Charge) $100 - 100% off = $0Black Table Cloth Rental x8) $10 - 25% off = $60Setup Charges x8) $25 = $200"
+        },
+        {
+          "category": "advertising",
+          "amount": 15.0,
+          "description": "Flyers Printing - $0.25 / page * 60 flyers = $15"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Catered Food will be order from The Food Architects. This food will provided to the engineering representees that are attending."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 88,
+        "submission_id": 88518229,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

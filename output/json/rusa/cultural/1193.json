@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1193",
+    "name": "Wanawake",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To serve as a breed of excellent leaders of integrity, vision, mission, and love, in lieu of the African history and experience, both on the continent and in the Diaspora. To promote Pan-Africanism and improve the economic and social conditions of Africans on the continent and in the Diaspora, and to unite college women for the interests of Africa, the promotion of its cultures, and the uplifting of its people all over the world, enabling them to achieve their full potential and purpose.",
+    "contact_name": "Favour Eshanomi",
+    "contact_position": "Vice President",
+    "contact_email": "fee7@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    213
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "AfrOWfest",
+      "total_requested": 1215.0,
+      "details": {
+        "description": "AfroFest is a vibrant cultural event designed to celebrate the diversity, richness, and energy of African cultures through music, dance, and community engagement. The event brings together students from all backgrounds to experience and appreciate the traditions of various African countries in an inclusive and exciting environment.At the heart of AfroFest is music ranging from Afrobeats and Amapiano to traditional rhythms creating a lively atmosphere where attendees are encouraged to dance, connect, and express themselves freely. The event serves as a space for joy, cultural exchange, and unity, allowing participants to immerse themselves in sounds and styles that span the African continent. AfroFest has a meaningful purpose: to foster cultural awareness, celebrate identity, and strengthen community on campus. It provides a platform for representation while also raising funds to support future student-led initiatives and cultural programming.",
+        "dates": "September 25",
+        "attendance": "86",
+        "location": "Livi Circle",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Equipments- Speaker- 100extension cords:100lightning:150"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 165.0,
+          "description": "Printed posters, flyers, and event programs,Cultural information cards or display boards as well as lights"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 450.0,
+          "description": "We will be getting two Djs namely DJ Buka and Jason Darby who will perform at two different times. The first DJ performs from 6-8 while the other DJ performs from 8-10 and in the contracts we have a contract payment of 225 for each."
+        },
+        {
+          "category": "other",
+          "amount": 50.0,
+          "description": "Miscellaneous such as Backdrop materials for photo areas or stage design and Tablecloths and fabrics (e.g., kente or Ankara-style prints)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 213,
+        "submission_id": 89262263,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mr and Mrs Africa Pageant",
+      "total_requested": 2607.0,
+      "details": {
+        "description": "The Mr. and Mrs. Africa Pageantry is a highlight of Africa, designed to celebrate the beauty, diversity, and cultural pride of African heritage. This segment showcases participants representing various African countries through fashion, talent, and cultural expression, creating an engaging and empowering experience for both contestants and the audience.Participants will present traditional or culturally inspired attire that reflects the history and identity of their chosen country, followed by a talent showcase that may include dance, spoken word, music, or other creative performances. The pageant also incorporates a brief question-and-answer segment to highlight confidence, cultural knowledge, and personal perspectives.More than a competition, the Mr. and Mrs. Africa Pageantry promotes self-expression, cultural appreciation, and unity. It provides a platform for students to embrace and share their heritage while educating others in an interactive and celebratory way.This event contributes to the overall mission of AfroFest by fostering inclusivity, encouraging cultural awareness, and creating a lively, memorable experience that brings the campus community together.",
+        "dates": "December 5th",
+        "attendance": "100",
+        "location": "College Ave Multipurpose Room",
+        "admission_fee": "$5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1007.0,
+          "description": "As of last semester and previous semester the cost of the CASC multipurpose room is $525.00 for a full day which is what is required of the pageantry while the Speakers and Presentation Package MPR A cost $332 and the stage wash costing $150."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "printing of flyers and papers for the event"
+        },
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Getting African food/pastries for our guests who come for the event and letting them taste different African cuisine while also learning about African culture and seeing the intricacies of African beauty. It is also provided for the contestant, mcd and dis who assist in completing the show."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Crowns for the king and the queen of the event, sashes for the contestants as they're walking through, tablecloths and fabrics (e.g., kente or Ankara-style prints) Backdrop materials for photo areas or stage design,Balloons and general decorative items in themed colors LED lights or string lights for ambiance Tape, scissors, zip ties, and other setup material."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 800.0,
+          "description": "We will be having DJ Buka who will help us with playing music and keeping the guests entertained and also playing music to keep the contestants energized and in portryaing their different cultural herirage by playing various african songs."
+        },
+        {
+          "category": "other",
+          "amount": 400.0,
+          "description": "We will be providing the winner of mr and mrs Africa pageantry with a cash prize of $200 for showcasing their talent and winning."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 213,
+        "submission_id": 89262263,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

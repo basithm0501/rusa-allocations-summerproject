@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "697",
+    "name": "Bboy Student Organization",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The organization allows students interested in breakdancing to be a part of an interconnected system of people that practice, compete, and learn the rhythmic patterns of steps to a dance music genre known as ‘breakbeats.’",
+    "contact_name": "Aryan Chavan",
+    "contact_position": "Treasurer",
+    "contact_email": "arc351@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    6
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We need a clear and concise flier by a professional graphic designer. This helps us increase attendance for our general interest meeting."
+        },
+        {
+          "category": "uniforms",
+          "amount": 300.0,
+          "description": "Both for competitions and performances, the RUBreaks members need to be dressed in accordance in order to represent the club, school, and culture correctly."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 6,
+        "submission_id": 88265678,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Break Melee 8",
+      "total_requested": 6700.0,
+      "details": {
+        "description": "Breakdancing is becoming more popular and officiated due to the addition of it as an Olympic sport. Break Melee is an annual breakdance competition that encourages and maintains the growth of the collegiate breakdancing scene in New Jersey and the surrounding communities. We host Break Melee to bring together collegiate breakers on the East Coast and beyond. We’ve also been invited to include our event in the National Collegiate Break League’s east coast tournament circuit. Our goal is to give our Rutgers members competitive breaking experience and connect them with other college students that strive to do the same. We aim to have a stronger number of member competitors as well as spectators every year. To host our event we require three judges with a reputable name as well as different backgrounds to ensure quality and unbiased results. We also require a DJ and an Emcee. A live DJ is essential to the competition because of the nature of breaking, and the standard format of breaking competitions requires it. An Emcee is the announcer and speaker for our event, who must be able to quickly analyze and commentate the battles on the spot, as well as provide energy to the spectators.",
+        "dates": "12/5/26",
+        "attendance": "350",
+        "location": "Livingston Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "We will need the full room, a small stage setup for our DJ and MC, a spotlight system at best, and access to the projector."
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "Publicity is important to build our organization's credibility amongst other universities and the local community. This event is an annual event at Rutgers and has been running for over 10 years with a rich history and reputation within the local community. Advertising material is important to help ensure that we can maintain a high reputation for the Rutgers Club. Advertising is split into graphics for promotion prior to the event, typically posters and videos introducing notable staff and event details, and video coverage of the event for attendees to watch back."
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "The judges, MC, and DJ will be working for more than 5 hours. They will need a break and food during the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "We will need clipboards, paper, and writing utensils for the judges. We will also need to purchase strong tape, typically Gorilla tape, to fix issues that were found with our flooring, speakers, or wires."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 5100.0,
+          "description": "Rich Nyce - Judge(local): $500 Stove - Judge and Professional Workshop: $1000 Domkey- Judge(local): $500 General Tso - Judge: $700 Sunny - Judge: $700 Izegbu - Emcee: $500 DJ Fleg - DJ: $1200Judge: We require credible judges to provide legitimacy for our competition. Judges who come from different backgrounds with reputable names are brought in to ensure quality and unbiased results. Since breaking was added to the Olympics, Olympics or WDSF (World Dance Sport Federation) have certified judges that maintain credibility in different regions of the country/world. 5 Judges are standard for a high-level competition to reduce biases and increase the accuracy of judging decisions.DJ/MC: A live DJ and Emcee are essential to our competition and our art form and culture overall. The DJ and Emcees are crucial in running the competition. Emcees work directly with the student officers to ensure the event runs smoothly while providing energy and charisma to the audience. Professional Workshop: Large events typically will have a professional dancer come to teach a workshop. This provides an invaluable learning experience for attendees. The professional dancer is typically also one of the judges."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 6,
+        "submission_id": 88265678,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Guest Workshop Series",
+      "total_requested": 4325.0,
+      "details": {
+        "description": "We will be contracting a local, experienced, and credited breaking instructor to teach a full workshop series across the course of the semester. This will aid the club greatly by allowing members to learn proper fundamental techniques. It will also allow members to make connections with the breaking communities outside of Rutgers and give the Rutgers club legitimacy within those communities. Having a breaking instructor significantly aids our club member retention.",
+        "installments": 7,
+        "dates": "9/9/2026, 9/16/2026, 9/30/2026, 10/14/2026, 10/28/2026, 11/11/2026, 12/03/2026",
+        "attendance": "320",
+        "location": "CASC Room 115",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "We contact a graphic designer to create our graphics. This allows us to increase the attendance for our workshops, allowing more people to learn about breaking from an experienced, qualified instructor."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 4025.0,
+          "description": "Breaking Instructor Izegbu: 7 structured lessons that follow an overall syllabus. Each lesson is 2 hours. In addition, Izegbu holds an extra 30 minutes to an hour of open Q&A to assist students who were having trouble during the workshop. The class size is large and the extra work for personalized interaction our instructor puts in requires extra costs. These workshops cost $230 per hour."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 6,
+        "submission_id": 88265678,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "NCBA Qualifier",
+      "total_requested": 1000.0,
+      "details": {
+        "installments": "This is not a series competition and will only be taking place once.",
+        "location": "Boston, Massachusetts",
+        "description": "As part of the newly established National Collegiate Breaking Association (NCBA), the Bboy Student Association will be competing to represent Rutgers in a breakdancing battle against other schools' breaking clubs. In order to retain our status as the current National College Breaking 2025 Champions and gain overall attention to our breaking team, competing in the finals is a must.",
+        "attendance": 8,
+        "dates": "10/24/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 250.0,
+          "description": "We will mainly be traveling by car across several states on the East Coast, which requires us to pay gas and toll expenses. We expect to be travelling there with 2 cars, so we need to account for round-trip expenses."
+        },
+        {
+          "category": "parking",
+          "amount": 50.0,
+          "description": "We will need to pay for parking in Boston for the event for 2 cars. Expected $25/per car."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "The event(s) we will travel towards will be at least 5 hours in length not counting for travel time. Our competitors will need to eat at some point before or after the event."
+        },
+        {
+          "category": "lodging",
+          "amount": 500.0,
+          "description": "We will need to house the team to ensure a safe overnight trip. Expected 2 rooms at a rate of $250/night."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 6,
+        "submission_id": 88265678,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

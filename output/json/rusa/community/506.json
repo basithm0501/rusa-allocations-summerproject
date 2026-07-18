@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "506",
+    "name": "Student Senate",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers School of Nursing Student Senate is dedicated to fostering a unified and inclusive student body by promoting academic and professional success, advocating for student needs, and strengthening communication between students and administration. Through leadership, service, and collaboration, the Senate empowers nursing students to engage in campus and community initiatives while serving as a representative voice committed to equity, integrity, and the advancement of the nursing profession.",
+    "contact_name": "Natalie Swan",
+    "contact_position": "President at Large",
+    "contact_email": "student.senate@sn.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    198
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "For our general body meeting we utilize the School of Nursing buildings which do not require fees. Only costs for room rental will be for stand alone events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1200.0,
+          "description": "Each of our general body meetings typically includes food. We have two campuses that will require funding our New Brunswick and Blackwood campus (all New Brunswick coded students) they each have 1 meeting per month during the Fall semester $150 per campus per month would require $1,200"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "We have giveaway items promoted each year to be given out our Nursing involvement fairs and at general body meetings."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 198,
+        "submission_id": 89193842,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Pulse Check: Welcome Back Mixer",
+      "total_requested": 300.0,
+      "details": {
+        "description": "September: Pulse Check: Welcome Back Mixer  Goal = build community early in the semester  Interactive Activity = nursing trivia competition (Jeopardy)Food = pizza, salad, cookies and drinks  Estimated Budget:  Pizza (8 pies x $18)  ~ $144 Salad Trays ~ $60  Cookies/Dessert  ~ 45  Drinks (Water/Soda) ~ 40  Decorations  ~ $11 Total  ~ $300",
+        "dates": "9/17/2026",
+        "attendance": "70",
+        "location": "120 Albany Street, Rutgers Nursing Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 289.0,
+          "description": "Pizza (8 pies x $18)  ~ $144 Salad Trays ~ $60  Cookies/Dessert  ~ 45  Drinks (Water/Soda) ~ 40"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 11.0,
+          "description": "Nursing stickers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 198,
+        "submission_id": 89193842,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Escape the Haunted Skills Lab",
+      "total_requested": 325.0,
+      "details": {
+        "description": "Escape the Haunted Skills Lab  Goal = builds and connects to clinical confidence, foster relationship across grade levels  Interactive Acitity = case study escape room, small prize  Food = fall-themed snacks (cider + donuts)  Estimated Budget:  Apple Cider Gallons ~ $60 Donuts (4 dozen) ~ $72 Sandwich Platter ~ $120 Chips/Snacks ~ $50 Decorations  ~ $23 Total  ~$325",
+        "dates": "10/30/2026",
+        "attendance": "80",
+        "location": "School of Nursing Building 120 Albany Street",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 302.0,
+          "description": "Apple Cider Gallons ~ $60 Donuts (4 dozen) ~ $72 Sandwich Platter ~ $120 Chips/Snacks ~ $50"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 23.0,
+          "description": "streamers, Halloween cut outs etc."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 198,
+        "submission_id": 89193842,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Gratitude and Growth",
+      "total_requested": 425.0,
+      "details": {
+        "description": "Goal = focus on reflection and resilience before finals, introduce ways to get involved in RUSON student organizations  Interactive Activity = gratitude wall, reflection card, peer appreciation notes  Estimated Budget:   Sandwich Platter ~ $160 Fruit Tray ~ $80 Cookies/Dessert  ~ $60  Drinks (Water/Soda) ~ $50  Activity Supplies ~ $40  Decorations  ~ $35 Total  ~$425",
+        "dates": "11/17/2026",
+        "attendance": "65",
+        "location": "Rutgers School of Nursing Building 120 Albany Street",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 350.0,
+          "description": "Sandwich Platter ~ $160 Fruit Tray ~ $80 Cookies/Dessert  ~ $60  Drinks (Water/Soda) ~ $50"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 75.0,
+          "description": "Poster board, fall themed decorations, note cards, card stock and envelopes"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 198,
+        "submission_id": 89193842,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "De-Stress Before Finals",
+      "total_requested": 350.0,
+      "details": {
+        "event description": "yoga instructor/meditation session, coloring sheets and stress relief/surviving finals kits",
+        "location": "Rutgers SON Building 120 Albany Street",
+        "admission fee": "0",
+        "attendance": "80"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 150.0,
+          "description": "Bagels, cookies & hot chocolate"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "coloring sheets, coloring supplies, fidget toy giveaways"
+        },
+        {
+          "category": "Contract: Other",
+          "amount": 100.0,
+          "description": "Yoga Instructor"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 198,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "series event",
+      "name": "Stethocopes & Stories Alumni Series",
+      "total_requested": 550.0,
+      "details": {
+        "event description": "Sessions with RUSON alumni talking through resumes, selecting nursing specialities, and job searching",
+        "Number of installments": "Three",
+        "location": "RU Nursing Building 120 Albany Street",
+        "admission fee": "0",
+        "attendance": "100",
+        "Dates": "9/15, 10/20, 11/10"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 450.0,
+          "description": "pizza at each event $150 each"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "large pads, markers, merch gifts for alumni"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 198,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "trip",
+      "name": "Mütter Museum Trip",
+      "total_requested": 2200.0,
+      "details": {
+        "Description of Trip": "Trip for students to visit the mueseum and learn medical history, pathology specimens, anatomy relevance",
+        "Number of installments (1 if it is not a series)": "1",
+        "Location": "Philidephia, PA",
+        "Date(s)": "2026-11-21 00:00:00",
+        "Attendance": "50"
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 1200.0,
+          "description": "Bus rental"
+        },
+        {
+          "category": "Admission/Registration Fees",
+          "amount": 1000.0,
+          "description": "$20 per student admission to museum"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 198,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 7
+    }
+  ]
+}

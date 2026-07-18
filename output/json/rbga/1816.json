@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1816",
+    "name": "TAMID Group",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "The purpose of TAMID is to develop the professional skills of undergraduate students through hands on interaction with the Israeli economy by using 3 main platforms. An education curriculum, which teaches members how to invest and consult for startups, a simulated investment fund, and participating in case competitions. This is all done while putting a strong emphasis on Israeli stocks and case competitions involving Israeli companies. All work has a strong emphasis on business in Israel.Once accepted to the TAMID Group, new members go through an 8-session education program that prepares them to contribute to a consulting or investing team. New members are challenged on a weekly basis in workshops and competitions, as they delve into a variety of fields within consulting, investing, and entrepreneurship. All business topics are taught through the lens of Israeli case studies. In addition, new members explore the exciting startup universe in Israel.TAMID Group Consulting allows members to participate in numerous international case competitions that use Israeli companiesThe TAMID Investment Fund enables members to conduct due-diligence on Israeli securities and manage a simulated portfolio. Our chapter will compete in an organization-wide trading competition, giving each member’s research a national impact. Fund leaders will facilitate ongoing financial education, with guidance from faculty and professional investors.We aim to provide a unique experience to all members by incorporating many different facets of business, including but not limited to, investing, consulting, and entrepreneurship, which will help them understand Israel’s economy as well as international business.",
+    "contact_name": "Gil Ben Yossef",
+    "contact_position": "President",
+    "contact_email": "gb583@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    392
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Poster boards, decorating supplies"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "Pizza for weekly meetings"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "TAMID pens and other promotional merchandise"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 392,
+        "submission_id": 89836149,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

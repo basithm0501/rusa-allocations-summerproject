@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "197",
+    "name": "LLEGO: The BIPOC LGBTQ+ Organization",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The organization examines social, economic, political and educational issues based on ethnicity, sexual orientation and gender identity which affect the lives and well being of lesbian, gay, bisexual, transgender, queer, questioning, intersex, and ally students of color. Additionally, LLEGO offers LGBTQQIA students of all colors a forum to advocate for themselves and others through positive and provocative programming. Above all, LLEGO prides itself in being a small, close-knit community that serves as a family for any and all people of the LGBTQQIA community. The purpose of this organization shall be to create action through thought and dialogue; to engage students of all racial and ethnic backgrounds in discussion of issues that affect people of color; to re-examine notions of gender, race, ethnicity, sexuality, socioeconomic status, and ability; and to educate others and ourselves about LGBTQQIA issues.",
+    "contact_name": "Yariana Bergier",
+    "contact_position": "President",
+    "contact_email": "ymb41@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    322,
+    401
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "projector rentals for biweekly general body meetings"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "paper and pens for GBM activities"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "bulk condoms and safe sex supplies with logo on it"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "pizza from gerlanda's, snacks and drinks"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "shirts and tote bags"
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "na"
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "informational flyers"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "na"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "na"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Queer stickers and cultural stickers/giveaways"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 322,
+        "submission_id": 89684894,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "projector rentals for biweekly general body meetings"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "paper and pens"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "bulk condoms with logo on them"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "pizza form gerlandas, snacks and drinks"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "Shirts and tote bags"
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "information distributed during GBM"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "LGBTQ and cultural stickers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 401,
+        "submission_id": 89845346,
+        "request_slot": "OM"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Celebrating Queer Artistry",
+      "total_requested": 4200.0,
+      "details": {
+        "description": "Celebrating Queer artists in history through interactive activities such as arts and crafts, live music, and catered food. The goal is to promote Queer representation in art and create safe spaces for queer students to celebrate their culture.",
+        "dates": "10/10/2026",
+        "attendance": "100",
+        "location": "CASC MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 800.0,
+          "description": "audio equipment, space, dance floor, banquet tables, art supplies"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "flyers"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "catering from guru palace, beverages from costco wholesale coke products"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "streamers, informational flyer, balloons, balloon arch, centerpieces"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1800.0,
+          "description": "DJ - $300Live music - $400Performer - $1100"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 322,
+        "submission_id": 89684894,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Costume Contest",
+      "total_requested": 2650.0,
+      "details": {
+        "description": "Express yourself through fashion, style, and identity as we showcasethe colorful spectrum of the LGBTQ community. Students are invited toparticipate and compete in this inclusive event, where individuality iscelebrated and embraced. Let your imagination run wild and show o!your unique flair as we come together to honor and upli\" LGBTQvoices. Get ready to strut your stu! and make a statement on therunway!",
+        "dates": "10/27/2024",
+        "attendance": "60",
+        "location": "Haraz Cafe",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "sound equipment"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "flyers"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "catering for Don Mauel"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "hollowed themed decorations, candy"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 600.0,
+          "description": "DJ Danny -600"
+        },
+        {
+          "category": "other",
+          "amount": 700.0,
+          "description": "costume contest shirts for all attendees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 401,
+        "submission_id": 89845346,
+        "request_slot": 2
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "series event",
+      "name": "QTPOC film series",
+      "total_requested": 5155.0,
+      "details": {
+        "description": "we would like to host a series of educational and interactiveprogramming. We will be discussing the history and impact of HIV/AIDSand the LGBTQ+ community highlighting the experience of queer andtrans people of color. By showcasing films of community, struggle, andjoy we will be discussing the realities of existing as QTPOC.",
+        "installments": "7",
+        "dates": "9/9/2026 9/17/2026 9/23/2026 10/1/2026 10/7/2026 10/13/2026 10/22/2026",
+        "attendance": "200",
+        "location": "Center for Social Justice and Education and LGBT Studies",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "popcorn machine"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "flyers"
+        },
+        {
+          "category": "food",
+          "amount": 3000.0,
+          "description": "finger snacks and sandwiches for all 7 events"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "film pamphlets"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1150.0,
+          "description": "love lies bleeding- 150 but i’m a cheerleader- 200 young soul rebels-150 the watermelon woman - 200 120 BPM -150 passages -150 being 17- 150"
+        },
+        {
+          "category": "other",
+          "amount": 205.0,
+          "description": "Goodie bags for condoms and additional information"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 401,
+        "submission_id": 89845346,
+        "request_slot": 1
+      },
+      "sequence": 5
+    }
+  ]
+}

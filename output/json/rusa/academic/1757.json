@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1757",
+    "name": "Data Science Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall be to provide students with a passion for data science with technical and interpersonal skills. The organization will achieve that by teaching software used within the industry such as R-Studio and Python, and informing students of the available opportunities and classes offered through Rutgers and beyond. It will also serve as a forum for students to discuss and socialize over the field itself. There will also be data competitions to help students build project experience, alumni presentations, company presentations, and professor panels to help students, whether or not they are Data Science majors/minors.",
+    "contact_name": "Sean Duggan",
+    "contact_position": "Treasurer",
+    "contact_email": "skd115@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    221
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 8247.5,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 5824.0,
+          "description": "As an educational club, we need a projector at all meetings. The projector will play a critical role in our educational activities, as it will allow us to display presentations, live coding demonstrations, and visual aids to facilitate learning and collaboration. This will enhance the educational experience for all attendees, supporting both beginner and advanced data science topics. If the projector, screen, and speakers costs money (Meeting Workshop Package 2), we will need to cover the cost of the projector for 14 meetings, which is $300 for the room, plus $116 for the workshop package, times 14 meetings per semester = $5824. But if it is free, then this amount will be $0."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 350.0,
+          "description": "These supplies include materials such as markers, notebooks, printing paper, pens, and other items needed for hands-on activities, note-taking, and collaborative projects. This funding will ensure that all members have access to the resources required to fully participate in meetings and contribute to a productive learning environment. Additionally, we would like to have a tablecloth, poster boards, and poster supplies for the upcoming involvement fair. Regular office supplies will cost approximately $200 throughout the semester, and the involvement fair supplies will be $150, bringing our total to $350.00."
+        },
+        {
+          "category": "advertising",
+          "amount": 56.5,
+          "description": "This covers the cost of 150 business cards from Canva, at a rate of $15.50 per 50 cards, which totals $46.50. These business cards will serve as a key advertising tool to promote the club at events, and around campus. Each card will feature essential club information such as contact information and meeting times, helping us reach new members, and increase awareness of our activities. Additionally, we would need $10.00 for discounted club fliers from Walgreens. This brings our total to $56.50."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1617.0,
+          "description": "Each meeting typically hosts 40–75 attendees, and our club members numbers continue to grow (600+ as of now). This helps us keep members engaged throughout our educational sessions and coding workshops. Additionally, food for general meetings helps us increase attendance and overall interest as well. We plan to order 6 pizzas per meeting from Gerlanda’s, costing $19.25 per pizza for a total of $115.50 per meeting. This brings our total to $1617."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "We plan to order Data Science Club t-shirts which can be given to the 50 club members with the highest general meeting attendance per semester. This creates a participation incentive. We expect the cost to be around $8 per shirt for a total of 50 shirts, which will be $8 * 50 = $400."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 221,
+        "submission_id": 89333915,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Datathon",
+      "total_requested": 3115.0,
+      "details": {
+        "description": "All Rutgers students are invited to participate in the Rutgers Data Science Club Datathon! During this event, teams of 3-4 students will work with a provided dataset to clean, explore, and analyze. Each team will create a hypothesis, test it using models and visuals, and compile their findings into a final presentation to be showcased on October 1, 2025. The Datathon will span a week, beginning September 22, 2025, when participants will receive details about the dataset and form teams. Throughout the week, the e-board will host workshops and oice hours online to guide students on data analysis, model-building, and visualization techniques. Finally, on October 1, each team will present their insights, and a winner will be selected. A second Datathon, following the same structure but with a new dataset and tailored for more advanced participants, will take place from November 5 to November 12. Aer an initial meeting on November 5, the event will include a series of workshops, concluding with final presentations on November 12. We expect approximately 70-90 participants for each Datathon, with total attendance for each meeting and workshop anticipated to reach around 700-900 throughout the event.",
+        "installments": "3",
+        "dates": "09/19/26, 11/14/26",
+        "attendance": "200",
+        "location": "Busch Student Center (Room TBA - likely 120 ABC or 174)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1248.0,
+          "description": "We would need rental equipment (projector) 3 times and 3 room bookings. Assuming a room cost of $300 and projector cost of $116, this would be $416 * 3 = $1248. If room and projector are both free then this cost would be $0."
+        },
+        {
+          "category": "advertising",
+          "amount": 135.0,
+          "description": "We would like to print out 5 flyers from Canva at the rate of $9 per flyer for this event for promotion and increased engagement. For both events, this brings our total cost to $9 x 5 x 3 = $135"
+        },
+        {
+          "category": "food",
+          "amount": 1732.0,
+          "description": "At each of our Datathons, we expect from 50 up to 100 people to attend. These will be similar to hackathons, lasting almost the full day, starting in the morning and ending in the evening on a Saturday. To minimize cost, we will pick the lower end of that. We want to provide lunch to 50 people per datathon. This will cost $749 to order Panera Catering (Hot & Cold Boxed Sandwiches Bundle for 50 people). We will have 2 large datathons in the Fall Semester, for a final food cost of $1498. 1 will be a similar size datathon, but with lower expected attendance since it will be in December. for that, we anticipate Gerlanda's Catering to feed (12 pizzas to feed up to 48 people at 19.50 each = $234) to be sufficient. The total is 1498 + 234 = 1732"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 221,
+        "submission_id": 89333915,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

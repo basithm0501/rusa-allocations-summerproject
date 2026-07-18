@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2104",
+    "name": "RU Tamil",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our mission is to provide Rutgers students who are Tamil or have an interest in Tamil culture with a space and community to explore the rich heritage. To many, our cultural identity holds great importance in our lives. Our organization will provide students with an avenue to keep in touch with that identity–in whatever way feels meaningful to them. The value of maintaining that connection cannot be overstated. We hope to reunite and appreciate the diverse forms the culture has taken across time periods and geographies, and to educate interested students about the myriad of traditions that have grown from this vibrant history. This would include festivals, traditional art forms of music and dance, poetry, language, and more. And of course, pop culture–everybody loves Tamil cinema. We would also like to collaborate with other organizations, including those serving a community good.",
+    "contact_name": "Lochani Sathish Kumar",
+    "contact_position": "Treasurer",
+    "contact_email": "ls1392@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    289
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Funds will support the purchase of essential operational materials used across weekly general body meetings, executive board meetings, and planning sessions. Items include:Dry-erase markers (multi-pack sets for repeated use across meetings)Poster boards and foam boards for internal planning, brainstorming, and visual communicationPermanent markers, pens, and highlighters for administrative useNotebooks and binders for organizing meeting notes, attendance records, and planning documentsClipboards and printed sign-in sheet holders for attendance tracking at meetingsTape, scissors, and adhesive materials for quick setup needsStorage bins and folders for maintaining organized supplies across the semesterThese materials ensure efficient meeting operations, structured planning, and consistent internal organization management."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Funds will be used for printed flyers and small-scale promotional materials specifically for general body meetings (not large-scale programs). This includes:Black-and-white and color flyer printing for campus distributionInformational handouts for tabling and recruitment effortsBasic promotional signage for meeting remindersWhile the organization primarily uses free digital platforms (Instagram, GroupMe), printed materials enhance visibility in high-traffic campus areas and support recruitment of new members."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 900.0,
+          "description": "Funds will support food provision across weekly or biweekly general body meetings throughout the semester. Food plays a critical role in maintaining consistent attendance and fostering a welcoming, inclusive environment.Breakdown of usage:8–10 general body meetings across the semesterEstimated $80–$110 per meetingFood includes:Pizza (multiple pies per meeting depending on attendance)Packaged snacks (chips, cookies, etc.)Bulk beverages (water, juice)Food is distributed equally to all attendees and is not used as an incentive or prize. Providing food significantly improves member retention, engagement, and participation in organizational activities."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "Funds will be used to purchase small, organization-branded promotional materials that are distributed freely to all students at general meetings and tabling events. Items include:Custom RU Tamil stickersBranded pensWristbands or small merchandise itemsThese materials help increase campus visibility, strengthen organizational identity, and support recruitment efforts. All items are distributed openly and are not tied to competitions, raffles, or prizes in compliance with funding policies."
+        },
+        {
+          "category": "software_website",
+          "amount": 50.0,
+          "description": "Funds will support minor digital infrastructure costs associated with maintaining organizational operations, including:Cloud storage or shared drive upgrades (for storing documents, photos, and internal files)These tools support internal coordination, record-keeping, and long-term organization sustainability."
+        },
+        {
+          "category": "duplications",
+          "amount": 200.0,
+          "description": "Funds will be used for printing and duplication of materials required for general meetings and internal operations. This includes:Printed meeting agendasInformational handouts for membersEvent calendars and semester schedulesAttendance sheets and internal documentationTraining materials for executive board membersHaving physical materials ensures accessibility of information, improves organization during meetings, and supports structured communication."
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "Funds will support basic organizational storage and logistics needs, including:Storage containers or bins for safely maintaining organization materials between meetingsLabeling systems and organizational toolsTransportation-related supplies for moving materials between meeting spacesThese costs ensure proper maintenance, organization, and longevity of purchased materials across the semester."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 289,
+        "submission_id": 89603525,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Kollywood Kreepies",
+      "total_requested": 6807.0,
+      "details": {
+        "description": "Kollywood Kreepies is a large-scale cultural program designed to celebrate Tamil (Kollywood) culture through traditional cuisine, music, and immersive visual elements. The event aims to educate the Rutgers community about South Indian culture while fostering inclusivity and student engagement. By combining structured programming, cultural food, and interactive elements, the event encourages attendance, cross-cultural participation, and community building among students.",
+        "dates": "November 5, 2026",
+        "attendance": "300",
+        "location": "College Avenue Student Center - CASC Multipurpose Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1077.0,
+          "description": "Room Rental and Equipment Description: These costs support the technical and physical infrastructure required to successfully host a large-scale event for 300 attendees.Speaker Presentation & Panel Package (MPR A) – $372 Includes lectern with microphone, projector, screen, laptop, and integrated sound system. This setup is necessary for announcements, presentations, and structured segments of the program.Uplighting (8 total lights) – $150 Rutgers provides uplighting packages of 4 lights for $75; two packages are required. These lights improve visibility and create a cohesive atmosphere aligned with the event theme.Table Setup with Tablecloths (25 tables) – $375 Tablecloth rentals at $15 per table ensure proper seating arrangements and maintain a professional and organized setup.Large Stage Rental – $180 A stage is required to ensure visibility for performers, speakers, and event coordinators in a large venue."
+        },
+        {
+          "category": "food",
+          "amount": 1467.16,
+          "description": "Catering will be provided by Arusuvai Chettinad Restaurant (Rutgers-approved vendor) to serve approximately 280 attendees. The selected menu represents authentic South Indian cuisine, which is central to the cultural purpose of the event. Providing culturally relevant food enhances the educational value of the program and allows attendees to directly experience traditional flavors.Appetizers:Gobi Manchurian (2 trays) – $240 A popular Indo-Chinese dish made with fried cauliflower in a spiced sauce, commonly served at cultural gatherings.Non-Vegetarian Main Course:Hyderabadi Chicken 65 Biryani (Boneless, 2 trays) – $320 A traditional South Indian rice dish with spiced chicken, representing regional cuisine.Vegetarian Main Course:Chettinad Veg Biryani (1 tray) – $130 A vegetarian rice dish native to Tamil Nadu.Paneer Butter Masala (2 trays) – $280 A widely recognized Indian curry dish that ensures vegetarian inclusivity.Breads:Plain Naan (2 large trays, 25 pieces each) – $166 Staple accompaniment to main dishes.Dessert/Beverage:Mango Lassi (2 trays) – $240 A traditional yogurt-based beverage served at cultural events.Subtotal: $1,376 Tax (6.625%): $91.16 Total: $1,467.16"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 313.57,
+          "description": "Decorative elements are used to transform the event space into a culturally immersive environment reflective of Tamil traditions. These materials enhance visual engagement and reinforce the educational and cultural theme of the program.Mason jars with Tamil-themed goodies (30 count) – $32 Used as table centerpieces containing culturally themed items to enhance visual appeal.Mini LED candles (60 count) – $31.98 Provide safe ambient lighting to create a warm and inviting atmosphere.Fake garlands (8 units) – $184 Traditional-style garlands used for stage and backdrop decoration to reflect South Indian cultural aesthetics.Photo booth backdrop fabric – $25.59 Used to create a designated cultural photo area for attendees.Mini fairy lights (60 count) – $40 Additional lighting to enhance ambiance and highlight décor elements.These materials collectively create an engaging and culturally representative environment"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3950.0,
+          "description": "DJ Bobby – DJ Services (4 hours): $1,000 Provides curated music aligned with the Kollywood theme and manages audio transitions throughout the event. This helps maintain engagement and supports the cultural aspect of the program.______________________________________________________________________________Production & Equipment Package(Provided by DJ Bobby) – $1,000(total) breakdown below Includes technical enhancements required for a large audience setting:  - 2 Speakers + 2 Subwoofers – $400 Ensures consistent and high-quality sound distribution throughout the venue.  - Indoor Cold Sparklers – $200 Controlled visual effects used during key program moments to enhance engagement.  - 4 Moving Head Lights – $250 Dynamic lighting effects that improve stage visibility and atmosphere.  - CO2 Guns – $150 Visual enhancement tools used to increase audience excitement during major segments._______________________________________________________________________________ Photographer(Meet Patel) – $400 Professional documentation of the event for organizational records, outreach, and future promotional use.Videographer(Darsh Patel) – $400 Captures video footage to create highlight reels that support recruitment and showcase organizational impact.Photo Booth Rental – $500 Includes setup, props, and instant photo strip printing. This interactive feature promotes engagement and allows attendees to take home branded memorabilia, increasing visibility of the organization.360° Video Booth Experience – $650An interactive video booth that captures dynamic, slow-motion 360-degree videos of attendees. This feature enhances guest experience, encourages social media sharing, and increases event visibility through engaging, high-quality content."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 289,
+        "submission_id": 89603525,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Spice & Social: Tamil Night Market Mixer",
+      "total_requested": 2291.0,
+      "details": {
+        "description": "Spice & Social: Tamil Night Market Mixer is a structured, indoor cultural engagement program designed for approximately 150 undergraduate students. The event is intentionally organized as a multi-station, rotation-based experience combining guided social interaction, interactive cultural game stations, and a South Indian tasting model.The program operates as a continuous 4-hour engagement environment where attendees circulate through designated zones, including:A structured speed-friending system to facilitate peer-to-peer interactionMultiple interactive game stations designed around cultural themesA tasting-style food service model highlighting South Indian cuisineThis format is designed to:Promote intentional social interaction through guided participation rather than passive attendanceMaintain consistent engagement flow through rotating activitiesProvide cultural exposure through curated food and interactive experiencesOffer a safe, accessible, late-night indoor program for Rutgers studentsThe controlled-capacity structure ensures manageable crowd flow, equitable access to all activities, and sustained participation throughout the duration of the event.",
+        "dates": "October 1, 2026",
+        "attendance": "150",
+        "location": "College Avenue Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 276.0,
+          "description": "Speaker & Presentation Package – $276This package provides the necessary technical infrastructure to support announcements, activity coordination, and structured programming throughout the event.Included equipment:Lectern with microphone for announcements and facilitationAdditional microphone for flexible use during activitiesCeiling-mounted data projector and medium screen for displaying instructions, timers, and activity rotationsLaptop (PC/Mac) for controlling presentations and timing systemsIntegrated house sound system to ensure clear audio communication across the spaceThis setup is required to maintain organization across multiple simultaneous engagement zones and ensure all participants receive clear instructions."
+        },
+        {
+          "category": "food",
+          "amount": 990.0,
+          "description": "Food will be provided in a tasting-style distribution model, allowing 150 attendees to sample multiple South Indian dishes in smaller portions rather than receiving full individual meals. This approach supports high-volume service efficiency and aligns with the event’s interactive, movement-based structure.Catering Breakdown (Arusuvai Chettinad – Rutgers Approved Vendor)Non-Vegetarian Items:Chicken 65 (1 full tray) – $160Fried chicken appetizer in South Indian spices; high-demand, easy-to-serve itemChicken Dum Biryani (1 full tray) – $175Traditional rice-based dish; primary protein-based entréeVegetarian Items:Veg Dum Biryani (1 full tray) – $120Ensures dietary inclusivity; staple rice dishVeg Fried Rice (1 full tray) – $120Additional vegetarian option to increase food volume and varietyVeg Samosa Tray (1 full tray) – $200Individually portioned snack item (~50–60 pieces), ideal for continuous distributionBeverages:Mango Lassi (bulk, ~2-gallon equivalent) – $100Traditional yogurt-based beverageAssorted Soft Drinks (2–3 cases equivalent) – $75Includes water and soda for general consumptionService Buffer / Adjustment:Catering adjustment buffer – $40Covers minor price variations, service needs, or replenishment adjustmentsTotal Food Cost: $990Food is essential for maintaining attendance, supporting cultural exposure, and ensuring consistent participation throughout the duration of the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 725.0,
+          "description": "This category supports all materials required to execute structured activities, maintain engagement, and ensure safe food service operations.1. Social Mixer System – $100Printed prompt cards for guided interactionRotation tracking sheetsTimer devices / digital timing setupUsed to facilitate structured speed-friending cycles and ensure organized participant movement.2. Carnival-Style Game Stations – $175Ring Toss Setup – $35Cup Pong (non-alcoholic) – $30Spin-the-Wheel Cultural Trivia – $60“Guess the Dish/Spice” sensory game – $50These stations provide continuous engagement and reduce idle time between rotations.3. Participation Incentives – $120Pre-packaged snacksStickers and small tokensDistributed evenly to participants to encourage involvement (not competition-based prizes).4. Materials & Setup – $55Tickets/tokens for activity trackingSignage for station identificationMarkers and labeling materialsSupports structured movement and organization of activities.5. Operational Supplies (Food Service & Safety) – $275Plates (150 count) – $50Utensils (150 sets) – $45Napkins – $15Serving trays and serving utensils – $70Trash bags and sanitation supplies – $70Contingency buffer – $25These items are required to ensure safe, sanitary, and efficient food distribution for all attendees."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 300.0,
+          "description": "Event Photographer(Meet Patel) – Documentation Services: $300 A professional photographer will be contracted for approximately 3–4 hours to document the full scope of the program. Coverage includes: Social mixer interactions Game stations and engagement activities Food distribution and cultural elements Overall crowd participation and environment Photography is required for: RUSA post-event documentation compliance Future funding applications Organizational marketing and recruitment"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 289,
+        "submission_id": 89603525,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "General Interest Meeting",
+      "total_requested": 1004.98,
+      "details": {
+        "description": "This general interest meeting is designed to introduce new members to the organization, provide information about upcoming events, and foster a welcoming and inclusive environment. The event will incorporate interactive elements and structured presentations to increase membership, encourage participation, and build community among attendees.",
+        "dates": "September 10, 2026",
+        "attendance": "100",
+        "past_attendance": "It generated more than 100 attendees",
+        "location": "College Avenue Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Presentation Package (Wall-Mounted TV) – $200 Used to display slides, organizational information, and announcements. Supports structured programming and improves communication with attendees."
+        },
+        {
+          "category": "food",
+          "amount": 706.48,
+          "description": "Food & Beverage Description: Food will be provided by Arusuvai Chettinad (Rutgers-approved vendor) to support attendance and engagement during the meeting. Offering culturally relevant food enhances the experience and encourages participation.Appetizers:Samosas (2 trays, ~55 pcs each) – $192 Easy-to-serve snacks suitable for large groups.Main Course:Hyderabadi Chicken Biryani (2 trays) – $320 Provides a filling non-vegetarian option for attendees.Vegetable Biryani (1 tray) – $130 Ensures vegetarian inclusivity.Subtotal: $642 Tax (6.625%): $64.48 Total: $706.48"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 98.5,
+          "description": "Supplies will support organization, engagement, and communication during the event.Name tags + markers – $20 Encourages networking and interaction among attendees.Printed materials (sign-in sheets, flyers) – $15 Used to track attendance and share key information.Poster boards / chart paper – $18.50 Used for interactive activities and group engagement.Table covers / simple decor – $25 Creates a welcoming and organized environment.Organizational stickers (promotional) – $20 Low-cost items to increase visibility and engagement."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 289,
+        "submission_id": 89603525,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Game Night",
+      "total_requested": 1120.62,
+      "details": {
+        "event description": "This program combines interactive games and a student talent showcase to create an engaging and inclusive environment for Rutgers students. The goal is to encourage student participation, highlight diverse talents, and foster community bonding. Structured activities such as games and performances promote engagement while providing a platform for students to showcase creativity.",
+        "location": "2026-11-19 00:00:00",
+        "admission fee": "0",
+        "attendance": "100"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 276.0,
+          "description": "Speaker & Presentation Package – $276\n Includes lectern with microphone, projector, screen, laptop, and sound system. This setup is necessary for hosting performances, making announcements, and ensuring all participants can hear and see clearly during the talent showcase."
+        },
+        {
+          "category": "Food",
+          "amount": 812.63,
+          "description": "Food will be provided by Arusuvai Chettinad (Rutgers-approved vendor) to enhance attendance and maintain engagement throughout the program. Offering a full meal supports retention during a multi-hour event and ensures inclusivity with both vegetarian and non-vegetarian options.\nAppetizers:\nSamosas (2 trays, ~55 pcs each) – $192\n Popular snack option for large groups, easy to distribute.\nMain Course:\nHyderabadi Chicken Biryani (2 trays) – $320\n Provides a filling, culturally relevant non-vegetarian option.\nVegetable Biryani (1 tray) – $130\n Ensures vegetarian inclusivity.\nBeverage:\nMango Lassi (1 tray) – $120\n Traditional yogurt-based drink.\nSubtotal: $762\n Tax (6.625%): $50.63\n Total: $812.63\nProviding food is essential for maintaining attendance, encouraging participation, and creating a welcoming environment."
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 31.99,
+          "description": "Playing cards (2 sets) – $10\n Used for interactive group games to encourage participation.\nSpin-the-wheel with stand – $21.99\n Used as an engagement tool for games and prize-based participation activities.\nThese materials support structured gameplay and audience involvement."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 289,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "series event",
+      "name": "Tamil Dance Workshop",
+      "total_requested": 331.96,
+      "details": {
+        "event description": "The Tamil Dance Workshop is an interactive cultural program designed to introduce participants to traditional and contemporary Tamil dance styles, inspired by Kollywood choreography. The session will be led by experienced performers and will focus on basic techniques, expressions, and coordinated group choreography.\n\nThis event promotes cultural appreciation, physical activity, and community engagement in an inclusive and beginner-friendly environment. Attendees will have the opportunity to learn a short routine, engage with peers, and gain exposure to Tamil artistic traditions. The workshop also serves as a platform to strengthen cultural identity and encourage participation in future cultural programming.",
+        "Number of installments": "2",
+        "location": "College Avenue Student Center (CASC) – 115 Lions Lounge Dance Studio",
+        "admission fee": "0",
+        "attendance": "100",
+        "Dates": "October 8, 2026 and October 22, 2026"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 271.96,
+          "description": "Snacks and Drinks:\n\n42-pack variety chips (Walmart) – $19.98\nSoda: 2 × 35-pack Coca-Cola (Walmart) – $51.98\nGerlanda’s Pizza – $200"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 60.0,
+          "description": "Tamil goodies (diyas, bangles, etc.) – $60"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 289,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 6
+    }
+  ]
+}

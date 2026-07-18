@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "357",
+    "name": "West Indian Student Organization",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To promote greater understanding between the U.S. and the Caribbean region and its different cultures, by focusing on the concerns of the Caribbean people both in the Caribbean and in the U.S.A. This organization will have a special responsibility in catering to the concerns of the Caribbean students at Rutgers University. It will focus on introducing aspects of Caribbean culture to the University so that it may build a connection between both Caribbean students and other student groups at Rutgers University. This organization works to build cultural awareness and to pursue all meaningful activities necessary to achieve all of the above.",
+    "contact_name": "Zeniah Edmondson",
+    "contact_position": "President",
+    "contact_email": "zse4@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    199
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1565.25,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 815.25,
+          "description": "Just room charges for the events that we have including Whine Owt and the Pageant."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 0.0,
+          "description": "Most likey to receive from a rutgers facility."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "We used students and our cosponsors to advertise the event."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 750.0,
+          "description": "We only really buy snacks overall."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "Nothing"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 199,
+        "submission_id": 89197982,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Whine Owt",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "Whine OWT is our first big event of the school year, and serves to intrdouce the larger black rutgers body to WISO. The event is being held on second Friday in September at the Livi Circle on Livingston Campus in Piscataway, NJ.",
+        "dates": "11/9/2026",
+        "attendance": "500",
+        "location": "Livingston Circle",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "LSC Livingston Courtyard. Outdoor for 500 Room Charge: ($325.00 per Half Day) but was given a 100% discount."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "Adverstising was done by members and cosponsors."
+        },
+        {
+          "category": "food",
+          "amount": 20.0,
+          "description": "Last year we got a food truck to do it for free but we did pay for water which we sold in the party."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 136.99,
+          "description": "Caribbean Flags - $120.00, Glow in the Dark Bracelets 100ct, 1x - $16.99"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 800.0,
+          "description": "DJ sonic boom - $800"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 199,
+        "submission_id": 89197982,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mr. & Mrs. WISO Pageant",
+      "total_requested": 3307.75,
+      "details": {
+        "description": "Filled with great cultural food, music and people, W.I.S.O’s Caribbean Pageant is an event that serves the purpose of promoting the Caribbean Culture to the Rutgers’ student body. Pageants are a huge part of the Caribbean culture and they differ greatly from beauty pageants which can be seen as archaic, demeaning, and sexist. Our event for one is unisex and focuses entirely on the aspect of culture. The contestant which proves to be the greatest representation of his/her country wins our scholarship prize and then represents W.I.S.O as a whole and participates in our community service initiatives throughout the year until a new Mr./Mrs. Caribbean is crowned. The event begins with a powerful I AM (Country of Candidate) speech, followed by a talent portion, and concluded with …… Typically, this event requires us to practice at least 3 times a week for the duration of 2 months with the contestants. This event has a long lasting history and we hope to continue on adding on to its success.",
+        "dates": "13/11/2026",
+        "attendance": "250",
+        "location": "DSC Trayes Hall",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 492.75,
+          "description": "10:00 AM Group Arrival5:00 PM - 10:00 PM Event time 5:00pm-10:00 PM5:30 PM Catering Arrival7:00 PM - 7:50 PM Food service ends10:00 PM - 11:00 PM Breakdown/CleanupDouglass Equipment:Table 5' Round20Chairs168Table 6' x 18\" Rectangular8Table 6' x 18\" Rectangular2Stage 4' x 8'15$15.00$225.00Less 25% Discount-$56.25Stage sections are 4' x 8'. Small stage is 3 sections (12' x 8'); medium stage is 9 sections (24’ x 12’) or 12 sections (32' x 12'); and large stage is 16 sections (32’ x 16’). Medium and large stages may be customized in different configurations for events. Stage heights are 18\", 24\" (standard), or 30\". Staging decreases capacity of room.Microphone Wireless Handheld (Trayes B)2$50.00$100.00Less 25% Discount-$25.00Speaker and Presentation Package Trayes Hall B1$332.00$332.00Less 25% Discount-$83.00Package includes Lectern with Microphone, Data Projector, Screen, Laptop and Sound.Data Projector Ceiling Mounted Trayes B Package1If your group is bringing a laptop, please provide an adapter or dongle for your laptop with an HDMI or VGA connection.The aspect ratio of the projector is 4 x 3.Screen Large Trayes B116' WideLaptop Computer PC or MAC1Laptops include a wireless presenter.House Sound1Setup Notes:See DiagramSet 20 banquet tables, with 8 chairs each15 pc stage (hard top)2 seminar tables with 2 chairs each6 catering tables2 registration tables in the hallway with 2 chairs eachCaterers Specialty:Flavor Bliss (Haitian/Caribbean)1Specialty catering options are limited. Student organizations must have permission from their Advisor. Departments must seek approval from their Event Coordinator. All caterers must have current sanitation certificate, business license, and insurance. The event must require specially prepared food that cannot be provided by a one of the other approved Student Center catering providers.The approved specialty catering providers have shown they meet health, safety, and insurance standards as determined by the University Sanitarian. Submitting a request to use an approved specialty catering provider does not guarantee approval.Decorating:midnight masquerade , balloons mainlyProgram/Event Notes:The Mr. and Mrs. WISO Pageant is an annual fall tradition This lively and engaging event showcases the talent, charisma, and cultural pride of our members as contestants compete for the titles of Mr. and Mrs. WISO. One male and one female participant will be crowned based on their performances, personality, and representation of Caribbean culture. We use the space for the full pageant experience, including a stage for contestant segments like talent, formal wear, and Q&A, as well as seating for our audience, a judges’ table, and light refreshments.Miscellaneous Notes:We would like to request chairs please for a pageant style event. and a few 8 inch rectangular tables.Dj will be present at event. Dj will use student center equipment"
+        },
+        {
+          "category": "food",
+          "amount": 715.0,
+          "description": "Catering Menu 11/14/2025Jerk BBQ Chicken Skewers (50 Servings), Coconut Curry Chicken Skewers (50 Servings), Blissful Macaroni & Cheese (50 servings), Red beans & Rice (75 Servings) - $650Service & Delivery, Buffet Style Set Up, Delivery - $65"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "Decorations - $300Sashes, Tiaras, Crowns etc. - $100"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1200.0,
+          "description": "DJ Ushhh (Ashon) - $500, Host: Turnup - $350, Photographer Roshelly Diaz - $350"
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "1st Place Scholarship (Women) - $250 and 1st Place Scholarship (Men) - $250"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 199,
+        "submission_id": 89197982,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mr. & Mrs WISO Pageant",
+      "total_requested": 3307.75,
+      "details": {
+        "event description": "Filled with great cultural food, music and people, W.I.S.O’s Caribbean Pageant is an event that serves the purpose of promoting the Caribbean Culture to the Rutgers’ student body. Pageants are a huge part of the Caribbean culture and they differ greatly from beauty pageants which can be seen as archaic, demeaning, and sexist. Our event for one is unisex and focuses entirely on the aspect of culture. The contestant which proves to be the greatest representation of his/her country wins our scholarship prize and then represents W.I.S.O as a whole and participates in our community service initiatives throughout the year until a new Mr./Mrs. Caribbean is crowned. The event begins with a powerful I AM (Country of Candidate) speech, followed by a talent portion, and concluded with …… Typically, this event requires us to practice at least 3 times a week for the duration of 2 months with the contestants. This event has a long lasting history and we hope to continue on adding on to its success.",
+        "location": "DSC Trayes Hall",
+        "admission fee": "$10 RU",
+        "attendance": "250"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 492.75,
+          "description": "Livingston Room package"
+        },
+        {
+          "category": "Food",
+          "amount": 715.0,
+          "description": "Jerk BBQ Chicken Skewers (50 Servings), Coconut Curry Chicken Skewers (50 Servings),Blissful Macaroni & Cheese (50 servings),Red beans & Rice (75 Servings) -  $650.00, Service & Delivery, Buffet Style Set Up Delivery - $65.00"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 400.0,
+          "description": "Decorations - $300, Sashes, Tiaras, Crowns etc. - $100.00"
+        },
+        {
+          "category": "Contract: DJ",
+          "amount": 500.0,
+          "description": "DJ Ushhh (Ashon) - $500.00"
+        },
+        {
+          "category": "Contract: Other",
+          "amount": 700.0,
+          "description": "Photographer (Roshelly) - $350, Host (Turnup) - $350"
+        },
+        {
+          "category": "Other",
+          "amount": 500.0,
+          "description": "1st Place Scholarship (Women)- $250, 1st Place Scholarship (Men) - $250"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 199,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Whine Owt",
+      "total_requested": 947.71,
+      "details": {
+        "event description": "Whine OWT is our first big event of the school year, and serves to intrdouce the larger black rutgers body to WISO. The event is being held on Friday September 11th at Livi Circle on Livingston Campus in Piscataway, NJ.",
+        "location": "Livingston Circle",
+        "admission fee": "$0",
+        "attendance": "400"
+      },
+      "line_items": [
+        {
+          "category": "Supplies/Duplications",
+          "amount": 136.99,
+          "description": "Caribbean Flags - $120.00, Glow in the Dark Bracelets 100ct, 1x - $16.99"
+        },
+        {
+          "category": "Contract: DJ",
+          "amount": 800.0,
+          "description": "DJ Sonic Boom - $800"
+        },
+        {
+          "category": "Other",
+          "amount": 10.72,
+          "description": "Packs of Water 40ct , 2X"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 199,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 5
+    }
+  ]
+}

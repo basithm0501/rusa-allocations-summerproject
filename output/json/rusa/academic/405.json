@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "405",
+    "name": "Academic Team",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The RU Academic Team was founded to promote intramural academic competition at Rutgers University, as well as to organize, conduct, and engage in similar competitions at other universities. A team or number of teams will be organized and maintained to represent Rutgers University at such competitions elsewhere.",
+    "contact_name": "Alexander Wong",
+    "contact_position": "Treasurer (Incoming President for 2026-2027)",
+    "contact_email": "asw173@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    81
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "ACF FAll",
+      "total_requested": 1200.0,
+      "details": {
+        "description": "We will be running an intermural academic competition.",
+        "dates": "10/17",
+        "attendance": "120",
+        "location": "Scott Hall, Rutgers University",
+        "admission_fee": "0/30 (approximate)"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "8 pies for volunteer readers for the competition"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1000.0,
+          "description": "Academic Competition Federation - 1000We are paying them for the rights to utilize their competition materials."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 81,
+        "submission_id": 88489997,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "ACF Winter",
+      "total_requested": 560.0,
+      "details": {
+        "installments": "No",
+        "location": "Lehigh University, Pennsylvania",
+        "description": "We will be competing in a academic competition which is the express purpose of the club.",
+        "attendance": 6,
+        "dates": "11/14/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 120.0,
+          "description": "Gas ($50.00 * 2 cars) , tolls ($5.00 * 2 cars * 2 ways)"
+        },
+        {
+          "category": "parking",
+          "amount": 20.0,
+          "description": "2 cars *  $10"
+        },
+        {
+          "category": "food",
+          "amount": 120.0,
+          "description": "6 people * $20"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 300.0,
+          "description": "2 teams * 150"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 81,
+        "submission_id": 88489997,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2015",
+    "name": "Valorant",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our mission is to unite people with a shared interest in video games specifically Valorant. We have both a casual aspect where people can meet each other to talk about the game and bond over the lore or just find other people with similar hobbies. We host online and in-person events so people can join our club from anywhere. We also have a competitive aspect for people who want to meet others that take the game more seriously and would also like exposure towards the competitive esports industry. Exposure would include participating in national and local tournaments both official and unofficial. We also give them a chance to travel to locations like Orlando, NY, and Texas to partake in national level competitions. In this club, they can get to know one another and build fond memories and cultivate a sense of community.",
+    "contact_name": "Felicia Chao",
+    "contact_position": "Treasurer",
+    "contact_email": "fjc94@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    308
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1440.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "We need to buy computer equipment for our in person meetings so we can make our meetings immersive and hands on. We can also have club members play on our shared computer that way we can run games."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "We have some arts and craft meetings related to Valorant where people can make their own DIY tote bags, Halloween themed cards with stickers, and materials for bake sales to raise funds, etc."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "We will be advertising online, on get involved, and use the printers at the Busch student center."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "We provide pizza pies from Gerlanda's and other catering vendors related to Rutgers (ex. Panera) for our in person meetings and we have an in person meeting once a week for 13 weeks over the semester."
+        },
+        {
+          "category": "software_website",
+          "amount": 40.0,
+          "description": "We have a $5/month subscription to use heroku to host our bot which helps people access/verify our discord server, without it people have no way of accessing the server and then we won't be able to run our club smoothly and communicate."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 308,
+        "submission_id": 89617492,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "NEL (Northeastern Esports League)",
+      "total_requested": 836.0,
+      "details": {
+        "installments": "1",
+        "location": "Tennessee/New York",
+        "description": "The Northeastern Esports League is the primary competitive conference for collegiate esports in the Northeast and Midwest, offering multiple competitive Esports Titles across a wide range of institutions. We work directly with universities and colleges throughout the region, including schools from the Big Ten, ACC, Big 12, SEC, and other established and emerging esports programs. The NEL also includes select Canadian Provinces. The NEL is a regional competition focused on building community and further developing the collegiate esports space across the Northeast and Midwest. We also collaborate with local and national sponsors to support competitive and educational opportunities. It will either take place in Tennessee or New York which we will know when fall semester begins.",
+        "attendance": "5 for conference",
+        "dates": "11/13-11/15"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 36.0,
+          "description": "Players will drive in 1 car from NJ to NYC, gas will be about $30. Tolls will be about $6. If the conference takes place in Tennessee the competitive team will take a plane to the location."
+        },
+        {
+          "category": "food",
+          "amount": 0.0,
+          "description": "The team will pay for their own food."
+        },
+        {
+          "category": "lodging",
+          "amount": 300.0,
+          "description": "It costs about $75 per night to stay at a hotel and we will be booking 2 rooms to house 5 people for two nights."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 500.0,
+          "description": "Membership fee for registering, if we do not pay the fee we cannot partake in the conference."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 308,
+        "submission_id": 89617492,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "CVC (Collegiate Valorant Conference)",
+      "total_requested": 250.0,
+      "details": {
+        "installments": "0",
+        "location": "All online",
+        "description": "Collegiate Valorant Conference is a collegiate competitive scene which seeks to introduce an environment that encourages competitive growth in universities across the continent. Spanning from Canada to Mexico, Collegiate Valorant Conference introduces a competitive environment that pits the best of the best against each other across two stages every academic year to crown the collegiate champion.",
+        "attendance": 5,
+        "dates": "10/01/2026 - 12/22/2026"
+      },
+      "line_items": [
+        {
+          "category": "registration_fees",
+          "amount": 250.0,
+          "description": "We need to pay a membership entry fee for the whole year, if we do not pay the fee we will be disqualified and that will make it harder for our competitive team to register for other competitions and conferences."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 308,
+        "submission_id": 89617492,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

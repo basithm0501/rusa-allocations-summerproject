@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1682",
+    "name": "Hindi Urdu Language Culture Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Hindi-Urdu Language and Culture Club seeks to help keep the Urdu and Hindi languages alive. Our goal is to familiarize peoplewith both the Hindi and Urdu and to be able to spread the colorful culture that comes with both languages. We will not only teachand help others learn the languages but we will also have various events that help others get a better understanding of the culture",
+    "contact_name": "Syed Zain Ali",
+    "contact_position": "President",
+    "contact_email": "sza15@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    432
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Room costs and equipment costs like mic and projectors and tv."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Pizza or any food."
+        },
+        {
+          "category": "other",
+          "amount": 800.0,
+          "description": "Decor as well as lights, balloons, backdrops"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 432,
+        "submission_id": 89856915,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mehfil Ki Raat",
+      "total_requested": 2000.0,
+      "details": {
+        "description": "A night of cultural music, singers invited to sing and perform.",
+        "dates": "December 5th",
+        "attendance": "200",
+        "location": "Treys Hall",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 537.0,
+          "description": "Mics, speakers, lights"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Pizza, desi food"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Curtains, backdrop, balloons"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 432,
+        "submission_id": 89856915,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Mushaira",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "Poetry recitation and Karoake",
+        "dates": "10/20/2026",
+        "attendance": "60-70",
+        "past_attendance": "69",
+        "location": "The Cove",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Mic, lights, room, projector"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Pizza"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Balloons, curtains, backdrops, lights, paper"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 432,
+        "submission_id": 89856915,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

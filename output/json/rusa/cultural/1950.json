@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1950",
+    "name": "Transfer Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "This organization aims to offer a social environment for students who have transferred to Rutgers University, helping them connect, network, and build relationships with fellow transfer students. The primary goal is to assist transfer students in making friends, meeting new people, and finding a supportive and comfortable community.",
+    "contact_name": "Reese Passuth",
+    "contact_position": "President",
+    "contact_email": "rgp90@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    265
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Screen, projector, and sound for large lecture hall space."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Decorations"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "This event will be held during both Fall and Spring welcome weeks and will be open to all new and current transfer students. On average there are 2,000 incoming transfer students per year. Pizza, snacks, and drinks are needed."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 265,
+        "submission_id": 89556323,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Involvement Fair",
+      "total_requested": 300.0,
+      "details": {
+        "description": "The Transfer Student Association’s participation in the involvement fair is an important opportunity to directly engage both new and current transfer students by introducing them to a supportive community tailored to their unique experiences. For new transfer students, it provides an immediate sense of belonging and access to resources, while current members benefit from expanding their network and strengthening peer connections.",
+        "dates": "08/31/2026",
+        "attendance": "200 students expected to come up to our booth",
+        "location": "Involvement Fair",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "If there is a charge for a space/table at the event we will require the funds."
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "We would like to provide individually pre-packaged food and water to offer for students who come up to our table"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Table cloth, posters/board with information to inform new/current transfer students about the club and how it can help them get involved at Rutgers."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 265,
+        "submission_id": 89556323,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Welcome Week Fall and Spring",
+      "total_requested": 1700.0,
+      "details": {
+        "description": "This event will serve as a welcome to all new and continuing transfer students for the 26-27 academic year. At this event we will educate new incoming students on the TSA program and transitioning to Rutgers in general. This will also serve as an event for transfer students to connect with one another and learn about the large transfer community at Rutgers. On average, there are over 2,500 new incoming transfer students each academic year, and including our current transfer population at Rutgers, this will be a large community event for them to meet and learn about Rutgers life.",
+        "installments": "2",
+        "dates": "09/11/2026, 01/22/2027",
+        "attendance": "300",
+        "location": "LSC MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Screen, projector, and sound for large event space."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "This event will be held during welcome week and will be open to all new and current transfer students. On average there are 2,000 incoming transfer students per year. Pizza, snacks, and drinks are needed."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Decoration"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 265,
+        "submission_id": 89556323,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "General Body Meetings",
+      "total_requested": 1200.0,
+      "details": {
+        "description": "Our general body meetings are designed to create a welcoming space where transfer students can build meaningful connections, share experiences, and feel a true sense of belonging within the Rutgers community. These events not only foster social bonding but also serve as valuable opportunities to introduce students to key campus resources that support their academic and personal success. Hosted in high-capacity venues such as the Rutgers Zone, Rutgers Cinema, and other large event spaces, our meetings consistently attract strong attendance, reflecting the clear demand for programs that support transfer student engagement.",
+        "installments": 6,
+        "dates": "10/23/2026, 11/13/2026, 12/04/2026, 02/12/2026, 03/12/2026, 4/23/2026",
+        "attendance": "75 per event",
+        "location": "Rutgers Cinema, Rutgers Zone, Multipurpose Rooms",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "For spaces such as Rutgers Cinema and Rutgers Zone as well as a screen, projector, and sound for large multipurpose rooms."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Our organization regularly hosts events that help new students feel welcomed and connected, and providing food and beverages significantly increases attendance and engagement. This will allow us to connect more students with each other and educate them more on the Rutgers community and resources provided to them."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Decorations for themed seasonal events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 265,
+        "submission_id": 89556323,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

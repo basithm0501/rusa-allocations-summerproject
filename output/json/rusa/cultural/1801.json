@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1801",
+    "name": "Mexican American Student Organization",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of this organization is to: Establish a group that supports and empowers Mexican American Students and their allies at Rutgers. To learn to embrace the richness of Mexican and Mexican-American cultures and histories. To reach out to other Mexican-American communities, especially in the Greater New Brunswick area to organize events around these goals and interests.",
+    "contact_name": "Jocelyn Ortega",
+    "contact_position": "President for 2026-2027",
+    "contact_email": "jao173@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    419
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4390.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1900.0,
+          "description": "For 13 Events with projector cost for each event at student center's"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 390.0,
+          "description": "Paper plates, cups, utensils, napkins, paperclips, paper, table covers, banners"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "External Editing software for creation of flyers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "Snacks and beverages for general body members as well catered food for larger events."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "Plaza Mexico T-Shirts for attendees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 419,
+        "submission_id": 89852902,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Plaza Mexico",
+      "total_requested": 2900.0,
+      "details": {
+        "description": "MASA will celebrate Mexican Independence day through our biggest event of the fall semester Plaza Mexico featuring music, performances, games, and delish food!",
+        "dates": "9/13/26",
+        "attendance": "350",
+        "location": "Livingston Lawn",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 900.0,
+          "description": "Reservation of the lawn, tent costs, generators cost and tables and chairs for setup"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Specialty Caterer and beverages"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Decorations needed such as games, table cloths, chair covers, backdrop, balloons, lights. Supplies such as cutlery, plates, cups, napkins, bowls, sternos, trays, foil, tickets."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Prizes for raffle"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 419,
+        "submission_id": 89852902,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Dia de Los Muertos",
+      "total_requested": 1750.0,
+      "details": {
+        "description": "MASA will host their big event Dia de Los Muertos to celebrate the traditional holiday and create an illumination",
+        "dates": "11/2",
+        "attendance": "80",
+        "location": "Center for Latino Arts and Culture",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "The room rental and the"
+        },
+        {
+          "category": "food",
+          "amount": 750.0,
+          "description": "Catered Food and Beverages"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Decorations needed such as  table cloths, chair covers, backdrop, balloons, lights.Supplies such as cutlery, plates, cups, napkins, bowls, sternos, trays, foil."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 419,
+        "submission_id": 89852902,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

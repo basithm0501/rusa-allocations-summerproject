@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "250",
+    "name": "Lambda Kappa Sigma",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "Lambda Kappa Sigma is dedicated to empowering women in pharmacy through impactful initiatives and meaningful connections. Learn more about how we advance women’s health, make a global impact through Project HOPE, foster sisterhood, and build confident leaders.",
+    "contact_name": "SANCHARITHA RAMJI",
+    "contact_position": "President",
+    "contact_email": "lkspi.president@gmail.com"
+  },
+  "source_rows": [
+    195
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1110.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 80.0,
+          "description": "Money needed for sound equipment, for performers during our philanthropy event - coffeehouse."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Food for meetings such as recruitment events, philanthropy event - Coffeehouse, and our professional events such as the CE events. This amount also aims to include alumni event maintenance."
+        },
+        {
+          "category": "software_website",
+          "amount": 530.0,
+          "description": "The cost for Wix Domaine, the cost of Wix Core Premium, and the cost of Canvas Premium to create advertisements."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 195,
+        "submission_id": 89190729,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Lambda Kappa Sigma Coffeehouse",
+      "total_requested": 335.0,
+      "details": {
+        "description": "Our annual philanthropy event where we invite performers from within the sorority or from other organizations to sing. The goal of this event is to raise funds for our philanthropic cause, Project HOPE. Students attending will vote on performers by donating.",
+        "dates": "November 14th",
+        "attendance": "65",
+        "location": "The Cove at Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 60.0,
+          "description": "Microphone equipment for the performers."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "For pizza to the attendees and the performers."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 75.0,
+          "description": "For decorations, plates, cups for the food, napkins."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 195,
+        "submission_id": 89190729,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Lambda Kappa Sigma Professional Events",
+      "total_requested": 200.0,
+      "details": {
+        "description": "For our continuing education event, which invites professionals within the area, professors, and attendees to learn.",
+        "dates": "March 21st",
+        "attendance": "35",
+        "location": "Rutgers Pharmacy Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "To help us advertise the CE event to professional pharmacists in the surrounding area, invite current professors, and invite possible alumni from around the area."
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "For set up costs such as parking, and presenters food and drink."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 195,
+        "submission_id": 89190729,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "LKS Alumni Event",
+      "total_requested": 100.0,
+      "details": {
+        "event description": "Event for LKS alumni to come to the university and share their wisdom with the current chapter.",
+        "location": "Rutgers Pharmacy Building",
+        "admission fee": "0",
+        "attendance": "50"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 100.0,
+          "description": "Food for the Rutgers Alumni"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 195,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "2026 Lambda Kappa Sigma Annual Convention",
+      "total_requested": 650.0,
+      "details": {
+        "installments": "0",
+        "location": "Drury Plaza Hotel Broadview Wichita Kansas",
+        "description": "The Lambda Kappa Sigma National Convention provides an opportunity for our members to engage in professional development, leadership training, and networking with fellow women in pharmacy. This directly supports our organization’s mission of promoting personal growth, advancing the profession of pharmacy, and fostering strong bonds of sisterhood. Attending the convention will allow our members to gain valuable insights and strengthen our chapter’s ability to serve our community and pharmacy.",
+        "attendance": 1,
+        "dates": "7/22/2026- 7/25/2026"
+      },
+      "line_items": [
+        {
+          "category": "lodging",
+          "amount": 300.0,
+          "description": "A room for a hotel in the Drury Plaza Hotel Broadview"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 350.0,
+          "description": "Delegate Fee"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 195,
+        "submission_id": 89190729,
+        "request_slot": 3
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "LKS National Convention",
+      "total_requested": 650.0,
+      "details": {
+        "Description of Competition/Conference": "Serves as a national convention for all chapters of LKS around the nation to come together and engage with other chapters.",
+        "Location": "Drury Plaza Hotel In Kansas",
+        "Date(s)": "July 22-25",
+        "Attendance": 1
+      },
+      "line_items": [
+        {
+          "category": "Lodging",
+          "amount": 300.0
+        },
+        {
+          "category": "Registration Fees",
+          "amount": 350.0
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 195,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 6
+    }
+  ]
+}

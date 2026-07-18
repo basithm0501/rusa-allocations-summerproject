@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2140",
+    "name": "Club for Video Game Music",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "“The Rutgers University Club for Video Game Music (RUCVGM) aims to provide a place for students to discuss and explore the intersection between video games and music. While other clubs and organizations may focus on one or the other, viewing both in tandem provides a unique perspective that may help aspiring students break into the field of ludomusicology - the study of video game music. We also aim to be a place where students can meet and collaborate with like-minded individuals as well as share their own creations with others.”",
+    "contact_name": "Meena Babu",
+    "contact_position": "President",
+    "contact_email": "mtb217@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    84
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 290.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Business Cards and Posters, Involvement Fair Setup, Scarlet showcase advertising"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 140.0,
+          "description": "Food for various meetings once a week"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 84,
+        "submission_id": 88501336,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "RUCVGM Performance",
+      "total_requested": 270.0,
+      "details": {
+        "description": "Perform Video Game Music at the end of the semester with members for the student body and the public.",
+        "dates": "Nov 20th",
+        "attendance": "40",
+        "location": "Schare Recital Hall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 50.0,
+          "description": "Sound equipment"
+        },
+        {
+          "category": "food",
+          "amount": 220.0,
+          "description": "Refreshments, pizza for afterwards"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 84,
+        "submission_id": 88501336,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

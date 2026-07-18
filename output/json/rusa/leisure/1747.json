@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1747",
+    "name": "Poker Club (Rutgers)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Poker Club seeks to teach members the ins and outs of playing poker and other games of chance strategically. This will be accomplished by teaching the rules of different varieties of poker, exploring the mathematics behind these strategies, giving live demonstrations, and practicing these skills in poker games played amongst the members. Our purpose is not to teach students how to be good gamblers, but to equip them with a set of skills that can be used throughout their lives when they must make rational decisions in the face of uncertainty.To this end, we will often focus not just on the strategies themselves, but on why they work. We will have some meetings where we give a high-level overview of the mathematics involved in these approaches and help members develop their own methods from the ground up. Additionally, we will often touch on real-world situations where these skills can help one think quickly in a high-pressure situation and make an optimal decision. One of our goals is to enter collegiate poker competitions. Here, our members would put their poker skills to use and represent Rutgers on an international stage. We also aim to host various tournaments for Rutgers students to put their skills to the test against their peers.",
+    "contact_name": "Pranav Tikkawar",
+    "contact_position": "President",
+    "contact_email": "pt422@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    204
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2177.5,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1400.0,
+          "description": "Operation costs to set up Rooms in Banquet Style (which is required due to the nature of the game Poker), for 12 weeks of the semester, at 100 dollars each.To facilitate in-person games, we would also require 1500 poker chips, which is approximately 150 dollars.To transport the poker chips, we would require a suitcase, which is estimated 50 dollars"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 577.5,
+          "description": "Catering 5 Pies for every other general meeting which is 19.25 per pie, $577.50"
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "Online Poker Game Hosting Websites for club members to improve outside of meetings."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 204,
+        "submission_id": 89244391,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers Poker Club In-Person Tournament",
+      "total_requested": 1325.0,
+      "details": {
+        "description": "We would be hosting a large 6  to 8 hour in-person poker tournament for Rutgers University Students. We would expect about 100 attendees, and thus would require a large room with a banquet-style setup as well as table cloths in order to correctly facilitate the game of Poker. Due to being a tournament that would span multiple hours, we would need to provide food with an estimated cost of approximately 10 dollars per person.",
+        "dates": "November 14th",
+        "attendance": "100",
+        "location": "Busch Student Center",
+        "admission_fee": "$0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "We would require a sufficiently large room set up in a banquet style, because of the large number of people expected to attend. We would require a banquet-style setup due to the nature of Poker."
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "The cost for feeding each individual would be approximately 10 dollars per person due to the event being a multi-hour tournament."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 125.0,
+          "description": "Tablecloths for each of the banquet-style tables"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 204,
+        "submission_id": 89244391,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers Poker Club Online Tournament",
+      "total_requested": 200.0,
+      "details": {
+        "description": "We would be hosting a 4-hour online poker tournament for Rutgers University Students. We would expect about 150 attendees, and would host the tournament on an online medium. We would require about 200 dollars in software expenses to host the online tournament.",
+        "dates": "October 17th",
+        "attendance": "150",
+        "location": "Online",
+        "admission_fee": "$0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Online Hosting Fee for a Poker Tournament."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 204,
+        "submission_id": 89244391,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

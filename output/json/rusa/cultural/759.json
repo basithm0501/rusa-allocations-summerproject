@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "759",
+    "name": "Latin American Student Organization",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Latin American Student Organization (“LASO”) is an organization based at Rutgers, The State University of New Jersey, New Brunswick. Our objectives are to:1. Unify and organize the Latine community.2. Educate about the Latine cultures in the Caribbean, Central, and South America.3. Oppose any injustices directed against the Latine community as a 4. whole or to its individual members.Increase the recruitment and retention of Latines at Rutgers.",
+    "contact_name": "Rosy Rodriguez",
+    "contact_position": "Vice President",
+    "contact_email": "rmr284@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    243
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1305.31,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 280.0,
+          "description": "CSC George H. Cook RoomClassroom for 30Room Charge: $180.00Cook Equipment:Laptop Computer PC (1) $75.00Laptops include a wireless presenter.TV/Screen (1)\t\tMicrophone (1) $25.00"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 45.31,
+          "description": "Tape ($5.29 x 3), Scissors ($14.72 x 2)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 930.0,
+          "description": "Sum of food expenses from last semester (37.65+21.45+35+61.82+728+11.25+34.79)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 50.0,
+          "description": "Noche Buena Wrapping Contest Prize, 2 blankets ($25/ea.)"
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 243,
+        "submission_id": 89481378,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Back 2 School Mixer",
+      "total_requested": 492.58,
+      "details": {
+        "description": "Program Name: Back 2 School MixerProgram Description/Goal: In collaboration with the Latino & Caribbean Studies Department, LASO brings you an event that welcomes incoming first- and second-year students, particularly those in the Latine Rutgers environment, with a friendly, casual mixer. The event will also serve to reconnect returning students after the summer break, introduce new students to the Latino and Caribbean Studies (LCS) Department, and give third- and fourth-year students a chance to reconnect.",
+        "dates": "September 16, 2026",
+        "attendance": "80",
+        "location": "Latino & Caribbean Studies Department, Lucy Stone Hall, Wing A, Room A266",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 442.58,
+          "description": "Empanadas $430.50 (30 Beef $4.95/ea., 30 Chicken $4.70/ea., 30 Cheese $4.70/ea.) ; 2 Liters of Coke, 2 Liters of Sprite ($3.02/ea., $12.08 total)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Banner, Name Tags"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 243,
+        "submission_id": 89481378,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Noche Buena",
+      "total_requested": 1260.96,
+      "details": {
+        "description": "It's that time of year, and Nochebuena is here!! We would like to invite you to our closing event for the Fall 2025 semester!LASO Noche Buena will be a cozy night filled with music, games, contests, food from Don Manuel, and tons of holiday cheer! Bring your friends, maybe put on an ugly sweater or a Santa hat, and celebrate with the LASO Familia!",
+        "dates": "December 9, 2026",
+        "attendance": "80",
+        "location": "Cook Student Center George H. Cook Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 280.0,
+          "description": "Room Charge: $180.00Cook Equipment:Laptop Computer PC (1) $75.00Laptops include a wireless presenter.TV/Screen (1)\t\tMicrophone (1) $25.00"
+        },
+        {
+          "category": "food",
+          "amount": 728.0,
+          "description": "M Pastelon $90, M Pernil $140, Tres Leches $90, Flan $60, M Arroz Blanco $40, S Beans $40, M Cheese Baked Ziti $70, 2 Liter Sprite $4, 2 Liter Coke $4, Setup/Utensils $160, Delivery $30"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 252.69,
+          "description": "4ft Christmas Tree $36.99, Christmas Table cloth 2pk $4.73, Christmas Gift Boxes $12.99, Feliz Navidad Sign $8.89, Amazon Order Tax $4.21, Backdrop Stand $37.99, Christmas cloth background $26.99, Amazon Order Tax $4.31, Santa Hats $35.79, Poinsetta Garland $3, 12pk Ornaments $1.50, Mini Candy Canes 2pk $2.50, Ornament Hooks $1.50, GLT/MAT Ornament $1.50, Strawberry Filled Candy $1.25, Christmas Tinsel Stocking & Hat $1.50, Mini Metal Tree Topper $1.50, Treat Sacks $7.50 (5x$1.50), Ornament Handptd $1.50, Plastic Cups $5 (4x$1.25), Lights $1.50, Mini Bells Garland $1.50, Dollar Tree Tax $2.07, Santa Hat $3.77, Oreos $9.94, Hershey Kiss $4.97, 3pk 20 mini cups $5..88 (3x$1.96) Candy Mix $19.88, Walmart Tax $2.04"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 243,
+        "submission_id": 89481378,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

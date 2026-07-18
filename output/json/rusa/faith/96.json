@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "96",
+    "name": "Cru",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "A Christian Club at Rutgers focused on building a caring community passionate about connecting people to Jesus Christ.",
+    "contact_name": "Aarush Meshram",
+    "contact_position": "Treasurer",
+    "contact_email": "agm158@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    257
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "$90 dollars for projector, keeping this money aside for last minute reservations that we might have to make. $540 - for tech, $60 for any last minute reservation changes"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "$50x2 for business cards a semester$100 for other office supplies such as markers, white board, name tags, posters"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Miscellaneous food items over the course of the semester, including holiday parties such as Thanksgiving, Christmas, etc."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "software_website",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Miscellaneous items such as Bibles to buy for the club population."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 257,
+        "submission_id": 89505025,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers Cru Bubble Tea and God",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "To engage with students in spiritual conversations over free bubble teas, which we will be ordering and giving out for free.",
+        "dates": "11/19/2026",
+        "attendance": "300",
+        "location": "Livingston Student Center - Collaborative Learning Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Extra tables + projector package for the CLC"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "food",
+          "amount": 900.0,
+          "description": "Cost of 170 bubble teas (~$840) + delivery fee from the vendor"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "'-"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "'-"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 257,
+        "submission_id": 89505025,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1438",
+    "name": "Business Association of Supply Chain Expertise",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Our mission is to cultivate an inclusive community of students passionate about supply chain management, equipping them with the technical, analytical, and professional social skills necessary for success in the professional world and facilitating connections with professional organizations.",
+    "contact_name": "Krish Shere",
+    "contact_position": "Co-President",
+    "contact_email": "kms684@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    333
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2738.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1512.0,
+          "description": "RBS 5th Floor Lounge will be used for our GIMS. 5 GIMS in total with a budget of $300 per event. The $12 is used for table cloths for our events.   Stanchions, podium, and microphone will be required. Regular cleaning costs $260 for the 5th floor lounge. The extra additions will add up to 300."
+        },
+        {
+          "category": "advertising",
+          "amount": 66.0,
+          "description": "Supports event promotion, fundraising activities (such as bake sales), and daily club operations through flyers, posters, office supplies: 2 folders ($3 x 2 = 6), 2 paper stand holders ($20 x 2 = 40), 4 poster boards ($5 x 4 = 20) = $6 + $40 + $20 = $66"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1100.0,
+          "description": "The order will include 4 cheese pizzas ($19.25 each), 3 pepperoni pizzas ($22.25 each), 1 gluten-free pizzas ($17.50 each), and 20 Coke product from Gerlandas. The total estimated cost is approximately $220 for food and drinks (including service fees)."
+        },
+        {
+          "category": "software_website",
+          "amount": 60.0,
+          "description": "A Canva Pro Subscription is essential as the club runs many events and GIMs per academic semester through which we require marketing materials such as Instagram posts and stories, flyers and posters, event banners and presentation slides, RSVP graphics, and recap posts. Without Canva Pro design work is slower, inconsistent, and limited in quality. Will be $15 per month for 4 months"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 333,
+        "submission_id": 89715802,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Annual Supply Chain Summit",
+      "total_requested": 3250.0,
+      "details": {
+        "description": "The Annual Supply Chain Summit, hosted by BASE and co-sponsored by the Supply Chain Department, is Rutgers' premier supply chain event and a cornerstone of the university’s business community. Recognized as a key contributor to BASE earning the “Best Student Organization of the Year” award from the Rutgers Office of Career Exploration and Success, this prestigious event brings together top industry leaders, including Vice Presidents, C-level executives, and representatives from 10-15 leading companies across diverse sectors. The Summit features a dynamic lineup designed to engage and inspire students. The event is a full day event which will open with a keynote address from a distinguished guest speaker, setting the tone for a day of thought leadership and innovation in supply chain management. Attendees will then have the opportunity to participate in fireside chats, panel discussions, and interactive sessions that explore the complexities of supply chain management, technological advancements, and industry challenges with industry professionals and Rutgers alumni; offering an intimate setting to discuss emerging trends, career paths, and real-world experiences. Throughout the day, structured networking sessions will allow students to connect directly with company representatives, and fellow peers, facilitating valuable conversations that bridge classroom knowledge with industry practice. The Annual Supply Chain Summit serves as a premier platform for professional development, relationship building, and celebrating the impact of supply chain excellence at Rutgers Business School.We expected attendance of 100 participants based on participation from last year. Event Details:Date & Location: Held at Rutgers Business School in the 5th  floor lounge in the fall semester to better align with academic and industry calendars, avoiding the crowded spring conference schedule.Catering: Breakfast ($600) and lunch ($2,000) will be provided by Food Architects & Panera as of previous estimates. Lunch will be provided by Food architects at a cost of $20 per person with there being 100 people. (Gourmet Stations - Food Architects) We estimate $550 for custodial fees, room rental, microphone, and podium. In addition, this is an 8 hour event and food will be out the whole time (since we are serving breakfast and lunch)Marketing & Promotion: $100 allocated for printed flyers to ensure strong event outreach and engagement.",
+        "dates": "November 13th",
+        "attendance": "100",
+        "location": "5th Floor Lounge - RBS",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 550.0,
+          "description": "We estimate $550 for custodial fees, room rental, microphone, and podium. In addition, this is an 8 hour event and food will be out the whole time (since we are serving breakfast and lunch)"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "$100 allocated for printed flyers to ensure strong event outreach and engagement."
+        },
+        {
+          "category": "food",
+          "amount": 2600.0,
+          "description": "Breakfast ($600) and lunch ($2,000) will be provided by Food Architects & Panera as of previous supply chain summits. Lunch will be provided by Food architects at a cost of $20 per person with there being 100 people. (Gourmet Stations - Food Architects)"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 333,
+        "submission_id": 89715802,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Speaker Series",
+      "total_requested": 5950.0,
+      "details": {
+        "description": "This event, hosted by BASE, will feature industry professionals who will share their experiences and insights related to supply chain, operations, and career development within their field. Students will gain a better understanding of how companies manage key business functions, industry challenges, and emerging trends. The discussion will also highlight career paths, internships, and professional advice for students interested in entering the field. The event will conclude with a Q&A and networking opportunity, giving attendees the chance to engage directly with the speakers.Food and beverages may also be provided for attendees. Catering costs will vary depending on the number of guests, menu selection, and any service-related fees. To estimate total event cost, combine venue and setup expenses with food and beverage expenses. Cost per person can then be calculated by dividing the overall estimated budget by expected attendance.",
+        "installments": 7,
+        "dates": "9/8/26, 9/22/26, 10/6/26, 10/20/26, 11/3/26, 11/17/26, 12/1/26",
+        "attendance": "50",
+        "location": "5th Floor Lounge",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2100.0,
+          "description": "This event will be held in the 5th floor lounge, Stanchions, podium, and microphone will be required. Regular cleaning costs $260 for the 5th floor lounge. The extra additions will add up to 300."
+        },
+        {
+          "category": "food",
+          "amount": 3850.0,
+          "description": "Pizza from Gerlanda’s will be served along with drinks (Coca-Cola cans). The order will include 5 cheese pizzas ($19.25 each), 3 pepperoni pizzas ($22.25 each), 3 buffalo chicken pizzas with ranch ($24.50 each), 2 gluten-free pizzas ($17.50 each), 3 margherita pizzas ($22.00 each), 3 tomato basil pizzas ($22.00 each), and 60 Coca-Cola cans ($2.00 each). The total estimated cost is approximately $550 for food and drinks (including service fees) We expect the event to occur in the 5th Floor lounge at RBS"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 333,
+        "submission_id": 89715802,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

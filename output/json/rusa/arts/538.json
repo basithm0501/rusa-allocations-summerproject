@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "538",
+    "name": "First Light",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To foster an environment to worship the LORD at Rutgers University.",
+    "contact_name": "Stephen Birch",
+    "contact_position": "Treasurer",
+    "contact_email": "spb163@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    96
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "We need to purchase new speakers, mixer, and amp to use for concerts as our current equipment is almost a decade old and is starting to break down."
+        },
+        {
+          "category": "uniforms",
+          "amount": 500.0,
+          "description": "New uniforms for new and current members of First Light"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 96,
+        "submission_id": 88571003,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fall Concert",
+      "total_requested": 500.0,
+      "details": {
+        "description": "End of the semester concert which is free to the public to attend. Opportunity for First Light to perform all of our songs and other solo performances.",
+        "dates": "TBD, but typically at the end of the semester before reading days.",
+        "attendance": "100",
+        "location": "TBD, but most likely in a Rutgers student center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "To rent professional sound equipment for the concert."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "For color printing to hang flyers around campus."
+        },
+        {
+          "category": "food",
+          "amount": 100.0
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Decorations and tables for the room"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 96,
+        "submission_id": 88571003,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Alumni Night",
+      "total_requested": 100.0,
+      "details": {
+        "description": "Replaces a normal rehearsal day where First Light alums gather to help encourage and coach the group to help prepare for the fall concert and any other performance opportunities the group gets.",
+        "dates": "TBD, but typically in early november",
+        "attendance": "30",
+        "location": "TBD, but in our typical rehearsal room in Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Light drinks and refreshments"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 96,
+        "submission_id": 88571003,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

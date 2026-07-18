@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1938",
+    "name": "Period Equity Project",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Period Equity Project is a philanthropic organization aims to educate, advocate, and serve for menstrual equity on campus and in the Central NJ region.",
+    "contact_name": "Casey Kregeloh",
+    "contact_position": "President",
+    "contact_email": "clk151@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    438
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1050.0,
+          "description": "Meeting room rental in the College Avenue Student Center is $175 per use, and RU PEP meets six times per semester. Meeting rooms are needs to provide students with a chance to facilitate conversation about period equity, host drives, and give members a chance to interact."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Advertising will be done via out group me, social media, and our mailing list."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "In order to cater two pizzas from Gerlanda's per meeting, RU PEP will require $50 for each general meeting. PEP believes in providing food at general meetings to support members with health necessities, as nutrition is integral to the maintenance of a regular menstrual cycle."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 438,
+        "submission_id": 89859324,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "I Support the Girls Paint n' Sip",
+      "total_requested": 550.0,
+      "details": {
+        "description": "The I Support the Girls Paint n' Sip is an event hosted by RU Period Equity Project to collect donations for I Support the Girls of Central NJ, a nonprofit chapter of a national organization. All attendees will provide physical donations of menstrual care products, which RU PEP will deliver to I Support the Girls of Central NJ's office in Springfield, NJ. The event itself will provide tote bags for attendees to paint, as well as self-serve soda selections.",
+        "dates": "February 12, 2026",
+        "attendance": "50",
+        "location": "Livingston Student Center Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 275.0,
+          "description": "The Livingston Student Center Coffeehouse costs $200 in order to rent the room for an event, and usage of the TV is another $75. We will use the TV to display information about I Support the Girls."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Advertising will be done via group me, social media, and our mailing list."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "This is out most anticipated meeting of the year with the largest attendance. We are planning to cater 5 Gerelandas pizzas at this meeting, and purchase beverages such as juice and soda in order to provide nourishment to our members."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 75.0,
+          "description": "A 30-pack of tote bags for attendees to paint will be approximately $40, and a selection of paints for attendees to use will be approximately $15. Multiple tablecloths to protect the tables at LSC. Decorations will be bought to match the theme of the event."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 438,
+        "submission_id": 89859324,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Women's Empowerment with Little Words Project x PEP",
+      "total_requested": 965.0,
+      "details": {
+        "description": "Little Words Project is a woman-founded, woman-owned, woman-empowering global bracelet and charm brand that RU PEP has sought to work with in order to support their anti-bullying message. The collaboration event with Little Words Project will provide each attendee with a Little Words, Big Impact bracelet, in order to show support for various causes that impact women. The event will center strategies for uplifting and empowering women, and all attendees will be bringing physical donations of menstrual care products that will be delivered to I Support the Girls of Central NJ.",
+        "dates": "11/12/2026",
+        "attendance": "60",
+        "location": "Livingston Student Center Coffeehouse",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 275.0,
+          "description": "The Livingston Student Center Coffeehouse is $200 to use, and usage of the television to display a presentation regarding the Little Words Project will be $75."
+        },
+        {
+          "category": "food",
+          "amount": 150.0,
+          "description": "This meeting is expected to have a large attendance. We are planning to cater 5 Gerelandas pizzas at this meeting, and purchase beverages such as juice and soda in order to provide nourishment to our members."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 540.0,
+          "description": "Little Words Project has communicated that a bulk order of bracelets would cost $15 per Little Words, Big Impact bracelet. RU Period Equity Project would require 36 bracelets for our executive board of 6 and our 30 general members, totaling our bracelet order at $540."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 438,
+        "submission_id": 89859324,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

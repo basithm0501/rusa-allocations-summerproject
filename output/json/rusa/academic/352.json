@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "352",
+    "name": "Undergraduate Student Alliance of Computer Scientists",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "USACS aims to connect the Rutgers University Computer Science community with each other, the Computer Science Department, and the many academic and professional opportunities available for students & graduates of Computer Science.Our Technology committee inspires and keeps the spirit of hacking & creating alive.Our Education committee promotes mentorship, research, learning, and improving the Rutgers CS academic experience for other students.Our Community committee fosters diverse, inclusive, and friendly social spaces for CS majors to interact and form friendships and connections.Our Outreach committee builds relationships with youth, the Rutgers CS alumni network, and companies that are looking to recruit Computer Science majors.",
+    "contact_name": "Juhi Gaware",
+    "contact_position": "Treasurer",
+    "contact_email": "jvg75@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    61
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3572.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 720.0,
+          "description": "General Meeting (Town Halls) occurring bi-weekly: 2 times/month = 8 times/semester x $90 (room booking and equipment) = $720"
+        },
+        {
+          "category": "advertising",
+          "amount": 552.0,
+          "description": "Mailchimp monthly subscription: $92 x 6 = $552"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "5 pies of pizza: $100 x 8(bi-weekly general meetings) = $800"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1500.0,
+          "description": "Promotional t-shirts for the club attendees"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 61,
+        "submission_id": 88406276,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "HackRU",
+      "total_requested": 16950.0,
+      "details": {
+        "description": "HackRU is the Rutgers flagship annual 24-hour Hackathon, where Computer Science students come together to design, build, and showcase creative tech projects over the course of a weekend. Participants will form small teams to brainstorm ideas and code solutions.The event is free and open to students of all experience levels, from beginners to advanced programmers. Mentors and peers will be available to provide guidance and technical support throughout the hackathon. At the end of the weekend, teams will present their projects to a panel of judges, and prizes will be awarded.",
+        "dates": "10/2/2026 - 10/4/2026",
+        "attendance": "600",
+        "location": "College Avenue Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 5450.0,
+          "description": "College Avenue Student Center booking (all centers equipment $750, College Avenue Equipment $1980, Miscellaneous Charges $2725)"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "$300 AWS, $200 Mailchimp subscription"
+        },
+        {
+          "category": "food",
+          "amount": 9000.0,
+          "description": "$4500 Gerlandas, $3500 Szechuan, $1000 Panera Bread"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "Decoration materials for the student center"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 61,
+        "submission_id": 88406276,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Community Building Series",
+      "total_requested": 1340.0,
+      "details": {
+        "description": "The USACS Community Building Series is a collection of interactive events and meetups designed to connect Computer Science students across all levels and interests. This series provides a welcoming space for CS majors to network, share ideas, and collaborate beyond the classroom. Whether you’re passionate about software development, data science, AI, cybersecurity, or just beginning your CS journey, these events are a great opportunity to meet like-minded peers and grow your professional and social network.Each event focuses on fostering genuine connections through casual meet-and-greets, collaborative discussions, and interest-based activities. Together, we aim to build a strong, inclusive, and supportive CS community that encourages learning, mentorship, and innovation.",
+        "installments": 7,
+        "dates": "9/8/2026, 9/24/2026, 10/8/2026, 10/22/2026, 11/5/2026, 11/19/2026, 12/3/2026",
+        "attendance": "250",
+        "location": "Coding & Social Lounge (Hill Center 252) for all events",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 630.0,
+          "description": "$90 (room booking and equipment) x 7 = $630"
+        },
+        {
+          "category": "food",
+          "amount": 660.0,
+          "description": "Boba: $380Drinks: $30Pizza: $50 (per event) x 5 = $250"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Paint & Sip Supplies: $50"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 61,
+        "submission_id": 88406276,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Mentorship Series",
+      "total_requested": 965.0,
+      "details": {
+        "event description": "The Mentorship Series is designed to connect members with experienced peers for guidance and support. Through structured speed-dating networking sessions and monthly socials, participants build meaningful relationships, gain career and academic advice, and expand their network in a relaxed, interactive setting.",
+        "Number of installments": "5",
+        "location": "Busch Student Center",
+        "admission fee": "0",
+        "attendance": "150",
+        "Dates": "9/22/2026, 9/24/2026, 10/6/2026, 11/3/2026, 12/1/2026"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 850.0,
+          "description": "2 * $290 (2 speed-dating networking event at the Busch MPR) + $90 * 3 social events at Busch Student Center with AV equipment"
+        },
+        {
+          "category": "Food",
+          "amount": 115.0,
+          "description": "$35 of drinks (canned soda and dasani water) for the two networking events + 2 events * $40 of 2 pies for the mixer events"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 61,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "trip",
+      "name": "Company Headquarters Visit",
+      "total_requested": 1500.0,
+      "details": {
+        "installments": "0",
+        "location": "New York City",
+        "description": "Corporate headquarters trips are organized visits where club members tour a company’s main office, such as Microsoft. The goal is to learn about the company’s work, culture, and career opportunities while connecting classroom knowledge to real-world experience. A typical trip includes a recruiter information session, a Rutgers University alumni panel, a Q&A networking session, and a building tour.",
+        "attendance": 35,
+        "dates": "10/14/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1400.0,
+          "description": "($33 train ticket round-trip + $6 NY metro + $1 buffer) * 35 people = $1400"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Panera Bread breakfast (e.g., bagels)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 61,
+        "submission_id": 88406276,
+        "request_slot": 3
+      },
+      "sequence": 5
+    }
+  ]
+}

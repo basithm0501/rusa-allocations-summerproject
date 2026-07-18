@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "639",
+    "name": "Raas and Garba Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our objective is to spread awareness of our Gujarati culture in order to preserve the culture throughout the generations to come. RURAGA works to offer all college students an opportunity to cultivate their interest in the traditional dance forms of Raas and Garba. Not only are we reaching out to the Rutgers community, but we are also reaching out to other colleges around the nation, where we would travel for intercollegiate competitions, to further extend our understanding of our Gujarati culture.",
+    "contact_name": "Rohan Patel",
+    "contact_position": "Treasurer",
+    "contact_email": "rp1450@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    64
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 150.0,
+          "description": "Speakers, stage props, and tape for workshops and general interest meetings to attract new members."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 75.0,
+          "description": "Tape, mallot, utility knives, and glue for decorative props that are essential to any performances we do hear on campus (especially early on in the year, where we showcase style/type of dance to attract new members)"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Instagram, Facebook, and TikTok advertising are our main sources of media to spread the word on upcoming events, workshops, and lessons."
+        },
+        {
+          "category": "duplications",
+          "amount": 75.0,
+          "description": "For any promotional events, performances, or workshops, we use a combination of both digital and physical media to spread the word. Have seen success from physical flyers."
+        },
+        {
+          "category": "uniforms",
+          "amount": 300.0,
+          "description": "Team of 15 and to represent our org at any event, showcase, or meeting would require new uniforms that match the theme of our dance set for the new season. Because it changes, YOY can't reuse the ones from last year because the theme of the set is important to market as well as the name of our ORG."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 64,
+        "submission_id": 88425342,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Dance Competition - RAAS ALL STARS",
+      "total_requested": 8260.0,
+      "details": {
+        "installments": "Team Competition (1 installment)",
+        "location": "Chicago, IL",
+        "description": "Raas All-Stars XVIII is the eighteenth-anniversary national showcase of one of the largest intercollegiate South Asian dance communities in the country. This competition serves as a premier platform for teams to celebrate the traditional folk-dance forms of Raas and Garba, originating from Gujarat, India. Beyond the performance, the conference includes Town Halls and networking opportunities designed to foster diversity, safety, and inclusion within the dance circuit while supporting philanthropic causes vital to the South Asian community.This competition is directly relevant to RU Raga’s core objective of spreading awareness and preserving Gujarati culture for future generations. As our mission emphasizes reaching out to the broader collegiate community to \"further extend our understanding of our Gujarati culture,\" Raas All-Stars provides the ideal national stage to achieve this. By participating, RU Raga is able to engage with a network of over 15,000 dancers and alumni, allowing our members to cultivate their interest in traditional dance while fulfilling our goal of cultural outreach beyond the Rutgers campus. Furthermore, RAS’s commitment to partnering with organizations dedicated to preserving South Asian traditions mirrors our own dedication to ensuring that Raas and Garba remain vibrant and celebrated throughout our collegiate journey.",
+        "attendance": "15",
+        "dates": "11/13/26-11/15/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 4500.0,
+          "description": "$300 Flights X 15 Dancers"
+        },
+        {
+          "category": "parking",
+          "amount": 160.0,
+          "description": "2 Shuttles X 2 Nights X $40 overnight parking per shuttle"
+        },
+        {
+          "category": "food",
+          "amount": 450.0,
+          "description": "$15 meal X 15 Dancers X For 2 Days (At least one meal a day)"
+        },
+        {
+          "category": "lodging",
+          "amount": 900.0,
+          "description": "3 Hotel Rooms X 2 Nights X $150 rate per night"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1350.0,
+          "description": "$90 Registration Rate X 15 Dancers"
+        },
+        {
+          "category": "other",
+          "amount": 900.0,
+          "description": "Props/Equipment (Duct Tape, PVC, Wooden Planks, Cones, Paint, Brushes, Tarps, Poster, Utility Knives, Graphics) ~ 900"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 64,
+        "submission_id": 88425342,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

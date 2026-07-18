@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1674",
+    "name": "Security Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RUSEC is an organization with the purpose of preparing Rutgers students, both technical and non-technical, for successful careers in the security industry, educating Rutgers students to be security conscious, enabling Rutgers students to attend presentations and network with professionals from the security industry, and providing a network for Rutgers students with an interest in the security industry to discuss, debate, learn and socialize over contemporary security topics.We also compete in highly acclaimed national cybersecurity competitions, such as the National Collegiate Cybersecurity Defense Competition, the Collegiate Penetration Testing Competitions, and ISTS. These are primarily team-based competitions, but we also compete in individual CTF competitions and HackTheBox machines as well.",
+    "contact_name": "Ryan Petit",
+    "contact_position": "President",
+    "contact_email": "rp1297@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    12
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 630.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "We provide pizza from Gerlandas as a way to incentivize students to attend our meetings."
+        },
+        {
+          "category": "software_website",
+          "amount": 30.0,
+          "description": "We have a domain name that costs 30 dollars a year."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 12,
+        "submission_id": 88269789,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Scarlet CTF",
+      "total_requested": 500.0,
+      "details": {
+        "description": "This is a capture the flag competition our club hosts. This is designed to introduce high school and other students from other universities to our club. It allows us students to develop a HaaG (Hacking as a Game). Each challenge is a vulnerable application/network/server, where vulnerabilities are specifically designed/planted by challenge authors. Successful exploitation of such thing will give you a “flag”, representing actual sensitive data if this vulnerability were on a real server or application in the real world",
+        "dates": "11/30/26",
+        "attendance": "700",
+        "past_attendance": "Online",
+        "location": "Online",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "These will be used for prizes for our top players and infrastructure costs."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 12,
+        "submission_id": 88269789,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Collegiate Penetration Testing Competition",
+      "total_requested": 2526.2,
+      "details": {
+        "installments": "No",
+        "location": "New Haven, CT",
+        "description": "CPTC focuses on training and evaluating the activities teams are likely to perform during a real-world penetration testing engagement. We are preparing individuals for the cybersecurity space, and Rutgers does not offer any penetration testing competitions for students. This helps students get a handson experience in that space.",
+        "attendance": "6",
+        "dates": "10/31/26 - 11/2/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 326.2,
+          "description": "Driving payout as per the IRS rate for 2 drivers."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "We had spent 200 dollars on food for 3 days. We are not provided breakfast or dinner as apart of the competition."
+        },
+        {
+          "category": "lodging",
+          "amount": 2000.0,
+          "description": "We need to get a hotel for 6 people overnight in CT. This cost us around two thousand dollars last year."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 12,
+        "submission_id": 88269789,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Cyberforce",
+      "total_requested": 3982.93,
+      "details": {
+        "installments": "No",
+        "location": "Tinley Park, IL",
+        "description": "The Department of Energy (DOE) leverages the technical expertise of its national laboratories to develop unique scenarios and facilitate participation by students from across the United States. The CyberForce Competition works to increase 1) hands-on cyber education to college students and professionals, 2) awareness of the nexus between critical infrastructure and cybersecurity,  and  3)  basic  understanding  of  cybersecurity  within  a  real-world scenario.This allows our students to have a hands on experience with cybersecurity and network with other individuals in the sphere.",
+        "attendance": 5,
+        "dates": "11/13/2026 - 11/15/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1954.93,
+          "description": "This would be the cost of the flight from Newark International Airport to O'Hare International Airport in Chicago."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "This would be the cost of food for dinner and breakfast."
+        },
+        {
+          "category": "lodging",
+          "amount": 1728.0,
+          "description": "This is the hotel cost for the 5 team members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 12,
+        "submission_id": 88269789,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}

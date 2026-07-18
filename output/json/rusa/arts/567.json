@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "567",
+    "name": "Casual Harmony",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Casual Harmony is an a cappella entertainment group, ranging from the voices of bass to countertenor, for the purpose of performance, competition, and music education. Our purpose is to provide music to the Rutgers University community and the local, national, and international scene and to provide musical enrichment to the organization’s members.",
+    "contact_name": "Oliver Pitchenik",
+    "contact_position": "Treasurer",
+    "contact_email": "omp32@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    75
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1250.0,
+          "description": "Professional audio and visual recording equipment and 13 microphones to record single to post to social media (Spotify, Instagram, TikTok, and Youtube)"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Manuscript paper and colored pens for arrangement discussion and description; staples and stapler for assembling music and hanging flyers; scissors for cutting out and decorating flyers; tape for hanging decorations."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Sponsored posts on Instagram and printing flyers to post around campus"
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "Funds for our plans to design and host a Casual Harmony website for further outreach and booking requests."
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "Printing of programs and sheet music for performances"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "uniforms",
+          "amount": 600.0,
+          "description": "Coordinated outfits with casual harmony colors, as well as personalized windbreakers for all new members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 75,
+        "submission_id": 88471481,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Casual Harmony Winter Concert",
+      "total_requested": 2550.0,
+      "details": {
+        "description": "Casual Harmony will be hosting a winter concert to celebrate the end of our semester with winter cheer, open to other groups from Rutgers and the broader tri-state area.",
+        "dates": "December",
+        "attendance": "150",
+        "location": "Scott Hall",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2250.0,
+          "description": "18 microphones with speakers, mixer, and professional sound technician from RDX productions."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Printing flyers and sponsored instagram posts to promote the event."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Pizza and beverages for the visiting groups."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Funds for decorating with little banners and winter themed decorations."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 75,
+        "submission_id": 88471481,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "International Championship of Collegiate Acapella (ICCA)",
+      "total_requested": 1077.0,
+      "details": {
+        "installments": "3",
+        "location": "Ewing, New Jersey",
+        "description": "ICCA is the premier collegiate acapella competition that we compete at every year. It is an excellent opportunity for us to connect with other groups and represent Rutgers acapella. Through ICCA, we have the opportunity to grow our sound and foster a more connected environment among the group.",
+        "attendance": "16",
+        "dates": "01/09/2027"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 232.0,
+          "description": "4 cars traveling 40 miles each way at the IRS reimbursement rate of 72.5 cents per mile."
+        },
+        {
+          "category": "parking",
+          "amount": 80.0,
+          "description": "20 per car for the whole day."
+        },
+        {
+          "category": "food",
+          "amount": 320.0,
+          "description": "$20 per person for lunch, 16 people total."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 445.0,
+          "description": "Requisite fee to enter ICCA competition."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 75,
+        "submission_id": 88471481,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

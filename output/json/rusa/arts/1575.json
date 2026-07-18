@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1575",
+    "name": "Irish Dance Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The first purpose of the organization shall provide a network for students with an interest Irish Dancing, by providing a forum for students to discuss, debate, socialize over the love of Irish Dancing. The second purpose of the club is to show interested members the basics of Irish Dancing (for performance, competition, or just for fun), to provide a social network of practice buddies for actively competing students, and to compete with other Dance Clubs on an intercollegiate level.",
+    "contact_name": "Sean Masino",
+    "contact_position": "President",
+    "contact_email": "spm232@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    26
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 160.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "uniforms",
+          "amount": 60.0,
+          "description": "Money to purchase leotards to be utilized for club costumes."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Registering for CIDA (Collegiate Irish Dance Assosciation) allows us to compete at the Villanova Intercollegiate Irish Dance Festival and costs $100."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 26,
+        "submission_id": 88274167,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Villanova Intercollegiate Irish Dance Festival",
+      "total_requested": 85.0,
+      "details": {
+        "installments": "No",
+        "location": "Villanova University,  Villanova PA",
+        "description": "Participating in this Intercollegiate Competition allows student members to compete against students from other universities and share their love for Irish Dance. This aligns with the second purpose of our club mission, which states \"The second purpose of the club is to show interested members the basics of Irish Dancing (for performance, competition, or just for fun), to provide a social network of practice buddies for actively competing students, and to compete with other Dance Clubs on an intercollegiate level.\"",
+        "attendance": "6",
+        "dates": "11/21/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 60.0,
+          "description": "Gas"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 25.0,
+          "description": "There is a $25 registration fee to enter the competition."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 26,
+        "submission_id": 88274167,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

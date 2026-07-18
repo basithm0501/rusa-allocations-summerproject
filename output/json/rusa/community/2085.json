@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2085",
+    "name": "Hack4Impact",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization is to empower engineers, designers, humanitarians, and activists in order to implement social change by creating software tools for non-profits that can be used for the greater good.",
+    "contact_name": "Annalise Dmello",
+    "contact_position": "President",
+    "contact_email": "ard276@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    145
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 480.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 480.0,
+          "description": "Catering food for general meetings. Cost around $30-$40 per meeting. 4 meetings a month for approx. 4 months.120*4 = 480."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 145,
+        "submission_id": 88946680,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Guest Speaker: Javid Fathi – Career Journey & Breaking into Tech at Microsoft",
+      "total_requested": 415.0,
+      "details": {
+        "description": "We will be hosting Javid Fathi, a Microsoft employee and active contributor to Hack4Impact Nationals, as a guest speaker to share his journey into the tech industry. He will discuss his experiences navigating college, building technical skills, and securing a role at Microsoft. This event aims to give students insight into career pathways in tech, and inspire them to pursue opportunities in the field. It directly supports our organization’s mission by helping members grow both technically and professionally while preparing them to make meaningful impact through technology.",
+        "dates": "09/16/2026",
+        "attendance": "30",
+        "past_attendance": "We hosted events with Datadog and Lockheed Martin speakers which generated 30+ attendance.",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "We will be renting the COVE at Busch student center as well as screens for projecting a presentation."
+        },
+        {
+          "category": "advertising",
+          "amount": 15.0,
+          "description": "We will be printing out flyers to hand to students and to hang around campus to gain more attention for the event."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "We will cater pizza from Gerlandas as well as Boba from Busch student center to provide to the students attending."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 145,
+        "submission_id": 88946680,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Bootcamp Program",
+      "total_requested": 850.0,
+      "details": {
+        "description": "Over the course of the fall semester, we will host a structured bootcamp for 10+ students designed to teach full-stack development. Participants will gain hands-on experience with modern technologies across the frontend, backend, and databases through guided workshops, coding exercises, and projects. By the end of the bootcamp, participants will have built a strong technical foundation, allowing them to transition onto the Hack4Impact development team and contribute to software solutions for nonprofits.",
+        "installments": 7,
+        "dates": "09/23/2026, 09/30/2026, 10/07/2026, 10/14/2026, 10/21/2026, 10/28/2026, 11/04/2026",
+        "attendance": "15",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "We will be renting rooms in Busch Student center along with equipment such as projection devices to allow the students to visually learn full-stack development."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "We will be catering food from Gerlanda's and providing it to the students during the series."
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "Prizes to give our bootcamp students to encourage them to attend sessions and as a reward for finishing the program."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 145,
+        "submission_id": 88946680,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "University of Maryland & Microsoft Office Visit",
+      "total_requested": 2650.0,
+      "details": {
+        "installments": "No",
+        "location": "College Park, Maryland",
+        "description": "We are planning an overnight trip to the University of Maryland for an educational experience with UMD’s Hack4Impact chapter. This visit will provide our members with the opportunity to network with another chapter and learn best practices for building impactful technology for nonprofits. During our visit, the students will have take part in workshops, project discussions, and collaboration. The trip will conclude with a tour of the Microsoft office, which will expose our members to industry environments and potential career pathways. There will also be opportunities for the students to network directly with Microsoft employees.",
+        "attendance": "10",
+        "dates": "09/19/2026-09/20/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1400.0,
+          "description": "We will take the Amtrak from New Brunswick, NJ to College Park, Maryland on the morning of 09/19/2026. We will return back to campus via Amtrak on the evening of 09/20/2026. Avg. cost for AMTRAK per person is around 140. So taking 10 students would mean $1400."
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Food costs for 10 people for 2 days. Approximately 60$ per person including all meals."
+        },
+        {
+          "category": "lodging",
+          "amount": 650.0,
+          "description": "Stay at a hotel located at College Park, Maryland overnight on the evening of 09/19/2026. Approximately 150 per room per night for 1 night. 150*4 + any anticipated tax or extra cost."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 145,
+        "submission_id": 88946680,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

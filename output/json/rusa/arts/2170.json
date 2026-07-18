@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2170",
+    "name": "Thee Scarlet Divas",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We, Thee Scarlet Divas, strive to execute grace, poise, and beauty, while sharing African American culture and providing a safe space for dancers of all identities. Our purpose is to hold and to preserve the artistry of majorette dancing within the African-American community and to serve as ambassadors of art, energy, diversity, talent, and unity within Rutgers University. We aspire to promote cultural awareness, inclusivity, and excellence in dance. Through spirited performances and community engagement, we aim to foster a sense of pride and belonging among our members and the broader university community. We seek to create memorable, empowering performances that resonate with audiences and promote a positive image of diversity. We distinguish ourselves through our unique blend of traditional majorette dance techniques, contemporary choreography, and a commitment to cultural preservation. Our emphasis on unity, resilience, and artistic expression sets us apart, enabling us to deliver performances that inspire, educate, and entertain. While also still adding richness to the dance community within our PWI, fostering inclusion and understanding of different cultural expressions.",
+    "contact_name": "Kayla Damoah",
+    "contact_position": "treasure",
+    "contact_email": "kd821@scarletmail.rutgers.edu",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    314
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 8400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1600.0,
+          "description": "Our organization holds practices 3 times a week, typically booking space at one of the campus gyms at Rutgers, where we make use of their speaker system. Additionally, when we host general body meetings for the student body, we will require reserving a suitable room."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "Our dance team is requesting funding for office supplies to support our involvement in campus events, such as the Involvement Fair. These supplies, like poster boards, markers, printed materials, and decorative items, are crucial for creating an engaging and informative display board for tabling. A well-crafted board will help us attract new members, share our mission, and showcase our past performances and upcoming events."
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Web design and graphic design for flyers, logos, and uniforms."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Having packaged snacks encourages attendance and helps build a sense of community. Plus, it keeps everyone comfortable and focused, which is important for having productive discussions. Investing in food makes our meetings more enjoyable and helps maintain our dance team’s overall success."
+        },
+        {
+          "category": "uniforms",
+          "amount": 6000.0,
+          "description": "The breakdown for each girl's customized uniform cost, totaling approximately $300, likely covers a variety of essential items and accessories they’ll need for performances and practices throughout the semester or season. Here’s how the cost might be divided: Uniforms (3 sets): These uniforms are what we wear during shows and competitions. They help create a cohesive look on stage These might account for around $150–$200 total. Practice Uniforms: These are essential for our regular practices. They need to be comfortable and functional, allowing our dancers to move freely while representing our team. Swag Attire: This likely includes team-branded apparel, like t-shirts or sweatshirts, used for events, rehearsals, or team bonding. Jazz Shoes: Essential for dance, jazz shoes offer flexibility and grip, which are usually priced around $60-100 depending on their size."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 314,
+        "submission_id": 89625868,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

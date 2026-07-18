@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1186",
+    "name": "READ, The Rutgers Book Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "READ is Rutgers’ first and only book discussion group, selects books of historical, social and cultural significance to read and discuss amongst a group of peers. We provide students an opportunity to expand their literary horizons and read everything from modern day best sellers to classic literature. We hope to facilitate a discussion in which members raise serious questions about, and develop a richer and more diversified understanding of the world, society and the nature of things. Among READ’s objectives is the promotion of social and intellectual thought in addition to the promotion of literacy and moral goodness through philanthropic events.",
+    "contact_name": "Sakari Denson",
+    "contact_position": "President",
+    "contact_email": "snd77@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    334
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 400.0,
+          "description": "Tote bags, paint, bracelet making supplies, bookmark crafting supplies"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "For cookies, drinks, donuts, pizzas that are supplied at every meeting"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1600.0,
+          "description": "Books are distributed every month to 20 people on a first come first serve basis and are purchased at Barnes and Noble. Members who receive books are allowed to keep them"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 334,
+        "submission_id": 89718290,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Halloween Party",
+      "total_requested": 265.0,
+      "details": {
+        "description": "Midsemester Halloween social that includes pizza, drinks, games, and trivia with a final book winner. There is a costume contest with gift card prizes as well. The room is decorated with party decorations.",
+        "dates": "10/27/2026",
+        "attendance": "30",
+        "location": "Murray Hall 001",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 175.0,
+          "description": "For pizza catered from Gerlanda's, soda and other drinks, and snacks such as cookies"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 90.0,
+          "description": "Room decorations, streamers, tablecloths, centerpieces, lights"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 334,
+        "submission_id": 89718290,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "End of Semester Party",
+      "total_requested": 235.0,
+      "details": {
+        "description": "End of semester gathering with pizza, drinks, games, and a movie night. Intended to be a group social for members to relax and socialize with one another",
+        "dates": "12/8/2026",
+        "attendance": "30",
+        "past_attendance": "21",
+        "location": "Murray 001",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 225.0,
+          "description": "For pizza, drinks, and Insomnia Cookies for all members"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 10.0,
+          "description": "Purchasing film from Amazon Prime Video: $10"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 334,
+        "submission_id": 89718290,
+        "request_slot": 3
+      },
+      "sequence": 3
+    }
+  ]
+}

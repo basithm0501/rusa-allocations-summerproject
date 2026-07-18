@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2152",
+    "name": "Beauty and Brain",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Beauty and Brain aims to connect students passionate about makeup, skincare, self-care, and aesthetics from diverse academic backgrounds, aiming to prepare them for the beauty industry. By showcasing collaborations across STEM, Business, Media, and Art within the industry, we highlight its vast opportunities and interconnectedness. Through networking events and workshops, we provide avenues for students to explore varied career paths in beauty. Embracing beauty as a form of self-expression, our environment nurtures creativity and encourages the exploration of diverse ideas within the realm of beauty. Whether a student aspires to pursue a career in the beauty industry or simply harbors a passion for all things beauty-related, Beauty and Brain welcomes all, offering a supportive community and valuable resources to fuel their journey.",
+    "contact_name": "Nashita Alamgir",
+    "contact_position": "President",
+    "contact_email": "na913@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    335
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2859.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 609.0,
+          "description": "We will be hosting 7 meetings and will require a projector for each meeting, which costs $87."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 150.0,
+          "description": "We will need colored pencils, markers, and paper for some of our events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2100.0,
+          "description": "We will be catering food from Panera for each meeting. We will get enough food to feed 64 attendees, so each order would cost $300 per meeting (7 meetings total)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 335,
+        "submission_id": 89721177,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Vision Board Making Networking Workshop",
+      "total_requested": 4700.0,
+      "details": {
+        "description": "In this event, we will provide supplies for attendees to create their own vision boards for the upcoming New Year. Before this portion of the event, an E-Board member will give a makeup demonstration. We will need makeup supplies to provide for club members so that they can follow along and recreate the looks. Afterward, members will be invited to bring their creativity to life by crafting personalized vision boards with provided materials, and they may bring their own journals for an added personal touch. This session will focus on creating a vision board page filled with beauty affirmations and inspiration, offering a relaxing escape from the pressures of midterms and finals season. To enhance the cozy winter ambiance, we’ll serve catered food from Panera. Socializing will further be encouraged through a festive photo booth, perfect for capturing memorable moments with friends.",
+        "dates": "12/1/26",
+        "attendance": "200",
+        "location": "Livingston MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "We will need a projector, a stage, and a microphone."
+        },
+        {
+          "category": "food",
+          "amount": 3000.0,
+          "description": "We will be catering food from Panera."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "We will be purchasing makeup for club members to recreate the makeup looks demonstrated by our E-Board members. We will also be purchasing supplies for vision board making."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 335,
+        "submission_id": 89721177,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Panel Speaker Events",
+      "total_requested": 5609.0,
+      "details": {
+        "description": "Our club will be hosting panel speaker events, where fellow Rutgers students will come to speak on their experience in the beauty industry. There will be opportunities to network, and club members will get the chance to meet people who are interested in similar industries to themselves. They will also meet industry professionals who will help them advance their careers. These events will be a mixture of professional and leisure activities, where attendees can have the chance to destress and craft items.",
+        "installments": 6,
+        "dates": "9/8, 9/22, 10/6, 10/20, 11/3, 11/17",
+        "attendance": "64",
+        "location": "CASC, LSC, BSC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 609.0,
+          "description": "We will require projectors and screens for the events."
+        },
+        {
+          "category": "food",
+          "amount": 3000.0,
+          "description": "We will be getting Panera catering for all attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "We will be needing supplies for various projects we will have alongside the panelists. For instance, will be creating makeup bags which will require pouches, embroidery supplies, acrylic paint, and patches."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 335,
+        "submission_id": 89721177,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

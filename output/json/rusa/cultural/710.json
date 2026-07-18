@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "710",
+    "name": "Fusion: The Rutgers Union of Mixed People",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Fusion: The Rutgers Union of Mixed People aims to unite people who identify with or are interested in the multiracial experience (multiracial, multiethnic, interracial relationships, transracial adoption, etc.).  Not only will this organization be open to the Rutgers community, but friends and families of students/faculty are also encouraged to participate. Fusion will serve as a support system and a forum for people to express their thoughts, ideas, and concerns about issues that are relevant to the multiracial community.  This organization plans to develop ways to teach the Rutgers community about the mixed experience while breaking down racial barriers in the process. We wish to examine common myths and misconceptions about multiracial identity and interracial relationships, challenge exclusive and essentialist ideas about race, and analyze their origins and work towards dispelling them through group discussions. Although there are other student organizations that promote diversity and acceptance of all cultures, there is no organization that caters specifically to individuals with mixed heritage.  Fusion will create a space where mixed-race individuals can fit in and interact with people who share similar experiences.  Ultimately, it is our goal to increase awareness about multiracial issues, support individuals in developing their identities, and help the mixed community become more accepted in society.",
+    "contact_name": "Amira Brown",
+    "contact_position": "Outreach Chair",
+    "contact_email": "fusion.rutgers@gmail.com",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    403
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 775.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 350.0,
+          "description": "We book rooms in different student centers to make our events accessible to everyone. Sometimes we need to use the equipment like microphones and the overhead."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 350.0,
+          "description": "We get Gerlanda's Pizza for some of our meetings; it is usually $100 an order. Usually, our first event of the semester and one or two others. Sometimes we also like to get specialty food like Mereys."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 75.0,
+          "description": "We would like to get some pins or stickers to give out at the Involvement Fair and other tabling events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 403,
+        "submission_id": 89848442,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Fusion Takes NYC",
+      "total_requested": 1075.0,
+      "details": {
+        "installments": "No",
+        "location": "Museum of Chinese in America, Taco Mahal",
+        "description": "This trip will cultivate a cultural connection to the Asian-American experience. Mixed-race Asian general body members will have the opportunity to understand Chinese-American history and where they lie within the history. Furthermore, Taco Mahal represents the unique fusion of cultures within the Asian-American diaspora and partaking in this cuisine will connect our attendees with how creative Asian-fusion cultures are.",
+        "attendance": "12",
+        "dates": "12/06/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 550.0,
+          "description": "Round-trip tickets from the New Brunswick train station to the NY Penn Station for all attendees. Round trip subway fare from NY Penn Station to Museum of Chinese in America and Taco Mahal."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 250.0,
+          "description": "A guided gallery tour through the museum. College group fee."
+        },
+        {
+          "category": "food",
+          "amount": 275.0,
+          "description": "Lunch will be at a Mexican/Indian fusion restaurant, Taco Mahal, this number allocates 22 a person, and they can choose their own meal off the menu."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 403,
+        "submission_id": 89848442,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Fusion Takes NYC",
+      "total_requested": 1075.0,
+      "details": {
+        "installments": "no",
+        "location": "Museum of Chinese in America, Taco Mahal",
+        "description": "This trip will cultivate a cultural connection to the Asian American experience. Mixed-race Asian general body members will have the opportunity to understand Chinese American history and where they lie within the history. Furthermore, Taco Mahal represents the unique combination of heritage within the Asian-American diaspora and partaking in this cuisine will connect our attendees with the creativity of Asian-fusion cultures.",
+        "attendance": "12",
+        "dates": "12/06/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 550.0,
+          "description": "Round trip tickets from the New Brunswick train station to the NY Penn for all attendees. Round trip subway fare from NY Penn Station to Museum of Chinese in American and Taco Mahal."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 250.0
+        },
+        {
+          "category": "food",
+          "amount": 275.0,
+          "description": "Lunch will be at a Mexican/Indian fusion restaurant, Taco Mahal, this number allocates 12 a person, and they can choose their own meal off the menu."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 403,
+        "submission_id": 89848442,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

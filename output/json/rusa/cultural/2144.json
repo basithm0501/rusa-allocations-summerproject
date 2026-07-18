@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2144",
+    "name": "Brazilian Students Association (Brasa)",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "At BRASA Rutgers-New Brunswick, our mission is to foster a vibrant and inclusive community passionate about Brazilian culture, enriching Rutgers-New Brunswick by promoting cultural appreciation, offering support to Brazilian students, and facilitating meaningful dialogue between the university and our community. What sets us apart is our exclusive focus on Brazilian culture and tailored support for Brazilian students, as part of the larger BRASA organization committed to a global network of promoting Brazilian culture. We value diversity, cultural exchange, and the power of community and hope to create a welcoming and enriching campus experience for all students while celebrating Brazil's rich heritage. As part of our ongoing initiatives, we are excited to announce that we are planning to host vibrant celebrations for both Carnival and Easter, sharing the joy and traditions of these cultural events with the Rutgers-New Brunswick community.",
+    "contact_name": "Gabriel Pacheco",
+    "contact_position": "Treasurer",
+    "contact_email": "grp68@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    407
+  ],
+  "requests": [
+    {
+      "request_type": "series event",
+      "name": "Game Nights, Interest Meeting, Social Night, Professional Night",
+      "total_requested": 1450.0,
+      "details": {
+        "description": "Meetings meant to introduce and foster interest in Brazilian culture at Rutgers University. These meetings will be accompanied by Brazilian delights, and will be utilized as a primary resource for taking in students that have a genuine interest about Brazilian culture.",
+        "installments": "7",
+        "dates": "07/08/2026, 07/22/2026, 10/06/2026, 10/20/2026, 11/03/2026, 11/17/2026, 12/01/2026",
+        "attendance": "25",
+        "location": "Center for Latino Arts and Culture (CLAC)",
+        "admission_fee": "$0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Rental Rooms outside of CLAC for professional and other social events, and any equipment needed."
+        },
+        {
+          "category": "food",
+          "amount": 650.0,
+          "description": "Brazilian delights were purchased for social meetings throughout the semester."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "Plates, napkins, forks, knives, flags, decorations (pins, stickers, etc)."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 407,
+        "submission_id": 89849285,
+        "request_slot": 1
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Brasa Summit Conference",
+      "total_requested": 200.0,
+      "details": {
+        "installments": "Conference",
+        "location": "New York City",
+        "description": "The BRASA Summit Americas is the largest annual conference organized by the Brazilian Student Association (BRASA) in the U.S., designed to connect, inspire, and develop future Brazilian leaders studying abroad. Held in New York City (notably Columbia University), the two-day event features keynote speakers, workshops, career fairs, and networking opportunities for students to connect with companies operating in Brazil.",
+        "attendance": 6,
+        "dates": "10/11/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 150.0,
+          "description": "Transportation for the conference in NYC via train."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 50.0,
+          "description": "Fee for registering students attending the conference."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 407,
+        "submission_id": 89849285,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

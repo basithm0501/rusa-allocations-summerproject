@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1960",
+    "name": "Hindu YUVA",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of The Rutgers University Hindu YUVA is to bring the Hindu student community together spread the message of oneness and explain the importance of Vasudhaiva Kutumbakam (The world as one family). As Hinduism is one of the largest and oldest religions in the world, we believe that this main message of oneness and equality should be spread throughout the Rutgers community. We hope to create a young generation that is strong and united. YUVA in our name stands for Youth for Unity, Virtues, and Actions. We would like to create a stronger youth power by providing students with virtues. By bringing students and different like-minded organizations together, we would like to create a strong Hindu presence and voice at Rutgers University. Hindu YUVA will act as a bridge between the Hindu students the administration and the Hindu community outside Rutgers University.",
+    "contact_name": "Yugal Shah",
+    "contact_position": "Treasurer",
+    "contact_email": "yns14@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    313
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 8700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 2000.0,
+          "description": "Rent, Speakers, microphones, stage, TV, Projector, set up cost for events and general meetings"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 700.0,
+          "description": "Staplers, tape, post-it notes, duct tape, poster board, construction paper, markers, pencils, pens, scissors, paper clips, erasers, notebooks"
+        },
+        {
+          "category": "advertising",
+          "amount": 1500.0,
+          "description": "Printing banners, posters, advertising club, making flyers, creating videos to post on Social media for events, printing club apparel or merchandise, printing pens and stickers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "We will be buying pizza, samosas, and drinks from approved vendors for all general meetings"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 500.0,
+          "description": "We will be giving out prayer books, om stickers, and merchandise"
+        },
+        {
+          "category": "software_website",
+          "amount": 500.0,
+          "description": "We will be using software like Adobe, Canva, Motion Array, and others to create templates and promotional material"
+        },
+        {
+          "category": "duplications",
+          "amount": 500.0,
+          "description": "We will be handing out itineraries, schedules, flyers, and other handouts during our events and other general meetings"
+        },
+        {
+          "category": "other",
+          "amount": 1500.0,
+          "description": "Books for members to read at bi-weekly meetings that will be held by our club. The club owns a microphone for us to use at events so that we do not need to keep renting one for other events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 313,
+        "submission_id": 89625195,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Ganesh Chaturthi",
+      "total_requested": 9700.0,
+      "details": {
+        "description": "For Hindus, Ganesha is the God of Wisdom and this festival celebrates his birth. Hindus come together to celebrate this occasion with some rituals such as aarti and pooja and some dancing with live instruments and music. We will have Rutgers students and a lot of different Hindu organizations participate in this event. In the end, we will be serving dinner at the end by having one of the vendors serve traditional Indian food.",
+        "dates": "09/25/2026",
+        "attendance": "500",
+        "location": "College Ave MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1200.0,
+          "description": "Projector, microphones, and system and set up charges"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Printing flyers (to put up at student centers and bus stops) Printing Banner, Printing Poster (to put up in the Student Centers)"
+        },
+        {
+          "category": "food",
+          "amount": 2500.0,
+          "description": "We will be offering dinner and have one of the official Rutgers vendors serve traditional Indian food."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "Different colored cloths to decorate the idol with, Real flower garlands, Decor pieces, Balloon Arch, Ganesh Stickers, Board cutouts for Photo Booth."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2000.0,
+          "description": "Speaker fee- 500 Dj - 1000 Live Performance (bass drums/dhol tasha)- 500"
+        },
+        {
+          "category": "other",
+          "amount": 1500.0,
+          "description": "Purchasing the Ganesh idol for the ceremony and to buy items for the pooja ceremony (religious)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 313,
+        "submission_id": 89625195,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Hindu Awareness Week (HAW)",
+      "total_requested": 16500.0,
+      "details": {
+        "description": "Hindu Awareness Day will be a celebration of the many elements of the Hindu Culture. We will be collaborating with other Hindu organizations to spread awareness of Hinduism. On the first day, we will focus on Yoga and meditation, where we will collaborate with an organization that teaches yoga and meditation. The second day will focus on Hindu Methodologies that go against domestic violence collaborating with VPVA on behalf of Domestic Violence Awareness Month. On the third day, we will have a guest speaker speaking about the Hindu-American identity and stereotypes that exist. On the fourth day, we will have an event around Hindu arts, so we will have various classical performances. On the fifth day, we will have a celebration of Diwali, which is the festival of lights.",
+        "installments": 5,
+        "dates": "10/26/2026-10/30/2026",
+        "attendance": "700",
+        "location": "College Avenue MPR, Livingston MPR, Busch MPR, Douglass MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "Projector, Microphones, Mic Systems, Speakers"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Printing flyers, and collaborating with others so we will be making more promotional videos and more posters. Make a customized banner for this program."
+        },
+        {
+          "category": "food",
+          "amount": 3500.0,
+          "description": "We will be ordering food from an official Rutgers Vendor to serve traditional Indian food"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2000.0,
+          "description": "Props for photo booth, presenting posters regarding Hinduism, making models of Hindu Mythological characters. We will be having a backdrop, fresh flowers, idols. We will also be handing out pamphlets and other handouts during these 5 events"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 6000.0,
+          "description": "Guest Speaker (J Sai Deepak) - 3000, DJ -1500, live performance -1000, others -  Henna artist- 500"
+        },
+        {
+          "category": "other",
+          "amount": 1500.0,
+          "description": "Covering the costs of transportation for guest speakers and performers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 313,
+        "submission_id": 89625195,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Regional Hindu YUVA Leadership Conference (Dakshata)",
+      "total_requested": 10000.0,
+      "details": {
+        "installments": "No",
+        "location": "Boston, MA",
+        "description": "A conference where the e-boards from all the Hindu YUVA chapters across the Northeast region attend to discuss, plan, and come up with a strategy for the goals of the purpose of Hindu YUVA. We will be representing Rutgers Hindu YUVA to present the activities at Rutgers and bring some new ideas for other events back to campus.",
+        "attendance": 20,
+        "dates": "09/11/2026-09/13/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1500.0,
+          "description": "Rental cars, gas costs for board members"
+        },
+        {
+          "category": "parking",
+          "amount": 500.0,
+          "description": "Parking at the venue"
+        },
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "Breakfast and snacks will need to be covered."
+        },
+        {
+          "category": "lodging",
+          "amount": 2500.0,
+          "description": "Hotel rooms for all board members"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 2500.0,
+          "description": "Registering all board members to attend the conference"
+        },
+        {
+          "category": "other",
+          "amount": 1500.0,
+          "description": "Marketing materiał to present the Rutgers Chapter's achievements at the conference. We will be buying merchandise from Consolidus."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 313,
+        "submission_id": 89625195,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

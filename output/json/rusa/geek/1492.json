@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1492",
+    "name": "Muggle Mayhem",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Chapter of Harry Potter Alliance hopes to utilize the zeal and interest regarding the Harry Potter universe to bring about change in the real world. Muggle Mayhem provides a space and community for Harry Potter fans to come together and enjoy the wizarding world, something that no other club at Rutgers allows. Muggle Mayhem participates in/hosts at least two service events throughout the year, including participating in Scarlet Day of Service and having our winter Yule Ball, in which we raise funds for a charity of the E-board's choosing. The chosen charity will have current relevance, as such past funds have gone to Planned Parenthood of NJ and the Trans Lifeline.In addition, we hope to serve Rutgers and its students by providing a place to socialize and have fun while making a difference in the lives of real people. General meetings consist of fun Harry Potter-themed events such as Harry Potter trivia, Jackbox games, Harry Potter Pictionary, wand making, movie nights, fun discussions, and a Triwizard Tournament-themed event.",
+    "contact_name": "Colwyn Moser",
+    "contact_position": "Treasuer",
+    "contact_email": "rumugglemayhem@gmail.com",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    374
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 150.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 150.0,
+          "description": "Pizza for 3 general meetings at $50 per meeting"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 374,
+        "submission_id": 89797856,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Muggle Mayhem Yule Ball",
+      "total_requested": 80.0,
+      "details": {
+        "description": "An end-of-semester party that asks attendees to donate money to a charity organization of our choice, such as Make-A-Wish, food kitchens, and others that serve the community.",
+        "dates": "12/7/26 or 12/14/26",
+        "attendance": "10",
+        "location": "Douglas Trayes Hall",
+        "admission_fee": "5-10"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 80.0,
+          "description": "20 Dollars each for a total of 3 pizzas and 20 dollars for a mix of soda and bottled water"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 374,
+        "submission_id": 89797856,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Harry Potter Woobles",
+      "total_requested": 400.0,
+      "details": {
+        "description": "A night of fun and learning how to knit. Woobles are knitting patterns that create different characters, and we are choosing to do the Harry Potter-themed ones.",
+        "dates": "03/8/27 or 03/15/27",
+        "attendance": "10",
+        "location": "Busch Student Center room 115",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "Each of the Woobles is $40 each for 10 people, that's 400"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 374,
+        "submission_id": 89797856,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "New York Trip to Cursed Child on Broadway",
+      "total_requested": 3495.5,
+      "details": {
+        "installments": "no",
+        "location": "214 W 43rd St, New York, NY 10036",
+        "description": "We will be going to watch the Broadway show, as it's a continuation of the Harry Potter universe and will allow our members to watch something extraordinary, and it will hopefully bring more fans into the club.",
+        "attendance": "10-15",
+        "dates": "10/10/26 - 11/5/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 495.5,
+          "description": "If the full expected attendance is 15 true then the cost will be for a round-trip train ticket will be 33.10 per person, totaling 495.5"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 3000.0,
+          "description": "for each of the Cursed Child tickets are 200$ per person and if full attendance is met we will have 15 people so 15 times 200 is 3000"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "All food and beverages will be covered by the people who are attending, and the same applies to any other purchases that they want. We are trying to make this the highlight trip for our club to also draw in more members. This will also be the only event that we will have at such a high cost. While the expected attendance is 15, that can be changed, not increased, but lowered. Any funds not used for this trip, we are also willing to submit back to RUSA and not keep we are mainly hoping to have this trip and hope to get close to the full amount for funding."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 374,
+        "submission_id": 89797856,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

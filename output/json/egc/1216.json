@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1216",
+    "name": "Solar Car",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "Rutgers Solar Car (RSC) is committed to advancing innovation, sustainability, and collaboration in solar-powered vehicle development. Our mission is to provide students with a hands-on, inclusive learning environment where they can push the boundaries of automotive design and technology. Through the design, manufacturing, and testing of solar vehicles, RSC equips students with real-world engineering, teamwork, and leadership skills while championing environmental sustainability. Beyond engineering, we cultivate future leaders in supply chain, finance, and marketing, ensuring that any and all disciplines contribute to our success.RSC welcomes students of all backgrounds, majors, and experience levels, fostering a multidisciplinary approach to problem-solving and innovation. Together, we strive to compete at the highest levels of solar vehicle competitions.",
+    "contact_name": "Aarush Vaid",
+    "contact_position": "President",
+    "contact_email": "av1049@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    413
+  ],
+  "requests": [
+    {
+      "request_type": "capital",
+      "name": "Solar Car",
+      "total_requested": 53227.0,
+      "details": {
+        "project description": "Building solar-powered car for competition",
+        "active member count": "~75",
+        "stage (new build, iteration, maintenance, etc.)": "Iteration/New build",
+        "expected outcome (competition, prototype, research, etc)": "Formula Sun Grand Prix Competition",
+        "Will this purchase be used in future years? (SELECT IF \"YES\", if \"no\", leave blank)": "YES"
+      },
+      "line_items": [
+        {
+          "category": "equipment & materials",
+          "amount": 45737.0,
+          "description": "Aero: total purchase $15537\n$7,500 Carbon Fiber Composites and Epoxy\n$875, Foam Core\n$907, Plywood and Mold Wood\n$105, wood glue\n$30, paint tray liners\n$300, vacuum chamber\n$170, vacuum taping\n$150, vacuum tubing \n$5,000 Ansys License\n$300 Nails and screws\n$200 Buffing and Polishing Compounds\n\nMech: Total purchase : 13200\n$3000 4130 steel tubes for Chassis\n$1000 jig table\n$1000 simulation PC\n$600 argon\n$800 7075-T6 aluminum stock\n$1000 manual mill\n$1500 2 low-cost experiment motors\n$800 hardware (bolts, nuts, etc)\n$2000 Rims\n$500 wheel hubs\n$200 Bearings\n$300 steering components (joints, shafts)\n$500 braking components (tubes, calipers)\n\nElectrical: Total purchase: 17000\n$2000 Lithium Ion Battery Cells\n$2000 High Efficiency Maxeon Solar Cells\n$1000 Battery Management System Parts\n$8000 Mitsuba High Efficiency Solar Car Motor\n$1500 EVA Solar Encapsulant Film\n$2000 150 Solar Cells\n$500 Soldering Equipment and Safety Gear\n\nBusiness: Total purchase\n$7810, enclosed 8.5x20 ft trailer\n$895.95, Coleman OASIS canopy (4x)sd\n\nStrategy: Total purchases: $2000\n$22 Thermistors\n$238 Brake Rotor Temperature Sensors\n$500 Pyranometer\n$204 Hall Effect Sensors\n$36 Magnetometer\n$350 Linear potentiometer\n$200 Brake Line Pressure Sensor\n$200 Pitot Tube\n$162 Strain Gauge\n$88 Wheel Speed Sensor"
+        },
+        {
+          "category": "tools & machinery",
+          "amount": 6490.0,
+          "description": "Aero: total purchase $650\n$200, Router Bits\n$450, handheld router \n\nMech: Total purchase: 840\n$500 Milwaukee toolset\n$40 Anvil\n$200 mill set\n$100 Drill set\n\nElectrical: Total purchase\n$5000 5 kW Variable Load for power system testing"
+        },
+        {
+          "category": "maintenance & repairs",
+          "amount": 1000.0,
+          "description": "Electrical: Total purchase\n$1000 Encapsulation Table Repairs"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 413,
+        "request_slot": "CAPITAL 1"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fundraising and Team Bonding",
+      "total_requested": 475.0,
+      "details": {
+        "event description": "These events are described in the description section below and their goal of either fundraising or team bonding.",
+        "location": "BSC/Solar Car Yard",
+        "admission fee": "0",
+        "attendance": "50"
+      },
+      "line_items": [
+        {
+          "category": "Other",
+          "amount": 475.0,
+          "description": "A relaxed, beginner-friendly Paint & Sip fundraiser where attendees can paint or draw whatever they want while enjoying drinks and snacks. All pricing and cost is listed with an attendance of 25 people in mind. Cost based on cost of equipment plus cost of drinks and snacks. Will be prize ~$50 value based on best painting, plus social media and website promo.; Paint and Sip; Host a Super Smash Bros. Ultimate tournament on Nintendo Switch to raise funds for the Rutgers Solar Car Club. The event is simple to run, low cost, and appeals to a wide range of students. 1st gets $50 gift card, 2nd $25, 3rd $10. Also including potential cost of chairs, room rental. Games, switch equipment will be borrowed.; Smash Game Night; Game Night, host a bunch of games (competitive and casual), mystery bags are prizes, free food. Collaborate with other clubs to bring more people and advertise the club, in hopes that we can get more members.; Board Game Night"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 413,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Sub Team Meeting to Build Car",
+      "total_requested": 53227.0,
+      "details": {
+        "description": "Since our club is project/capstone-based, where we design a solar-powered car to compete in the Formula Sun Grand Prix in the summer, our main funding requests come from the supplies needed for the car. To make sure the requests align with the correct heading, we used the additional funding request form to help us. All of our funding and the breakdown can be accessed in that form, as it best categorizes and explains what we are asking for. I added the total requested amount below, but for the breakdown and correct number, please access the Excel sheet. The budget is split between the 3 subteams (mechanical, aerospace, electrical), who host weekly meetings and workshops throughout the semester to complete the car.  We also have a couple of other events on there as well (on-boarding, team bonding, fundraising), but considering the order reflex the priority, the project/capstone portion comes first on the excel and everything following that is secondary. Thank you!",
+        "installments": "1",
+        "dates": "09/02/2026 - 12/01/2026",
+        "attendance": "100",
+        "location": "Rutgers Formula Racing Shop (Shared space on Busch)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 53227.0,
+          "description": "Our highest cost comes from supplies we need for the car, full breakdown in the excel."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 413,
+        "submission_id": 89851203,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "General Interest & Onboarding Meetings",
+      "total_requested": 2235.0,
+      "details": {
+        "event description": "Meetings where prospective members will learn about the club, tour our space and get onboarded on the various tasks we need to accomplish",
+        "Number of installments": "5",
+        "location": "Large Student Center Rooms (Busch)",
+        "admission fee": "0",
+        "attendance": "Estimated 50-100 each",
+        "Dates": "Exact dates not decided but all meetings will happen within the first 4-5 weeks of the semester"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 1360.0,
+          "description": "Room rental for Center Hall with presenter package x5"
+        },
+        {
+          "category": "Advertising",
+          "amount": 500.0,
+          "description": "325 for 500 recruting business cards, additional money for assortment of flyers, banners, and other presentation material which needs to be updated after our rebrand last winter"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 375.0,
+          "description": "1500 stickers; we purchase these each year (are almost through our current supply) to giveaway at events or use as prizes. Has worked well for recruting in the past as well as the expos/events we go to which have children"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 413,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 4
+    }
+  ]
+}

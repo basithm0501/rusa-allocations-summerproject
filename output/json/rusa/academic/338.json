@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "338",
+    "name": "Cognitive Science Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to provide a network for students with an interest in cognitive science. Our organization seeks to empower members to engage in a strong network, build lasting relationships, expand thinking, and respect and encourage diversity of thought. We will expose students to scientific literature of the interdisciplinary of cognitive science, guest speakers, and events that will help students in their professional growth towards cognitive science related fields. We shall provide students with the opportunity of sharing their own work and research with their peers. We shall also strive to raise awareness of the cognitive science field, major, minor, and research options in the Rutgers University community",
+    "contact_name": "Tanya Soumine",
+    "contact_position": "Treasurer",
+    "contact_email": "tes135@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    146
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2701.5,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1131.0,
+          "description": "Last year's room rental charge: $87.00 * 13 meetings = 1131.00 This is for a table, projector and speaker each meeting given we have a room rental. 6:45 PM - 8:00 PM General Meeting: Rutgers Cognitive Science Club (Confirmed) BSC 116 B Theater for 20 Room Charge: ($175.00 per Half Day) 1 $175.00 $175.00 Less 100% Discount -$175.00 Busch Equipment: Meeting Room Workshop Package 2 (Portable Screen) 1 $116.00 $116.00 Less 25% Discount -$29.00 Package includes Data Projector, Screen, and Computer Speakers. Data Projector 1 If your group is bringing a laptop, please provide an adapter or dongle for your laptop with an HDMI or VGA connection. Screen Medium Portable 1 Computer Speakers 1 Setup Notes: Group will use head table for catering."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 780.0,
+          "description": "3 pizzas per meeting $20.00*3=60 60*13 meetings= 780"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 370.5,
+          "description": "RU SWAG Custom RUCCS 10 Comfort Colors Garment-Dyed Quarter Zip for giveaway and promotion 37.05*10 = $370.50"
+        },
+        {
+          "category": "software_website",
+          "amount": 420.0,
+          "description": "$50.00 x 6 months - Website maintenance fees = $300 Yearly Canva Pro Subscription - Graphics and Advertisements - $120"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 146,
+        "submission_id": 88947152,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Cognitive Science Club Halloween Movie Night",
+      "total_requested": 1198.0,
+      "details": {
+        "description": "Annual Halloween themed movie in with Dr. Anthony Tobias to strengthen general member connection with psychology and cognitive science department faculty. Discussion and psychoanalysis after movie night to further engage general member in conversations regarding cognitive science.",
+        "dates": "10/28",
+        "attendance": "87",
+        "location": "Rutgers Cinema",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 798.0,
+          "description": "Cost to rent out the movie theatre"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "$5 for Rutgers Cinema popcorn and drink special *80 people=400"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 146,
+        "submission_id": 88947152,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

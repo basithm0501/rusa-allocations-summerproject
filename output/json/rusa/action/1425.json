@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1425",
+    "name": "Transmissions",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Transmissions aims to open up a safe space for trans and non-binary folk and their allies. Transmissions allows trans people and allies to join together in an informative and discussion-based group, creating a sense of community and a field of resources.",
+    "contact_name": "Max Mendez",
+    "contact_position": "Treasurer",
+    "contact_email": "jam1116@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    352
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1100.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Rental of MPR, A/V equipment, mic, tables, chairs"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 500.0,
+          "description": "Snacks and drinks for GBMs"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 352,
+        "submission_id": 89738290,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Trans Day of Remembrance Vigil",
+      "total_requested": 840.0,
+      "details": {
+        "description": "We take time to remember, honor, and commemorate the lives of our transgender siblings at this annual vigil. We say some words, bring people to make speeches, and have a light dinner.",
+        "dates": "11/19/2026",
+        "attendance": "40",
+        "location": "Cook Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "room rental, mic, a/v, table, chairs"
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "catering for food, light drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 40.0,
+          "description": "tea light candles for the vigil"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 352,
+        "submission_id": 89738290,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Community Zine Event",
+      "total_requested": 1250.0,
+      "details": {
+        "description": "Creating a community zine with our general members and other SJE organizations",
+        "dates": "10/15/2026",
+        "attendance": "50",
+        "location": "College Ave Student Center MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Room rental, a/v, mic, tables, chairs"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "catering from food vendor, drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 150.0,
+          "description": "art supplies, paint, paper, stickers, scissors, colored pencils, markers"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 352,
+        "submission_id": 89738290,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

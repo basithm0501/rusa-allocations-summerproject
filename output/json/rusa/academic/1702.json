@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1702",
+    "name": "Physical Therapy Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To help Rutgers students learn about physical therapy, grow professionally, and support each other on the path to becoming PTs.",
+    "contact_name": "sebastian pulgarin londono",
+    "contact_position": "treasurer",
+    "contact_email": "sebaspulg080@gmail.com or sp2204@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    315
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 750.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "for 6 general meetings per semester, we pay 500 to the school."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 0.0,
+          "description": "varies on meetings, general meetings can include craft activities which requires members to purchase"
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "0"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 0.0,
+          "description": "varies on meeting, some meeting will have pizza purchase at Garlandas, around 5 pies (once or twice a semester)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 315,
+        "submission_id": 89629330,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "General Meeting",
+      "total_requested": 750.0,
+      "details": {
+        "description": "General meeting for club at student center, run by executive board students",
+        "installments": "6",
+        "dates": "1/23/2026, 2/26/2026, 3/2/2026, 3/26/2026, 4/9/2026, 4/27/2026",
+        "attendance": "20-40",
+        "location": "cook student center, Douglass student center, Busch student center, livingston student center,busch student center,busch student center,",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "500 for the semester, 6 general meetings at student centers"
+        },
+        {
+          "category": "food",
+          "amount": 0.0,
+          "description": "varies per session, some will have food up to 75 dollar, others will not have any food provided"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 0.0,
+          "description": "varies per session, some may have a craft activity in which members buy materials, happens once or twice a semester"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 315,
+        "submission_id": 89629330,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

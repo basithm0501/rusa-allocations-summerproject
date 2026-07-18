@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2037",
+    "name": "One Health Club",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The purpose of the One Health Club is to raise awareness about the One Health Initiative and take on projects in line with the One Health Initiative’s mission: to approach public health as an intersection of human, animal, and environmental health. Many infectious human diseases have an animal origin and these spillovers can be prevented, or their consequences minimized, by better management and preparedness. Human physical and mental health also depends directly on clean air, water, and environment.We hold speaker events, create and carry out One Health research projects, engage in advocacy, and more! Students of diverse interests are invited to use their skill sets to contribute to interdisciplinary projects like children's books and social media campaigns.",
+    "contact_name": "Saranya Nethikunta",
+    "contact_position": "President",
+    "contact_email": "sn883@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    443
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4160.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 350.0,
+          "description": "Room, microphone, stage, set up."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Pens, Flyers, paper clips, glue, staples"
+        },
+        {
+          "category": "advertising",
+          "amount": 30.0,
+          "description": "Fliers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "Catering would be utilized for a large event to be able to support each attendee."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 2000.0,
+          "description": "This includes farewell gifts, notebooks, totes, certificates, and merchandise with One Health Club on it."
+        },
+        {
+          "category": "duplications",
+          "amount": 30.0,
+          "description": "For programs and itineraries to be dispersed."
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "This would support speakers for parking and other attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 443,
+        "submission_id": 89860955,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Research Day Panel",
+      "total_requested": 3800.0,
+      "details": {
+        "description": "Inviting Rutgers Professionals and Professors to speak about their research and connect with undergraduate students. It expands on the One Health topics to gain a better understanding. Students can also present their own research.",
+        "dates": "November 2026",
+        "attendance": "100",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Room, projector, microphones, etc"
+        },
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "This would be used to purchase food and beverages to be able to feed 100 attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "This would be used to decorate the room for the panel."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1000.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 443,
+        "submission_id": 89860955,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Museum of Sex",
+      "total_requested": 2200.0,
+      "details": {
+        "installments": "no",
+        "location": "233 5th Ave, New York, NY 10016",
+        "description": "This trip would allow up to learn more about human health, which in involved in our mission. We would learn about how it intersects with other aspects.",
+        "attendance": "20",
+        "dates": "11/14/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 700.0,
+          "description": "Train tickets"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 900.0,
+          "description": "Ticket fee"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Food in NY"
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "na"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 443,
+        "submission_id": 89860955,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1972",
+    "name": "Asian Pacific American Medical Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Our goals are to empower Asians and Asian Pacific Islanders by developing cultural competencies in people of all backgrounds, ethnicities, and cultures in healthcare related fields. We wish to promote deeper understanding and sensitivity of Asian minority groups within the community and to create lifelong connections for our members which will transcend beyond Rutgers into the professional world. We are an undergraduate chapter of the National APAMSA (Asian Pacific American Medical Student Association) organization which is dedicated to addressing the unique health and societal challenges of APIA (Asian Pacific Islander American) communities through education, outreach, advocacy, and service.",
+    "contact_name": "Tristen Franklin",
+    "contact_position": "President",
+    "contact_email": "tjf136@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    242,
+    253
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1520.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "On average the presentation package at all of the student centers costs around $100 per meeting, for the 7 meetings we typically have per semester that would come up to $700 total."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 420.0,
+          "description": "Our events typically have 20–30 attendees, and we plan to provide food to encourage participation and engagement. Based on pricing from Gerlanda’s Pizza, each pie costs approximately $20. Conservatively estimating three pies per meeting, this totals about $60 per event. For our seven planned meetings, the total projected cost for food would be approximately $420."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "We are requesting funding to purchase APAMSA promotional shirts to distribute to our members as a way to recognize and appreciate their continued attendance and commitment to the organization’s mission. These shirts will help foster a sense of community and visibility for APAMSA on campus. We plan to purchase approximately 25 shirts at an estimated cost of $15 per shirt."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 242,
+        "submission_id": 89479572,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 680.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 110.0,
+          "description": "Each year, our general meetings include Family Feud night or Movie night. Most of our general meetings require renting a projector/TV screen equipment to display content."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "We will be purchasing various office supplies for the involvement fair at our themed table. We will have a poster board with pictures from Senior visits and information about our on-campus general meeting. In addition, many of our general meetings include DIY crafts and card-making to give away during our senior home visits. DIY crafts supplies examples - Tote bag painting, canvas painting, paint brushes, cardstock, stickers"
+        },
+        {
+          "category": "advertising",
+          "amount": 45.0,
+          "description": "For the involvement fair, we intend to have printed our flyers and pamphlets to give to potential new members to learn more about GlamourGals and attend general meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 85.0,
+          "description": "Given that we hold meetings at night we strive togive everyone prepackaged snacks while they participate in bonding activities or service activities."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "For the involvement fair, we intend to have GlamourGals T-shirts and possibly a themed giveaway for everyone. Also, scrunchies, note pads, pens etc that are GlamourGals colored/themed."
+        },
+        {
+          "category": "other",
+          "amount": 90.0,
+          "description": "Our general meetings are themed as well which require cleaning supplies for the arts and crafts. This includes tarps and tableclothes to lay down under craft activities, and cleaning wipes for disinfection."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 253,
+        "submission_id": 89496725,
+        "request_slot": "OM"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Senior Home Visits",
+      "total_requested": 80.0,
+      "details": {
+        "installments": "Yes - 6",
+        "location": "Mira Vie Senior Living at East Brunswick",
+        "description": "Each month, we hold 2 senior center visits at Mira Vie in East Brunswick. General members are eligible to sign up and attend visits in the month. Once at senior centers, members accompany elders, spend time with them, learn more about their lives, and provide various beauty services. Services may include shaping nails, painting nails, applying light makeup, and doing easy hairstyles. By providing these services, we boost their spirits and attempt to end elder loneliness.",
+        "attendance": "15 general members, 4 eboard members",
+        "dates": "9/26/2026, 10/10/2026, 10/24/2026, 11/14/2026, 11/28/2026, 12/12/2026"
+      },
+      "line_items": [
+        {
+          "category": "other",
+          "amount": 80.0,
+          "description": "Needed to keep a stock of Nail Polishes, nail polish remover, makeup, makeup brushes, sanitizer, for the brushes, tissues, and cotton pads for polish removal."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 253,
+        "submission_id": 89496725,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "APAMSA Regional Conference",
+      "total_requested": 610.0,
+      "details": {
+        "Description of Trip": "The regional conference, Reclaiming the Narrative: Medicine Through Our Lens, hosted by the Georgetown School of Medicine, aligns with APAMSA’s mission to support AANHPI students and advocate for our communities. It provides a space to explore the intersection of cultural identity and medicine, challenge stereotypes such as the “model minority,” and uplift diverse perspectives in healthcare. Through speakers, panels, and workshops, attendees will gain insight into culturally competent care, leadership, and advocacy while building meaningful connections. Additionally, members may have the opportunity to present novel research on a larger regional platform and bring these experiences back to strengthen APAMSA’s impact on campus.",
+        "Number of installments (1 if it is not a series)": "1",
+        "Location": "Georgetown University School of Medicine - Washington D.C.",
+        "Date(s)": "2026-10-10 00:00:00",
+        "Attendance": "12"
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 250.0,
+          "description": "Transportation costs are estimated based on travel by three cars for a round trip to the conference. Each vehicle is expected to use approximately 1.5 tanks of gas, and based on current gas prices, the total estimated cost for fuel is approximately $250."
+        },
+        {
+          "category": "Admission/Registration Fees",
+          "amount": 360.0,
+          "description": "Conference registration costs are $30 per attendee. With an estimated 12 attendees, the total projected cost for conference tickets is $360."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 242,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "APAMSA Regional Conference",
+      "total_requested": 610.0,
+      "details": {
+        "installments": "No",
+        "location": "Georgetown University School of Medicine",
+        "description": "The regional conference, \"Reclaiming the Narrative: Medicine Through Our Lens\" at Georgetown University School of Medicine, directly aligns with APAMSA’s mission to support AANHPI students in medicine and advocate for the health needs of our communities. As AANHPI students and future physicians, many of our members navigate the intersection of cultural identity, community expectations, and the demands of Western medicine. This conference creates a space to address these challenges by encouraging participants to share their experiences, challenge stereotypes such as the “model minority,” and highlight the cultural perspectives they bring to healthcare. Through engaging speakers, panel discussions, and hands-on workshops, attendees will gain valuable insight into culturally competent care, leadership, and advocacy. The conference also provides opportunities to build meaningful connections with peers and professionals who are committed to improving health equity for AANHPI communities. Additionally, if given the opportunity, members will be able to present their novel research on a larger, regional platform, allowing them to contribute to ongoing conversations in medicine while gaining valuable experience in scientific communication. By attending, our members will be better equipped to bring these perspectives back to our organization and campus, further strengthening APAMSA’s mission of fostering community, promoting representation, and advocating for underserved populations.",
+        "attendance": "12",
+        "dates": "10/10/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 250.0,
+          "description": "Transportation costs are estimated based on travel by three cars for a round trip to the conference. Each vehicle is expected to use approximately 1.5 tanks of gas, and based on current gas prices, the total estimated cost for fuel is approximately $250."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 360.0,
+          "description": "Conference registration costs are $30 per attendee. With an estimated 12 attendees, the total projected cost for conference tickets is $360."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 242,
+        "submission_id": 89479572,
+        "request_slot": 1
+      },
+      "sequence": 5
+    }
+  ]
+}

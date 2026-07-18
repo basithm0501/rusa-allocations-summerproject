@@ -1,0 +1,409 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "106",
+    "name": "The Minority Engineering Educational Task",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "TO INCREASE THE NUMBER OF CULTURALLY RESPONSIBLE MINORITY ENGINEERS WHO EXCEL ACADEMICALLY, SUCCEED PROFESSIONALLY, AND POSITIVELY IMPACT THE COMMUNITY.",
+    "contact_name": "Maniyah Dixon",
+    "contact_position": "Treasurer",
+    "contact_email": "meet.treasurer@gmail.com"
+  },
+  "source_rows": [
+    52
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1353.19,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 477.0,
+          "description": "Standard room bookings in the student center, including a projector and setup, typically cost around $96. Larger spaces, such as the MPR, usually cost approximately $200 per booking. We plan to host our first few meetings in the student center, which requires reserving these spaces and associated equipment."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 61.75,
+          "description": "Scissors, trifold boards, tablecloth, glue, storage bins (4);These supplies will be used to prepare materials for meetings and events, as well as to keep organizational materials properly stored and organized.($11.28+$2.64+$11.96+1.95+33.92)"
+        },
+        {
+          "category": "advertising",
+          "amount": 60.0,
+          "description": "This funding will be used to cover the cost of a monthly subscription that enables us to send our weekly newsletter to alumni."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "This funding will be used to purchase pizza for general body meetings. Each pizza costs approximately $20, and we typically have around 50 students in attendance."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 294.44,
+          "description": "This funding will be used to purchase general T-shirts with our organization’s logo. Each shirt costs approximately $7.18, with an additional $3.63 per shirt for the printed logo/color. There is also a one-time setup fee of $94.00. For 17 shirts, the total cost is approximately $294.44."
+        },
+        {
+          "category": "software_website",
+          "amount": 120.0,
+          "description": "This funding will be used for website subscription and hosting fees to maintain our organization’s online presence."
+        },
+        {
+          "category": "other",
+          "amount": 140.0,
+          "description": "This funding will support registration fees for leadership conferences. These conferences help develop our executive board’s leadership skills and better prepare them for their roles. We are not requesting travel funding—only registration costs, which are typically more than $20 per person. We anticipate attending up to two conferences per semester and are requesting $20 per each of our 7 executive board members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 52,
+        "submission_id": 88350009,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Career Fair Prep",
+      "total_requested": 271.75,
+      "details": {
+        "description": "This event is designed to prepare students for the upcoming career fair. It will include resume workshops, mock interviews, professional headshots, and a public speaking segment to help students become more confident in presenting themselves and communicating with employers. This program supports professional development and career readiness.",
+        "dates": "10/01/2026",
+        "attendance": "52",
+        "past_attendance": "52",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 184.0,
+          "description": "If the event is hosted in the student center, we will require two rooms. Each room, including setup costs, is approximately $92, for a total of $184."
+        },
+        {
+          "category": "food",
+          "amount": 87.75,
+          "description": "Pizza and water will be provided for attendees. Based on previous events, three pizzas and refreshments cost approximately $87.75."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 52,
+        "submission_id": 88350009,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "MEET Majisties",
+      "total_requested": 110.0,
+      "details": {
+        "event description": "The MEET Majesties event is designed to bring together women in MEET to foster community, strengthen relationships, and support the retention of women in both MEET and the engineering field. The event will also provide a safe and open space for members to discuss any questions or concerns related to MEET or their experiences in engineering. Activities may include a sip-and-paint session, hands-on engineering projects, and presentations highlighting the importance of women in STEM",
+        "location": "PRCC",
+        "admission fee": "0",
+        "attendance": "15"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 60.0,
+          "description": "2 pizza pies"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "This includes poster boards, glue, scissors, paint supplies, paint brushes, trifolds"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 52,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Alumni Meet and Greet",
+      "total_requested": 1500.0,
+      "details": {
+        "event description": "The Alumni Meet and Greet event is designed to provide alumni and current MEET members with the opportunity to connect, network, and discuss pathways to future success. It allows students to gain valuable insight into what the corporate world may look like after graduation. Additionally, this event will serve as the E-board’s end-of-year reflection and award ceremony.",
+        "location": "College Ave MPR",
+        "admission fee": "10",
+        "attendance": "40"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 200.0
+        },
+        {
+          "category": "Food",
+          "amount": 1300.0,
+          "description": "Catering cost about anywhere from 1100-1500 for this event"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 52,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "MEET Informational Session",
+      "total_requested": 396.0,
+      "details": {
+        "event description": "This event is intended to introduce MEET to the general body. It serves as an informational session to explain our organization’s goals and outline what members can expect throughout the year. During the event, we introduce ourselves, share how we plan to support student success, and highlight upcoming events. We also provide an opportunity for students to ask questions and engage with the E-board",
+        "location": "Busch",
+        "admission fee": 0,
+        "attendance": "35"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 96.0,
+          "description": "Busch student room +Projector"
+        },
+        {
+          "category": "Food",
+          "amount": 300.0,
+          "description": "In the past we have provided icecream to students that attend which usually cost $300"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 52,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Study Jam",
+      "total_requested": 850.0,
+      "details": {
+        "event description": "This event is hosted at the end of the semester and is designed to help Rutgers students prepare for exams and set them up for success. During the event, we discuss effective study habits and tips to support students in achieving their academic goals.",
+        "location": "PRCC",
+        "admission fee": 0,
+        "attendance": "50"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 800.0,
+          "description": "We cater for this event, and usually it costs us around $800"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 50.0,
+          "description": "We also supply students with pens, pencils, and agendas"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 52,
+        "request_slot": "STANDALONE 4"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "series event",
+      "name": "Engineering Bootcamp",
+      "total_requested": 339.96,
+      "details": {
+        "description": "This program is designed for students interested in gaining hands-on project experience, particularly those who may not yet have technical experience on their resumes, such as first-year students. Participants will work in teams over the course of approximately two months to design, build, and test a specific engineering system. Upon completion, a new cohort of students will be able to participate once materials become available again. This program supports skill development, teamwork, and practical engineering experience.",
+        "installments": 2,
+        "dates": "09/28/2026",
+        "attendance": "12",
+        "location": "BME",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 339.96,
+          "description": "This funding will be used to purchase engineering kits required for participants to complete their projects. Based on previous events, the total cost for these materials is approximately $339.96."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 52,
+        "submission_id": 88350009,
+        "request_slot": 2
+      },
+      "sequence": 7
+    },
+    {
+      "request_type": "series event",
+      "name": null,
+      "total_requested": 98.0,
+      "details": {
+        "event description": "Technical Outreaces are when we go to different K-12 schools and run workshops with them. In these workshops we expose them to the different diciplines of STEM in the presentation and then run a STEM activity with them. These actvities have ranged over the years going form robotic arms, bridges, capapults, to balloon cars. A minimum of three outreaches happen a semester but since we plan on having more all of the outreaches allocations will be put into one tab.",
+        "Number of installments": "3",
+        "location": "Locations Vary depending on school",
+        "admission fee": "0",
+        "attendance": "5",
+        "Dates": "TBD"
+      },
+      "line_items": [
+        {
+          "category": "Supplies/Duplications",
+          "amount": 98.0,
+          "description": "Supplies include masking tape, balloons, colorful bottle caps, flexible straws, wooden skewers, and rubber bands to support project activities when students travel to these schools.."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 52,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 8
+    },
+    {
+      "request_type": "series event",
+      "name": null,
+      "total_requested": 431.44,
+      "details": {
+        "event description": "Outreach event to bridge underrepresented students in pre collegiate institutes, such as neighboring high schools to inform students on career path and advocate for Rutgers National Scoiety of Black (NSBE) Engineers. High school students will learn the enginering design process through our affairs of group projects and presentations based at Rutgers University. This is a series event that involves multiple pre collegiate institutes to experience the 1 to 1 lifestyle of a college student.",
+        "Number of installments": 1,
+        "location": "PRCC",
+        "admission fee": 0,
+        "attendance": 5,
+        "Dates": "TBD"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 400.0,
+          "description": "Food Catered Last year cost about $400"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 31.44,
+          "description": "Supplies such as glue, wood, popsicle sticks, and other materials are essential for completing hands-on projects and supporting student engagement"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 52,
+        "request_slot": "SERIES 2"
+      },
+      "sequence": 9
+    },
+    {
+      "request_type": "trip",
+      "name": "Dell Office Tour",
+      "total_requested": 365.5,
+      "details": {
+        "Description of Trip": "Students take a trip to NYC to take a tour around the Dell Offices. they are introduced to corporate life, as well as cool innovations in computer technology",
+        "Number of installments (1 if it is not a series)": "1",
+        "Location": "NY",
+        "Date(s)": "TBD",
+        "Attendance": "10"
+      },
+      "line_items": [
+        {
+          "category": "Transportation/Parking/Tolls",
+          "amount": 165.5,
+          "description": "Train Tickets"
+        },
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "Lunch for students will cost about $20 per student"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 52,
+        "request_slot": "TRIP 1"
+      },
+      "sequence": 10
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Fall Regional Conference/ BEYA Conference",
+      "total_requested": 9080.0,
+      "details": {
+        "installments": "No",
+        "location": "( Location has not been sent out yet )",
+        "description": "This conference provides an opportunity for organizations across the tri-state area to connect, collaborate, and share ideas. It includes workshops and training sessions designed to help students develop professionally and prepare for career opportunities. The conference also features a career fair, allowing members to network with employers and explore internships and job prospects. The event typically lasts 3–4 days and directly supports our organization’s mission of professional development and networking.",
+        "attendance": "20",
+        "dates": "To be announced"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 4000.0,
+          "description": "This funding will cover transportation costs for approximately 20 members traveling by charter bus to and from the conference location, including vehicle rentals, fuel, and tolls."
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "This funding will provide meals for attendees during the conference. We estimate approximately $10 per student per day, or coverage of two meals per day, for a 3-day conference, totaling around $600 for 20 members."
+        },
+        {
+          "category": "lodging",
+          "amount": 2480.0,
+          "description": "This funding will cover hotel accommodations for approximately 20 members attending the conference. Based on previous trips, lodging costs for a 3-day stay total approximately $2,480."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 2000.0,
+          "description": "Registration fees are approximately $100 per member. For 20 members, the total estimated cost is $2,000."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 52,
+        "submission_id": 88350009,
+        "request_slot": 1
+      },
+      "sequence": 11
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Leadership Conference",
+      "total_requested": 750.0,
+      "details": {
+        "Description of Competition/Conference": "Conference",
+        "Location": "TBD",
+        "Date(s)": "TBA",
+        "Attendance": 7
+      },
+      "line_items": [
+        {
+          "category": "Transportation **Per Trip if Series",
+          "amount": 100.0,
+          "description": "Students would provide own transportation but will be given support via gas money"
+        },
+        {
+          "category": "Food **Per Trip if Series",
+          "amount": 300.0,
+          "description": "Students will have two meals paid for while they are there"
+        },
+        {
+          "category": "Lodging",
+          "amount": 0.0,
+          "description": "One day event"
+        },
+        {
+          "category": "Registration Fees",
+          "amount": 350.0,
+          "description": "usually $50 per student"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 52,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 12
+    }
+  ]
+}

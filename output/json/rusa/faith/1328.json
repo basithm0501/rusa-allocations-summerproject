@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1328",
+    "name": "Ratio Christi",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Ratio Christi's purpose is to strengthen the faith of Christian students while sharing Christ’s message and love with those who have not yet accepted Him!We hope to take part in the battle for the mind and begin to reverse the prevalent trend toward secularism in the university. We hope to do this by encouraging intellectual dialogue and stimulating philosophical discussions directed towards answering life’s pressing questions.",
+    "contact_name": "Wesley Chan",
+    "contact_position": "Treasurer",
+    "contact_email": "wsc37@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    160,
+    412
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 450.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "We typically use campus classrooms or event spaces provided by Rutgers for free, so no rental costs are needed."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Fliers, posters, and advertising."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "Snacks and beverages for attendees during weekly meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "Items like pens, stickers, and t-shirts handed out to attendees to promote the organization."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 160,
+        "submission_id": 89038788,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "David Wood Guest Speaker Event",
+      "total_requested": 1950.0,
+      "details": {
+        "description": "Guest speaker David Wood would come to Rutgers to give a talk on a topic on which we would come to an agreement. This programs aim would be to promote out club's involvement at rutger as well as create open dialouge opporunities with out guest speaker.",
+        "dates": "11/25/2026",
+        "attendance": "500",
+        "location": "CASC Multipurpose Room: 772 count College Ave",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Stage set up, Technology, Miscellaneous fees/setup, Podium package"
+        },
+        {
+          "category": "advertising",
+          "amount": 200.0,
+          "description": "Banners and flyers"
+        },
+        {
+          "category": "food",
+          "amount": 350.0,
+          "description": "Light snacks for attendants first-come, first-served basis"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Name tags, pens, table cloths"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 600.0,
+          "description": "David Wood - Apologogetics speaker: Requestion $600"
+        },
+        {
+          "category": "other",
+          "amount": 100.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 412,
+        "submission_id": 89850330,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

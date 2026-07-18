@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "99",
+    "name": "Eta Kappa Nu",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The Chapter's purpose is to server as an honor society for the IEEE fields of interest. Through the honor society, we aim to recognize those students who achieve high academic accomplishments, serve the community, and represent our field with excellent character. Through the work of the Chapter, we strive to provide services to the department of Electrical and Computer Engineering at Rutgers University, enrich the experience of students in the department, serve the Rutgers and New Brunswick communities, and provide a social atmosphere for our members.",
+    "contact_name": "Adrian Jackson",
+    "contact_position": "Treasurer",
+    "contact_email": "akj60@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    386
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 550.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 550.0,
+          "description": "We typically have three to four meetings per semester. Once per semester, we hold an induction, and two to three other events, such as workshops (i.e., in 2025 we hosted a microcontroller crash course with the Society of Women Engineers) or speakers (i.e., in 2025 we hosted a Distinguished Professor talk with Christopher Brinton of Purdue in conjunction with our department's graduate student assoc.) Catering for these events tends to range from $100-200, usually from Gerlanda's Pizza."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 386,
+        "submission_id": 89824994,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "HKN Induction",
+      "total_requested": 1350.0,
+      "details": {
+        "description": "Induct new members into Eta Kappa Nu (HKN), the electrical and computer engineering honor society. Typically 10-20 members are inducted, and we serve food from Rutgers catering as well as presenting them with certificates. They are also required to pay a $79 induction fee, which goes toward purchasing an IEEE membership for them for their first year of memerbship in HKN. Inductees are junior in the top 1/4 of their class and seniors in the top 1/3 of their class.",
+        "dates": "TBD. Generally in mid-October.",
+        "attendance": "15-30",
+        "location": "Varies. Typically Fiber Optics Building Auditorium, CORE Auditorium, EE Building classrooms, etc.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 150.0
+        },
+        {
+          "category": "other",
+          "amount": 1200.0,
+          "description": "We are looking to be able to pay or significantly reduce induction fees for members to attract more students to join and in an effort to be more equitable. Membership should be merit based, and not dependent on the recipient's ability to pay the induction fee."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 386,
+        "submission_id": 89824994,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Induction",
+      "total_requested": 1350.0,
+      "details": {
+        "location": "Varies. Typically done in the Fiber Optics Auditorium on Busch Campus, or in the Electrical Engineering building.",
+        "admission fee": "$0",
+        "attendance": "15-30"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 150.0,
+          "description": "Pizza from Gerlandas for attendees. Typically order 6-8 pies."
+        },
+        {
+          "category": "Other",
+          "amount": 1200.0,
+          "description": "We are looking to be able to pay induction fees for members to attract more students to join and in an effort to be more equitable. Membership should be merit based, and not dependent on the recipient's ability to pay the induction fee."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 386,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Speaker/Technical Workshop",
+      "total_requested": 400.0,
+      "details": {
+        "description": "Host either a speaker from our IEEE network or a technical workshop in conjunction with another engineering org such as SWE,SHPE, or other IEEE clubs. Technical workshop example is an arduino crash course that was hosted in 2025 with SWE, in which we supplied 20 arduinos and taught ~40 SWE members  how to program and wire Arduinos for use in simple projects. Marking this as a series as these are similar events. Because we have access to hardware through previous events and the ECE department, equipment costs are low and only apply to technical workshops.",
+        "installments": 2,
+        "dates": "TBD. Likely one in late october and one in late november (i.e., after we induct new members to give them an opportunity to participate)",
+        "attendance": "40-60",
+        "past_attendance": "Previous two events of this nature had ~20 and ~40 attendees.",
+        "location": "TBD. Previously has been in CAIT Auditorium and RWH Concepts 2.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Gerlanda's for ~30 people, roughly 10 pizzas."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 386,
+        "submission_id": 89824994,
+        "request_slot": 3
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "series event",
+      "name": "Speaker/Technical Workshop",
+      "total_requested": 200.0,
+      "details": {
+        "Number of installments": "2",
+        "location": "Varies (typically EE building, RWH)",
+        "admission fee": "0",
+        "attendance": "Varies (20-40)",
+        "Dates": "TBD"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "Gerlanda's for ~30 people, roughly 10 pizzas."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 386,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "IEEE-HKN Student Leadership Conference",
+      "total_requested": 1750.0,
+      "details": {
+        "installments": "No",
+        "location": "Varies year to year. 2024 was in Charlotte NC, 2025 in Ann Arbor, 2026 will be in Dallas. Always domestic.",
+        "description": "IEEE is a critical, international association that encapsulates a wide variety of aspects of being an Electrical or Computer engineer, including governing bodies, standards creation, technical societies, conference management, and grant funding. HKN, as a part of IEEE, allows undergraduate students to interact with technical mentors and peers in a way hard to find elsewhere. As a former attendee of SLC, I have met countless friends and mentors from across the US, and have benefitted significantly from it. Additionally, there is a graduate school and company career fair at SLC, allowing students an exclusive invitation to network and interview with top employers and schools. I was able to get an interview for the University of Michigan PhD program through SLC, proving its benefit. Finally, SLC is newly introducing a student conference, allowing undergraduates a rare opportunity to be published.Goal from the HKN SLC Website:Join us this November for HKN’s premier event! The Student Leadership Conference is a great place to connect, to learn, and to work beside HKN members from around the globe! This weekend is dedicated to turning top students and chapter officers into leaders. This three-day event features tracks for leadership training, advisor programming, technical presentations, professional development, labs, workshops, and a career and graduate school recruitment fair!Don’t miss the recruitment fair, where top companies and universities will be here to meet YOU! Be interview ready, many are looking to hire for full-time, part-time and intern positions.Visit with the numerous IEEE Technical Society representatives who have joined us this weekend. IEEE can truly be your technical home, a place where you find and work with mentors and stay up-to-date on the latest trends. You can research in specific fields, meet friends and future colleagues, and possibly even find grant funds and fellowships. IEEE is a great resource. Use it!",
+        "attendance": "5",
+        "dates": "Typically Nov 6-8, can vary by around a month. Always in mid fall."
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 1435.0,
+          "description": "Because of the distance from Rutgers, attendees should fly to the conference. Estimated airfare to most domestic places, e.g. Dallas, is $250-300. This is a rough estimate, as fares vary widely based on location and date of booking. Transportation from airport to conference location is usually done by rideshare or shuttle, and is estimated at $60."
+        },
+        {
+          "category": "food",
+          "amount": 125.0,
+          "description": "Most meals are provided by the conference. Budget is for one meal ($25) for all attendees, typically on the day of arrival."
+        },
+        {
+          "category": "lodging",
+          "amount": 0.0,
+          "description": "Accommodation typically paid for by the conference organizer."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 250.0,
+          "description": "Typically $50 registration fee for members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 386,
+        "submission_id": 89824994,
+        "request_slot": 1
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "HKN Student Leadership Conference",
+      "total_requested": 1810.0,
+      "details": {
+        "Description of Competition/Conference": "Conference for chapter officers to attend and meet technical peers and mentors, present their research, participate in a career fair, and attend technical events.",
+        "Number of installments": 1,
+        "Location": "Dallas TX",
+        "Date(s)": "Nov 7-9, 2026",
+        "Attendance": 6
+      },
+      "line_items": [
+        {
+          "category": "Transportation **Per Trip if Series",
+          "amount": 1435.0,
+          "description": "Because of the distance from Rutgers, attendees should fly to the conference. Estimated airfare to most domestic places, e.g. Dallas, is $250-300. This is a rough estimate, as fares vary widely based on location and date of booking. Transportation from airport to conference location is usually done by rideshare or shuttle, and is estimated at $60."
+        },
+        {
+          "category": "Food **Per Trip if Series",
+          "amount": 125.0,
+          "description": "Most meals are provided by the conference. Budget is for one meal ($25) for all attendees, typically on the day of arrival."
+        },
+        {
+          "category": "Registration Fees",
+          "amount": 250.0,
+          "description": "Typically $50 registration fee for each member."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 386,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 7
+    }
+  ]
+}

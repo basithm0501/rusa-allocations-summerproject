@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "741",
+    "name": "Women's Political Caucus",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Founded in 1971, the National Women's Political Caucus is a multi-partisan organization dedicated to strengthening the role of women in government and discussing the most important issues affecting women today. The Women's Political Caucus of New Jersey and the Rutgers Women's Political Caucus are affiliates of the National WPC. WPC-NJ recruits and trains women candidates and their respective campaign organizations. WPC-NJ also endorses candidates who support reproductive freedom, the Equal Rights Amendment, and other issues that affect women and families. Our student chapter is committed to the goals of the National Women's Political Caucus and the Women's Political Caucus of New Jersey.",
+    "contact_name": "Ava Talwar",
+    "contact_position": "Treasurer -- Incoming President",
+    "contact_email": "at1572@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    143
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "We plan to have monthly meetings in which we will rent rooms of great size due to the nature of our guest speakers and lecturers. Aside from that, We also plan to meet biweekly and will be requesting rooms for the majority of those."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Fliers, Supplies for the Involvement Fair, Stickers, Pens, Shirts, etc. Also advertising for meetings where we spotlight influential women in politics and invite them to the University."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "Biweekly meetings: Snacks, Drinks, Candy to give out.Also, we do not have a series program but rather invite influential women in politics to speak to our club, and for these events we cater food. So, for these meetings that we incorporate into the semesters quite often, we require food since it occurs for a long period of time."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 143,
+        "submission_id": 88941018,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

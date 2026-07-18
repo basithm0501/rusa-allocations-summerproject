@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "588",
+    "name": "The Medium",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of this organization shall be to compose and distribute a weekly entertainment publication, which shall be entitled The Medium, for the consumption of Rutgers University community.",
+    "contact_name": "Vir Patel",
+    "contact_position": "Treasurer",
+    "contact_email": "vp581@scarletmail.rutgers.edu",
+    "rusa_category": "media"
+  },
+  "source_rows": [
+    423
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3602.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 1000.0,
+          "description": "Scanner (For digitization & preservation efforts)Filing Cabinet (Organization of old issues)Hard Drive (For devices)"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Fliers (market price)Advertisement"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "Pizza for Pitch Meetings to foster engagement, encourage involvement, and sustain long meetings. (60 each meeting Gerlandas + taxes/tips)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 735.0,
+          "description": "Pins (200 pins with imprint, 620 total) Stickers (250 stickers, 115 total) (Rutgers Day/Involvement Fair)"
+        },
+        {
+          "category": "software_website",
+          "amount": 252.0,
+          "description": "Website Hosting Costs"
+        },
+        {
+          "category": "other",
+          "amount": 115.0,
+          "description": "Trays for Paper Distribution within Student Centers (5 x 20)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 423,
+        "submission_id": 89853854,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "publication",
+      "name": "The Medium",
+      "total_requested": 4368.0,
+      "details": {
+        "description": "Since 1970, we’ve been a vital part of Rutgers, championing student journalism and satire as a means to bring people together. We strive to foster discussions about social and political issues while also providing a platform for alternative, queer, and diverse voices on campus. Our previous involvement fair had over 130 students that indicated interest in getting involved with The Medium and we have been experiencing a steady increase in involvement and readership. While the foundation and identity of The Medium is always the print format our organization has also made efforts to foster a social media presence with recent posts reaching up to 50k likes. Our team pours immense effort and dedication into every issue, creating a welcoming space for open dialogue and building a tight-knit community that has made this vast campus feel like home for many. Ultimately, with all the pressure students face day-to-day the goal we seek to achieve at The Medium is to give them an opportunity to laugh.",
+        "publication_type": "Newspaper",
+        "newspaper_number_of_issues": 13,
+        "newspaper_copies_per_issue": 500,
+        "newspaper_pages_per_issue": 8,
+        "newspaper_cost_per_page": 0.084,
+        "newspaper_cost_per_issue": 336
+      },
+      "line_items": [
+        {
+          "category": "newspaper_printing",
+          "amount": 4368.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 423,
+        "submission_id": 89853854,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1054",
+    "name": "Actuarial Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students with a strong interest in Actuarial Science, by providing a forum for students to discussrelevant issues and to assist those persons interested in a career as an actuary by providing: interviewing opportunities, company presentations, workshops,and exam study groups.",
+    "contact_name": "Muhid Khan",
+    "contact_position": "Treasurer",
+    "contact_email": "actuaryrutgers@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    231
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 700.0,
+          "description": "Cost of room bookings for Semester including equipment such as projectors + HDMI, Chairs, table."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "We will need: - Writing Instruments: Pens, Pencils, Highlighters, Markers, Erasers, Chalk -Paper Products: Printer Paper, Sticky Notes, Notebooks, Legal Pads, Envelopes, Posters -Folders & Binders: File folders, binders, binder clips, dividers -Stapling & Punching Tools: Staplers, Staples, Staple Removers, and HolePunchers -Adhesives: Tape, Glue, Paper Clips -Miscellaneous: Scissors, Rulers, Correction Fluid/Tape, and Rubber Bands"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "Flier Duplication"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Pizza/refreshments for general club meetings + professional meetings with company reps; enough to accommodate 40-50 people."
+        },
+        {
+          "category": "software_website",
+          "amount": 250.0,
+          "description": "Canva Pro/Linkedin Premium"
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "We usually print out laminated copies of our events and meetings which are either done on a poster format, A4 format, and a banner format. This is used for our tabling, meetings, events, and event advertisment at student centers."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 231,
+        "submission_id": 89405340,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Actuarial Career Fair",
+      "total_requested": 200.0,
+      "details": {
+        "description": "The point of this program is to connect our students (aspiring actuaries) with internship opportunities and potential full time roles. In the past we've had ~15 companies attend, and this event serves around 60 students. This is the biggest event of our fall semester.",
+        "dates": "September 18, 2026",
+        "attendance": "60",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "Last year we had a smaller room that costed us 50 dollars. We are expecting setup costs + our own purchases to make it close to 80"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "We order coffee + finger foods for the students + alumni/company reps to eat during the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 231,
+        "submission_id": 89405340,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

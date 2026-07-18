@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2036",
+    "name": "Corporate Finance Society (Rutgers)",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "Our purpose is to prepare students for careers in the corporate finance industry. We focus on placing students in corporate finance and treasury roles at leading firms. Through educational programming and networking opportunities throughout the academic year, we equip members with the skills and exposure needed to succeed in interviews and stand out to professionals in the corporate finance industry.",
+    "contact_name": "Emreen Kataria",
+    "contact_position": "Treasurer",
+    "contact_email": "ek850@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    216
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1870.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 720.0,
+          "description": "Room booking at Livingston Student Center or Rutgers Business School. Equipment: Projector."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Canva Pro (Teams) Subscription - $ 200 Mailchimp (Standard) plan - $116.67/month for 6 months"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "For the first General Meeting, we expect 80 people at this event and will be ordering approximately 8 pies ($24.5 each) from Gerlandas to accommodate this.For the last General Meeting, we expect We expect around 40 attendees and plan to order approximately three pies ($24.5 each) from Gerlanda’s to accommodate everyone."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "Merchandise to be distributed to everyone."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 216,
+        "submission_id": 89314310,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Professional Relations Organizations Mixer",
+      "total_requested": 900.0,
+      "details": {
+        "description": "Inviting a group of alumni and professors to discuss their experiences, while also providing tracks for students to follow that pique their interest the most.  We expect about 50-70 people to attend this event. We will plan to cater from Panera.",
+        "dates": "20 October 2026",
+        "attendance": "50-70",
+        "past_attendance": "50-70",
+        "location": "Rutgers Business School",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Booking a room in the Rutgers Business School Equipment: Projector"
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "We plan to cater from Panera for 50-70 attendees."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "Firm's Managing Directors: $0Junior Analysts: $0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 216,
+        "submission_id": 89314310,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Firm Case Competition (New York City)",
+      "total_requested": 650.0,
+      "details": {
+        "location": "New York City",
+        "description": "We will be organizing a Case Competition at a firm for a group of students interested in exploring careers in commercial and corporate banking. During the visit, Case Competition participants will also have the opportunity to tour the office, engage with the Firm's professionals, and learn about the company’s operations, culture, and internship programs. This visit will provide students with valuable networking opportunities and real-world insights into the banking industry.",
+        "attendance": 6,
+        "dates": "11/11/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 350.0
+        },
+        {
+          "category": "food",
+          "amount": 300.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 216,
+        "submission_id": 89314310,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

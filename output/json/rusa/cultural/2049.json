@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2049",
+    "name": "Gujarati Student Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the organization shall provide a network for students who are Gujarati or have an interest in the culture by providing a forum for students to discuss and socialize. Gujarati Student Association hopes to bring Gujarati traditions to all students who are interested in celebrating and learning the culture. We also aim to support fellow Gujarati students by giving them a place to get in touch with their culture.",
+    "contact_name": "Maanav Amin",
+    "contact_position": "Treasurer",
+    "contact_email": "ma2350@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    244
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1300.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "Oftentimes pencils, paper, notebooks, or other miscellaneous writing supplies are needed during meetings so all members can come together and brainstorm ideas while also playing interactive games to share them."
+        },
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Flyers and pamphlets are often printed and advertised to help spread the name of the organization and various events held throughout the year."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "Food is purchased sometimes for general board meetings as a way to say thank you to all the members for the hard work they put in. Birthdays are also always celebrated with special treats and desserts."
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "Projectors and other software programs are sometimes needed to help with the presentations during meetings and these can often include subscriptions to Canva among other things."
+        },
+        {
+          "category": "duplications",
+          "amount": 300.0,
+          "description": "Program copies are distributed among other members of the Rutgers community whenever events are held, so fliers need to be printed in color and in large quantities."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 244,
+        "submission_id": 89484785,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "GuSA Garba",
+      "total_requested": 10050.0,
+      "details": {
+        "description": "The goal of the yearly garba is to spread the essence of Gujarati culture among all the members of the Rutgers community. The garba brings out upwards of 1300 people who are all provided with water and a large space where they can perform traditional Gujarati garba. A live band is also hired to simulate the true experience of this traditional event that is so important to Gujarati culture. In the intermission, a prayer is held commemorating the goddess that is worshipped during Garba and allows for Gujarati values and culture to continue to spread among the entire Rutgers community.",
+        "dates": "10/9/2026",
+        "attendance": "1400",
+        "location": "Livingston Recreational Center",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "The janitorial and electrical services required total to upwards of $1500, the stage needed for the live band to be set up on is about $1000, and the room booking itself comes out to around $500 for the event."
+        },
+        {
+          "category": "advertising",
+          "amount": 800.0,
+          "description": "Digital flyers are made and sent out along with promotional reels at various locations that require different forms of equipment and props needed. A large banner is also purchased to prop up during the event behind the live band to help with marketing and publicity."
+        },
+        {
+          "category": "food",
+          "amount": 350.0,
+          "description": "Water bottles are bought and supplied to every attendee, along with extra in case anyone needs it as well as for RUPD and security who are present at the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Traditional flowers and umbrellas are often used to decorate the backdrop and stage where people can stop by to take pictures. The largest expense is the traditional Dandiya sticks which are used during Raas, a dance at the end of the Garba night, where each attendee receives the sticks so they can partake. This cost itself is typically over $600."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 4600.0,
+          "description": "Ujjval Vyas - Live Music - $3100TarakxShots - Photography/Videography - $1500"
+        },
+        {
+          "category": "other",
+          "amount": 300.0,
+          "description": "The idol of the goddess and the stand it rests on along with lamps have to be purchased for the center of the Garba dance floor to commemorate the celebration of the festival."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 244,
+        "submission_id": 89484785,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "GuSA New Year",
+      "total_requested": 2175.0,
+      "details": {
+        "description": "The goal of this program is to celebrate the Gujarati New Year and unite members along with those in the Rutgers community to come together and enjoy a night filled with food, festivities, and games. The event aims to educate both members and the broader community about Gujarati traditions, values, and history, encouraging cultural appreciation and awareness. It also strengthens community bonds by providing a space for social interaction, networking, and shared celebration, while instilling pride in cultural identity. The event serves as an opportunity to bring people together to mark the beginning of a new year with traditional customs, music, dance, and food.",
+        "dates": "11/5/2026",
+        "attendance": "200",
+        "location": "Busch Student Center Multipurpose Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "The room booking is the largest cost incurred often around $350 with other rental equipment like speakers, projectors, and certain lights being an additional cost."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "Promotional reels and flyers are made digitally and physically and supplies are needed to help boost their performance and outreach."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Traditional Gujarati snacks like Kurkure, Khaman, and more are often provided to help attendees immerse themselves further into Gujarati culture. Drinks like Chaas and Mango Lassi are also given to all those in attendance."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 575.0,
+          "description": "Tablecloths are needed for all the tables along with additional decorations to adorn the food/drink stand, the stage, and table centerpieces. Traditional games like Nimbu Chamchi are also played among others and equipment is needed to operate those and allow for all attendees to participate."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 250.0,
+          "description": "TarakxShots - Photography - $250"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Prizes, like Taco Bell giftcards, are given out to the winners of various games to make them more competitive and engaging."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 244,
+        "submission_id": 89484785,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

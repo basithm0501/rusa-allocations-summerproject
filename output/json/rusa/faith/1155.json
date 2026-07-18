@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1155",
+    "name": "BAPS Campus Fellowship",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Mission of BAPS Campus Fellowship – Rutgers University: BAPS Campus Fellowship (BCF) at Rutgers University strives to create a welcoming community for students to learn, grow, and thrive while deepening their connection to Hindu values and heritage. As a chapter of the nationwide BAPS Campus Fellowship, our mission is to unite students from diverse backgrounds, promote cultural awareness, and provide opportunities for personal, spiritual, and academic development. We pursue this mission by: - Fostering personal growth through weekly youth meetings that equip students with practical skills, mentorship, and guidance to succeed in college while balancing academics and faith. - Providing spiritual support through assemblies like the “Prayer Sabha,” which offers students peace, motivation, and encouragement during stressful times, alongside thoughtful care packages. - Building community through retreats and outings where students strengthen friendships, develop teamwork, and build lasting memories. - Celebrating culture with our signature annual Diwali program, which brings together hundreds of students and community members to experience the traditions of the Hindu festival of lights through prayers, cultural performances, and uplifting talks. With the ongoing support of Rutgers University, BCF has been able to serve students for over a decade—creating spaces that inspire character, service, and cultural identity, while cultivating a sense of belonging that extends beyond campus life.",
+    "contact_name": "Adarsh Patel",
+    "contact_position": "Chief Financial Officer / Treasurer",
+    "contact_email": "arp271@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    151
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1100.0,
+          "description": "This is to cover our large-scale annual event, BCF Campus Diwali! This is out most important expense since we have a huge celebration each year with hundreds of people by reserving a full hall and making all of the additions possible!"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 500.0,
+          "description": "This expense covers all of our decoration and supplies needed for the event. We have over 400 students and faculty attend our event due to our prevalent Indian community, and therefore make our event very aesthetic and appealing."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We advertise to many different families and organizations by offering a lot of opportunities to collaborate whether through ads or other PR presence! This expense would go towards that."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "We bring food to every meeting and feed everyone at the end for being with us and helping us plan our events! We also cater for this event and thank each and every attendee by giving them a meal to eat. This is not only in sync with our Indian traditions, but also a big part of our celebration as a whole. This is to signify they will have a happy and prosperous Diwali!"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 700.0,
+          "description": "This expense is for the promotional t-shirt and goodie bag we give to each attendee at the end of our event as a thank you for attending! Every year, we supply promotional shirts/pens to our organization!"
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "We use a few professional softwares of which are paid to synchronize our program into a cohesive show. QLab, ProPresenter, and SlideDomain are a few of we use consistently each year for a very smooth show."
+        },
+        {
+          "category": "uniforms",
+          "amount": 400.0,
+          "description": "Each year, we bring on 3-4 performing teams to perform at our event. This cost covers their costumes as we get them from India and are not able to find them made anywhere in the US."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "For all miscellanous costs such as decorations, monthly upkeep fees, and reimbursements for our members as well as tip for all service members involved in our event!"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 151,
+        "submission_id": 88958914,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "BAPS Annual Campus Diwali Celebration!",
+      "total_requested": 1800.0,
+      "details": {
+        "description": "Every year, BCF proudly hosts our Annual Campus Diwali Celebration, bringing the community together to honor one of the most vibrant and meaningful festivals in Hindu culture. The goal of this event is to foster cultural awareness, build community, and create an inclusive space where students of all backgrounds can experience and celebrate the significance of Diwali.The celebration features a lively exhibition showcasing student-created art, highlighting the creativity and cultural expression within our community. From traditional to contemporary pieces, the exhibition encourages engagement with the rich artistic heritage tied to Diwali.To make the evening even more special, we provide food for all attendees, creating a warm and welcoming environment where students can connect, celebrate, and feel a sense of belonging. This annual tradition continues to grow each year, strengthening community ties and spreading the spirit of Diwali across campus.",
+        "dates": "October 27th, 2026 (TBD)",
+        "attendance": "500-600",
+        "location": "Livingston Hall ABC"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1100.0,
+          "description": "All room rental and equipment costs including stages, lecterns, microphones, and other programming tools."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We do use flyers and other printing methods to spread the word of our event"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "We cater a full meal and drinks for all attendees!"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Heavy decoration including backdrops, photo area, streamers, and other printables."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 151,
+        "submission_id": 88958914,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

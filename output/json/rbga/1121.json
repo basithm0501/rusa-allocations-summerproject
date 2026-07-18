@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1121",
+    "name": "Rutgers University Supply Chain Association",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "The purpose of the organization shall be to serve as an intellectual and socialforum that provides the students with corporate and academic experiences topromote their growth as future Supply Chain professionals.• General Interest Meetings are events where students can learn more aboutsupply chain management as well as interact with current club members.• The Mentorship Program enables underclassmen to be paired withupperclassmen to learn more about the major and how to successfully obtainan internship.• Corporate Events are co-sponsored events with large Fortune-500 companiesthat enable students to learn about current job opportunities and networkwith company recruiters.",
+    "contact_name": "Mansha Tripathi",
+    "contact_position": "Treasurer",
+    "contact_email": "mt1146@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    223
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1010.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "The line items concern booking a room with technology (100), and we need access to 1 projector and screen in the room for 6 general interest meetings. Thus 6 general interest meetings * $100 = $600. The space within the Rutgers Business School will be booked on 09/14/2026, 09/28/2026, 10/12/2026, 10/26/2026, 11/09/2026, 11/23/2026."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "We will order food from Gerlanda's and buy 6 pies of pizza at approximately $18.25 a pie with service charge (15). The total cost of food comes out to be $109.50+$15 surcharge = $124.50. Food will be ordered for the first and last general interest meetings. Thus, 2 general interest meetings (for the Fall 2026 semester) * $125 = $250."
+        },
+        {
+          "category": "software_website",
+          "amount": 10.0,
+          "description": "Maintaining the club website through Cursor Pro. We will need access to maintain the website domain, which comes out to $10/year. Hence, approximately $10 for the entire year is needed to maintain the club website."
+        },
+        {
+          "category": "other",
+          "amount": 150.0,
+          "description": "Supplies for Fall 2026 Involvement Fair: craft supplies, poster boards, etc. These supplies assist in increasing RUSCA’s meetings/events turnout and helps us guide students professionally."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 223,
+        "submission_id": 89340110,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Supply Chain Professional Development Series",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "Throughout the semester, RUSCA partners with numerous corporations (e.g. Johnson & Johnson, Amazon, Tiffany & Co., Bayer, L’oréal, etc.) to provide professional development sessions for RBS students.  The company will bring professionals to help students fine-tune their elevator pitches, nail the STAR method, and perfect their non-verbal cues. The professionals will also offer career advice to students interested in pursuing a career in supply chain, logistics, operations, etc. This aligns with RUSCA's mission to provide students with a network of supply chain professionals to lean on as they navigate their early careers. There will be five corporate events in the Fall 2026 semester. Note: Large corporations oscillate between dates at times. With that said, RUSCA intends to hold 5 in-person corporate events with the key firms in the supply chain/operations field, where some of the companies we work have been mentioned.",
+        "installments": "5",
+        "dates": "09/23/2026, 10/07/2026, 10/21/2026, 11/04/2026, 11/18/2026",
+        "attendance": "250",
+        "location": "Events 1-5 will be in the Rutgers Business School. Based on room availability (as Rutgers Business School fills up quickly), we may opt for the Livingston Student Center - historically these are the two buildings we have held events in (mostly Rutgers Business School)",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "The line items include any rental fees that may be incurred: this includes a mixture of equipment rentals/room booking fees (200). There will be 5 events thus 5 events * $200 fees = $1000."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 223,
+        "submission_id": 89340110,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

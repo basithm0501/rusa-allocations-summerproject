@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1487",
+    "name": "Primate Conservation Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We are a student-led organization that promotes the conservation of primates. Some of the things we do is build enrichment toys for primates in enclosures, go on educational field trips, invite guest speakers to talk about their work or interest in primate conservation, and raise awareness and funds to contribute to the preservation of wild primates in their natural habitats.",
+    "contact_name": "Madeline Young",
+    "contact_position": "President",
+    "contact_email": "mgd11@scarletmail.rutgers.edu",
+    "rusa_category": "action"
+  },
+  "source_rows": [
+    8
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 200.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "We plan to provide catering for a few of our meetings every semester, including 2 guest speaker events and an the first general meeting of the semester."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 8,
+        "submission_id": 88269498,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Interdisciplinary Career Guidance Fair",
+      "total_requested": 175.0,
+      "details": {
+        "description": "An event where students and educators at all levels can share their experiences within the anthropology career field. This doubles as a networking opportunity where undergraduate students can speak with guest speakers from Rutgers as well as other organizations, graduate/PhD students, and potential employers.",
+        "dates": "10/15/26",
+        "attendance": "30",
+        "location": "Douglas Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 75.0,
+          "description": "Projector and Audio Equipment for Guest Speakers"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Catered meal will be provided for guests"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 8,
+        "submission_id": 88269498,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Enrichment Toy Building",
+      "total_requested": 120.0,
+      "details": {
+        "description": "Constructing enrichment toys for primates of all sizes to donate to local zoos to provide engaging structures into their enclosures.",
+        "installments": 4,
+        "dates": "9/9/26, 9/30/26, 10/21/26, 11/11/26",
+        "attendance": "8",
+        "past_attendance": "8-10 Individual",
+        "location": "Douglas Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 20.0,
+          "description": "Snacks provided during events"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "This will be used to purchase hardware and supplies for the enrichment toys"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 8,
+        "submission_id": 88269498,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "trip",
+      "name": "Enrichment Toy Donation Zoo Trip",
+      "total_requested": 1270.0,
+      "details": {
+        "installments": "2",
+        "location": "Philadelphia Zoo, Bronx Zoo",
+        "description": "This trip involves donating the enrichment toys created over the semester and installing them within the primate exhibits.",
+        "attendance": "10",
+        "dates": "9/15/26, 11/15/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 70.0,
+          "description": "Parking at each location is $20 and $15 to account for tolls both ways"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 600.0,
+          "description": "Ticket pricing for both locations are $30 each"
+        },
+        {
+          "category": "food",
+          "amount": 600.0,
+          "description": "Providing one $30 meal per person for both trips"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 8,
+        "submission_id": 88269498,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1277",
+    "name": "Chavaya Student Organization of Rutgers",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Jewish Experience (RJX) is a vibrant outreach and educational club dedicated to uniting Jewish students across the Rutgers campuses through engaging discussions, renowned speakers, and community-building events. Our initiatives, such as weekly dinners paired with thought-provoking seminars, foster a strong sense of connection and belonging among our members.",
+    "contact_name": "Peleg Wolfsohn",
+    "contact_position": "Treasurer",
+    "contact_email": "pw342@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    10
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 20000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 20000.0,
+          "description": "Room rental at Alex library twice a week. Room reservation at Hillel once a week. Cleaning Fees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 10,
+        "submission_id": 88269557,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Hanukkah Party",
+      "total_requested": 18500.0,
+      "details": {
+        "description": "This signature stand-alone event is our club's and the broader community's premier holiday celebration. It is designed to foster community spirit and celebrate the Festival of Lights. This program transforms any chosen venue into a festive hub, catering to all students while teaching about the story of Hanukkah through joy.",
+        "dates": "12/2/2026",
+        "attendance": "120",
+        "location": "Alexander Library or 13 Mine Street",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 3000.0,
+          "description": "Alexander Library room rental"
+        },
+        {
+          "category": "food",
+          "amount": 10000.0,
+          "description": "Kosher food, a lot of Sufganiyot, and golden chocolate coins."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 2500.0,
+          "description": "Candles, Hanukkah menorah, speakers, lights, balloons, plates, napkins, utensils."
+        },
+        {
+          "category": "other",
+          "amount": 3000.0,
+          "description": "Party Perfect Rentals; Moon Bounce and Obstacle Course"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 10,
+        "submission_id": 88269557,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Chavaya in the Library",
+      "total_requested": 85000.0,
+      "details": {
+        "description": "RJX will host a structured series of large-scale weekly engagement programs combining catered dinners with guided discussions, pro-bono guest speakers, and community-based learning. These events serve 200+ students per semester and are designed to foster sustained participation, cultural education, and peer engagement across Rutgers campuses. The students are encouraged to learn Jewish values and wisdom, both old and new. Many of our students experience religiously based food restrictions, so this series might be one of the few kosher options for them.",
+        "installments": "7",
+        "dates": "09/23/2026, 10/21/2026, 10/28/2026, 11/04/2026, 11/11/2026, 11/18/2026, 11/25/2026",
+        "attendance": "300",
+        "location": "Alex Library, Pane Room.",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 20000.0,
+          "description": "Alex Library, similar costs as our overhead"
+        },
+        {
+          "category": "food",
+          "amount": 85000.0,
+          "description": "Due to religious dietary laws, many of our students are unable to eat at other clubs and events.  This club is a place for them to experience college life. With a variety of food, each session, students get to enjoy Kosher meals from different places in the area."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 10,
+        "submission_id": 88269557,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1653",
+    "name": "Yugioh Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "This is a club for those who play Yu-Gi-Oh! in the Rutgers New Brunswick area. Our club welcomespeople of all skill levels, genders, and ethnicities to a strategic tabletop game. Our club includescollectors and competitors who are highly passionate about this popular interactive game. If you arenew and do not know how to play or have cards, no worries, we have coaches and loaner decks foryou to practice with. If you are a returning member and would like to train for the competitive scene,we have tournaments for that also. All skill levels are welcome! Do not hesitate to ask for help ingetting started! I hope we can all have fun playing the game we love (to hate).",
+    "contact_name": "Anthony Rigatti",
+    "contact_position": "Treasurer",
+    "contact_email": "adr179@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    404
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 11150.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 1800.0,
+          "description": "Digital timers for tournaments, playmats, card protectors and sleeves for competitive play, deck boxes for storing cards/game pieces, dice and other game pieces/accessories, binders for collection display, and tins/containers for transportation and storage of cards or game pieces."
+        },
+        {
+          "category": "advertising",
+          "amount": 250.0,
+          "description": "Promotion on Facebook and Instagram"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2100.0,
+          "description": "Weekly food and drinks expenses average around $150 per week of pizzas and drinks for all participants."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 7000.0,
+          "description": "Booster packs and starter/structure decks released during the semester are used for promotional giveaways. All product is purchased from Konami-authorized vendors, to be distributed to new and returning members of all skill levels. Also, playmats are used for playing the trading card game and may be included in giveaways. This is to encourage competition, fair gameplay, and participation and add new relevant cards for those who do not have access to other ways to find such cards to build a deck and compete with others on an equitable playing field."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 404,
+        "submission_id": 89848613,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "3v3 Case Tournament",
+      "total_requested": 1825.0,
+      "details": {
+        "description": "This program will hold a competition during one of our assigned meeting days in which students will be able to display their skills gained through their training in the game, whether that be over years of experience or this very semester, competing with one another in a best of three, swiss-style tournament to decide who is the best and victor of the Rutgers Yugioh Club for that semester. There is no prize for the competition or actual winner; this is meant strictly as a way to test each student on their growth and claim glory and pride in themselves. We do request a small promotional giveaway for all attendees.",
+        "dates": "Friday 12/4/26",
+        "attendance": "40",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 125.0,
+          "description": "Promotional posts and videos on Facebook on Instagram"
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "Pizza and drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1400.0,
+          "description": "Relevant set release of product (booster boxes/packs, starter decks, playmats, sleeves) used for promotional giveaway"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 404,
+        "submission_id": 89848613,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Yugioh Regional Qualifier Conference",
+      "total_requested": 4110.0,
+      "details": {
+        "installments": "2",
+        "location": "Pennsylvania Convention Center",
+        "description": "Yugioh Regionals is a term for various Yugioh competitions held in the tri-state area and involve regional-level players. Those who top these competitions can compete nationally at one of the most rigorous and intricate tabletop trading card games. Our club aims to create an environment to nurture curiosity and advance students' critical thinking, multitasking, and situational awareness in a dynamic game. Allowing students who worked to heighten their skills as duelists over the semester to test it on a larger stage creates competition and satisfaction in themselves as they progress.",
+        "attendance": 15,
+        "dates": "09/12/26 and 11/28/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 3000.0,
+          "description": "We will most likely take the train or rideshare to Philadelphia, which is  within a 1.5 hour drive from Rutgers University. After researching Uber/Lyft rates per mile and train ticket prices, these estimates vary around 3000 for 2 trips for 15 students each trip."
+        },
+        {
+          "category": "food",
+          "amount": 450.0,
+          "description": "15$ will be allocated per person per trip."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 660.0,
+          "description": "Each competition has a registration fee of $22. Thus, we are attending 2 conferences with 10 participants to represent Rutgers meaning 15*22*2."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 404,
+        "submission_id": 89848613,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "Rutgers Takeover",
+      "total_requested": 300.0,
+      "details": {
+        "Description of Competition/Conference": "Members of Rutgers Yugioh takeover a store called Illustrious Card and Games, informally known as ICG, which is a card shop near the Rutgers New Brunswick Campus that many members already go to in their own time. Members are given the chance to play against others outside of the Rutgers Yugioh Club for more experience. The Rutgers Yugioh Club members know one another well, but that also means we know each other's decks and strategies well, asking for others' opinions and help on their decks and strategies. Holding this event allows members to experience foreign play styles and decks in a more open and public, potentially more competitive setting, as well as meet new people.",
+        "Location": "Illustrious Cards and Games",
+        "Date(s)": "2026-10-17 00:00:00",
+        "Attendance": 10
+      },
+      "line_items": [
+        {
+          "category": "Transportation **Per Trip if Series",
+          "amount": 200.0,
+          "description": "Uber/Lyft will be about 200 there and back for 10 people. Uber/Lyft prices are dependent on availability and time of day."
+        },
+        {
+          "category": "Registration Fees",
+          "amount": 100.0,
+          "description": "ICG charges $10 per person for its weekly tournament"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 404,
+        "request_slot": "COMPETITION 1"
+      },
+      "sequence": 4
+    }
+  ]
+}

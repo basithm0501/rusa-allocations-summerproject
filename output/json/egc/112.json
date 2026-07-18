@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "112",
+    "name": "Tau Beta Pi",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "As the only academic honor society that confers recognition on eligible individuals from all engineering disciplines, Tau Beta Pi provides leadership and professional development training for engineering students and alumni members, recognizes those who have conferred honor upon their Alma Maters by distinguished scholarship and exemplary character as students in engineering, or by their attainments as alumni in the field of engineering, promotes lifelong alumnus member involvement and cultivates a community of dedicated high achievers.",
+    "contact_name": "Parth Patel",
+    "contact_position": "President",
+    "contact_email": "rutgerstaubetapi@gmail.com"
+  },
+  "source_rows": [
+    107
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 400.0,
+          "description": "Food for general body meetings"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 107,
+        "submission_id": 88644011,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Professional Development / Alumni Events",
+      "total_requested": 500.0,
+      "details": {
+        "description": "The goal of this series program is to strengthen the professional development of students within the organization. It is to ensure that students have acquired the resources needed as well as any additional resources required to develop their professional career.",
+        "installments": 5,
+        "dates": "10/06/2026, 10/20/2026, 11/11/2026, 11/26/2026, 12/2/2026",
+        "attendance": "100",
+        "location": "FBO-108, CCB-1303",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Food will be provided each professional development / alumni networking event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 107,
+        "submission_id": 88644011,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "The Tau Beta Pi Association's 120th Annual Convention",
+      "total_requested": 853.0,
+      "details": {
+        "installments": "No",
+        "location": "Tucson, AZ",
+        "description": "The Convention serves as:The supreme governing body of Tau Beta Pi conducting the business of the Association. At Convention, new chapters are granted, the Executive Council is elected, and the Constitution & Bylaws are amended, when appropriate.A leadership opportunity for student delegates, offering professional development sessions, Engineering Futures sessions, Committee Meetings, Chapter Development, and the National Interactive Chapter Exchange (NICE).An opportunity for all delegates to network and socialize with each other!The NJ Beta Chapter is required to attend this conference as a voting delegate in order to update information regarding its constitution and various amendments related to its standing and operation. It serves our mission because it helps establish guidelines for how the chapte runs and operates as well as what the chapter officers should account for while working throughout the semester.",
+        "attendance": "2",
+        "dates": "10/08/2026, 10/09/2026, 10/10/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 853.0,
+          "description": "This covers the costs of flight to and from the event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 107,
+        "submission_id": 88644011,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

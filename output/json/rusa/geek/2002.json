@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2002",
+    "name": "Furry Culture Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The term “Furry” describes a diverse community of fans, artists, writers, gamers, and role players interested in anthropomorphic depictions of animals. Many members of the Furry community create a personal anthropomorphized animal character, or a fursona, with whom they identify. Common practices in the community then center around the love of said characters through artwork, crafts , dance, music, cosplay, and countless other expressive outlets. The purpose of the FCA is to provide students of Rutgers University that identify as members of the Furry community, or who have interests similar to that of the Furry community, with a means of networking with other members of that community. The FCA also serves to educate the greater Rutgers University community on Furry culture; it aims to teach them how to engage in the aforementioned activities within the Furry community, as well as provide the support to do so.",
+    "contact_name": "Zach Hemsath",
+    "contact_position": "President",
+    "contact_email": "arh168@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    181
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Sewing and Crafting Night",
+      "total_requested": 600.0,
+      "details": {
+        "description": "Part of the goal of our organization is to encourage creativity and to help our members develop new skills related to the furry community. In order to do so, we plan on hosting an event that will allow our members to learn how to craft and sew various items from different sewing supplies. This will include how to make small plush objects as well as how to sew and create one's own fursuit. A fursuit is a costume or cosplay of a person's fursona, which itself is a person's furry persona. In other words, it is a character that a person makes and designs themself. This event will allow them to further explore the artistic aspects of our community by teaching them the necessary skills to create fursuits and display them. Furthermore, it will allow them to meet other members of the Rutgers student population who have an interest in creative crafting and sewing, thus furthering their network at Rutgers.",
+        "dates": "9/23/2026",
+        "attendance": "20",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 100.0,
+          "description": "A projector is required for this event, we would have to rent it"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "For this event, we will need to purchase sewing and crafting equipment and supplies, such as sewing needles, thread, and various pieces of fleece and fur."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 181,
+        "submission_id": 89137956,
+        "request_slot": 2
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Furry Culture Association General Meeting",
+      "total_requested": 1500.0,
+      "details": {
+        "description": "The goal of our organization is to allow the Rutgers student populace to expand their social network with other members of the community. In addition, we also provide educational information on the furry subculture and allow them to learn more about the community. To do so, we host various fun events and activities open to all students on campus that allow them to meet new people and interact with the Rutgers community. Our events also teach people who do not know information about the furry community by implementing educational information in our events. The furry community is a safe space for creative expression, and this translates into our organization, as our meetings give anyone who comes a chance to express themselves however they wish without judgment. Our meetings allow people to be themselves in a safe place and meet new people in the Rutgers community.",
+        "installments": 7,
+        "dates": "9/9/2026, 9/23/2026, 10/07/2026, 10/21/2026, 11/04/2026, 11/18/2026, 12/09/2026",
+        "attendance": "25",
+        "past_attendance": "25",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Some activities we do require the projector, which is an added fee to rent and use. In addition, we plan to use different room setups for some of our meetings."
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "We offer refreshments at our meetings, and it costs approximately $100 to accommodate for all members that attend per meeting."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Some of our meetings require the use of certain supplies, such as art supplies."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 181,
+        "submission_id": 89137956,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "Furpocalypse 2026",
+      "total_requested": 7200.0,
+      "details": {
+        "installments": "No",
+        "location": "Stamford, Connecticut",
+        "description": "The goal of the Furry Culture Association is to create a network for our members in the Rutgers student community to meet and connect with other members of the furry community. The best way for our organization to complete its goal is to allow our members to attend a furry convention where they will be able to not only meet and talk to other members and experts from within the community but also make lasting connections with them. Not only will this help our organization further our goal to help existing members of the community, but also allow curious Rutgers students who wish to learn more about our subculture through hands-on experience. By going to this convention, it will create new opportunities for the Rutgers student body, as well as allow them to experience everything the furry community has to offer.",
+        "attendance": "20",
+        "dates": "10/29/2026-11/01/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1200.0,
+          "description": "We will need funding to pay for students' train tickets as we will be taking the train. Each train ticket is approximately $100 for both ways, however, Amtrak provides group travel discounts that will lower the overall cost. We have 20 people interested in going on the trip, so we will need $1200 total to cover everyone's ticket."
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 1500.0,
+          "description": "Standard early registration is $75 per attendee. 20 attendees will total $1500 in registration."
+        },
+        {
+          "category": "food",
+          "amount": 1200.0,
+          "description": "Assuming each person spends $60 on food, we will need $1200 to cover food costs on this trip."
+        },
+        {
+          "category": "lodging",
+          "amount": 3300.0,
+          "description": "Hotel room costs for the entire weekend are $660 per room total. In order to accommodate all of our members and cover additional taxes, government fees, and gratuity, we will need 5 hotel rooms."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 181,
+        "submission_id": 89137956,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

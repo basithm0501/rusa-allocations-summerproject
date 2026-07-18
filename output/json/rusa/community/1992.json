@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1992",
+    "name": "Rutgers University Blood Initiative",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "We are an organization dedicated to combating local blood shortages. Our mission is to support local blood centers by empowering, educating, and mobilizing the next generation of blood donors. We are a part of the National Organization known as ‘University Blood Initiative’’, which empowers local blood centers throughout the nation. We are a community of dynamic and passionate young leaders from across the nation. We work to support our local centers by informing and educating our communities. United we have the power to create a safer and more sustainable blood supply. Through our university chapter, we plan to raise awareness of having enough blood supply at Robert Wood Johnson Barnabas Health, that goes locally to the patients in the hospital, so that no one has to worry about a shortage of blood during any kind of procedure. Even in the best of times, America’s blood supply is less than robust. The national supply often barely meets the demands for necessary surgeries, and difficulties in distribution can lead to outright shortages on a local level. Overall blood donation rates are low, and, to exacerbate the issue, the average blood donor is well into middle age. Our blood supply is facing a steep decline in the next few years, and young donors remain far too disengaged to prevent it. That’s where we come in. Especially during these hard times of a global pandemic, this is the least we can do to help our frontline workers. In a partnership with the local blood center at Robert Wood Johnson Barnabas Health, we will be hosting blood drives along on and around campus. Students will have the opportunity to donate at the drives as well as encourage others to participate in this good cause. They will also be open to numerous volunteering opportunities and be able to acquire service hours for their contribution. We will be inviting speakers from the health care field as well as survivors for educational seminars and Q&A sessions that focus on the importance of blood donors and their need, especially among the youth. We aim to empower this generation, and hence we will be participating in educational campaigns in order to raise awareness. We will be reaching out to the general population outside of Rutgers, including high schools and community colleges and Rutgers students will have an opportunity to enhance their leadership and communication skills via the events. Interested students will have a chance to host and participate in presentations and seminars on various topics. We will be hosting fun fundraising events for the organization and RWJ Barnabas Health. We also look forward to engaging with other organizations at Rutgers University and participate in collaborative events.",
+    "contact_name": "Sude Mutlu",
+    "contact_position": "President",
+    "contact_email": "Sm2685@scarletmail.rutgers.edu",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    447
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 620.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Funds requested will cover university facility rental and required setup for blood drives and member meetings. This includes: (1) room rental fees for Student Centers/classroom spaces large enough for donor flow, waiting areas, and meeting seating; and (2) setup-related costs such as tables and chairs, privacy partitions, basic A/V (projector/microphone) for check-in and announcements, power access/extension cords, custodial/room reset services, and on-site staff labor for setup/teardown as required by the venue. These expenses ensure compliant, safe, and efficient events—adequate space for screening and donation, clear traffic flow, and reliable communication during drives and meetings—aligned with Rutgers policies and our blood-collection partners’ operational standards."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 0.0,
+          "description": "Do not require office supplies"
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "We request funds to promote general meetings primarily via no-cost Instagram posts/stories, supplemented by limited on-campus print. Expenses cover black-and-white letter flyers, a small number of 11×17 color posters for high-traffic boards, and tape/pushpins/QR-code stickers to drive RSVPs to Instagram. This modest print presence increases visibility beyond social media and reaches students who don’t follow our accounts, improving attendance and volunteer engagement."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 200.0,
+          "description": "We request $200 to provide light refreshments at a general meeting. Funds will cover water, assorted snacks (granola bars, fruit, chips), and pizza or bakery trays to support attendance, keep sessions on schedule, and accommodate volunteers coming from class. We will include basic dietary options (e.g., vegetarian and nut-free items) and purchase from low-cost campus/local vendors to stay within budget."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 20.0,
+          "description": "We give away RUBI merchandise which may cost up to 20 dollars."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 447,
+        "submission_id": 89863281,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Blood Drive",
+      "total_requested": 620.0,
+      "details": {
+        "description": "The Blood Initiative organizes campus-wide blood drives to support local hospitals and address ongoing blood shortages. Our program focuses on recruiting donors, coordinating with blood banks, and ensuring a smooth and safe donation process. To achieve this, we allocate funds toward essential supplies such as donor refreshments, promotional materials, volunteer coordination, and event logistics. These expenses help maximize donor turnout, maintain a positive donor experience, and ultimately contribute to sustaining an adequate blood supply for patients in need.",
+        "installments": "4",
+        "dates": "09/20/2026, 10/10/2026, 11/15/26, 11/16/26",
+        "attendance": "450",
+        "location": "Sojourner Truth Apartments, Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Funds requested will cover university facility rental and required setup for blood drives and member meetings. This includes: (1) room rental fees for Student Centers/classroom spaces large enough for donor flow, waiting areas, and meeting seating; and (2) setup-related costs such as tables and chairs, privacy partitions, basic A/V (projector/microphone) for check-in and announcements, power access/extension cords, custodial/room reset services, and on-site staff labor for setup/teardown as required by the venue. These expenses ensure compliant, safe, and efficient events—adequate space for screening and donation, clear traffic flow, and reliable communication during drives and meetings—aligned with Rutgers policies and our blood-collection partners’ operational standards."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "We request funds to promote general meetings primarily via no-cost Instagram posts/stories, supplemented by limited on-campus print. Expenses cover black-and-white letter flyers, a small number of 11×17 color posters for high-traffic boards, and tape/pushpins/QR-code stickers to drive RSVPs to Instagram. This modest print presence increases visibility beyond social media and reaches students who don’t follow our accounts, improving attendance and volunteer engagement."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "We request $200 to provide light refreshments at a general meeting. Funds will cover water, assorted snacks (granola bars, fruit, chips), and a modest pizza or bakery tray to support attendance, keep sessions on schedule, and accommodate volunteers coming from class. We will include basic dietary options (e.g., vegetarian and nut-free items) and purchase from low-cost campus/local vendors to stay within budget."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 447,
+        "submission_id": 89863281,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

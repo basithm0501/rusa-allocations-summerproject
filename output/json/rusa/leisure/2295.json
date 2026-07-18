@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2295",
+    "name": "The Offline Project",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of our organization is to create a community of students who seek to reduce social media usage, replace social media use with human-centric forms of interaction, and reconnect with family and friends through non-social media.",
+    "contact_name": "Andy Liu",
+    "contact_position": "President",
+    "contact_email": "al1805@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    235
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Cost of renting a room for our general meetings, as well as any sound equipment that we may need to set up for music during our meetings."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 150.0,
+          "description": "Art supplies, paper, tape, erasers, markers, pens, staples: our club will work a lot with physical paper and crafts."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Cost of printing out fliers and posters to hand out."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 250.0,
+          "description": "We will provide catered food during our first and last meetings of the fall semester."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 300.0,
+          "description": "Promotional pens and shirts with the club's logo to be distributed to members during general meetings."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 235,
+        "submission_id": 89419985,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

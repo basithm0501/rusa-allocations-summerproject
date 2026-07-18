@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1746",
+    "name": "Art and Design",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "RAD is the largest art club on campus. We foster a creative community, providing opportunities for artistic expression, skill development, and connection among students. Our activities are designed to engage, inspire, and showcase student talent.Our regular activities include: Weekly Meetings: Sunday board meetings (4-5:30pm) and every other Friday general meetings (5:30-7pm). This is subject to change based on collaborations, other events, holidays, and weather.Annual Art Show & Fair: around the beginning of April, a free event with 20+ vendors and galleries of student art.Annual RAD Zine: student art collected in the Fall and formatted+distributed in the Spring.Feature Fridays: showcasing student art on our Instagram account + story every Friday.Involvement Fair and Rutgers Day: for recruitment and awareness.Fundraising: occasional merch or bake sales to support the club budget.Board Bonding: social activities for board members when budget allows (e.g., food, crafts, or trips)",
+    "contact_name": "Muneem Islam",
+    "contact_position": "Treasurer",
+    "contact_email": "mi365@scarletmail.rutgers.edu",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    44
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 550.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 450.0,
+          "description": "For all meetings, essential supplies include paper, staples, scissors, markers, pencils, crayons, tape, and other general materials. Our general meetings involve detailed, hands-on workshops that require a wide range of art supplies. These workshops may include activities such as figure drawing, bracelet making, tote bag painting, cookie decorating, watercolor painting, and more. Additionally, RAD’s office supplies require periodic replenishment due to normal wear and tear, such as dried paints or worn brushes. Many materials are also non-reusable, as members are encouraged to take home their creations (e.g., keychains, stickers, buttons). As the club continues to grow, these workshops will require increasing amounts of supplies. At this time, exact supply costs are difficult to determine due to variables such as fluctuating attendance, collaborations with other organizations, and price changes. For the Fall 2024 semester, $394.86 was spent on organization maintenance. In Fall 2025, we were allocated $167, which limited the scope of materials and workshops we were able to provide. Based on our Fall 2024 spending, we are requesting a similar allocation to adequately support our programming for Fall 2026."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 100.0,
+          "description": "Food will be purchased in order to incentivize new members to join the club, especially in the beginning of the newsemester. It will also promote, or be utilized to fit, the general theme of each week's meeting. For example, a Halloweenmeeting would have some Halloween candy. Certain foods will also be utilized in casual meetings. Our semesterly art movie night event will involve popcorn and other snacks and drinks, to emulate a movie theater experience and incentivize member turnout. Food items will be purchased through Rutgers-approved vendors."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 44,
+        "submission_id": 88311503,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "trip",
+      "name": "Color Me RAD",
+      "total_requested": 684.8,
+      "details": {
+        "installments": "No",
+        "location": "Color Me Mine Edison Menlo Park Mall. 1st Floor Edison, New Jersey 08837",
+        "description": "Through this trip, club members will be able to expand outside of our usual paint mediums (paper, canvas, tote bags, etc.)with pottery, in which we usually do not have access to in bulk and/or in special shapes. We would like to provide anopportunity for members to experience group art activities outside of campus/ our usual classroom meeting setting.",
+        "attendance": "20",
+        "dates": "12/5/2025"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 44.8,
+          "description": "From Rutgers to Color Me Mine, Edison is about 8 miles. To take 20 people, there are 4 cars expected. The calculation for transportation is: 4 cars * (8 miles * $0.70 IRS reimbursement rate) * 2 for roundtrip = $44.80"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 240.0,
+          "description": "Color Me Mine charges $12.00 Studio fees per painter. Total costs are 20 attendees * $12.00 = $240.00."
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "The RUSA rate for in-state reimbursable food expenses is $20.00. Students will buy lunch in the food court for the trip. Total food costs are 20 attendees * $20.00 = $400.00"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 44,
+        "submission_id": 88311503,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

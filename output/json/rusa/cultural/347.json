@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "347",
+    "name": "Rutgers Unión Estudiantil Puertorriqueña",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of this organization shall be to develop and strengthen the social, cultural, and political consciousness of Puerto Rican issues throughout the Rutgers University community and the community at large. We shall also work with organizations under the umbrella of the Latino Student Council to educate the community about the broader Latino culture and issues affecting Latinos in general. As well as working with the umbrella of the United Black Student Council to spread awareness, unite, represent, and support the black diaspora within the community of Rutgers University.",
+    "contact_name": "Noah Mainor-Escarfullery",
+    "contact_position": "Treasurer",
+    "contact_email": "nme69@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    98
+  ],
+  "requests": [
+    {
+      "request_type": "standalone event",
+      "name": "Noches Del Encanto: Fiestas Patronales",
+      "total_requested": 5050.0,
+      "details": {
+        "description": "Rutgers Unión Estudiantil Puertorriqueña was founded in the year 1969 in Livingston College. The organization was created by five students of Latin-American descent who had the goal of bringing awareness to the racial and systematic oppression of members from the Latinx community. As indicated in our mission statement, RUEP aims to develop and strengthen the social, cultural, and political consciousness of Puerto Rican issues throughout the Rutgers University community and the community at large. The organization does so by running charity events such as Noche del Encanto and having several informational meetings to inform people of the socioeconomic state of Puerto Rico. RUEP's Noche del Encanto will consist of having a formal event with food, music, and live entertainment.",
+        "dates": "5/3/26",
+        "attendance": "200",
+        "location": "Trayes Hall",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Room rent cost + Projection and equipment"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We will be putting out publications to promote"
+        },
+        {
+          "category": "food",
+          "amount": 1500.0,
+          "description": "We will be ordering spanish food from Don Manuel's that will be able to feed up to 200 people"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1500.0,
+          "description": "We will be getting decor such as balloons, table cloths, runners, Vases, flowers"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1400.0,
+          "description": "We are booking DJ'ing with Marz Entertainment. We will also be getting the package where we get photo booths as well"
+        },
+        {
+          "category": "other",
+          "amount": 50.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 98,
+        "submission_id": 88578238,
+        "request_slot": 1
+      },
+      "sequence": 1
+    }
+  ]
+}

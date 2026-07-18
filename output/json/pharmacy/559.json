@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "559",
+    "name": "Academy of Managed Care Pharmacy",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "The purpose of the Student Chapter of the Academy of Managed Care Pharmacy is to encourage the education,  development, and promotion of the principles and practices of Managed Care Pharmacy. The Rutgers University AMCP  chapter aligns with AMCP’s Mission “to improve patient health by ensuring access to high-quality, cost-effective medications, and other therapies.” The chapter furthers the purposes of AMCP through educational and community service, provides opportunities for professional growth, and promotes managed care pharmacy within their schools.",
+    "contact_name": "Adarsh Thakur",
+    "contact_position": "Treasurer",
+    "contact_email": "aat148@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    193
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Food for monthly Eboard and Chairs meetings. Food for monthly Pre Professional (mentee program) meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 50.0,
+          "description": "Fall Pharmacy Involvement Fair candy and merch."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 193,
+        "submission_id": 89188062,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Annual Roy A. Bowers Pharmaceutical Conference",
+      "total_requested": 30.0,
+      "details": {
+        "event description": "a pharmaceutical conference open to physicians, nurses, pharmacists, and other healthcare providers and students to network, share ideas and discussions on relevant topics.\n\nKey Conference Topics to Include:\n\n- Adapting to Evolving Legislation:  Strategies from Patients, Payers, Providers, and Innovators.\n\n- Promoting Growth and Sustainability in Medicare, Medicaid, and Exchange Markets.\n\n- Leveraging Technology and A.I. to Enhance Patient Outcomes and Resource Optimization.\n\n- Role of Stakeholders in Affordability and Management:  Diabetes and Obesity.\n\n- Drug Pipeline Trends:  Biosimilar Development, Rare Disease Innovation, and Accelerated Approvals.",
+        "location": "The Courtyard Somerset, 250 Davidson Ave, Somerset NJ 08873",
+        "admission fee": "0",
+        "attendance": "7"
+      },
+      "line_items": [
+        {
+          "category": "Supplies/Duplications",
+          "amount": 30.0,
+          "description": "Trifold, business cards, pamphlets, table cloth, giveaways, and merch."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 193,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Managed Care Series",
+      "total_requested": 635.0,
+      "details": {
+        "description": "The Managed Care Series is a diverse set of programs designed to expose student pharmacists to the patient-centered, professional, and collaborative aspects of managed care pharmacy. Through interactive events such as Patient Care & Pizza and Patient Counseling workshops, students will strengthen their communication and clinical application skills in real-world scenarios.The series also includes professional development and networking opportunities, such as a Johnson & Johnson site visit and a Midyear “Sneak Peek” collaboration with ACCP, offering insight into industry roles and career pathways. Educational programming, including “Beyond the Symptoms: Understanding Her Health,” highlights important therapeutic areas and patient populations within managed care. Social and community-building events like the AMCP x PLS Game Night foster inter-organizational collaboration and engagement. Overall, this series aims to develop well-rounded pharmacists equipped for both clinical and managed care environments.The Fall 2025 Events were: Patient Care & Pizza, Johnson & Johnson Site Visit, Beyond the Symptoms: Understanding Her Health, Patient Counseling Event, Midyear \"Sneak Peak\" Collab with ACCP, AMCP x PLS Game Night, AMCP x APhA-ASP Piscataway Senior Citizen Center Visit",
+        "installments": "7",
+        "dates": "10/15/26, 11/05/2026, 11/10/2026, 11/13/2026, 12/1/2026, 12/08/2026, 12/09/2026,",
+        "attendance": "150",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 510.0,
+          "description": "Shareable food for event attendees."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 75.0,
+          "description": "Arts and crafts, plates and utensils. Games supplies."
+        },
+        {
+          "category": "other",
+          "amount": 50.0,
+          "description": "Giveaway via raffle at some events."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 193,
+        "submission_id": 89188062,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "General Interest Meeting Series",
+      "total_requested": 400.0,
+      "details": {
+        "description": "The General Interest Meeting (GIM) serves as an introduction to AMCP and the field of managed care pharmacy for prospective and current members. This event provides an overview of the organization’s mission, upcoming initiatives, and opportunities for involvement within the chapter. Attendees will gain insight into managed care career pathways, learn about key events such as P&T competitions, site visits, and networking opportunities, and hear from current members about their experiences. The GIM aims to recruit new members, build awareness, and establish a strong foundation for engagement throughout the year. At the GIM, we provide food for students attending and giveaway prizes to incentivize students to come. AMCP Annuals + Nexus GIMs Description:The AMCP Annuals and Nexus GIMs are designed to prepare students for attending AMCP's two national conferences by providing essential information, expectations, and guidance to maximize their conference experience. This session will cover key logistics, including scheduling, professional etiquette, networking strategies, and tips for engaging with industry professionals and attending sessions. Students will also learn how to represent the chapter effectively, navigate large conferences, and take advantage of opportunities such as poster presentations and career exploration. The goal is to ensure attendees feel confident, prepared, and ready to make the most of their time at AMCP Annual and Nexus.",
+        "installments": 3,
+        "dates": "9/24/2026, 10/14/26, 11/17/2026",
+        "attendance": "175",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 350.0,
+          "description": "Food for all events"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 50.0,
+          "description": "Plates, Napkins, Cutlery, Giveaways."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 193,
+        "submission_id": 89188062,
+        "request_slot": 2
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "series event",
+      "name": "Pharmacy and Therapeutics Competition Series",
+      "total_requested": 125.0,
+      "details": {
+        "description": "The AMCP National Student Pharmacist Pharmacy & Therapeutics (P&T) Competition is an annual team event designed to teach the skills necessary for effective formulary review and management. P&T Competition teams work together as if they are preparing for and presenting to a mock P&T Committee. Rutgers AMCP, along with other AMCP chapters nationwide, hosts a local competition amongst several teams, and the winner is selected to represent our school in the national competition.The P&T Series is an educational initiative designed to introduce student pharmacists to the principles and real-world application of Pharmacy & Therapeutics (P&T) committees and managed care decision-making. This series includes a combination of General Interest Meetings (GIMs), onboarding sessions, and targeted educational lectures that build foundational knowledge and practical skills.Programming will cover key areas such as formulary management, evaluation of clinical trials and medical literature, and the role of health economics and outcomes research, including ICER assessments. Disease state education (e.g., schizophrenia) and drug-specific overviews (e.g., Cobenfy by BMS) will provide clinical context for formulary decisions. The series aims to prepare students to critically evaluate evidence, understand payer perspectives, and participate in simulated or real P&T processes. Funding will be used for food, supplies, and guest speaker needs for each event.",
+        "installments": 7,
+        "dates": "9/29/2026, 10/14/26, 11/12/2026, 11/17/2026, 12/1/2026, 12/3/2026, 12/10/2026",
+        "attendance": "225",
+        "past_attendance": "218",
+        "location": "Ernest Mario School of Pharmacy",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Snacks for each meeting."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 25.0,
+          "description": "Plates, Napkins, Cutlery, and Giveaway"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 193,
+        "submission_id": 89188062,
+        "request_slot": 3
+      },
+      "sequence": 5
+    }
+  ]
+}

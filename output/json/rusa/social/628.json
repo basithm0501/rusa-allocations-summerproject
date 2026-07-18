@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "628",
+    "name": "UNICEF",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "UNICEF (United Nations International Children's Emergency Fund) addressed and helped 285 global humanitarian situations in 2018 alone. Moreover, 43 million people were provided safe drinking water, 20 million children were vaccinated against measles, and 7 million children were access to education. Here at Rutgers, we advocate, educate, and fundraise on behalf of UNICEF to contribute to their cause.",
+    "contact_name": "Roma Antala",
+    "contact_position": "Treasurer",
+    "contact_email": "ra1078@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    78
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2500.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Student center rooms for meetings."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 700.0,
+          "description": "Supplies needed for meetings."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "Food such as snacks and pizza for meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 400.0,
+          "description": "Merchandise such as shirts and pens."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 78,
+        "submission_id": 88472716,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "UNICEF Gala",
+      "total_requested": 1850.0,
+      "details": {
+        "description": "Our annual gala to educate attendees by providing information on the major issues facing children in those regions/countries and UNICEF’s presence there. Have up tables or booths with other student organizations and have educational student speakers and set up activities booths relatable to their the issues we are talking about to help provide awareness while having students be able to help and create tangible things for us to donate to help support children and make a difference.",
+        "dates": "11/16/26",
+        "attendance": "120",
+        "location": "College Ave MPR",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "College Ave MPR, speakers and projector"
+        },
+        {
+          "category": "food",
+          "amount": 900.0,
+          "description": "Catering for event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 350.0,
+          "description": "Decorations needed for event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 78,
+        "submission_id": 88472716,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Paint And Sip",
+      "total_requested": 1000.0,
+      "details": {
+        "description": "Goal of the event is to help students destress before finals and take a break from studying to come to our event to relax and paint on canvases while sipping on soda/juice, attendees will get the chance to interact with other club members, and it will be a fun, social event where students can build connections.",
+        "dates": "10/20/26",
+        "attendance": "60",
+        "location": "Livingston Student Center Room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Rent room and projector/speakers."
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "Catering for event and drinks."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "Canvas boards, paint, brushes and drinks for event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 78,
+        "submission_id": 88472716,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Sanitation Awareness Bagging Event",
+      "total_requested": 950.0,
+      "details": {
+        "description": "Help support UNICEF's water, sanitation and hygiene program to help spread awareness about sanitation and supplies for all and create bags of sanitation kits to donate to shelters for people in need. These kits will contain items such as hand sanitizers, disinfectant wipes, toothbrushes, soap, and feminine products. Members will all come together to help create these kits and we will donate them.",
+        "dates": "09/28/26",
+        "attendance": "65",
+        "location": "Livingston Student Center small room",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Room, projector, speaker."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Food/snacks for event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Sanitation supplies needed for bags that we put together such as hand sanitzer, hygiene pads, bar soap."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 78,
+        "submission_id": 88472716,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

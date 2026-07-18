@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1572",
+    "name": "Rutgers University Speech and Hearing Club, a NSSLHA Chapter",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Rutgers Speech and Hearing Club provides resources to students interested in speech-language pathology and audiology careers.",
+    "contact_name": "Samantha Krasner",
+    "contact_position": "Treasurer",
+    "contact_email": "srk174@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    87
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "food_for_general_meetings",
+          "amount": 160.0,
+          "description": "During the fall semester, this budget will be allocated towards candy (i.e. Jolly Ranchers) used for the involvement fair, ingredients for cultural appreciation dishes related to linguistics/speech and hearing, and gingerbread/holiday desserts during the winter."
+        },
+        {
+          "category": "other",
+          "amount": 240.0,
+          "description": "All executive board members (4) are required to hold a National Student Speech Language and Hearing Association (NSSLHA) membership. One membership costs $60, and will verify our organization as a national chapter of Rutgers University"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 87,
+        "submission_id": 88515766,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    }
+  ]
+}

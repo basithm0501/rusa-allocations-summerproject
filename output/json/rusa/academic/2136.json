@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2136",
+    "name": "South Asians In Legal Services",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "South Asians in Legal Studies aims to provide opportunities in legal studies for the South Asian community at Rutgers. Legal studies, as defined by the SAILS Executive Board, is the interdisciplinary field of areas related to law, politics, and governance. The expectation placed on South Asians interested in such topics is a road to law school, which is reductive of the South Asian identity. Many South Asians excel in these areas but remain underrepresented. Our goal at SAILS is to encourage our members to explore their social and academic identity beyond the typical path of law or law enforcement. To encompass all identities, we will provide opportunities for such students and remain dedicated to our values of inclusion, representation, and empowerment.",
+    "contact_name": "Murchhona Dasgupta",
+    "contact_position": "Treasurer",
+    "contact_email": "rutgerssailsnb@gmail.com",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    287
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 400.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "We intend on using Rutgers rooms (Student centers, Academic building, etc.) through centerres."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "We intend on purchasing imprinted pens, t-shirts, stickers, and coasters for ourselves."
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "We intend to purchase Canva Pro."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 0.0,
+          "description": "We don't have general weekly meetings; we have special events."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 200.0,
+          "description": "We intend on purchasing imprinted pens, t-shirts, stickers, and coasters for promotional giveaways."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 287,
+        "submission_id": 89602526,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "LSAT Prep",
+      "total_requested": 200.0,
+      "details": {
+        "description": "We aim to host an LSAT study session which will foster an academic community and give folks a space to connect with other people who are taking and planning on taking the LSAT.",
+        "dates": "10/01/2026",
+        "attendance": "30",
+        "location": "Busch Student Center Room 118",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "We intend on using a Rutgers room."
+        },
+        {
+          "category": "advertising",
+          "amount": 0.0,
+          "description": "We will use Instagram and GroupMe."
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "We intend to purchase pizza and soda for this event."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "We will be purchasing a few LSAT books to study with and then ultimately give away to some of the attendees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 287,
+        "submission_id": 89602526,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Resume and Cover Letter Help Night",
+      "total_requested": 130.0,
+      "details": {
+        "description": "This will be a Resume and Cover letter workshop led by some of our members. It will be a collaborative review of what makes successful resumes and cover letters, as well as a tailored look at each other's work.",
+        "dates": "11/12/2026",
+        "attendance": "30",
+        "location": "Busch Student Center Room 118",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 130.0,
+          "description": "We intend to purchase pizza, samosas, and soda."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 287,
+        "submission_id": 89602526,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Clothing Drive",
+      "total_requested": 150.0,
+      "details": {
+        "event description": "We will have a clothing collection drive-- we will collect clothes through tabling and then host an event later making care packages for Rutgers Basic",
+        "location": "The tabling will occur in front of the College Avenue Student Center and the actual event will occur in the Busch Student Center Room 118.",
+        "admission fee": "0",
+        "attendance": "30"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "We intend on purchasing snacks"
+        },
+        {
+          "category": "Food",
+          "amount": 50.0,
+          "description": "and drinks. We intend on purchasing clothes and other goods in case we do not receive enough donations during our"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "tabling."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 287,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Book Donation Drive",
+      "total_requested": 170.0,
+      "details": {
+        "event description": "We will have a book collection drive with tabling where we will collect old books that people may not read anymore. We will then host an event called SAILS Book Club where we will sit and read sipping on some chai and at the end we will donate the books to a nonprofit.",
+        "location": "The tabling will occur in front of the College Avenue Student Center and the actual event will occur in the Busch Student Center Room 118.",
+        "admission fee": "0",
+        "attendance": "30"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "We intend on purchasing chai and"
+        },
+        {
+          "category": "Food",
+          "amount": 70.0,
+          "description": "cookies. We intend on purchasing books in case we do not receive enough donations during our"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 100.0,
+          "description": "tabling."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 287,
+        "request_slot": "STANDALONE 2"
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Morning Cup of Chai!",
+      "total_requested": 200.0,
+      "details": {
+        "event description": "We have a monthly newsletter and we want to have a meeting where we discuss how to get involved with the newsletter, the writing expectations, and the benefits of having your name and work published.",
+        "location": "The event will occur in Academic Building West Room 225.",
+        "admission fee": 0,
+        "attendance": "30"
+      },
+      "line_items": [
+        {
+          "category": "Advertising",
+          "amount": 0.0,
+          "description": "We intend on purchasing snacks,"
+        },
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "chai, and pizza."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 287,
+        "request_slot": "STANDALONE 3"
+      },
+      "sequence": 6
+    },
+    {
+      "request_type": "series event",
+      "name": "Maggi and Movie Night",
+      "total_requested": 520.0,
+      "details": {
+        "description": "We will host a movie night to screen a film on South Asian culture and politics/law. It will be a cozy night where we will eat Maggi, an instant noodle dish that many South Asian families enjoy. This night will occur 3 times.",
+        "installments": 3,
+        "dates": "09/23/2026, 10/22/2026, 11/21/2026",
+        "attendance": "90",
+        "location": "Academic Building West 225",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "We will be purchasing and making Maggi noodles. We will also be purchasing soda and other drinks."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "We will have ribbons, balloons, and poster boards for this event."
+        },
+        {
+          "category": "other",
+          "amount": 20.0,
+          "description": "We will need to purchase the movie as it would not be found on an accessible streaming service without buying it off of Youtube or Amazon."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 287,
+        "submission_id": 89602526,
+        "request_slot": 3
+      },
+      "sequence": 7
+    }
+  ]
+}

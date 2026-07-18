@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "233",
+    "name": "Pre-Law Society",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of the Rutgers University Pre-Law Society is to serve as an academic, professional, and altruistic resource for students interested in law. We aim to cultivate students' legal interests, sharpen their professional skills, and pave the way for success in law school and beyond. Our mission is to integrate legal studies and professional development, ensuring members gain a comprehensive understanding of both the theoretical and practical aspects of law. We strive to put students in an optimal position to excel in the legal field by providing a number of opportunities to members, including LSAT prep and resume workshops, distinguished guest speaker presentations, and formal networking events. Our premier event is the Rutgers Pre-Law Society Gala. Every year, we host dozens of law students, alumni, lawyers, and professors from the nation's top law schools, firms, and corporations for a formal yet fun dining and networking experience. This is an excellent opportunity for students to build relationships with numerous well-respected attorneys and professionals. Students can extend their involvement by becoming inducted members, which provides further professional development, educational seminars, and leadership position opportunities. Becoming an inducted member is a great way to build leadership experience and contribute to the operations of our organization.",
+    "contact_name": "Amrutha Mohan",
+    "contact_position": "Treasurer",
+    "contact_email": "amrutha.mohan@rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    104
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2700.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1500.0,
+          "description": "Room rentals for general body meetings, inducted body meetings, and induction ceremony which typically occur at Busch Student Center and Cook Student Center. In Fall 2025, we spent $1,432.50 on room bookings. We spent this is as we need large rooms to accommodate 200+ students in attendance, therefore we have to book rooms such as the Busch Multipurpose Room, which have higher costs."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1200.0,
+          "description": "We cater Gerlanda's Pizza for each meeting, and as we buy food for over 200+ students, we aim to provide pizza for everyone and typically have to buy both cases of water and 8 pies per meeting."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 104,
+        "submission_id": 88588074,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Induction Ceremony",
+      "total_requested": 1050.0,
+      "details": {
+        "description": "The purpose of this ceremony is to honor all students getting inducted into the Rutgers Pre-Law Society and to honor their accomplishments in the club thus far. Students get to network with their peers, enjoy a meal, and be presented with a certificate that signifies they are part of the Inducted Body of the Rutgers Pre-Law Society.",
+        "dates": "9/23/26",
+        "attendance": "70",
+        "location": "Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Room charge for Livingston Coffee House."
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "We will be purchasing snacks such as bags of chips, bottled water, and will be providing pizza. We will also be providing cake to students to celebrate their induction."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "We will be purchasing certificates for roughly 70 students and will use the remainder of the funds for tablecloths, napkins, utensils, and balloons."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 104,
+        "submission_id": 88588074,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Network & Paint",
+      "total_requested": 750.0,
+      "details": {
+        "description": "The goal of this event is to have students have a relaxed event from midterms where they can network with their peers and get to know the other members of RUPLS. At this meeting, students will have the opportunity to paint canvases and have snacks during our meeting before finals.",
+        "dates": "12/9/26",
+        "attendance": "100",
+        "past_attendance": "100",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 250.0,
+          "description": "Costs for rental of the Busch Student Center Center Hall/Multipurpose Room, we need a room that can accommodate 100+ students."
+        },
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "We will be purchasing pizza and canned drinks for this event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "We will be purchasing paint and canvasses for this event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 104,
+        "submission_id": 88588074,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Law School Admissions Speaker Series",
+      "total_requested": 2000.0,
+      "details": {
+        "description": "The purpose of the Law School Admissions Speaker Series is to provide students with insights into the law school admissions process and understand the nuances of the application. Through the series, students get to connect with admissions officers and get to learn about what admissions officers are looking for in students. This experience is valuable to all students regardless of what year they are in. In semesters prior we have hosted Rutgers Law, Cornell Law, UMiami Law, and Fordham Law.",
+        "installments": "7",
+        "dates": "9/16/26, 9/30/26, 10/14/26, 10/28/26, 11/4/26, 11/11/26, 11/18/26",
+        "attendance": "770 (approximately 110 students per meeting)",
+        "location": "Busch Student Center, Cook Student Center, and Livingston Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "We require large rooms for these meetings such as the Busch Multi-Purpose Room and Center Hall which require additional funding, however this is to accommodate over 100 students attending our meetings to hear from spekaers"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "We aim to provide Gerlanda's Pizza at each meeting alongside water bottles so students can ask questions to speakers while also enjoying a meal. Typically, we purchase 8-10 pies of pizza per speaker meeting."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 104,
+        "submission_id": 88588074,
+        "request_slot": 1
+      },
+      "sequence": 4
+    }
+  ]
+}

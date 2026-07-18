@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "291",
+    "name": "Rutgers American Medical Students Association",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "To promote, encourage, and maintain a cohesive relationship with the students and non-student organizations at Rutgers University.To serve as a forum for discussion of health issues and develop a policy agenda for physicians-in-training.To effect change to make the medical education process more responsive to the needs of students and society.To maintain its status as an independent organization.To maintain its primary identity as an organization for physicians-in-training.To promote and maintain programs that enhances the quality of health care in the community.To continue to develop health care leadership.To increase knowledge of health information among members and the general public.To periodically re-evaluate the above purposes and ensure that they are carried out in the proper fashion.",
+    "contact_name": "Sharanya Sarkar",
+    "contact_position": "Co-President",
+    "contact_email": "ss4530@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    395
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 600.0,
+          "description": "Room bookings with AV, presentation packages, microphones"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "markers, art supplies for meetings"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "editing software for new videos, fliers"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 600.0,
+          "description": "pizzas for every meetings, at least 3-4 pizzas per meeting"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 300.0,
+          "description": "promotional stickers, promotional lip balms and promotional maerials"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 395,
+        "submission_id": 89837407,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "AMSA Breast Cancer Awareness Charity Formal",
+      "total_requested": 3000.0,
+      "details": {
+        "description": "In the month of Breast Cancer Awareness, we are hoping to host a formal event for students to join us. We are planning a presentation in which we discuss the prevalence of breast cancer and the best ways of prevention as well as important information to know about cancer awareness in general. We are looking to have a guest speaker come in and speak about their perspective on treating cancers, especially breast cancer. It will be a formal evening event with catered dinner and activities throughout the night.",
+        "dates": "10/20/2026",
+        "attendance": "100",
+        "location": "College Avenue Student Center",
+        "admission_fee": "5"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Av equipment with mics in the main room, presentation package, room booking itself"
+        },
+        {
+          "category": "advertising",
+          "amount": 100.0,
+          "description": "fliers, social media promotions and software editing"
+        },
+        {
+          "category": "food",
+          "amount": 2000.0,
+          "description": "dinner food including trays of food and beverage assortments such as juice and soda and waters"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 400.0,
+          "description": "decorations for the event including backdrops, photo booth, props for cancer awareness, pins for everyone to wear"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 300.0,
+          "description": "DJ - 300"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 395,
+        "submission_id": 89837407,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "AMSA Peer Mentor Program",
+      "total_requested": 800.0,
+      "details": {
+        "description": "AMSA Peer Mentor program is meant to connect upperclassmen students with underclassmen so they may receive valuable insight and information in regards to the pre-med track. We hope to facilitate this through hosting multiple events that have activities and ice breakers for students to meet their mentors.",
+        "installments": 4,
+        "dates": "9/15/26, 9/22/26, 10/13/26, 11/10/26",
+        "attendance": "100",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "room bookings, AV,"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "pizzas, ice cream, and rutgers dining hall catering"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 395,
+        "submission_id": 89837407,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

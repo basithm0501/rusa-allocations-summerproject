@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "504",
+    "name": "Persian Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Persian Cultural Club aims at contributing to the Rutgers community’s activities and promoting a better understanding of issues relating to the Persian culture. In addition, the club aims at producing an atmosphere for Persians and other interested students to share and discover Persian culture. This organization shall be non-profit, non-political, and non-religious whose intention is only enhancing the relations among the members of the Rutgers community and the promotion of the Persian culture.",
+    "contact_name": "Amir Reza Farhang",
+    "contact_position": "Treasurer",
+    "contact_email": "af1126@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    247
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2600.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "room rentals, sound equipment, tents."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "canva premium, advertising, etc."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "food for events. mostly pizzas or any rutgers approved places. tea and coffee for events at coffee shops."
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "domain name, website upkeep"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 247,
+        "submission_id": 89486491,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Celebration of Iranian Holidays",
+      "total_requested": 14200.0,
+      "details": {
+        "description": "Our goal is to organize and host two major cultural events celebrating the Iranic holidays of Yalda and Mehregan, highlighting the rich history, traditions, and diversity of Iranic peoples. These events will bring together communities including Iranians, Afghans, Tajiks, Azeris, Kurds, and others who share cultural and historical ties.Through music, traditional food, performances, storytelling, and educational programming, we aim to foster cultural pride, strengthen community connections, and promote cross-cultural understanding. Each event will provide an inclusive and welcoming space for attendees to engage with and experience Iranic heritage.We anticipate strong participation, with a large turnout from the Iranian and broader Iranic community, as well as members of the general public interested in cultural exchange and learning.Note: The attendance data and projections referenced in this proposal currently reflect participation from Yalda-related events only and do not yet include projected or historical data for Mehregan.",
+        "installments": "2",
+        "dates": "10/2/2026, 12/1/2026",
+        "attendance": "400",
+        "location": "Cook Student Center",
+        "admission_fee": "10 for students, 35 non-students"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1000.0,
+          "description": "sound equipment rent, room rentals for each event."
+        },
+        {
+          "category": "food",
+          "amount": 9600.0,
+          "description": "iranian food catering for hundreds of people."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3600.0,
+          "description": "Mohammad Shah: $1800 each eventpersian dj"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 247,
+        "submission_id": 89486491,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Celebration of Iranian Holidays",
+      "total_requested": 14200.0,
+      "details": {
+        "event description": "Our goal is to organize and host two major cultural events celebrating the Iranic holidays of Yalda and Mehregan, highlighting the rich history, traditions, and diversity of Iranic peoples. These events will bring together communities including Iranians, Afghans, Tajiks, Azeris, Kurds, and others who share cultural and historical ties.\n\nThrough music, traditional food, performances, storytelling, and educational programming, we aim to foster cultural pride, strengthen community connections, and promote cross-cultural understanding. Each event will provide an inclusive and welcoming space for attendees to engage with and experience Iranic heritage.\n\nWe anticipate strong participation, with a large turnout from the Iranian and broader Iranic community, as well as members of the general public interested in cultural exchange and learning.\n\nNote: The attendance data and projections referenced in this proposal currently reflect participation from Yalda-related events only and do not yet include projected or historical data for Mehregan.",
+        "Number of installments": "2",
+        "location": "cook sc",
+        "admission fee": "10 for students 35 for non students",
+        "attendance": "400 total. 200 each event",
+        "Dates": "10/2/26 for mehregan. 12/1/26 for yalda"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 1000.0,
+          "description": "sound equipment rent, room rentals for each event."
+        },
+        {
+          "category": "Food",
+          "amount": 9600.0,
+          "description": "iranian food catering for hundreds of people for events."
+        },
+        {
+          "category": "Contracts",
+          "amount": 3600.0,
+          "description": "dj for each event. 1800 each time."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 247,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 3
+    }
+  ]
+}

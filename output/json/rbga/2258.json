@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2258",
+    "name": "Scholars of Finance",
+    "governing_council": "Rutgers Business Governing Association",
+    "governing_council_folder": "rbga",
+    "mission": "To inspire character and integrity in the finance leaders of tomorrow through leadership development, mentorship, and the active support of hundreds of purpose-driven finance executives and investors.",
+    "contact_name": "Sashank Penugonda",
+    "contact_position": "VP of Finance",
+    "contact_email": "sp2652@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    178
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 356.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "RBS classroom bookings for events have no cost."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "We need name cards, markers, gift bags, etc. for recruiting events and speaker series."
+        },
+        {
+          "category": "advertising",
+          "amount": 150.0,
+          "description": "We will be printing out a trifold for our open houses,  symposiums and other marketing events."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 0.0,
+          "description": "We don't have food for general meetings."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 0.0,
+          "description": "We do not have promotional materials to give out."
+        },
+        {
+          "category": "software_website",
+          "amount": 106.0,
+          "description": "We use Mailchimp ($26.50/month) for our monthly newsletter."
+        },
+        {
+          "category": "duplications",
+          "amount": 0.0,
+          "description": "We do not have programs that we distribute in our general meetings"
+        },
+        {
+          "category": "phone_charges",
+          "amount": 0.0,
+          "description": "We do not have any phone charges."
+        },
+        {
+          "category": "uniforms",
+          "amount": 0.0,
+          "description": "We do not have any Uniform Description."
+        },
+        {
+          "category": "other",
+          "amount": 0.0,
+          "description": "We do not have any storage or other fees."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 178,
+        "submission_id": 89101472,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Scholars of Finance Alumni Symposium",
+      "total_requested": 1930.0,
+      "details": {
+        "description": "The Scholars of Finance Alumni Symposium is a professional development event designed to connect members with alumni and industry professionals affiliated with Scholars of Finance. Through small-group discussions and open networking, attendees will gain insights into career paths, recruiting processes, and day-to-day experiences across various areas of finance. The symposium aims to provide practical guidance on navigating internships and full-time recruiting, while also highlighting ways to stay actively involved within Scholars of Finance. This event fosters meaningful connections and equips members with the knowledge and mentorship needed to succeed professionally.",
+        "dates": "10/07/2026",
+        "attendance": "90",
+        "location": "Rutgers Club",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1800.0,
+          "description": "There is a $20/person charge to host an event at Rutgers club. This is to cover for the space, food, and other necessary accommodations that come with renting out the Rutgers club."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 130.0,
+          "description": "We will be printing around 100 informational pamphlets for our guests ($80). We will also be buying decor (backdrop + table decor) which will be $50."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 178,
+        "submission_id": 89101472,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Principles events",
+      "total_requested": 1224.25,
+      "details": {
+        "description": "We are organizing three Principles Workshops focused on core values and professional development to help students prepare for investment banking and Wall Street recruiting. Through these workshops, we hope to help our members develop professionally and personally by helping them grow soft and technical skills to achieve their goals.",
+        "installments": 3,
+        "dates": "09/28/26, 10/19/2026, 11/30/2026",
+        "attendance": "60",
+        "location": "5th Floor Lounge Rutgers Business School 100 Rockafeller Road, Piscataway, NJ 08854",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 390.0,
+          "description": "This is for the custodial fee associated with booking the 5th floor lounge ($130*3 events)."
+        },
+        {
+          "category": "food",
+          "amount": 1094.25,
+          "description": "We plan to cater Gerlanda’s pizza for approximately 55 attendees. The order will include 10 pies at $22.25 each ($222.50) and 50 drinks at $2 each ($100), with a 10% service charge ($32.25), totaling $364.75. We will do this 3 times."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "N/A- not hiring speakers."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 178,
+        "submission_id": 89101472,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

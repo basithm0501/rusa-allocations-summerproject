@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "263",
+    "name": "Rho Chi",
+    "governing_council": "Pharmacy Governing Council",
+    "governing_council_folder": "pharmacy",
+    "mission": "The mission of The Society is to encourage and recognize excellence in intellectual achievement and foster fellowship among its members. Further, The Society encourages high standards of conduct and character, and advocates critical inquiry in all aspects of pharmacy.",
+    "contact_name": "Karen Li",
+    "contact_position": "Treasurer",
+    "contact_email": "kl975@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    217
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 170.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 20.0,
+          "description": "Tri-fold, markers, tape, and other supplies needed to create a poster for involvement fairs."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 150.0,
+          "description": "Food for an estimated attendance of 60 students."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 217,
+        "submission_id": 89317382,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "APPE Panel",
+      "total_requested": 180.0,
+      "details": {
+        "description": "Members of Rho Chi host an APPE Panel that will help students prepare for their advanced pharmacy practice experiences rotations through questions and answers from APPE preceptors and current P4 students (6th year students).",
+        "dates": "10/07/2026",
+        "attendance": "60",
+        "location": "EMSOP Pharmacy School Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 120.0,
+          "description": "Food to feed an estimated attendance of 70 students and panelists."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 60.0,
+          "description": "Writing supplies for panelists and students to ask and answer questions."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 217,
+        "submission_id": 89317382,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "How to Survive P1 and P2",
+      "total_requested": 275.0,
+      "details": {
+        "description": "Members of the Rho Chi academic committees for classes in the Fall semester of P1 and P2 year present general studying techniques and class-specific tips for success to students of EMSOP. Food is provided for engagement.",
+        "installments": "2",
+        "dates": "09/08/2026 and 09/09/2026",
+        "attendance": "170",
+        "location": "EMSOP Pharmacy Building",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 275.0,
+          "description": "Enough for an estimated attendance of 170 students for both events"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 217,
+        "submission_id": 89317382,
+        "request_slot": 1
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2288",
+    "name": "Women in Data Science",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The purpose of WiDS Rutgers is to empower, support, and connect women and gender minorities who are passionate about data science. Through skill-building workshops, networking events, and mentorship opportunities, we aim to provide members with tools for success in the data science field while fostering an inclusive and collaborative community.",
+    "contact_name": "Chloe Callueng",
+    "contact_position": "Treasurer/President Elect",
+    "contact_email": "clc347@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    177
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1678.5,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 770.0,
+          "description": "As a career-oriented and educational organization, a projector will be required at all meetings. This is necessary for purposes such as live code workshops, presentations, and visual aids for all events. Additionally, we plan to hold one meeting a week for the semester, which would total to 14 meetings. A room with a capacity of 30 people for half-day charge is available at a rate of $55 per booking. For 14 meetings over the term, the total cost comes to $770."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 50.0,
+          "description": "Funding for office supplies would be utilized towards materials to construct a poster board to promote our organization. A poster board would be necessary for events such as the Involvement Fair hosted over the summer and at any relevant club fairs, such as the Rutgers SEED2S Experiential Learning Fair. Through the allocated funding, we would like to have a poster board, tablecloth, and art supplies. A trifold poster board costs up to $15, a tablecloth costs up to $5, and $30 would be used to cover supplies such as markers, construction paper, and decorative letters."
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Funding will be allocated towards printing physical fliers to promote club events around campus. Since the cost for color printing is $0.25 per sheet at any Rutgers printing station, $50 would be required to print 200 flyer sheets throughout the semester. To promote our proposed series and standalone programs, we plan to have 40 flyer sheets for 5 meetings at most. This is essential to boost club awareness and encourage engagement in our activities around campus."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 808.5,
+          "description": "We are interested in providing food at our general meetings in order to encourage attendance as our club continues to grow. The cost of 3 cheese pizza pies at Gerlanda's totals to approximately $57.75. To be able to serve food for each of our 14 meetings across the semester, the total cost therefore comes to about $808.50."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 177,
+        "submission_id": 89093100,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Professor Panel",
+      "total_requested": 154.0,
+      "details": {
+        "description": "We would like to host a panel of professors from a variety of Data Science disciplines. As the data science major has five tracks over statistics, chemistry, economics, computer science, and societal impact, it is necessary for us to have a professor from each department field. They will share insights into the growing interest in Data Science, its integration into the Rutgers curriculum, the valuable technical skills students can acquire through the major, and how the major becomes multidisciplinary. In the end, we will likely have a Q&A session.",
+        "dates": "10/13/2026",
+        "attendance": "60",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "Larger rooms, such as BSC 122AB, are $55 as well, so this would not change from our usual cost of booking of a room for a general meeting. This is with the expectation of having a projector and screen in our room."
+        },
+        {
+          "category": "food",
+          "amount": 154.0,
+          "description": "For the Professor Panel, we are expecting around 60-80 students, as well as at least 5 professors. With this, we would like to get eight pizzas costing $19.25 each from Gerlanda's totaling $154."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 177,
+        "submission_id": 89093100,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Industry Panel",
+      "total_requested": 288.75,
+      "details": {
+        "description": "We propose hosting an Industry Professional Speaker Series featuring data science professionals from diverse sectors, including technology, finance, healthcare, and consulting. This event will highlight how data science is applied across industries and provide students with real-world perspectives on career pathways. These speakers will be sourced through our alumni and faculty connections.",
+        "installments": 3,
+        "dates": "11/3/2026, 11/10/2026, 11/17/2026",
+        "attendance": "50",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 0.0,
+          "description": "Larger rooms, such as BSC 122AB, are $55 as well, so this would not change from our usual cost ofbooking of a room for a general meeting. This is with the expectation of having a projector andscreen in our room."
+        },
+        {
+          "category": "food",
+          "amount": 288.75,
+          "description": "For the Industry Panel Speaker Series, we are expecting around 50 students and at least 1 speaker each week. With this, we would like to get five pizzas costing $19.25 each from Gerlanda's, totaling to $96.25 for three weeks."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 177,
+        "submission_id": 89093100,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

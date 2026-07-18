@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "773",
+    "name": "Society of Animal Science",
+    "governing_council": "SEBS Governing Council",
+    "governing_council_folder": "sebs",
+    "mission": "The goal of the Society of Animal Science is to promote goodwill among those interested in the animal sciences, to aid in advancing the animal science subject, and to provide career assistance and direction for its members, as well as educational and social opportunities coordinated by the Animal Science Department. The Society of Animal Science (SAS) expands members’ knowledge of livestock through animal judging and quiz-bowl practice. We prepare members for our big trip to compete at NESA (Northeast Student Affiliate) in the Spring. This year, we are requiring students to attend a minimum of 6 livestock judging meetings and one social event in order to attend NESA. We travel to a variety of farms throughout the school year to use our judging skills to evaluate livestock. We host guest speakers which include professors, alumni, and Rutgers farm faculty. Students belonging to any major are encouraged to join the club.",
+    "contact_name": "Xinling Ren",
+    "contact_position": "Treasurer",
+    "contact_email": "xr74@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    32
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 396.15,
+      "details": {},
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 146.15,
+          "description": "We would like to purchase a re-usable official Rutgers branded tablecloth with our club's name from Consolidus. We often table at events such as involvement fairs, admitted student days, SEBS career panels, SEBS open houses, farm outreach events, etc."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 50.0,
+          "description": "Since we often table at events, we often have animal stickers or mini animal related items as part of our table setup to help increase traction and exposure for our club. We have fully used all of the items we purchased this semester and would like to purchase more. ex: most sticker packs and animal squishy packs that we've purchased in the past are around $10 each"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Rutgers and the Society of Animal Science will be the host for NESA (Northeastern Student Affiliate) animal science judging competition next year. We have already started preparations for this massive event (around 10 major northeastern universities with animal science programs compete each year) and need to purchase the award rosettes/ribbons in advance. There are numerous award categories in which students, teams, and schools can receive an award for placing within top 8 or top 6."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 32,
+        "submission_id": 88287407,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Welcome to the Society of Animal Science!",
+      "total_requested": 230.0,
+      "details": {
+        "description": "This first introduction meeting welcomes back dedicated returning members of our club as well as new members of the club. Board members will introduce themselves, the advisor, as well as explain to all attendees how our club runs and the events we expect to host. After introductions are over, we will host a friendly yet competitive game of animal science jeopardy in which attendees will be able to learn new facts about all kinds of animals and bond with other club members. This meeting is one of our biggest and most widely attended meetings of the semester.",
+        "dates": "9/8/2026",
+        "attendance": "40",
+        "location": "Bartlett Hall Room 123",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 230.0,
+          "description": "$180: 8 cheese pizzas ($19.25 each) from Gerlanda's + tax + tip$50: drinks, snacks, cups, plates, tablecloths"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 30.0,
+          "description": "Decor will be reused for this event in the future!$15: plug in string lights to hang up around the blackboard$15: farm animal banner to hang up on blackboard"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 32,
+        "submission_id": 88287407,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "The Judging Workshop Series",
+      "total_requested": 180.0,
+      "details": {
+        "description": "We offer a lecture + activity series to our club members where they will be able to learn everything they need to know about each class of animal that they would judge at the NESA (Northeastern Student Affiliation) competition that we compete in every year. Club members will be able to greatly improve knowledge on all livestock animals as well as judging criteria and techniques for each of these classes of animals.Lectures and activities (in order of dates): 1) Market sheep judging + wool/yarn bracelet making2) Ewe sheep judging + rope halter making3) Retail meat cuts + pin the meat cut on the cow4) Pig judging + make your own pom pom pig5) Goat judging + make or milk a goat6) Beef cattle judging + origami cows7) Dairy cattle judging + cheese tasting (potential collab with cheese club)",
+        "installments": 7,
+        "dates": "9/29/2026, 10/6/2026, 10/13/2026, 10/20/2026, 11/3/2026, 11/10/2026, 12/1/2026",
+        "attendance": "~20",
+        "past_attendance": "~20",
+        "location": "Bartlett Hall Room 123",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 80.0,
+          "description": "$60 (dairy cattle judging meeting): cheese and crackers$20 (goat judging meeting): cups and goats milk"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "$30 (market sheep judging meeting): assorted colored yarn, scissors$20 (ewe sheep judging meeting): twine$15 (retail meat cuts meeting): construction paper$30 (pig judging meeting): pink pom poms, pipe cleaners, googly eyes, black felt paper$10 (beef cattle judging meeting): origami paper"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 32,
+        "submission_id": 88287407,
+        "request_slot": 3
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Ag Trivia Face-Off",
+      "total_requested": 350.0,
+      "details": {
+        "event description": "Club meetings meant to simulate NESA quiz bowl rounds where club members compete in either quiz bowl, jeopardy, kahoot, or blooket to improve upon and show off their animal science and agriculture knowledge.",
+        "Number of installments": "4",
+        "location": "Bartlett Hall Room 123",
+        "admission fee": "0",
+        "attendance": "~20",
+        "Dates": "9/15/2026, 9/22/2026, 11/17/2026, 12/8/2026"
+      },
+      "line_items": [
+        {
+          "category": "Food",
+          "amount": 200.0,
+          "description": "Snacks and drinks"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 150.0,
+          "description": "Themed decorations corresponding to event theme or holiday theme depending on time of event"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 32,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "trip",
+      "name": "Pumpkin Palooza",
+      "total_requested": 800.0,
+      "details": {
+        "installments": "No",
+        "location": "We need to decide the specific farm, but it will be a nearby farm with pumpkins and other agritourism attractions",
+        "description": "We will take up to 20 club members on a pumpkin picking field trip to a nearby farm. Attendees will have the opportunity to learn about how farms conduct and profit off of agritourism, speak to the farm owner about management and set up, and obviously pick their own pumpkins! Depending on the farm, attendees may also have an opportunity to take hay rides or do corn mazes.",
+        "attendance": "20",
+        "dates": "10/27/26"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 100.0,
+          "description": "Gas reimbursement and parking fees"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 300.0,
+          "description": "$15 admission fees/person"
+        },
+        {
+          "category": "food",
+          "amount": 400.0,
+          "description": "$20x20=$400: Each attendee will be allowed to purchase food at the farm as a way to support the farm and to learn about how farms are able to manage a profit. Each attendee is allowed maximum $20 on food."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 32,
+        "submission_id": 88287407,
+        "request_slot": 2
+      },
+      "sequence": 5
+    }
+  ]
+}

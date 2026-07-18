@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "109",
+    "name": "The Society of Hispanic Professional Engineers",
+    "governing_council": "Engineering Governing Council",
+    "governing_council_folder": "egc",
+    "mission": "The purpose of the Society of Hispanic Engineers (SHE) is to unite and organize students who have an appreciation for Hispanic culture, addressing their needs, issues, and concerns within the academic and professional spheres. The organization strives to promote cultural, professional, and personal awareness through social and intellectual interactions among its members. Specifically, SHE is dedicated to supporting the advancement of students with an appreciation for or an affinity towards Hispanic culture in engineering and other STEM-related fields. This includes providing mentorship, academic resources, and networking opportunities to foster professional development, leadership skills, and cultural awareness. SHE aims to create a diverse and inclusive environment that empowers students to succeed in their academic, personal, and professional pursuits, with a focus on increasing Hispanic representation in STEM fields.",
+    "contact_name": "Edwin Espin",
+    "contact_position": "Treasurer",
+    "contact_email": "eoe13@scarletmail.rutgers.edu"
+  },
+  "source_rows": [
+    435
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 3965.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 1950.0,
+          "description": "For each general body meeting, we have a different theme based on our organizations pillars. Because of this, we are usually purchasing supplies to organize different activities to foster interactions between our members such as supplies for vision boards. The average cost is usually around 140 but has hit up to 150 before. We need supplies for every general body meeting and there are 13 in the fall."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 2015.0,
+          "description": "The food we get each week comprises of 7 plain pies and one gluten free pie from Gerlanda's. The price is firm at 152.25 but from last year to this year prices went up about 8 dollars."
+        },
+        {
+          "category": "software_website",
+          "amount": 200.2,
+          "description": "We have a specialized email set up through zoho that is a subscription paid once each year."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 435,
+        "submission_id": 89857915,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "SHPETINAS Workshops",
+      "total_requested": 1050.0,
+      "details": {
+        "description": "The goal of our SHPETINAS initiative is to provide a safe space for women in stem to find and connect with each other. This program explores career paths, networking opportunities, alumni connections, technical workshops, and mentorship.",
+        "installments": 5,
+        "dates": "09/17/2026,10/01/2026,10/15/2026,10/29/2026,11/12/2026",
+        "attendance": "20",
+        "past_attendance": "Usually a gorup of 15 to 25 will show up. Certain events have a larger crowd.",
+        "location": "Usually whatever academic space we can reserve",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 250.0,
+          "description": "Snacks are usually served at each event. Depending on the kind of event, we may have to order pizza or other approved vendors."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 800.0,
+          "description": "Like all other programs we have, each workshop is unique. Some may be very costly for technical workshops like our soldering workshop which was $240 on its own."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "not applicable"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 435,
+        "submission_id": 89857915,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "SHPE National Convention",
+      "total_requested": 15225.0,
+      "details": {
+        "installments": "No",
+        "location": "Indianapolis, Indiana",
+        "description": "The goal of the conference is to expose students to professional opportunities. SHPE National Convention serves as one of the country’s largest, annual gathering of talented STEM students and professionals. Held annually in a different city, the convention brings together thousands of the best and brightest scientists, mathematicians, and engineers to celebrate our Familia through our STAR Awards, compete for top prize money, and enhance skills and networking through our many workshop sessions and engagement events. For corporate sponsors, it is a beacon of top STEM talent. For SHPE members, it is a life-changing opportunity to build a dream career.The numbers and metrics make a compelling case of support. And the tangible benefits are extensive for both companies and individual attendees. There are hundreds of educational workshops and challenges, interviews and job offers, industry awards and networking.  But there is also a greater calling that makes this event so important. It is our mission embodied in just 5-days. It is the Familia defined. It is what happens when you harness the power of diverse innovation.",
+        "attendance": 15,
+        "dates": "10/28/2026,10/29/2026,10/30/2026,10/31/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 4000.0,
+          "description": "Expected cost for 15 students at 200 dollars per round trip. Regardless of location our chapter usually has at least 50 students attend. We also need an amount around $1000 for getting up a bus form campus to the air port."
+        },
+        {
+          "category": "lodging",
+          "amount": 5600.0,
+          "description": "Four rooms for four people in order to house 15 attendees. 1400 per night on average for hotels in conference area."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 5625.0,
+          "description": "Entry tickets are $375 each for attendees. Requested amount is for 15 students."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 435,
+        "submission_id": 89857915,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

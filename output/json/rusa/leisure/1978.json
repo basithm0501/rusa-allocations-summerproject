@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1978",
+    "name": "Changing Health Attitudes Actions to Recreate Girls- CHAARG",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "CHAARG at Rutgers University is established for the expressed purpose of helping students on campus learn that living a healthy + happy lifestyle is something that is attainable and fun through the resources provided at Rutgers University. Aside from the fitness aspect, CHAARG uses the creative aspect of each individual to create never before done workouts.  CHAARG was founded on the belief that we are stronger as a community and to give college students the ability to be a part of something larger than themselves that will motivate + inspire them to become the best version of themselves through helping one another reach their health + fitness goals.",
+    "contact_name": "Rosey Alvi",
+    "contact_position": "Treasurer",
+    "contact_email": "ruchaargtreasurer@gmail.com",
+    "rusa_category": "leisure"
+  },
+  "source_rows": [
+    218
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1800.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Funding will be used to support room reservations and basic equipment needs for weekly general body meetings, including audiovisual setup when necessary. These meetings are essential for organizational operations, member engagement, and planning of upcoming programming."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 150.0,
+          "description": "Office supplies will include materials such as paper, markers, and organizational tools needed to facilitate weekly meetings and internal planning. These supplies support efficient communication and coordination among executive board members and general members."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Advertising funds will be used to promote weekly general meetings and recruit new members through flyers, digital graphics, and social media outreach. With an average membership of approximately 75 students, consistent advertising is critical to maintaining and expanding participation while ensuring events remain accessible to the broader Rutgers student body."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 800.0,
+          "description": "Food will be provided at weekly general meetings to encourage attendance and foster a welcoming, inclusive environment. These meetings serve as a space for students to engage in discussions about wellness, build community, and stay involved in organizational initiatives. Providing food helps reduce barriers to participation and supports consistent member engagement."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 600.0,
+          "description": "Promotional items such as branded stickers and apparel will be distributed freely to students during general meetings and tabling events to increase visibility and engagement. These materials help promote awareness of CHAARG’s wellness-focused mission and encourage participation from the broader student body."
+        },
+        {
+          "category": "software_website",
+          "amount": 150.0,
+          "description": "Software funding will support tools used to create promotional materials and manage organizational communication, ensuring consistent and professional outreach to students."
+        },
+        {
+          "category": "duplications",
+          "amount": 100.0,
+          "description": "Funds will be used to print informational materials for general meetings, including schedules, wellness resources, and organizational updates."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 218,
+        "submission_id": 89325544,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "CHAARG Fall Wellness Festival",
+      "total_requested": 2200.0,
+      "details": {
+        "description": "The CHAARG Fall Wellness Festival is a large-scale, interactive event designed to promote holistic health and well-being among Rutgers students. This event will feature a high-energy, instructor-led group workout combined with wellness-focused activities that emphasize both physical and mental health.The goal of this program is to introduce students to accessible and engaging fitness opportunities while fostering a strong sense of community. In addition to the workout, the event will incorporate elements such as stress-relief activities and wellness education to support students in developing sustainable healthy habits.This event is open to all Rutgers students and aims to create an inclusive, welcoming environment that encourages participation regardless of prior fitness experience.",
+        "dates": "10/10/2026",
+        "attendance": "180",
+        "location": "Rutgers Student Center Multipurpose Room / College Avenue Gym / Outdoor campus space (weather permitting)",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 400.0,
+          "description": "Funding will support the reservation of a large-capacity campus space and necessary equipment setup for a high-attendance wellness event."
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Advertising will include digital promotion, social media campaigns, and printed flyers to reach a broad audience across campus and maximize student participation."
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Light refreshments will be provided to support student engagement and create a welcoming environment following the physical activity portion of the event."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 600.0,
+          "description": "Supplies will include materials needed to facilitate the event, such as wellness activity materials, fitness-related equipment, and minimal decorations to enhance engagement."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 800.0
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Additional logistical costs required to ensure smooth execution of a large-scale campus event."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 218,
+        "submission_id": 89325544,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "CHAARG Fall Wellness Festival",
+      "total_requested": 1900.0,
+      "details": {
+        "event description": "A large-scale campus wellness event featuring a high- energy instructor-led workout and interactive wellness activities focused on promoting both physical and mental health. The event is designed to engage a wide range of students and introduce them to accessible and enjoyable fitness opportunities in a supportive, inclusive environment.",
+        "location": "Rutgers Student Center Multipurpose Room or College Avenue Gym",
+        "admission fee": "RU students $0, Non-Ru $$5-10",
+        "attendance": "180"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 300.0,
+          "description": "Funding will be used to reserve a large-capacity campus space and support necessary equipment setup, including sound systems and open-floor arrangements required for a high-attendance group fitness event. Funds will support digital promotion, social media outreach, and printed flyers to ensure broad awareness across campus and maximize attendance at this open,"
+        },
+        {
+          "category": "Advertising",
+          "amount": 400.0,
+          "description": "student-focused wellness event. Light refreshments will be provided to participants to promote engagement and create a welcoming environment following the physical activity portion of the event. Food will be simple, accessible, and distributed"
+        },
+        {
+          "category": "Food",
+          "amount": 400.0,
+          "description": "to all attendees."
+        },
+        {
+          "category": "Other",
+          "amount": 100.0,
+          "description": "overall success of the event."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 218,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "CHAARG Weekly Wellness & Fitness Series",
+      "total_requested": 3400.0,
+      "details": {
+        "description": "The CHAARG Weekly Wellness & Fitness Series is a recurring program designed to promote physical activity, mental well-being, and community building among Rutgers students. Each session features a professionally led group workout, such as strength training, yoga, Pilates, or high-intensity interval training, ensuring a diverse and engaging experience for participants of all fitness levels.This program aligns directly with CHAARG’s mission to make healthy living accessible, enjoyable, and sustainable. By providing structured, instructor-led workouts in a supportive group environment, the series helps students reduce stress, improve overall health, and build meaningful connections.The series is open to all Rutgers students, not just members, and serves as a consistent and inclusive wellness resource on campus.",
+        "installments": "7",
+        "dates": "09/15/2026 09/22/2026 09/29/2026 10/06/2026 10/13/2026 10/20/2026 10/27/2026",
+        "attendance": "525",
+        "location": "Rutgers Student Recreation Center / Multipurpose Rooms / Outdoor campus spaces (e.g., College Avenue Lawn), depending on availability and workout type.",
+        "admission_fee": "10"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 500.0,
+          "description": "Funding will support the reservation of campus recreation and multipurpose spaces, as well as basic equipment setup required for weekly fitness sessions."
+        },
+        {
+          "category": "advertising",
+          "amount": 400.0,
+          "description": "Advertising will include digital promotion, social media outreach, and printed flyers to ensure strong attendance and accessibility to the broader Rutgers student population."
+        },
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "Light refreshments such as water or small wellness snacks may be provided to support participant engagement and hydration during physically active sessions."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 700.0,
+          "description": "Supplies will include fitness equipment such as resistance bands, yoga mats, and small workout accessories necessary to safely and effectively conduct group fitness sessions."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 2100.0,
+          "description": "Professional fitness instructors—Other: $75 per session × 7 sessions = $525Specialty instructors (yoga, Pilates, dance fitness, HIIT)—Other: $150 per session × 7 sessions = $1,050"
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "Additional operational costs necessary to ensure the success and safety of weekly programming."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 218,
+        "submission_id": 89325544,
+        "request_slot": 1
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "series event",
+      "name": "CHAARG Weekly Wellness & Fitness Series",
+      "total_requested": 3125.0,
+      "details": {
+        "event description": "A recurring wellness program consisting of weekly instructor-led group fitness classes designed to promote physical health, mental well-being, and community among Rutgers students. Each session features a different workout style such as strength training, yoga, and HIIT, ensuring accessibility for all fitness levels. The program is open to all Rutgers students and provides a consistent, inclusive space for students to reduce stress and build healthy habits.",
+        "Number of installments": "7 Rutgers Student Recreation Center, Multipurpose Rooms, and outdoor campus spaces depending on",
+        "location": "availability",
+        "admission fee": "Non-Rutgers Guests: $5–$10",
+        "attendance": "525 09/15/2026 09/22/2026 09/29/2026 10/06/2026 10/13/2026 10/20/2026",
+        "Dates": "10/27/2026"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 400.0,
+          "description": "Funding will support the reservation of campus recreation and multipurpose spaces, as well as necessary equipment setup to safely and effectively host weekly group fitness sessions. Funds will be used for digital promotion, social media outreach, and printed materials to maintain consistent attendance and ensure awareness of weekly wellness"
+        },
+        {
+          "category": "Advertising",
+          "amount": 350.0,
+          "description": "programming among the broader Rutgers student body. Light refreshments such as water and small snacks will be provided to support participant hydration and"
+        },
+        {
+          "category": "Food",
+          "amount": 100.0,
+          "description": "engagement during physically active sessions. Funding will be used to purchase fitness-related equipment such as resistance bands, yoga mats, and other small workout materials needed to conduct safe,"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 600.0,
+          "description": "inclusive, and effective group fitness sessions. Professional fitness instructors will be contracted to lead each session, providing structured, safe, and engaging workouts. Instructors will represent a variety of fitness styles to ensure accessibility and maintain high levels of student participation throughout the"
+        },
+        {
+          "category": "Contracts",
+          "amount": 1575.0,
+          "description": "series. Additional funding will support minor operational and logistical costs necessary to ensure the consistency"
+        },
+        {
+          "category": "Other",
+          "amount": 100.0,
+          "description": "and success of weekly programming."
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 218,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 5
+    }
+  ]
+}

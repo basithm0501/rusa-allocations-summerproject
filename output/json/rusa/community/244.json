@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "244",
+    "name": "Reach Out And Read",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of Rutgers University ROAR includes the following:- To promote early literacy in the New Brunswick community by helping make pediatric literacy part of pediatric practice at the RWJMS Eric B. Chandler Health Center.- To build a relationship of service and learning by promoting the importance of early childhood literacy in impoverished communities.- To serve Rutgers University by allowing Rutgers students to develop leadership through volunteerism.",
+    "contact_name": "Dhiya Naresh",
+    "contact_position": "President",
+    "contact_email": "ruroar@gmail.com",
+    "rusa_category": "community"
+  },
+  "source_rows": [
+    208
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 605.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 300.0,
+          "description": "Supplies and decorations necessary for general organization meetings and fundraisers, which would cover the cost of craft supplies, backpacks, stationaries (notebooks, pencils, rulers, cards, etc.) for backpack-making and also for themed general meetings (ex. painting supplies for Paint 'n Sips, art supplies for card-making)"
+        },
+        {
+          "category": "advertising",
+          "amount": 30.0,
+          "description": "Necessary to cover the cost for design and printing for marketing general club events & fundraisers through flyers, student center and building displays, & small businesses."
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 150.0,
+          "description": "Small baked goods, Gerlanda's, hot chocolate, and others for special organization meetings, i.e. the first meeting of the semester, final meeting of the semester, and themed events - including but not limited to study sessions, speaker events, and more."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 25.0,
+          "description": "Pens and shirts to give patients with our backpacks, and to give to members and potential members."
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Necessary for storing books we read to patients and for storing books from book drives for the interim of us finding institutions to donate to when the libraries, shelters, and other facilities accepting book donations."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 208,
+        "submission_id": 89251722,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "series event",
+      "name": "Book Drives",
+      "total_requested": 330.0,
+      "details": {
+        "description": "To collect books and various stationary supplies across campus for donation to the Eric B. Chandler Health Center and New Brunswick public libraries. At the health center, these books and supplies are available to children during their visits. This allows for a more welcoming, interactive environment, while also ensuring that their families are aware of the resources available to aid literacy and development. Funds for this event will be directed toward building and decorating drop boxes to be placed in approved areas on campus and during meetings, promotional eforts,",
+        "installments": 2,
+        "dates": "9/14/2026-9/21/2026; 11/9/2026-11/16/2026,",
+        "attendance": "N/A - our focus is on books, though donations can be certified as volunteer hours",
+        "location": "Alexander Library, Carr Library",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 30.0,
+          "description": "This includes advertisements to promote awareness of the cause and the event. This may include customized fliers and posters, displays in the student centers or on buses, and small cards with a list of information."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 300.0,
+          "description": "To create boxes relevant to the theme we choose for the event (ex. Winter holiday themed, Halloween themed, or popular book character themed) - higher than last semester due to higher prices and the introduction of themes in box drives."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 208,
+        "submission_id": 89251722,
+        "request_slot": 2
+      },
+      "sequence": 2
+    }
+  ]
+}

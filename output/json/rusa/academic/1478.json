@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1478",
+    "name": "Collegiate 100",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The mission of the Collegiate 100 of Rutgers University is to support the sponsoring Chapter of 100 Black Men of New Jersey, America in its efforts to nurture and enhance the growth, economic development, and opportunities for young African American students. We are a co-ed organization that empowers that black community at the university through the Four for the Future plan. It consists of abiding by the organization's four pillars: mentoring, education, health and wellness, and economic development.",
+    "contact_name": "Karla Aouga",
+    "contact_position": "Treasurer",
+    "contact_email": "kda63@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    414
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 18000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 2000.0,
+          "description": "Padfolios($13x15 eboard members) pens(bulk)"
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "Canva pro($120 yearly subscription)"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 10000.0,
+          "description": "Gerlandas(10-20 pizza boxes per GBM)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 2000.0,
+          "description": "Wristbands(bulk) Stickers(bulk) Candy bulk bags"
+        },
+        {
+          "category": "duplications",
+          "amount": 1000.0,
+          "description": "Flyers"
+        },
+        {
+          "category": "uniforms",
+          "amount": 1000.0,
+          "description": "Crewnecks T shirts Quarter zip White button up"
+        },
+        {
+          "category": "other",
+          "amount": 1000.0,
+          "description": "pins landyards"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 414,
+        "submission_id": 89851502,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Academia while Black:Conversations while being Black in higher education",
+      "total_requested": 4560.0,
+      "details": {
+        "description": "The Collegiate 100 of Rutgers University will facilitating an insightful panel featuring Black undergraduates, graduate students, and professors as they share their personal experiences navigating higher education. This discussion will explore challenges, triumphs, and the importance of representation in academia. Attendees will gain valuable perspectives on mentorship, career pathways, and strategies for success. This event is a key initiative in support of our Collegiate 100 Education pillar, fostering dialogue and empowerment within our academic community.",
+        "dates": "September 10,2026",
+        "attendance": "20",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 30.0,
+          "description": "tables,chairs"
+        },
+        {
+          "category": "food",
+          "amount": 3000.0,
+          "description": "(Flavor Bliss) -chicken,fish,rice,mac and cheese,oxtail,drinks($1700) drinks-water, soda($500) food architects-dessert($800) Although the Collegiate 100 is a pre-professional organization, we strive to create an inclusive and supportive environment for all our members. Providing catered food from our designated catering list is one way we demonstrate our appreciation, ensuring that everyone feels welcomed and valued. By thoughtfully selecting meals that accommodate various preferences and dietary needs, we reinforce our commitment to fostering a sense of belonging and community. This gesture not only enhances the meeting experience but also reflects our dedication to the well-being and success of our members."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 20.0,
+          "description": "table clothes"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 1500.0,
+          "description": "500 for speaker 500 for dj 500 for live music"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 414,
+        "submission_id": 89851502,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "2026 Collegiate 100 Conference",
+      "total_requested": 13413.0,
+      "details": {
+        "installments": "Conference",
+        "location": "Crown Plaza Atlanta Perimeter at Ravinia (Atlanta, Ga)",
+        "description": "The Collegiate 100 conference is a premier gathering of dynamic leaders, professionals, and changemakers committed to mentoring, education, economic empowerment, and health and wellness. Chapters from across the country will engage in powerful discussions, high-impact workshops, and unparalleled networking opportunities designed to inspire and equip them for leadership in an ever-evolving world. This annual convening serves as a catalyst for deeper engagement in the mission of Collegiate 100, providing access to cutting-edge insights, innovative strategies, and actionable solutions.",
+        "attendance": 13,
+        "dates": "10/29/2026-11/03/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 4220.0,
+          "description": "Round Trip plane to Atlanta($3380)(260 x12 eboard members plus one advisor) Train to newark airport($260)($20x12 eboard members plus one advisor) 2 uberxls from airport to hotel($160) ($80 per uber) 2 uberxls from hotel to airport($160)($80 per uber) Trains to campus($260)($20x12 eboard members plus one advisor) These prices may vary depending on the month due to how far in advance we are planning the trip. The prices are likely to increase."
+        },
+        {
+          "category": "food",
+          "amount": 1800.0,
+          "description": "10/29 - Lunch & Dinner: $50 each student (12 students) 11/02 - Lunch & Dinner: $ 50 each student (12 students) 11/03 - Breakfast & Lunch $50 each student (12 students) We will more than likely need to have a few meals outside of the conference. Our location of choice will be inner city restaurants which may have high costs."
+        },
+        {
+          "category": "lodging",
+          "amount": 5593.0,
+          "description": "$932.12 for 5 nights per room 6 rooms (2 per room) Due to Atlanta being a major metropolitan city that is known for hosting large conventions, business conferences, and major events, hotel rates year-round will be very costly. As we try to secure enough rooms at the same location for a large group may require premium rates or block reservations, which can be more expensive. These prices will vary and are likely to increase so we need to be prepared for that"
+        },
+        {
+          "category": "registration_fees",
+          "amount": 1800.0,
+          "description": "$1800($150x12 eboard members)"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 414,
+        "submission_id": 89851502,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1716",
+    "name": "Esports Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Esports is the home of gaming at Rutgers University, New Brunswick. Officially formed in 2014, we are the student-led umbrella organization for several of Rutgers' gaming clubs. Gamers of ALL skill levels are welcome! Whether you like to relax and socialize or grind through competitive ranks, we've got the spot for you. We host casual and competitive events to enable more in-depth exploration and appreciation for the games we all love. Our communities include Super Smash Bros. (Ultimate and Melee), League of Legends, Overwatch, VALORANT, Pokemon, Hearthstone, Rhythm Games, Dota 2, Rocket League, CS:GO, and more! We believe that gaming transcends all boundaries and is an ever-growing cultural phenomenon. We strive to expand collegiate esports while providing a welcoming and inclusive environment for everyone to gather around their passion for gaming. Ultimately, we want to make Rutgers the center of collegiate sports.",
+    "contact_name": "Ellie Tran",
+    "contact_position": "Treasurer",
+    "contact_email": "emt122@scarletmail.rutgers.edu",
+    "rusa_category": "geek"
+  },
+  "source_rows": [
+    68
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 2350.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1700.0,
+          "description": "For weekly meetings rooms"
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Physical advertising for fliers for general meetings and applications into the club."
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "Website upkeep"
+        },
+        {
+          "category": "other",
+          "amount": 500.0,
+          "description": "Note: We were given storage in Lucy Stone Hall but unfortunately we were uninformed of the water damage that occurred and were not informed. Due to this our items were damaged so we would like to request storage funds to move our storage."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 68,
+        "submission_id": 88436239,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Scarlet Knightmare",
+      "total_requested": 2575.0,
+      "details": {
+        "description": "Join us for Scarlet Knightmare, our premier annual Halloween flagship event! This large-scale community gathering bridges the gap between competitive esports and local artistry. We offer high-stakes tournament brackets and casual play for titles like Smash Ultimate, Smash Melee, and Street Fighter 6, alongside a curated Artist Alley showcasing talent from the Rutgers and Greater New Jersey area. The night concludes with our signature annual costume contest, fostering a creative and inclusive environment for all students. Experience a full day of gaming, local art, and giveaways!",
+        "dates": "October 23, 2026",
+        "attendance": "590",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1300.0,
+          "description": "Room reservations throughout the student center (MPR with equipment, Center Hall with equipment, Cove with equipment, International Lounge, Fireside Lounge, room 174 and 115 for other collaborating clubs)"
+        },
+        {
+          "category": "advertising",
+          "amount": 75.0,
+          "description": "Social Media Advertising and costs to create advertising like graphics and video trailers."
+        },
+        {
+          "category": "food",
+          "amount": 700.0,
+          "description": "Pizza"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Table cloths, Halloween decorations, set up items"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 68,
+        "submission_id": 88436239,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Fireside Open",
+      "total_requested": 1800.0,
+      "details": {
+        "description": "Fireside Open is Rutgers Esports’ winter flagship event, designed to provide a community space for student wellness and engagement prior to the Fall final exam period. This program offers a diverse range of activities from high-level competitive tournaments, casual 'free play' gaming, and creative outlets such as arts and crafts in the Cove. By integrating a professional Artist Alley to support local student creators and a live-broadcasted production, Fireside Open fosters social connection and stress relief for hundreds of students across the university.",
+        "dates": "December 5, 2026",
+        "attendance": "530",
+        "location": "Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 1300.0
+        },
+        {
+          "category": "advertising",
+          "amount": 50.0,
+          "description": "Video Trailer teasers and graphics costs for social media engagement as well as physical fliers"
+        },
+        {
+          "category": "food",
+          "amount": 100.0,
+          "description": "Small refreshments and beverages"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 250.0,
+          "description": "Winter decoration, table cloth"
+        },
+        {
+          "category": "other",
+          "amount": 100.0,
+          "description": "Activity booth costs"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 68,
+        "submission_id": 88436239,
+        "request_slot": 2
+      },
+      "sequence": 3
+    }
+  ]
+}

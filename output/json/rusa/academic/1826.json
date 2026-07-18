@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1826",
+    "name": "Competitive Programming Club",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Competitive Programming is a club that aims to form and train official Rutgers teams to programming competitions like the prestigious ACM-ICPC. In weekly meetings, members will attempt to teach others and practice problem-solving techniques covering algorithmic and mathematical concepts like geometry, number theory, dynamic programming and graph/tree theory, to name a few. RUCP will stretch members’ problem solving skills, extend classroom learning, and prepare members for coding interviews at the top tech companies.",
+    "contact_name": "Andy Chang",
+    "contact_position": "Treasurer (Spring 2026)",
+    "contact_email": "acc297@scarletmail.rutgers.edu",
+    "rusa_category": "academic"
+  },
+  "source_rows": [
+    240
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 1350.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 100.0,
+          "description": "$100 worth of printing paper for printing problem statements at contests"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1000.0,
+          "description": "Pizza for member meetings (From Gerlandas)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 150.0,
+          "description": "Pens for Involvement Fair (Branded Pens from Consolidus requires 250 pens minimum per order)"
+        },
+        {
+          "category": "software_website",
+          "amount": 100.0,
+          "description": "Domain renewal for RUCP contest website + RUCP club website, which we regularly maintain."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 240,
+        "submission_id": 89463641,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers Programming Competition Fall 2026",
+      "total_requested": 1200.0,
+      "details": {
+        "description": "The Rutgers Fall Programming Contest provides an opportunity for our members to showcase their skills in a student-created programming contest. In the past, we have had top teams from MIT, Princeton, NYU, UC Berkeley, Georgia Tech, UIUC and Columbia compete in our competition. The Rutgers Fall Programming Contest highlights Rutgers in the greater competitive programming community and allows Rutgers students to flex their programming skills.",
+        "dates": "11/22/2026",
+        "attendance": "80",
+        "location": "Busch Campus",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Busch Student Center Multipurpose Room Rental"
+        },
+        {
+          "category": "food",
+          "amount": 800.0,
+          "description": "Catering for RUCP Contest participants (Expecting 80 - $10 / person)"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 100.0,
+          "description": "Extension Cords"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 240,
+        "submission_id": 89463641,
+        "request_slot": 2
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "trip",
+      "name": "ICPC GNYR",
+      "total_requested": 3735.0,
+      "details": {
+        "installments": "No",
+        "location": "Manhattan - NYC",
+        "description": "We will be meeting up with other competitive programming students in the Greater New York Area. This will give our members the opportunity to showcase their skills with students from other colleges. ICPC GNYR allows our members to demonstrate their programming skills past what's learned in the classroom and is what the Rutgers Competitive Programming Club spends the fall semester working towards.",
+        "attendance": "30",
+        "dates": "11/15/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation_parking_tolls",
+          "amount": 1215.0,
+          "description": "33.50 per round trip train ticket to NYC. 33.50 * 30 = $1005. $3.50 subway per person * 2 ways * 30 members = $210"
+        },
+        {
+          "category": "admission_registration_fees",
+          "amount": 2520.0,
+          "description": "$84 per member * 30 members = $2520"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 240,
+        "submission_id": 89463641,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "MITIT",
+      "total_requested": 2310.0,
+      "details": {
+        "installments": "No.",
+        "location": "Cambridge, Massachusetts",
+        "description": "MITIT is a major team programming contest hosted at MIT, which Rutgers Competitive Programming competes in every year.",
+        "attendance": 6,
+        "dates": "12/5/2026 - 12/7/2026"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 570.0,
+          "description": "$95 per person (Train) * 6 = 570"
+        },
+        {
+          "category": "food",
+          "amount": 540.0,
+          "description": "$30 per day * 6 people * 3 days"
+        },
+        {
+          "category": "lodging",
+          "amount": 1200.0,
+          "description": "$100 per night * 6 people * 2 nights"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 240,
+        "submission_id": 89463641,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

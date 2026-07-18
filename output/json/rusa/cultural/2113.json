@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2113",
+    "name": "Costarricenses En Alianza",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "The Costarricenses En Alianza club is dedicated to fostering a vibrant and inclusive community for Costa Ricans and individuals passionate about Costa Rican culture. Our mission is to create a welcoming space where we can unite, celebrate, educate, and advocate for our shared heritage. We strive to create an enriching and empowering platform that fosters unity, understanding, and pride in our Costa Rican heritage, ultimately contributing to a more interconnected and culturally diverse world.",
+    "contact_name": "Brandon Quiroz",
+    "contact_position": "President",
+    "contact_email": "brq4@scarletmail.rutgers.edu",
+    "rusa_category": "cultural"
+  },
+  "source_rows": [
+    426
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 770.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 200.0,
+          "description": "Rent equipment - microphones, speakers"
+        },
+        {
+          "category": "advertising",
+          "amount": 120.0,
+          "description": "Canva Pro to create flyers for our events"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 300.0,
+          "description": "Events are about every two weeks we usually get pizza or snacks and drinks (juice, soda, water etc.)"
+        },
+        {
+          "category": "duplications",
+          "amount": 50.0
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 426,
+        "submission_id": 89854492,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Welcome Back Event",
+      "total_requested": 500.0,
+      "details": {
+        "description": "Our event is at the beginning of the Fall Semester and allows us to welcome everyone back to the new year, share Costa Rican traditions and trivia and provide food and entertainment",
+        "dates": "09/15/2026",
+        "attendance": "30",
+        "location": "CLAC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "For water, chips, juice and soda, Costa Rican baked goods and pizza"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "For napkins decorations plates and cups"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 426,
+        "submission_id": 89854492,
+        "request_slot": 1
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Game Night",
+      "total_requested": 500.0,
+      "details": {
+        "description": "Provide activities and games such as trivia, and food to students in order to connect with Costa Rican culture and each other",
+        "dates": "10/07/2026",
+        "attendance": "30",
+        "location": "CLAC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 300.0,
+          "description": "For water, chips, juice and soda, Costa Rican baked goods and pizza"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "For decorations, napkins, plates cups etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 426,
+        "submission_id": 89854492,
+        "request_slot": 2
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Cafecito con CREA",
+      "total_requested": 400.0,
+      "details": {
+        "description": "A social event where coffee and baked goods will be provided in order to allow students to unwind and have conversations before finals",
+        "dates": "12/05/2026",
+        "attendance": "30",
+        "past_attendance": "10",
+        "location": "CLAC",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "food",
+          "amount": 200.0,
+          "description": "For Costa Rican baked goods, water, coffee, creamer and other snacks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "For napkins, decorations, plates, cups, etc."
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 0.0,
+          "description": "0"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 426,
+        "submission_id": 89854492,
+        "request_slot": 3
+      },
+      "sequence": 4
+    }
+  ]
+}

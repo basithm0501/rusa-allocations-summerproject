@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "2073",
+    "name": "Gift of Life Rutgers Chapters",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Gift of Life – Rutgers Chapter raises awareness for the bone marrow donation process. In collaboration with the Gift of Life, one of the nation's public bone marrow and blood stem cell registries, Gift of Life – Rutgers Chapter organizes events, campaigns, trainings, and seminars to register new potential donors, raise monetary funds, and educate the community about the bone marrow donation process. Gift of Life – Rutgers Chapter is dedicated to expanding the bone marrow registry and supporting those who have been affected by the cancer experience.",
+    "contact_name": "Jayden Shalom",
+    "contact_position": "Treasurer",
+    "contact_email": "jks229@scarletmail.rutgers.edu",
+    "rusa_category": "social"
+  },
+  "source_rows": [
+    286
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 4950.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Chairs, tables, podium, screen, laptop, projector for approx. three meetings."
+        },
+        {
+          "category": "office_supplies",
+          "amount": 750.0,
+          "description": "Stickers, printouts, flyers, pens"
+        },
+        {
+          "category": "advertising",
+          "amount": 1000.0,
+          "description": "Yard screen advertisements, Large banner ads, printout flyers, printout pamphlets, Instagram ads"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 1500.0,
+          "description": "Many of our members keep Kosher which is a strict and necessary dietary restriction which comes with extra costs (e.g. One pie of Kosher pizza is around $25.00)"
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 1000.0,
+          "description": "Shirts, pens, bottle openers, stickers, shot glasses, phone backs (pop-sockets, wallets) bracelets, fidget spinners, blow up swabs, stress balls"
+        },
+        {
+          "category": "software_website",
+          "amount": 200.0,
+          "description": "Capcut, canvapro for social media"
+        },
+        {
+          "category": "duplications",
+          "amount": 200.0,
+          "description": "informational pamphlets"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 286,
+        "submission_id": 89602343,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Rutgers Involvement Fair",
+      "total_requested": 1800.0,
+      "details": {
+        "description": "Club Fair at the beginning of the year",
+        "dates": "September 1st 2026",
+        "attendance": "5000",
+        "past_attendance": "5000",
+        "location": "College Ave",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "advertising",
+          "amount": 300.0,
+          "description": "Flyers, social media"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Candy, snacks, chips, chocolate, energy drinks"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 500.0,
+          "description": "Pens, stickers, cups, phone backs, fidget spinners, tablecloths, whiteboard,"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 286,
+        "submission_id": 89602343,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Annietober",
+      "total_requested": 5200.0,
+      "details": {
+        "event description": "Swabbing event in honor of former SDT sister Annie who passed away from blood cancer",
+        "location": "College ave student center, yard, livingston student center, busch student center, livingston student center, douglas student center",
+        "admission fee": "0",
+        "attendance": "500"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental & Equipment",
+          "amount": 300.0,
+          "description": "Room, chairs, table, podium, projector, screen, TV, laptop, cords."
+        },
+        {
+          "category": "Advertising",
+          "amount": 400.0,
+          "description": "Yard advertisement, banners, flyers, instagram"
+        },
+        {
+          "category": "Food",
+          "amount": 500.0,
+          "description": "Snacks, candy, energy drinks, chips, pizza, chocolate"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 1000.0,
+          "description": "Snacks, candy, energy drinks, chips, pizza, chocolate Contract: Film Rights/Royalties"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 286,
+        "request_slot": "STANDALONE 1"
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Fall Mega Drive",
+      "total_requested": 2050.0,
+      "details": {
+        "description": "Week long tabling event across multiple campuses to get as many students swabbed as possible",
+        "installments": "5",
+        "dates": "9/21/26 - 9/25/2026",
+        "attendance": "2,000",
+        "location": "College Ave Student Center, the Yard, Livingston Student Center, Busch Student Center, Douglass Student Center, Voorhees Mall",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 350.0,
+          "description": "Tabling and organizational meetings"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Yard screen advertisements, social media advertisements, flyers"
+        },
+        {
+          "category": "food",
+          "amount": 1000.0,
+          "description": "Chips, candy, energy drinks, granola bars, chocolates, water, pizza"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 200.0,
+          "description": "Information packets, health cards, printed QR codes, tablecloth, speaker for music"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 286,
+        "submission_id": 89602343,
+        "request_slot": 1
+      },
+      "sequence": 4
+    },
+    {
+      "request_type": "series event",
+      "name": "Annietober",
+      "total_requested": 5200.0,
+      "details": {
+        "description": "Student swabbing event in honor of former SDT sister who passed away due to blood cancer.",
+        "installments": 3,
+        "dates": "October 19-21, 2026",
+        "attendance": "500",
+        "location": "College Ave Student Center, the Yard, Voorhees Mall, Douglas Student Center, Livingston Student Center, Busch Student Center",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 300.0,
+          "description": "Room, chairs, table, podium, projector, screen, TV, laptop, cords."
+        },
+        {
+          "category": "advertising",
+          "amount": 400.0,
+          "description": "Yard advertisement, banners, flyers, instagram"
+        },
+        {
+          "category": "food",
+          "amount": 500.0,
+          "description": "Snacks, candy, energy drinks, chips, pizza, chocolate"
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1000.0,
+          "description": "Specialized Annietober stickers, pens, botle openers, cups, bracelets, phone backs, fidget spinners, stress balls,"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 3000.0,
+          "description": "Annie's mother speaker costs: $3000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 286,
+        "submission_id": 89602343,
+        "request_slot": 2
+      },
+      "sequence": 5
+    },
+    {
+      "request_type": "series event",
+      "name": "Fall Mega Drive",
+      "total_requested": 2050.0,
+      "details": {
+        "event description": "Week long tabling event across multiple campuses to get as many students swabbed as possible",
+        "Number of installments": "5",
+        "location": "College ave student center, yard, livingston student center, busch student center, livingston student center, douglas student center",
+        "admission fee": "0",
+        "attendance": "2000",
+        "Dates": "9/21/26 - 9/25/2026"
+      },
+      "line_items": [
+        {
+          "category": "Room Rental and Equipment",
+          "amount": 350.0,
+          "description": "Tabling and organizational meetings"
+        },
+        {
+          "category": "Advertising",
+          "amount": 500.0,
+          "description": "Yard screen advertisements, social media advertisements, flyers"
+        },
+        {
+          "category": "Food",
+          "amount": 1000.0,
+          "description": "Chips, candy, energy drinks, granola bars, chocolates, water, pizza"
+        },
+        {
+          "category": "Supplies/Duplications",
+          "amount": 200.0,
+          "description": "Information packets, health cards, printed QR codes, tablecloth, speaker for music"
+        }
+      ],
+      "source": {
+        "kind": "additional funding",
+        "csv_row": 286,
+        "request_slot": "SERIES 1"
+      },
+      "sequence": 6
+    }
+  ]
+}

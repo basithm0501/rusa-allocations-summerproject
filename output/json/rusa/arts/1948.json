@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "1948",
+    "name": "Rutgers Tamasha",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "At Rutgers Tamasha, we are passionate about providing an inclusive and vibrant Bollywood dance experience that celebrates the rich diversity of South Asian culture. Our mission is to inspire creativity, unity, and personal growth through the fusion of dance styles like Bollywood, bhangra, hip-hop, southie, classical, and raas. Whether performing at cultural showcases, competing at events, or engaging with the community, we strive to build lifelong friendships and a sense of family among our members. With practices that balance commitment and fun, we offer a supportive environment that encourages self-expression, cultural appreciation, and the pursuit of artistic excellence. Join us on this journey of passion, performance, and togetherness, where every step is an opportunity to create something extraordinary.",
+    "contact_name": "Radha Pandya",
+    "contact_position": "Captain",
+    "contact_email": "tamasharutgers@gmail.com",
+    "rusa_category": "arts"
+  },
+  "source_rows": [
+    442
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 948.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "office_supplies",
+          "amount": 200.0,
+          "description": "These supplies would be used to make our props for our dance set along with needed supplies to create the props."
+        },
+        {
+          "category": "software_website",
+          "amount": 48.0,
+          "description": "We use a formaitonal software that allows us to help make formations for each type of dance. This software has a limit on how many formations we can make and we are reaching the limit. To acquire a subscription we would need money to pay for it. This software is called Formi and has significantly helped out for our performances. With it being priced $4 per month yearly, we would need $48 to help continue our use. https://www.formistudio.app/upgrade"
+        },
+        {
+          "category": "uniforms",
+          "amount": 700.0,
+          "description": "We will need jerseys for each team member which would be customized with the school and team name along with their name on the back. We usually have a total of 30 members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 442,
+        "submission_id": 89860785,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "competition/conference",
+      "name": "National Desi Dance League",
+      "total_requested": 6000.0,
+      "details": {
+        "installments": "3",
+        "location": "(This is to be determined for the next semester), there are usually two local competitions which is driveable, and the final national competition would require planes for transportation.",
+        "description": "National Desi Dance League (NDDL) is a desi dance competition in the United States that aims to celebrate and promote South Asian culture through dance by providing a platform for dancers to express their talent and creativity. The competition typically involves a series of regional competitions leading up to a national championship, where teams perform 5- minute choreographed routines that highlight their skills and talent. NDDL's mission resonates deeply with our vision at Rutgers Tamasha. Both organizations share a commitment to celebrating the diversity and richness of South Asian culture through dance, and NDDL offers us a broader platform to take our dedication to the next level. At Rutgers Tamasha, our mission is to foster creativity, unity, and cultural appreciation through dance forms like Bollywood, bhangra, hip-hop, southie, classical, and raas. Competing in a prestigious event like NDDL not only allows us to showcase our talent and hard work but also deepens our connection to the broader South Asian dance community in the United States. Participating in NDDL aligns perfectly with our goals of inspiring personal growth, building friendships, and promoting inclusivity. Competing alongside other talented teams enhances our dance experience, challenges us to improve, and celebrates the vibrant cultural heritage we are all passionate about. Engaging with a platform like NDDL allows us to bring our creative and collaborative spirit to a larger stage, and it strengthens our commitment to artistic excellence and cultural representation. In essence, NDDL offers Rutgers Tamasha a unique opportunity to further our mission of fostering unity and self-expression. As we step onto the stage, we are not only performing but also representing our community, sharing our culture, and contributing to the celebration of South Asian identity through the universal language of dance.",
+        "attendance": "15",
+        "dates": "They have yet to release these dates. The timeline is being posted in December"
+      },
+      "line_items": [
+        {
+          "category": "transportation",
+          "amount": 2500.0,
+          "description": "This is the estimated travel cost of the entire team taking a flight to the competitions alongside other rental car purchases that would be needed alongside this."
+        },
+        {
+          "category": "lodging",
+          "amount": 3000.0,
+          "description": "This is the estimated cost for 2 nights to book four rooms for three competitions."
+        },
+        {
+          "category": "registration_fees",
+          "amount": 300.0,
+          "description": "There is a competition fee for the entire team to enter."
+        },
+        {
+          "category": "other",
+          "amount": 200.0,
+          "description": "We are estimating a total of $200 in terms of purchasing costumes for our members."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 442,
+        "submission_id": 89860785,
+        "request_slot": 1
+      },
+      "sequence": 2
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "organization": {
+    "sabo": "137",
+    "name": "Hillel",
+    "governing_council": "None, you have historically been RUSA-funded",
+    "governing_council_folder": "rusa",
+    "mission": "Rutgers Hillel has three primary principles. Rutgers Hillel shall work to unify and build a strong foundation for the Jewish community at Rutgers University. Rutgers Hillel shall create a thriving sense of Jewish pride within the Jewish community at Rutgers University. Rutgers Hillel shall provide a positive atmosphere, through service, engagement, religious, educational, cultural, social, and community service programming, where Jewish students can build strong bond with one another and all members of the Rutgers community. Rutgers Hillel will hold events such as Shabbat Dinners and the Jewish Learning Program. Shabbat Dinners bring students of all backgrounds to enjoy a communal meal with Jewish rituals included. The Jewish Learning Program brings students to learn with Hillel staff and guest speakers to enrich their knowledge on specific pertinent topics.",
+    "contact_name": "Meira Klafter",
+    "contact_position": "Treasurer",
+    "contact_email": "mk2033@scarletmail.rutgers.edu",
+    "rusa_category": "faith"
+  },
+  "source_rows": [
+    329
+  ],
+  "requests": [
+    {
+      "request_type": "OM",
+      "name": "Organizational Maintenance",
+      "total_requested": 26000.0,
+      "details": {},
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 6000.0,
+          "description": "Room rental and setup for meetings"
+        },
+        {
+          "category": "office_supplies",
+          "amount": 3500.0,
+          "description": "Printer ink, printer paper, staples, pens"
+        },
+        {
+          "category": "advertising",
+          "amount": 2500.0,
+          "description": "Fliers and online advertisements for meetings"
+        },
+        {
+          "category": "food_for_general_meetings",
+          "amount": 4000.0,
+          "description": "Food will be for general meetings as well as the twice a semester town-hall. The town halls board meetings that are open to all Rutgers students so they can comment on procedures, events, and issues facing the Hillel community."
+        },
+        {
+          "category": "promotional_giveaways",
+          "amount": 6000.0,
+          "description": "Promotional Hillel pens, water bottles, and t-shirts that will be distributed to everyone."
+        },
+        {
+          "category": "software_website",
+          "amount": 2000.0,
+          "description": "Rutgers Hillel Website as well as a website dedicated to important links for students."
+        },
+        {
+          "category": "duplications",
+          "amount": 2000.0,
+          "description": "copies of meeting agendas and sign in sheets"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 329,
+        "submission_id": 89710967,
+        "request_slot": "OM"
+      },
+      "sequence": 1
+    },
+    {
+      "request_type": "standalone event",
+      "name": "Hanukkah Ball",
+      "total_requested": 78600.0,
+      "details": {
+        "description": "Hanukkah Ball is a community-wide holiday celebration and draws the largest attendance of all our programs in the fall semester at Rutgers Hillel. It is meant to honor and celebrate an important Jewish tradition, and to educate both the Jewish and larger Rutgers community about the values it represents most notably bringing the light of good onto the world through positive actions and social justice. The event includes kosher dinner and desserts, and a DJ/Band/Speaker is hired. The event space is usually decorated in balloons, streamers, and posters among other decorations. Students are asked to dress up in honor of the holiday. The Ball is used as a social gathering, welcoming Jewish and non-Jewish students alike. There will be various activities to attract members from the wider spread Rutgers community to help spread cultural awareness of Jewish history and cultural traditions. The event would include games, art projects, a mechanical bull. The Hannukah Ball acts a wonderful cultural event to connect the various communities at Rutgers in a fun and educating night with the ultimate goal of inspiring all of creating a better world for tomorrow.",
+        "dates": "12/5/2026",
+        "attendance": "1500",
+        "past_attendance": "1200",
+        "location": "Rutgers Hillel, 70 College Ave",
+        "admission_fee": "0"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 8000.0,
+          "description": "Expenses include Room Set-Up, Video and Audio Speakers, Microphones, stage, table and chair rental, Clean Up"
+        },
+        {
+          "category": "advertising",
+          "amount": 2000.0,
+          "description": "Facebook, fliers, and Targum Advertisements as well as old-fashioned canvassing"
+        },
+        {
+          "category": "food",
+          "amount": 45000.0,
+          "description": "Food will consist of a variety of holiday specific cultural foods to remind Jewish students of being home to celebrate the holiday and introduce non Jewish students to a new aspect of Jewish culture. There is a very high expected attendance and Kosher food is more expensive than typical catering."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 5000.0,
+          "description": "Props, Costumes for Skit Actors and Members in attendance, Balloons, Streams, Table Decorations, Wall Decorations. Extensive flyers detailing the traditions of Hanukkah and the order of events of the night"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 11600.0,
+          "description": "Xtreme Event Group, Fresh Theater Arts, Bette's Party Rentals, Selfie Station NJ, Clowns 4 Kids, DJ: $4000, Performers: $4000, Other: $3600"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 329,
+        "submission_id": 89710967,
+        "request_slot": 3
+      },
+      "sequence": 2
+    },
+    {
+      "request_type": "series event",
+      "name": "Educational Series",
+      "total_requested": 53120.0,
+      "details": {
+        "description": "The goal of this series is to educate Rutgers students on Jewish topics, such as Jewish law, Jewish philosophy, Jewish culture, Jewish history, and more. Education on Judaism and Jewish culture actively fights antisemitism on campus by educating Jewish and non Jewish students alike and promoting greater interpersonal and intercultural understanding.",
+        "installments": "7",
+        "dates": "9/8/2026, 9/15/2026, 9/22/2026, 9/29/2026, 10/6/2026, 10/13/2026, 10/20/2026",
+        "attendance": "750",
+        "location": "Rutgers Hillel, 70 College Ave"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 4000.0,
+          "description": "Room rental and setup, projector and sound equipment"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Flyers around campus and online advertisements"
+        },
+        {
+          "category": "food",
+          "amount": 40000.0,
+          "description": "All of our educational events provide dinner to attendees to ensure that attendees don't have to choose between coming to our educational events and dinner. Kosher food is more expensive than typical food."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1020.0,
+          "description": "Educational events often incorporate hands on activities, such as painting, drawing, and exploring cultural objects"
+        },
+        {
+          "category": "contracts_and_rights",
+          "amount": 7600.0,
+          "description": "JScreen: 3600, Rabbi Aviva Richman: 500, Rabbi Michael Rosenberg: 500, Rabbi Mike Moskowitz: 3000"
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 329,
+        "submission_id": 89710967,
+        "request_slot": 1
+      },
+      "sequence": 3
+    },
+    {
+      "request_type": "series event",
+      "name": "Social Series",
+      "total_requested": 45520.0,
+      "details": {
+        "description": "The Social Event Series brings Rutgers students together in a welcoming, social environment to build community and strengthen connections. Through shared activities, conversation, and a relaxed atmosphere, the event fosters a sense of belonging among Jewish students and their peers. Creating opportunities for social engagement supports student well-being and encourages meaningful relationships across diverse backgrounds.",
+        "installments": 7,
+        "dates": "10/27/2026, 11/3/2026, 11/10/2026, 11/17/2026, 11/24/2026, 12/1/2026, 12/8/2026",
+        "attendance": "750",
+        "location": "Rutgers Hillel, 70 College Ave"
+      },
+      "line_items": [
+        {
+          "category": "room_rental_and_equipment",
+          "amount": 4000.0,
+          "description": "Room rental and setup, projector and sound equipment"
+        },
+        {
+          "category": "advertising",
+          "amount": 500.0,
+          "description": "Flyers around campus and online advertisements"
+        },
+        {
+          "category": "food",
+          "amount": 40000.0,
+          "description": "All of our social events provide dinner to attendees to ensure that attendees don't have to choose between coming to our events and dinner. Kosher food is more expensive than typical food."
+        },
+        {
+          "category": "supplies_decor_duplications",
+          "amount": 1020.0,
+          "description": "Themed decorations, craft supplies, games, etc."
+        }
+      ],
+      "source": {
+        "kind": "form submission",
+        "csv_row": 329,
+        "submission_id": 89710967,
+        "request_slot": 2
+      },
+      "sequence": 4
+    }
+  ]
+}
